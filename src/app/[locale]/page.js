@@ -1,13 +1,18 @@
 import Hero from "../components/hero/Hero";
 import { getTranslations } from "next-intl/server";
 import Services from "../components/services/Services";
+import { getLocale } from "next-intl/server";
 
 export async function generateMetadata() {
   const t = await getTranslations("Home.metadata");
+  const locale = await getLocale();
 
   return {
     title: t("metatitle"),
     description: t("metadescription"),
+    alternates: {
+      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}`,
+    },
   };
 }
 

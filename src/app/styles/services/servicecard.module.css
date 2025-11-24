@@ -1,0 +1,26 @@
+.serviceCard {
+  max-width: 476px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  color: #fff;
+  text-align: center;
+}
+
+.titleIconDescription {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+  h3 {
+    font-size: 40px;
+    font-weight: 400;
+  }
+
+  p {
+    font-size: 16px;
+    font-weight: 400;
+  }
+}

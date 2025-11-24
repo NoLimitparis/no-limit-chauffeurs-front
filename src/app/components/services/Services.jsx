@@ -2,6 +2,7 @@ import styles from "@/app/styles/services/services.module.css";
 import { getTranslations } from "next-intl/server";
 import { Tinos, Montserrat } from "next/font/google";
 import Image from "next/image";
+import ServiceCard from "./ServiceCard";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -13,8 +14,9 @@ const tinos = Tinos({
   weight: ["400", "700"],
 });
 
-export default async function Services() {
+export default async function Services({ variant }) {
   const t = await getTranslations("Home.Services");
+  const tCards = await getTranslations("Home.ServicesCards");
 
   return (
     <section className={styles.services}>
@@ -30,6 +32,52 @@ export default async function Services() {
             alt="separator"
           />
           <p className={montserrat.className}>{t("subtitle")}</p>
+        </div>
+        <div className={styles.servicesCardsContainer}>
+          <ServiceCard
+            icon={"/services/airport-transfer.svg"}
+            width={101}
+            height={95}
+            alt={tCards("AirportTransfer.alt")}
+            title={tCards("AirportTransfer.title")}
+            description={tCards("AirportTransfer.description")}
+          />
+
+          <ServiceCard
+            icon={"/services/hourly-chauffeur-service.svg"}
+            width={101}
+            height={95}
+            alt={tCards("AirportTransfer.alt")}
+            title={tCards("AirportTransfer.title")}
+            description={tCards("AirportTransfer.description")}
+          />
+
+          <ServiceCard
+            icon={"/services/private-chauffeur.svg"}
+            width={101}
+            height={95}
+            alt={tCards("HourlyChauffeurService.alt")}
+            title={tCards("HourlyChauffeurService.title")}
+            description={tCards("HourlyChauffeurService.description")}
+          />
+
+          <ServiceCard
+            icon={"/services/luxury-vtc-service.svg"}
+            width={140}
+            height={95}
+            alt={tCards("LuxuryVtcService.alt")}
+            title={tCards("LuxuryVtcService.title")}
+            description={tCards("LuxuryVtcService.description")}
+          />
+
+          <ServiceCard
+            icon={"/services/wedding-chauffeur.svg"}
+            width={101}
+            height={95}
+            alt={tCards("WeddingChauffeur.alt")}
+            title={tCards("WeddingChauffeur.title")}
+            description={tCards("WeddingChauffeur.description")}
+          />
         </div>
       </div>
     </section>
