@@ -1,0 +1,86 @@
+.navbar {
+  width: 100%;
+  background: rgba(35, 35, 35, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 33px 0 57px;
+  height: 78px;
+  position: fixed;
+  z-index: 250;
+}
+
+.logoMenuContainer {
+  display: flex;
+  align-items: center;
+  gap: 97px;
+
+  ul {
+    display: flex;
+    width: 769px;
+    justify-content: space-between;
+  }
+
+  li {
+    list-style: none;
+    font-size: 20px;
+  }
+
+  a {
+    color: #fff;
+    text-decoration: none;
+  }
+}
+
+.contactContainer {
+  display: flex;
+  gap: 50px;
+}
+
+.buttonContact {
+  display: flex;
+  align-items: center;
+  padding: 9.5px 21.5px;
+  border: 2px solid #fff;
+  border-radius: 40px;
+  font-size: 23px;
+
+  a {
+    color: #fff;
+    text-decoration: none;
+  }
+}
+
+.burgerIcon {
+  display: none;
+}
+
+@media screen and (max-width: 1420px) {
+  .logoMenuContainer {
+    ul {
+      width: auto;
+      gap: 20px;
+    }
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .logoMenuContainer {
+    ul {
+      display: none;
+    }
+  }
+
+  .contactContainer {
+    display: none;
+  }
+
+  .navbar {
+    padding: 0 24px 0 19px;
+  }
+
+  .burgerIcon {
+    display: block;
+    cursor: pointer;
+  }
+}

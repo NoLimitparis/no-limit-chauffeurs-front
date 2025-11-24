@@ -1,0 +1,26 @@
+{
+  "Home": {
+    "metadata": {
+      "metadescription": "Chauffeur privé premium en Europe. Luxe, confort et chauffeurs professionnels pour vos déplacements.",
+      "metatitle": "No Limit Chauffeurs | Service premium de chauffeurs privés "
+    },
+
+    "Navbar": {
+      "menu_item1": "Nos services",
+      "menu_item2": "Pour les professionnels",
+      "menu_item3": "Blog",
+      "menu_item4": "Tarifs",
+      "contact_button": "Contactez nous"
+    },
+
+    "Hero": {
+      "title": "Transport d'exception",
+      "subtitle": "imaginé pour vous"
+    },
+
+    "Services": {
+      "title": "Nos services",
+      "subtitle": "Chez No Limit Chauffeur, chaque trajet est conçu autour de votre confort, de votre discrétion et de votre temps. Chaque service reflète notre engagement envers l'excellence, alliant véhicules de luxe, chauffeurs professionnels et attention personnalisée à chaque étape de votre déplacement."
+    }
+  }
+}

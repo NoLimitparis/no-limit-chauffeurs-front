@@ -1,0 +1,30 @@
+{
+  "Home": {
+    "metadata": {
+      "metadescription": "Premium private chauffeur service in Europe. Luxury, comfort, and professional drivers for all your travels.",
+      "metatitle": "No Limit Chauffeurs | Private chauffeurs service "
+    },
+
+    "Navbar": {
+      "menu_item1": "Our services",
+      "menu_item2": "For Professionals",
+      "menu_item3": "Blog",
+      "menu_item4": "Prices",
+      "contact_button": "Contact us"
+    },
+
+    "Hero": {
+      "title": "Luxury transportation",
+      "subtitle": "designed around people"
+    },
+
+    "Services": {
+      "title": "Our services",
+      "subtitle": "At No Limit Chauffeur, every journey is crafted around your comfort, discretion and time. Each service reflects our commitment to excellence, combining luxury vehicles, professional chauffeurs and personalized attention at every stage of your trip.",
+      "title_city": "Welcome to {{cityName}}, {{sloganVille}}",
+      "subtitle_city": "At No Limits Chauffeur, every journey in {{ville}} is tailored to your comfort, discretion, and time. Whether you’re arriving for business, leisure, or a special event, our services combine luxury vehicles, professional chauffeurs, and personalized attention to make every transfer seamless and stress-free.",
+      "title_country": "Our services in {{country}}",
+      "subtitle_country": "At No Limits Chauffeur, every journey in {{country}} is tailored to your comfort, discretion, and time. Whether you’re arriving for business, leisure, or a special event, our services combine luxury vehicles, professional chauffeurs, and personalized attention to make every transfer seamless and stress-free."
+    }
+  }
+}
