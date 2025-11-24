@@ -27,12 +27,16 @@
       "subtitle_country": "At No Limits Chauffeur, every journey in {{country}} is tailored to your comfort, discretion, and time. Whether you’re arriving for business, leisure, or a special event, our services combine luxury vehicles, professional chauffeurs, and personalized attention to make every transfer seamless and stress-free."
     },
     "ServicesCards": {
+      "label_button": "Learn more about our ",
+
       "AirportTransfer": {
         "title": "Airport transfer",
         "description": "Enjoy seamless airport transfers with professional chauffeurs ensuring punctuality, comfort and personalized assistance from arrival to destination.",
         "description_country": "Enjoy seamless airport transfers in {{country}}, with professional chauffeurs ensuring punctuality, comfort and personalized assistance from arrival to destination.",
         "description_city": "Enjoy smooth airport transfers in {{city}}, with professional chauffeurs ensuring comfort, punctuality and personalized assistance from arrival to destination.",
-        "alt": "Airport transfer icon showing an airplane and transfer arrows"
+        "alt": "Airport transfer icon showing an airplane and transfer arrows",
+        "button_cta": "airport transfer service",
+        "button_cta_city": "airport transfer service in {{city}}"
       },
 
       "HourlyChauffeurService": {
@@ -40,7 +44,9 @@
         "description": "Keep a dedicated chauffeur at your disposal, ready to accompany you anywhere with flexibility, discretion and exceptional service.",
         "description_country": "Travel smoothly between {{countryAdjective}} cities, combining elegance, privacy and comfort for a refined journey tailored to your schedule.",
         "description_city": "Move freely around {{city}} with our hourly chauffeur service. A dedicated driver stays at your disposal for meetings, shopping or events.",
-        "alt": "Hourly chauffeur service icon with a clock symbol"
+        "alt": "Hourly chauffeur service icon with a clock symbol",
+        "button_cta": "Hourly chauffeur service",
+        "button_cta_city": "Hourly chauffeur service in {{city}}"
       },
 
       "PrivateChauffeur": {
@@ -48,7 +54,9 @@
         "description": "Experience the comfort of a personal driver available for your everyday journeys, business trips, or private events, always with complete peace of mind.",
         "description_country": "Experience the comfort of a personal {{countryAdjective}} driver, ideal for business trips, private events or daily journeys with complete peace of mind.",
         "description_city": "Discover {{city}} in comfort with our private chauffeur service. Ideal for business trips, daily rides or private occasions.",
-        "alt": "Private chauffeur icon showing a driver with a cap and glasses"
+        "alt": "Private chauffeur icon showing a driver with a cap and glasses",
+        "button_cta": "Private chauffeur service",
+        "button_cta_city": "Private chauffeur city in {{city}}"
       },
 
       "LuxuryVtcService": {
@@ -56,7 +64,9 @@
         "description": "Enjoy the freedom of on-demand rides, enhanced by the excellence of luxury vehicles and professional chauffeurs.",
         "description_country": "Enjoy the freedom of on-demand rides across {{country}}, enhanced by the excellence of {adjectif pays} luxury vehicles and professional chauffeurs.",
         "description_city": "Enjoy on-demand rides across {{city}} with our luxury VTC service, offering premium vehicles and professional chauffeurs.",
-        "alt": "Luxury VTC service icon with a premium car and stars"
+        "alt": "Luxury VTC service icon with a premium car and stars",
+        "button_cta": "Luxury VTC service",
+        "button_cta_city": "Luxury VTC service in {{city}}"
       },
 
       "WeddingChauffeur": {
@@ -64,7 +74,9 @@
         "description": "Make your special day unforgettable with a professional chauffeur ensuring elegant, timely and stress-free transportation for you and your guests.",
         "description_country": "Make your {{countryAdjective]} wedding unforgettable with a professional chauffeur ensuring elegant arrivals, perfect timing and serene travel for your big day.",
         "description_city": "Make your wedding in {{city}} unforgettable. Our wedding chauffeur service ensures elegance, perfect timing and peace of mind.",
-        "alt": "Wedding chauffeur icon with wedding rings and a heart"
+        "alt": "Wedding chauffeur icon with wedding rings and a heart",
+        "button_cta": "Wedding chauffeur service",
+        "button_cta_city": "Wedding chauffeur service in {{city}}"
       }
     }
   }

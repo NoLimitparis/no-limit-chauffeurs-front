@@ -41,6 +41,7 @@ export default async function Services({ variant }) {
             alt={tCards("AirportTransfer.alt")}
             title={tCards("AirportTransfer.title")}
             description={tCards("AirportTransfer.description")}
+            cta={tCards("AirportTransfer.button_cta")}
           />
 
           <ServiceCard
@@ -48,17 +49,19 @@ export default async function Services({ variant }) {
             width={101}
             height={95}
             alt={tCards("AirportTransfer.alt")}
-            title={tCards("AirportTransfer.title")}
-            description={tCards("AirportTransfer.description")}
+            title={tCards("HourlyChauffeurService.title")}
+            description={tCards("HourlyChauffeurService.description")}
+            cta={tCards("HourlyChauffeurService.button_cta")}
           />
 
           <ServiceCard
             icon={"/services/private-chauffeur.svg"}
             width={101}
             height={95}
-            alt={tCards("HourlyChauffeurService.alt")}
-            title={tCards("HourlyChauffeurService.title")}
-            description={tCards("HourlyChauffeurService.description")}
+            alt={tCards("PrivateChauffeur.alt")}
+            title={tCards("PrivateChauffeur.title")}
+            description={tCards("PrivateChauffeur.description")}
+            cta={tCards("PrivateChauffeur.button_cta")}
           />
 
           <ServiceCard
@@ -68,6 +71,7 @@ export default async function Services({ variant }) {
             alt={tCards("LuxuryVtcService.alt")}
             title={tCards("LuxuryVtcService.title")}
             description={tCards("LuxuryVtcService.description")}
+            cta={tCards("LuxuryVtcService.button_cta")}
           />
 
           <ServiceCard
@@ -77,6 +81,7 @@ export default async function Services({ variant }) {
             alt={tCards("WeddingChauffeur.alt")}
             title={tCards("WeddingChauffeur.title")}
             description={tCards("WeddingChauffeur.description")}
+            cta={tCards("WeddingChauffeur.button_cta")}
           />
         </div>
       </div>

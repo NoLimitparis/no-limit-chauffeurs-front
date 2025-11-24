@@ -28,12 +28,16 @@
     },
 
     "ServicesCards": {
+      "label_button": "En savoir plus sur notre",
+
       "AirportTransfer": {
         "title": "Transfert aéroport",
         "description": "Profitez de transferts aéroport fluides avec des chauffeurs professionnels garantissant ponctualité, confort et assistance personnalisée, de l’arrivée à la destination.",
         "description_country": "Profitez de transferts aéroport fluides en {{country}}, avec des chauffeurs professionnels garantissant ponctualité, confort et assistance personnalisée de l’arrivée à la destination.",
         "description_city": "Profitez de transferts aéroport fluides à {{city}}, avec des chauffeurs professionnels garantissant confort, ponctualité et assistance personnalisée de l’arrivée à la destination.",
-        "alt": "Icône de transfert aéroport montrant un avion et des flèches de transfert"
+        "alt": "Icône de transfert aéroport montrant un avion et des flèches de transfert",
+        "button_cta": "service de transfert aéroport",
+        "button_cta_city": "service de transfert aéroport à {{city}}"
       },
 
       "HourlyChauffeurService": {
@@ -41,14 +45,19 @@
         "description": "Gardez un chauffeur dédié à votre disposition, prêt à vous accompagner partout avec flexibilité, discrétion et un service exceptionnel.",
         "description_country": "Voyagez facilement entre les villes {{countryAdjective}}, alliant élégance, confidentialité et confort pour un trajet raffiné adapté à votre planning.",
         "description_city": "Déplacez-vous librement dans {{city}} avec notre service de chauffeur à l’heure. Un chauffeur dédié reste à votre disposition pour réunions, shopping ou événements.",
-        "alt": "Icône de service de chauffeur à l’heure avec un symbole d’horloge"
+        "alt": "Icône de service de chauffeur à l’heure avec un symbole d’horloge",
+        "button_cta": "service de chauffeur à l’heure",
+        "button_cta_city": "service de chauffeur à l’heure à {{city}}"
       },
 
       "PrivateChauffeur": {
         "title": "Chauffeur privé",
         "description": "Découvrez le confort d’un chauffeur personnel disponible pour vos trajets quotidiens, vos déplacements professionnels ou vos événements privés, toujours en toute tranquillité d’esprit.",
         "description_country": "Profitez du confort d’un chauffeur personnel {{countryAdjective}}, idéal pour les déplacements professionnels, les événements privés ou les trajets quotidiens en toute tranquillité.",
-        "alt": "Icône de chauffeur privé représentant un conducteur avec casquette et lunettes"
+        "description_city": "Découvrez {{city}} dans un confort absolu grâce à notre service de chauffeur privé. Idéal pour les déplacements professionnels, les trajets du quotidien ou les occasions spéciales.",
+        "alt": "Icône de chauffeur privé représentant un conducteur avec casquette et lunettes",
+        "button_cta": "service de chauffeur privé",
+        "button_cta_city": "service de chauffeur privé à {{city}}"
       },
 
       "LuxuryVtcService": {
@@ -56,7 +65,9 @@
         "description": "Profitez de la liberté des trajets à la demande, sublimés par l’excellence des véhicules de luxe et des chauffeurs professionnels.",
         "description_country": "Profitez de trajets à la demande partout en {{country}}, sublimés par l’excellence des véhicules de luxe {{adjectif pays}} et de chauffeurs professionnels.",
         "description_city": "Profitez de trajets à la demande dans {{city}} avec notre service VTC de luxe, offrant des véhicules premium et des chauffeurs professionnels.",
-        "alt": "Icône de service VTC de luxe avec une voiture premium et des étoiles"
+        "alt": "Icône de service VTC de luxe avec une voiture premium et des étoiles",
+        "button_cta": "service VTC de luxe",
+        "button_cta_city": "service VTC de luxe à {{city}}"
       },
 
       "WeddingChauffeur": {
@@ -64,7 +75,9 @@
         "description": "Rendez votre journée spéciale inoubliable grâce à un chauffeur professionnel assurant un transport élégant, ponctuel et sans stress pour vous et vos invités.",
         "description_country": "Rendez votre mariage {{countryAdjective}} inoubliable grâce à un chauffeur professionnel garantissant des arrivées élégantes, une ponctualité parfaite et une tranquillité totale pour votre grand jour.",
         "description_city": "Rendez votre mariage à {{city}} inoubliable. Notre service de chauffeur de mariage garantit élégance, ponctualité et sérénité.",
-        "alt": "Icône de chauffeur pour mariage avec des alliances et un cœur"
+        "alt": "Icône de chauffeur pour mariage avec des alliances et un cœur",
+        "button_cta": "service de chauffeur pour mariage",
+        "button_cta_city": "service de chauffeur pour mariage à {{city}}"
       }
     }
   }

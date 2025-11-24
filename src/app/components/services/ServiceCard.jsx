@@ -1,6 +1,7 @@
 import styles from "@/app/styles/services/servicecard.module.css";
 import { Tinos, Montserrat } from "next/font/google";
 import Image from "next/image";
+import { getTranslations } from "next-intl/server";
 
 const tinos = Tinos({
   subsets: ["latin"],
@@ -19,7 +20,10 @@ export default async function ServiceCard({
   alt,
   title,
   description,
+  cta,
 }) {
+  const tCards = await getTranslations("Home.ServicesCards");
+
   return (
     <div className={styles.serviceCard}>
       <div className={styles.titleIconDescription}>
@@ -28,7 +32,11 @@ export default async function ServiceCard({
         <p className={montserrat.className}>{description && description}</p>
       </div>
       <div className={styles.cta}>
-        <p></p>
+        <p className={montserrat.className}>{tCards("label_button")}</p>
+        <div className={`${styles.buttonCta} ${montserrat.className}`}>
+          <div className={styles.buttonCtaOverlay}></div>
+          {cta && cta}
+        </div>
       </div>
     </div>
   );
