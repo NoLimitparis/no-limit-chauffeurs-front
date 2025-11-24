@@ -21,8 +21,8 @@
     "Services": {
       "title": "Nos services",
       "subtitle": "Chez No Limit Chauffeur, chaque trajet est conçu autour de votre confort, de votre discrétion et de votre temps. Chaque service reflète notre engagement envers l'excellence, alliant véhicules de luxe, chauffeurs professionnels et attention personnalisée à chaque étape de votre déplacement.",
-      "title_city": "Bienvenue à {{cityName}}, {{sloganVille}}",
-      "subtitle_city": "Chez No Limits Chauffeur, chaque trajet à {{ville}} est conçu selon votre confort, votre discrétion et votre emploi du temps. Que vous arriviez pour affaires, pour le plaisir ou pour un événement, nos services allient véhicules de luxe, chauffeurs professionnels et attention personnalisée pour rendre chaque transfert fluide et sans stress.",
+      "title_city": "Bienvenue à {{cityName}}, {{citySlogan}}",
+      "subtitle_city": "Chez No Limits Chauffeur, chaque trajet à {{cityName}} est conçu selon votre confort, votre discrétion et votre emploi du temps. Que vous arriviez pour affaires, pour le plaisir ou pour un événement, nos services allient véhicules de luxe, chauffeurs professionnels et attention personnalisée pour rendre chaque transfert fluide et sans stress.",
       "title_country": "Nos services en {{country}}",
       "subtitle_country": "Chez No Limits Chauffeur, chaque trajet en {{country}} est conçu selon votre confort, votre discrétion et votre emploi du temps. Que vous arriviez pour affaires, pour le plaisir ou pour un événement, nos services allient véhicules de luxe, chauffeurs professionnels et attention personnalisée pour rendre chaque transfert fluide et sans stress."
     },
@@ -34,51 +34,56 @@
         "title": "Transfert aéroport",
         "description": "Profitez de transferts aéroport fluides avec des chauffeurs professionnels garantissant ponctualité, confort et assistance personnalisée, de l’arrivée à la destination.",
         "description_country": "Profitez de transferts aéroport fluides en {{country}}, avec des chauffeurs professionnels garantissant ponctualité, confort et assistance personnalisée de l’arrivée à la destination.",
-        "description_city": "Profitez de transferts aéroport fluides à {{city}}, avec des chauffeurs professionnels garantissant confort, ponctualité et assistance personnalisée de l’arrivée à la destination.",
+        "description_city": "Profitez de transferts aéroport fluides à {{cityName}}, avec des chauffeurs professionnels garantissant confort, ponctualité et assistance personnalisée de l’arrivée à la destination.",
         "alt": "Icône de transfert aéroport montrant un avion et des flèches de transfert",
         "button_cta": "service de transfert aéroport",
-        "button_cta_city": "service de transfert aéroport à {{city}}"
+        "button_cta_city": "service de transfert aéroport à {{cityName}}"
       },
 
       "HourlyChauffeurService": {
         "title": "Chauffeur à l’heure",
         "description": "Gardez un chauffeur dédié à votre disposition, prêt à vous accompagner partout avec flexibilité, discrétion et un service exceptionnel.",
         "description_country": "Voyagez facilement entre les villes {{countryAdjective}}, alliant élégance, confidentialité et confort pour un trajet raffiné adapté à votre planning.",
-        "description_city": "Déplacez-vous librement dans {{city}} avec notre service de chauffeur à l’heure. Un chauffeur dédié reste à votre disposition pour réunions, shopping ou événements.",
+        "description_city": "Déplacez-vous librement dans {{cityName}} avec notre service de chauffeur à l’heure. Un chauffeur dédié reste à votre disposition pour réunions, shopping ou événements.",
         "alt": "Icône de service de chauffeur à l’heure avec un symbole d’horloge",
         "button_cta": "service de chauffeur à l’heure",
-        "button_cta_city": "service de chauffeur à l’heure à {{city}}"
+        "button_cta_city": "service de chauffeur à l’heure à {{cityName}}"
       },
 
       "PrivateChauffeur": {
         "title": "Chauffeur privé",
         "description": "Découvrez le confort d’un chauffeur personnel disponible pour vos trajets quotidiens, vos déplacements professionnels ou vos événements privés, toujours en toute tranquillité d’esprit.",
         "description_country": "Profitez du confort d’un chauffeur personnel {{countryAdjective}}, idéal pour les déplacements professionnels, les événements privés ou les trajets quotidiens en toute tranquillité.",
-        "description_city": "Découvrez {{city}} dans un confort absolu grâce à notre service de chauffeur privé. Idéal pour les déplacements professionnels, les trajets du quotidien ou les occasions spéciales.",
+        "description_city": "Découvrez {{cityName}} dans un confort absolu grâce à notre service de chauffeur privé. Idéal pour les déplacements professionnels, les trajets du quotidien ou les occasions spéciales.",
         "alt": "Icône de chauffeur privé représentant un conducteur avec casquette et lunettes",
         "button_cta": "service de chauffeur privé",
-        "button_cta_city": "service de chauffeur privé à {{city}}"
+        "button_cta_city": "service de chauffeur privé à {{cityName}}"
       },
 
       "LuxuryVtcService": {
         "title": "Service VTC de luxe",
         "description": "Profitez de la liberté des trajets à la demande, sublimés par l’excellence des véhicules de luxe et des chauffeurs professionnels.",
-        "description_country": "Profitez de trajets à la demande partout en {{country}}, sublimés par l’excellence des véhicules de luxe {{adjectif pays}} et de chauffeurs professionnels.",
-        "description_city": "Profitez de trajets à la demande dans {{city}} avec notre service VTC de luxe, offrant des véhicules premium et des chauffeurs professionnels.",
+        "description_country": "Profitez de trajets à la demande partout en {{country}}, sublimés par l’excellence des véhicules de luxe {{countryAdjective}} et de chauffeurs professionnels.",
+        "description_city": "Profitez de trajets à la demande dans {{cityName}} avec notre service VTC de luxe, offrant des véhicules premium et des chauffeurs professionnels.",
         "alt": "Icône de service VTC de luxe avec une voiture premium et des étoiles",
         "button_cta": "service VTC de luxe",
-        "button_cta_city": "service VTC de luxe à {{city}}"
+        "button_cta_city": "service VTC de luxe à {{cityName}}"
       },
 
       "WeddingChauffeur": {
         "title": "Chauffeur pour mariage",
         "description": "Rendez votre journée spéciale inoubliable grâce à un chauffeur professionnel assurant un transport élégant, ponctuel et sans stress pour vous et vos invités.",
         "description_country": "Rendez votre mariage {{countryAdjective}} inoubliable grâce à un chauffeur professionnel garantissant des arrivées élégantes, une ponctualité parfaite et une tranquillité totale pour votre grand jour.",
-        "description_city": "Rendez votre mariage à {{city}} inoubliable. Notre service de chauffeur de mariage garantit élégance, ponctualité et sérénité.",
+        "description_city": "Rendez votre mariage à {{cityName}} inoubliable. Notre service de chauffeur de mariage garantit élégance, ponctualité et sérénité.",
         "alt": "Icône de chauffeur pour mariage avec des alliances et un cœur",
         "button_cta": "service de chauffeur pour mariage",
-        "button_cta_city": "service de chauffeur pour mariage à {{city}}"
+        "button_cta_city": "service de chauffeur pour mariage à {{cityName}}"
       }
+    },
+    "AboutUs": {
+      "title": "Voyagez sans limites avec <br /> No Limit Chauffeur",
+      "paragraph": "Chez No Limit Chauffeur, nous offrons bien plus qu’un simple trajet : nous créons des expériences.<br><br>Nous croyons que <strong>le luxe réside dans les détails</strong> : dans la manière dont vous êtes accueilli, conduit et accompagné.<br><br>Que vous voyagiez pour affaires ou pour le plaisir, notre mission est de transformer chaque déplacement en une <strong>expérience sur mesure</strong>, où le temps, le confort et la discrétion s’harmonisent parfaitement.<br><br>Nos chauffeurs sont plus que des conducteurs, ce sont de <strong>véritables professionnels dévoués à l’excellence</strong>. Parfaitement anglophones et attentifs à chaque demande, ils offrent un service raffiné et personnalisé du début à la fin.<br><br>De Paris aux destinations les plus prestigieuses d’Europe, nous veillons à ce que chaque kilomètre reflète le même raffinement et la même tranquillité que votre destination elle-même.",
+      "paragraph_city": "Chez No Limit Chauffeur, nous offrons bien plus qu’un transfert : nous créons des expériences à {{cityName}}, {{citySlogan}}.<br><br>Nous croyons que la véritable élégance {{cityAdjective}} réside dans les détails : dans la manière dont vous êtes accueilli, conduit et accompagné.<br><br>Que vous visitiez {{cityName}} pour {{localEvent}}, pour des rendez-vous professionnels ou pour le plaisir, chaque déplacement devient une expérience sur mesure où confort, discrétion et ponctualité s’harmonisent parfaitement.<br><br>Nos chauffeurs sont plus que des conducteurs — ce sont des professionnels formés, parfaitement anglophones, attentifs à vos besoins et ambassadeurs de l’{{cityAmbiance}} de {{cityName}}.<br><br>Des lieux emblématiques aux ruelles discrètes connues seulement des habitants, nous veillons à ce que votre trajet reflète le raffinement et la sérénité de {{cityName}}."
     }
   }
 }
