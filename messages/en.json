@@ -93,7 +93,11 @@
       "paragraph_city": "Your safety during your journeys in <strong>{{cityName}}</strong> is our highest priority.<br><br>Our chauffeurs have completed <strong>specialized training in executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation in {{cityName}}.<br><br>Trained to manage stress and adapt to unexpected conditions, our <strong>{{cityAdjective}} chauffeurs</strong> combine security awareness with the calm precision of seasoned professionals.<br><br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind throughout {{cityName}}.",
       "paragraph_country": "Your safety during your journeys in <strong>{{country}}</strong> is our highest priority.<br><br>Our chauffeurs have completed <strong>specialized training in executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation in {{country}}.<br><br>Trained to manage stress and adapt to unexpected conditions, our <strong>{{countryAdjective}} chauffeurs</strong> combine security awareness with the calm precision of seasoned professionals.<br><br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind throughout {{country}}.",
       "title2": "Our destinations across Europe",
-      "paragraph2": "No Limit Chauffeur is by your side across Europe’s most prestigious destinations with the same standard of comfort, discretion and excellence."
+      "title2_city": "Our other destinations across {{country}}",
+      "title2_country": "We’re here for you in {{country}}",
+      "paragraph2": "No Limit Chauffeur is by your side across Europe’s most prestigious destinations with the same standard of comfort, discretion and excellence.",
+      "paragraph2_city": "As part of our chauffeur service in <strong>{{country}}</strong>, we offer the <strong>same high standards of comfort, discretion, and excellence</strong> wherever you travel.<br><br>From airports, luxury hotels, business districts, major train stations, iconic landmarks and prestigious events, every journey reflects the refined experience that defines No Limit Chauffeur.<br><br>Discover our chauffeur services in:",
+      "paragraph2_country": "No Limit Chauffeur is by your side across <strong>{{country}}</strong>’s most prestigious destinations, with the same standard of comfort, discretion and excellence."
     }
   }
 }
