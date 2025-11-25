@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import Services from "../components/services/Services";
 import { getLocale } from "next-intl/server";
 import AboutUs from "../components/about/AboutUs";
+import Safety from "../components/safety/Safety";
 
 export async function generateMetadata() {
   const t = await getTranslations("Home.metadata");
@@ -23,6 +24,7 @@ export default async function Home() {
       <Hero />
       <Services />
       <AboutUs />
+      <Safety />
     </main>
   );
 }
