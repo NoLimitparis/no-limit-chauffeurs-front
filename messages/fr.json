@@ -2,7 +2,7 @@
   "Home": {
     "metadata": {
       "metadescription": "Service de chauffeur privé haut de gamme en Europe. Luxe, confort et chauffeurs professionnels pour tous vos déplacements.",
-      "metatitle": "No Limit Chauffeurs | Service de chauffeurs privés"
+      "metatitle": "No Limit Chauffeur | Service de chauffeurs privés"
     },
 
     "Navbar": {
@@ -108,7 +108,9 @@
     "Why": {
       "title": "Pourquoi choisir No Limit Chauffeur ?",
       "paragraph": "Derrière chaque trajet avec <strong>No Limit Chauffeur</strong> se trouve une équipe qui écoute, anticipe et s’adapte.<br/><br/>De la réservation à la dépose, <strong>nous personnalisons chaque aspect de votre expérience</strong> : véhicule préféré, lieu de prise en charge, demandes spécifiques et confort à bord.<br/><br/>Nos chauffeurs incarnent nos valeurs de <strong>courtoisie, discrétion et professionnalisme</strong>. Chacun est soigneusement sélectionné et formé pour offrir un service défini par la précision et une attention authentique.<br/><br/>Chez No Limit Chauffeur, nous n’offrons pas seulement un transport : nous créons une véritable connexion humaine, <strong>garantissant confort, confidentialité et tranquillité d’esprit</strong> à chaque trajet.",
-      "button_text": "Demandez votre devis personnalisé"
+      "button_text": "Demandez votre devis personnalisé",
+      "paragraph_city": "Derrière chaque trajet avec No Limits Chauffeur à {cityName} se trouve une équipe qui écoute, anticipe et s’adapte à vos besoins.<br/><br/>De la réservation à la dépose, <strong>nous personnalisons chaque détail de votre expérience</strong> : véhicule préféré, lieu de prise en charge, demandes spéciales et confort à bord.<br/><br/>Nos chauffeurs {cityName} incarnent nos valeurs de <strong>courtoisie, de discrétion et de professionnalisme</strong>. Chacun est soigneusement sélectionné et formé pour offrir un service défini par la précision, la fiabilité et une attention sincère.<br/><br/>Chez No Limits Chauffeur, nous n’offrons pas seulement un transport à {cityName}, nous créons une connexion humaine, <strong>garantissant confort, confidentialité et tranquillité d’esprit</strong> à chaque trajet.",
+      "paragraph_country": "Derrière chaque trajet avec No Limits Chauffeur en {country} se trouve une équipe qui écoute, anticipe et s’adapte à vos besoins.<br/><br/>De la réservation à la dépose, <strong>nous personnalisons chaque détail de votre expérience</strong> : véhicule préféré, lieu de prise en charge, demandes spéciales et confort à bord.<br/><br/>Nos chauffeurs {countryAdjective} incarnent nos valeurs de <strong>courtoisie, de discrétion et de professionnalisme</strong>. Chacun est soigneusement sélectionné et formé pour offrir un service défini par la précision, la fiabilité et une attention sincère.<br/><br/>Chez No Limits Chauffeur, nous n’offrons pas seulement un transport en {country}, nous créons une connexion humaine, <strong>garantissant confort, confidentialité et tranquillité d’esprit</strong> à chaque trajet."
     }
   }
 }

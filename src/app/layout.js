@@ -1,4 +1,5 @@
 import { NextIntlClientProvider } from "next-intl";
+
 import "@/app/styles/globals.css";
 
 export default function RootLayout({ children }) {
