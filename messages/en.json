@@ -8,7 +8,6 @@
     "Navbar": {
       "menu_item1": "Our services",
       "menu_item2": "For Professionals",
-      "menu_item3": "Blog",
       "menu_item4": "Prices",
       "contact_button": "Contact us"
     },
@@ -21,83 +20,96 @@
     "Services": {
       "title": "Our services",
       "subtitle": "At No Limit Chauffeur, every journey is crafted around your comfort, discretion and time. Each service reflects our commitment to excellence, combining luxury vehicles, professional chauffeurs and personalized attention at every stage of your trip.",
-      "title_city": "Welcome to {{cityName}}, {{citySlogan}}",
-      "subtitle_city": "At No Limits Chauffeur, every journey in {{cityName}} is tailored to your comfort, discretion, and time. Whether you’re arriving for business, leisure, or a special event, our services combine luxury vehicles, professional chauffeurs, and personalized attention to make every transfer seamless and stress-free.",
-      "title_country": "Our services in {{country}}",
-      "subtitle_country": "At No Limits Chauffeur, every journey in {{country}} is tailored to your comfort, discretion, and time. Whether you’re arriving for business, leisure, or a special event, our services combine luxury vehicles, professional chauffeurs, and personalized attention to make every transfer seamless and stress-free."
+      "title_city": "Welcome to {cityName}, {citySlogan}",
+      "subtitle_city": "At No Limits Chauffeur, every journey in {cityName} is tailored to your comfort, discretion, and time. Whether you’re arriving for business, leisure, or a special event, our services combine luxury vehicles, professional chauffeurs, and personalized attention to make every transfer seamless and stress-free.",
+      "title_country": "Our services in {country}",
+      "subtitle_country": "At No Limits Chauffeur, every journey in {country} is tailored to your comfort, discretion, and time. Whether you’re arriving for business, leisure, or a special event, our services combine luxury vehicles, professional chauffeurs, and personalized attention to make every transfer seamless and stress-free."
     },
+
     "ServicesCards": {
       "label_button": "Learn more about our ",
 
       "AirportTransfer": {
         "title": "Airport transfer",
         "description": "Enjoy seamless airport transfers with professional chauffeurs ensuring punctuality, comfort and personalized assistance from arrival to destination.",
-        "description_country": "Enjoy seamless airport transfers in {{country}}, with professional chauffeurs ensuring punctuality, comfort and personalized assistance from arrival to destination.",
-        "description_city": "Enjoy smooth airport transfers in {{cityName}}, with professional chauffeurs ensuring comfort, punctuality and personalized assistance from arrival to destination.",
+        "description_country": "Enjoy seamless airport transfers in {country}, with professional chauffeurs ensuring punctuality, comfort and personalized assistance from arrival to destination.",
+        "description_city": "Enjoy smooth airport transfers in {cityName}, with professional chauffeurs ensuring comfort, punctuality and personalized assistance from arrival to destination.",
         "alt": "Airport transfer icon showing an airplane and transfer arrows",
         "button_cta": "airport transfer service",
-        "button_cta_city": "airport transfer service in {{cityName}}"
+        "button_cta_city": "airport transfer service in {cityName}"
       },
 
       "HourlyChauffeurService": {
         "title": "Hourly chauffeur service",
         "description": "Keep a dedicated chauffeur at your disposal, ready to accompany you anywhere with flexibility, discretion and exceptional service.",
-        "description_country": "Travel smoothly between {{countryAdjective}} cities, combining elegance, privacy and comfort for a refined journey tailored to your schedule.",
-        "description_city": "Move freely around {{cityName}} with our hourly chauffeur service. A dedicated driver stays at your disposal for meetings, shopping or events.",
+        "description_country": "Travel smoothly between {countryAdjective} cities, combining elegance, privacy and comfort for a refined journey tailored to your schedule.",
+        "description_city": "Move freely around {cityName} with our hourly chauffeur service. A dedicated driver stays at your disposal for meetings, shopping or events.",
         "alt": "Hourly chauffeur service icon with a clock symbol",
         "button_cta": "Hourly chauffeur service",
-        "button_cta_city": "Hourly chauffeur service in {{city}}"
+        "button_cta_city": "Hourly chauffeur service in {city}"
       },
 
       "PrivateChauffeur": {
         "title": "Private chauffeur",
         "description": "Experience the comfort of a personal driver available for your everyday journeys, business trips, or private events, always with complete peace of mind.",
-        "description_country": "Experience the comfort of a personal {{countryAdjective}} driver, ideal for business trips, private events or daily journeys with complete peace of mind.",
-        "description_city": "Discover {{cityName}} in comfort with our private chauffeur service. Ideal for business trips, daily rides or private occasions.",
+        "description_country": "Experience the comfort of a personal {countryAdjective} driver, ideal for business trips, private events or daily journeys with complete peace of mind.",
+        "description_city": "Discover {cityName} in comfort with our private chauffeur service. Ideal for business trips, daily rides or private occasions.",
         "alt": "Private chauffeur icon showing a driver with a cap and glasses",
         "button_cta": "Private chauffeur service",
-        "button_cta_city": "Private chauffeur city in {{city}}"
+        "button_cta_city": "Private chauffeur city in {city}"
       },
 
       "LuxuryVtcService": {
         "title": "Luxury VTC service",
         "description": "Enjoy the freedom of on-demand rides, enhanced by the excellence of luxury vehicles and professional chauffeurs.",
-        "description_country": "Enjoy the freedom of on-demand rides across {{country}}, enhanced by the excellence of {adjectif pays} luxury vehicles and professional chauffeurs.",
-        "description_city": "Enjoy on-demand rides across {{cityName}} with our luxury VTC service, offering premium vehicles and professional chauffeurs.",
+        "description_country": "Enjoy the freedom of on-demand rides across {country}, enhanced by the excellence of {countryAdjective} luxury vehicles and professional chauffeurs.",
+        "description_city": "Enjoy on-demand rides across {cityName} with our luxury VTC service, offering premium vehicles and professional chauffeurs.",
         "alt": "Luxury VTC service icon with a premium car and stars",
         "button_cta": "Luxury VTC service",
-        "button_cta_city": "Luxury VTC service in {{city}}"
+        "button_cta_city": "Luxury VTC service in {city}"
       },
 
       "WeddingChauffeur": {
         "title": "Wedding chauffeur",
         "description": "Make your special day unforgettable with a professional chauffeur ensuring elegant, timely and stress-free transportation for you and your guests.",
-        "description_country": "Make your {{countryAdjective]} wedding unforgettable with a professional chauffeur ensuring elegant arrivals, perfect timing and serene travel for your big day.",
-        "description_city": "Make your wedding in {{cityName}} unforgettable. Our wedding chauffeur service ensures elegance, perfect timing and peace of mind.",
+        "description_country": "Make your {countryAdjective} wedding unforgettable with a professional chauffeur ensuring elegant arrivals, perfect timing and serene travel for your big day.",
+        "description_city": "Make your wedding in {cityName} unforgettable. Our wedding chauffeur service ensures elegance, perfect timing and peace of mind.",
         "alt": "Wedding chauffeur icon with wedding rings and a heart",
         "button_cta": "Wedding chauffeur service",
-        "button_cta_city": "Wedding chauffeur service in {{city}}"
+        "button_cta_city": "Wedding chauffeur service in {city}"
       }
     },
+
     "AboutUs": {
       "title": "Travel without limits with <br /> No Limit Chauffeur",
       "paragraph": "At No Limit Chauffeur, we offer more than just a ride: we craft experiences.<br><br>We believe <strong>luxury lies in the details</strong>: in the way you are welcomed, driven and cared for.<br><br>Whether you’re traveling for business or leisure, our mission is to transform every journey into a <strong>tailored experience</strong>, where time, comfort and discretion come together seamlessly.<br><br>Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence</strong>. Fluent in English and attentive to every request, they deliver a refined, personalized service from start to finish.<br><br>From Paris to Europe’s most prestigious destinations, we ensure that every mile reflects the same refinement and peace of mind as your destination itself.",
-      "paragraph_city": "At No Limit Chauffeur, we offer more than a transfer — we create experiences in {{cityName}}, {{citySlogan}}.<br><br>We believe true {{cityAdjective}} elegance lies in the details: in the way you’re welcomed, driven, and cared for.<br><br>Whether you’re visiting {{cityName}} for {{localEvent}}, business meetings, or leisure, every journey becomes a tailored experience where comfort, discretion, and punctuality meet.<br><br>Our chauffeurs are more than drivers — they are trained professionals fluent in English, attentive to your needs, and ambassadors of {{cityName}}’s {{cityAmbiance}}.<br><br>From iconic landmarks to hidden streets known only to locals, we ensure your travel reflects the sophistication and serenity of {{cityName}}."
+      "paragraph_city": "At No Limit Chauffeur, we offer more than a transfer — we create experiences in {cityName}, {citySlogan}.<br><br>We believe true {cityAdjective} elegance lies in the details: in the way you’re welcomed, driven, and cared for.<br><br>Whether you’re visiting {cityName} for {localEvent}, business meetings, or leisure, every journey becomes a tailored experience where comfort, discretion, and punctuality meet.<br><br>Our chauffeurs are more than drivers — they are trained professionals fluent in English, attentive to your needs, and ambassadors of {cityName}’s {cityAmbiance}.<br><br>From iconic landmarks to hidden streets known only to locals, we ensure your travel reflects the sophistication and serenity of {cityName}."
     },
 
     "Safety": {
       "title": "Your safety, handled by a <br/>security-trained chauffeur",
-      "title_city": "Your safety in {{cityName}}, handled <br/>by a security-trained chauffeur",
-      "title_country": "Your safety in {{country}}, handled <br/>by a security-trained chauffeur",
+      "title_city": "Your safety in {cityName}, handled <br/>by a security-trained chauffeur",
+      "title_country": "Your safety in {country}, handled <br/>by a security-trained chauffeur",
       "paragraph": "Our chauffeurs have completed specialized training in <strong>executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation.<br><br>Trained to manage stress and adapt to unexpected conditions, they <strong>combine security awareness with the calm</strong> precision of a professional chauffeur.<br><br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind.",
-      "paragraph_city": "Your safety during your journeys in <strong>{{cityName}}</strong> is our highest priority.<br><br>Our chauffeurs have completed <strong>specialized training in executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation in {{cityName}}.<br><br>Trained to manage stress and adapt to unexpected conditions, our <strong>{{cityAdjective}} chauffeurs</strong> combine security awareness with the calm precision of seasoned professionals.<br><br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind throughout {{cityName}}.",
-      "paragraph_country": "Your safety during your journeys in <strong>{{country}}</strong> is our highest priority.<br><br>Our chauffeurs have completed <strong>specialized training in executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation in {{country}}.<br><br>Trained to manage stress and adapt to unexpected conditions, our <strong>{{countryAdjective}} chauffeurs</strong> combine security awareness with the calm precision of seasoned professionals.<br><br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind throughout {{country}}.",
+      "paragraph_city": "Your safety during your journeys in <strong>{cityName}</strong> is our highest priority.<br><br>Our chauffeurs have completed <strong>specialized training in executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation in {cityName}.<br><br>Trained to manage stress and adapt to unexpected conditions, our <strong>{cityAdjective} chauffeurs</strong> combine security awareness with the calm precision of seasoned professionals.<br><br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind throughout {cityName}.",
+      "paragraph_country": "Your safety during your journeys in <strong>{country}</strong> is our highest priority.<br><br>Our chauffeurs have completed <strong>specialized training in executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation in {country}.<br><br>Trained to manage stress and adapt to unexpected conditions, our <strong>{countryAdjective} chauffeurs</strong> combine security awareness with the calm precision of seasoned professionals.<br><br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind throughout {country}.",
       "title2": "Our destinations across Europe",
-      "title2_city": "Our other destinations across {{country}}",
-      "title2_country": "We’re here for you in {{country}}",
+      "title2_city": "Our other destinations across {country}",
+      "title2_country": "We’re here for you in {country}",
       "paragraph2": "No Limit Chauffeur is by your side across Europe’s most prestigious destinations with the same standard of comfort, discretion and excellence.",
-      "paragraph2_city": "As part of our chauffeur service in <strong>{{country}}</strong>, we offer the <strong>same high standards of comfort, discretion, and excellence</strong> wherever you travel.<br><br>From airports, luxury hotels, business districts, major train stations, iconic landmarks and prestigious events, every journey reflects the refined experience that defines No Limit Chauffeur.<br><br>Discover our chauffeur services in:",
-      "paragraph2_country": "No Limit Chauffeur is by your side across <strong>{{country}}</strong>’s most prestigious destinations, with the same standard of comfort, discretion and excellence."
+      "paragraph2_city": "As part of our chauffeur service in <strong>{country}</strong>, we offer the <strong>same high standards of comfort, discretion, and excellence</strong> wherever you travel.<br><br>From airports, luxury hotels, business districts, major train stations, iconic landmarks and prestigious events, every journey reflects the refined experience that defines No Limit Chauffeur.<br><br>Discover our chauffeur services in:",
+      "paragraph2_country": "No Limit Chauffeur is by your side across <strong>{country}</strong>’s most prestigious destinations, with the same standard of comfort, discretion and excellence."
+    },
+
+    "Country_Cards": {
+      "label_button": "learn more about our",
+      "button_text": "chauffeur service in {country}"
+    },
+
+    "Why": {
+      "title": "Why choose No Limit Chauffeur ?",
+      "paragraph": "Behind every journey with <strong>No Limit Chauffeur</strong> lies a team that listens, anticipates and adapts.<br/><br/>From booking to drop-off, <strong>we tailor every aspect of your experience</strong>: preferred vehicle, pickup location, special requests and onboard comforts.<br/><br/>Our chauffeurs embody our values of <strong>courtesy, discretion and professionalism</strong>. Each one is carefully selected and trained to deliver a service defined by precision and genuine care.<br/><br/>At No Limit Chauffeur, we don’t just offer transport, we create a human connection, <strong>ensuring comfort, privacy and peace of mind</strong> with every ride.",
+      "button_text": "Request your personalized quote"
     }
   }
 }

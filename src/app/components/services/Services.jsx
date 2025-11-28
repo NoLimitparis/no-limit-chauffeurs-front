@@ -19,7 +19,7 @@ export default async function Services({ variant }) {
   const tCards = await getTranslations("Home.ServicesCards");
 
   return (
-    <section className={styles.services}>
+    <section className={styles.services} id="services">
       <div className={styles.servicesContainer}>
         <div className={styles.title}>
           <h2 className={tinos.className}>

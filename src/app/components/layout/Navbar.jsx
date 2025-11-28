@@ -30,13 +30,10 @@ export default async function Navbar() {
         </Link>
         <ul className={montserrat.className}>
           <li>
-            <Link>{t("menu_item1")}</Link>
+            <Link href={"#services"}>{t("menu_item1")}</Link>
           </li>
           <li>
             <Link>{t("menu_item2")}</Link>
-          </li>
-          <li>
-            <Link>{t("menu_item3")}</Link>
           </li>
           <li>
             <Link>{t("menu_item4")}</Link>

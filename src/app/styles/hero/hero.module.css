@@ -21,3 +21,15 @@
     font-size: 50px;
   }
 }
+
+@media screen and (max-width: 500px) {
+  .hero {
+    h1 {
+      font-size: 40px;
+    }
+
+    h2 {
+      font-size: 25px;
+    }
+  }
+}

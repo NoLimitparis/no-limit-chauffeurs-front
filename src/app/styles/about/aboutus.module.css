@@ -36,3 +36,33 @@
   height: 1px;
   background: #fff;
 }
+
+@media screen and (max-width: 1084px) {
+  .aboutUs {
+    padding: 0 30px;
+  }
+
+  .aboutUsContainer {
+    width: auto;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .aboutUsContainer {
+    padding: 80px 20px;
+    margin-top: 143px;
+    margin-bottom: 173px;
+
+    h2 {
+      font-size: 30px;
+    }
+
+    p {
+      font-size: 16px;
+    }
+  }
+
+  .separator {
+    width: 100%;
+  }
+}

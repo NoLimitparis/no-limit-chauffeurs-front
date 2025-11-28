@@ -46,3 +46,41 @@
   height: 1px;
   background: #fff;
 }
+
+@media screen and (max-width: 1084px) {
+  .safetyContainer {
+    padding: 0 30px;
+  }
+
+  .titleParagraph {
+    width: auto;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .titleParagraph {
+    padding: 80px 20px;
+
+    h2 {
+      font-size: 30px;
+    }
+  }
+
+  .destinations {
+    h3 {
+      font-size: 30px;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .safetyContainer {
+    height: 1450px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .safetyContainer {
+    height: 1580px;
+  }
+}

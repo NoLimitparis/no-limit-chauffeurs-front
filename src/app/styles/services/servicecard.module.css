@@ -54,3 +54,13 @@
   right: -5px;
   border-bottom: 1px solid #fff;
 }
+
+@media screen and (max-width: 768px) {
+  .titleIconDescription {
+    gap: 0;
+
+    h3 {
+      font-size: 25px;
+    }
+  }
+}

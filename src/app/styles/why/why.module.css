@@ -1,0 +1,113 @@
+.whyContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  margin-top: 227px;
+
+  h2 {
+    font-size: 50px;
+    text-align: center;
+  }
+}
+
+.separator {
+  width: 118px;
+  height: 1px;
+  background: #000;
+}
+
+.whyContent {
+  width: 100%;
+  background: url("/why/why-background.png");
+  background-position: center;
+  background-size: cover;
+  padding: 104px 50px;
+  display: flex;
+  align-items: center;
+}
+
+.paragraphContainer {
+  max-width: 540px;
+  padding: 44px 42px;
+  border-radius: 30px;
+  background: #38383875;
+  backdrop-filter: blur(30.7px);
+}
+
+.paragraphButton {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+
+  p {
+    color: #fff;
+    font-size: 16px;
+  }
+}
+
+.buttonContact {
+  border-radius: 40px;
+  width: fit-content;
+  text-align: center;
+  padding: 12px 19px;
+  background: #fff;
+  position: relative;
+
+  a {
+    color: #000;
+    font-weight: 600;
+    font-size: 18px;
+    text-decoration: none;
+  }
+}
+
+.overlay {
+  position: absolute;
+  z-index: 100;
+  width: 95%;
+  height: 50%;
+  border-bottom: 1px solid #fff;
+  border-right: 1px solid #fff;
+  border-bottom-right-radius: 34px;
+  top: calc(50% + 5px);
+  right: -5px;
+  pointer-events: none;
+}
+
+@media screen and (max-width: 768px) {
+  .whyContainer {
+    margin-top: 150px;
+
+    h2 {
+      font-size: 30px;
+    }
+  }
+
+  .paragraphContainer {
+    padding: 80px 20px;
+    text-align: center;
+  }
+
+  .paragraphButton {
+    align-items: center;
+  }
+
+  .buttonContact {
+    a {
+      font-size: 16px;
+    }
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .paragraphButton {
+    align-items: center;
+  }
+
+  .whyContent {
+    padding: 60px 30px;
+    justify-content: center;
+  }
+}
