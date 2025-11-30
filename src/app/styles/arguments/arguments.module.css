@@ -1,0 +1,22 @@
+.argumentsContainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 250px;
+}
+
+.arguments {
+  display: flex;
+  gap: 142px;
+  flex-wrap: wrap;
+}
+
+@media screen and (max-width: 768px) {
+  .arguments {
+    gap: 150px;
+  }
+
+  .argumentsContainer {
+    padding: 0 30px;
+  }
+}

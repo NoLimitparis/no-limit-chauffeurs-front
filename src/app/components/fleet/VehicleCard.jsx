@@ -1,0 +1,66 @@
+import styles from "@/app/styles/fleet/vehicle-card.module.css";
+import { Tinos, Montserrat } from "next/font/google";
+import Image from "next/image";
+import { getTranslations } from "next-intl/server";
+
+const tinos = Tinos({
+  subsets: ["latin"],
+  weight: ["700"],
+});
+
+const montserrat = Montserrat({
+  subsets: ["latin"],
+  weight: ["400"],
+});
+
+export default async function VehicleCard({ vehicle }) {
+  const t = await getTranslations("Home.Fleet");
+
+  return (
+    <div className={styles.cardContainer}>
+      <div className={styles.title}>
+        <h3 className={tinos.className}>{vehicle.marque_vehicule}</h3>
+        <h4 className={tinos.className}>{vehicle.modele_vehicule}</h4>
+      </div>
+      <div
+        className={styles.card}
+        style={{
+          background: `url('${process.env.NEXT_PUBLIC_API_URL}${vehicle.image_vehicule.url}')`,
+          backgroundPosition: "center",
+          backgroundSize: "cover",
+        }}
+      >
+        <div className={styles.overlay}>
+          <div className={styles.borderOverlay}></div>
+          <div className={styles.placesAndBagages}>
+            <div className={styles.button}>
+              <Image
+                src={"/fleet/place-icon.svg"}
+                width={22}
+                height={35}
+                alt={t("alt_icon_places")}
+              />
+              <p className={montserrat.className}>{vehicle.nombre_places}</p>
+            </div>
+            <div className={styles.button}>
+              <Image
+                src={"/fleet/bagage-icon.svg"}
+                width={22}
+                height={35}
+                alt={t("alt_icon_bagages")}
+              />
+              <p className={montserrat.className}>{vehicle.nombre_bagages}</p>
+            </div>
+          </div>
+          <div className={styles.descriptionContainer}>
+            <div className={styles.description}>
+              <p className={montserrat.className}>
+                {vehicle.description_vehicule}
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

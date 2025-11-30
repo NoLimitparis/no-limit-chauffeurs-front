@@ -6,6 +6,8 @@ import AboutUs from "../components/about/AboutUs";
 import Safety from "../components/safety/Safety";
 import CountryCards from "../components/safety/CountryCards";
 import Why from "../components/why/Why";
+import Fleet from "../components/fleet/Fleet";
+import Arguments from "../components/arguments/Arguments";
 
 export async function generateMetadata() {
   const t = await getTranslations("Home.metadata");
@@ -29,6 +31,8 @@ export default async function Home() {
       <Safety />
       <CountryCards />
       <Why />
+      <Fleet />
+      <Arguments />
     </main>
   );
 }
