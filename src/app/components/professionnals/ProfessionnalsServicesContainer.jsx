@@ -18,7 +18,7 @@ export default async function ProfessionnalsServicesContainer() {
   return (
     <section className={styles.professionalsServicesContainer}>
       <div className={styles.title}>
-        <h2>
+        <h2 className={tinos.className}>
           <i>{t("title")}</i>
         </h2>
         <span className={styles.separator}></span>
