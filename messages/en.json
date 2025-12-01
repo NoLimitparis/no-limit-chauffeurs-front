@@ -131,6 +131,10 @@
       "paragraph_pricing_country": "Our pricing <strong>reflects the bespoke nature of every journey.</strong> While we provide general guidance to help you plan your budget, <strong>each service is unique</strong>, shaped by distance, duration, vehicle category, location and any additional requests. As a result, every quote is fully tailored to your specific needs.<br/><br/>We believe in <strong>clear and transparent communication.</strong> There are no hidden fees, only a premium service calibrated to the level of comfort, privacy and attention you deserve.<br/><br/>For any request about your trip in {country}, we invite you to reach out through our quote form or via WhatsApp. <strong>Our team will respond promptly</strong> with a personalized proposal.",
       "alt_icon_complementary_services": "Icon representing premium complementary services",
       "alt_icon_pricing": "Icon representing transparent and tailored pricing"
+    },
+    "Professionnals": {
+      "title": "Our solutions for professionals",
+      "subtitle": "Optimize your clients’ journeys with tailor-made chauffeur solutions designed for professionals. We guarantee punctuality, comfort and discretion, so your guests can focus on what truly matters to them."
     }
   }
 }

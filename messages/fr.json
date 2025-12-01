@@ -129,6 +129,10 @@
       "paragraph_pricing_country": "Nos tarifs <strong>reflètent le caractère sur mesure de chaque trajet.</strong> Bien que nous fournissions des indications générales pour vous aider à organiser votre budget, <strong>chaque service est unique</strong>, influencé par la distance, la durée, la catégorie du véhicule, la localisation et vos demandes spécifiques. Chaque devis est ainsi entièrement personnalisé selon vos besoins.<br/><br/>Nous croyons en une <strong>communication claire et transparente.</strong> Il n’y a <strong>aucun frais caché</strong>, seulement un service haut de gamme conçu pour répondre à vos attentes en matière de confort, de discrétion et d’attention.<br/><br/>Pour toute demande concernant votre voyage en {country}, nous vous invitons à nous contacter via notre formulaire de devis ou sur WhatsApp. <strong>Notre équipe vous répondra rapidement</strong> avec une proposition personnalisée.",
       "alt_icon_complementary_services": "Icône représentant des services complémentaires premium",
       "alt_icon_pricing": "Icône représentant une tarification transparente et personnalisée"
+    },
+    "Professionnals": {
+      "title": "Nos solutions pour les professionnels",
+      "subtitle": "Optimisez les déplacements de vos clients grâce à des solutions de chauffeur sur mesure, spécialement conçues pour les professionnels. Nous garantissons ponctualité, confort et discrétion, afin que vos invités puissent se concentrer sur l’essentiel."
     }
   }
 }
