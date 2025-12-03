@@ -62,3 +62,13 @@
   right: -5px;
   top: calc(50% + 5px);
 }
+@media screen and (max-width: 768px) {
+  .professionnalServiceCard {
+    width: 341px;
+    height: 421px;
+
+    h3 {
+      font-size: 25px;
+    }
+  }
+}

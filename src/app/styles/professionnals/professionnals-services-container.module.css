@@ -19,6 +19,10 @@
   h2 {
     font-size: 50px;
   }
+
+  p {
+    font-size: 18px;
+  }
 }
 
 .separator {
@@ -33,4 +37,16 @@
   max-width: 1084px;
   justify-content: center;
   gap: 80px;
+}
+
+@media screen and (max-width: 768px) {
+  .title {
+    h2 {
+      font-size: 30px;
+    }
+
+    p {
+      font-size: 16px;
+    }
+  }
 }
