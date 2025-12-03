@@ -25,6 +25,9 @@ export default async function NotFound() {
           <h1 className={tinos.className}>{t("code")}</h1>
           <p className={montserrat.className}>{t("message")}</p>
         </div>
+        <p className={`${montserrat.className} ${styles.information}`}>
+          {t("information")}
+        </p>
       </div>
     </section>
   );

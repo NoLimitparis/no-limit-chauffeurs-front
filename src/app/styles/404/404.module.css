@@ -31,3 +31,10 @@
     font-weight: 300;
   }
 }
+
+.information {
+  font-weight: 400;
+  font-size: 40px;
+  max-width: 580px;
+  text-align: center;
+}
