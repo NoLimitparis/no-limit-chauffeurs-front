@@ -1,7 +1,9 @@
+"use client";
+
 import styles from "@/app/styles/404/404.module.css";
 import Image from "next/image";
 import { Tinos, Montserrat } from "next/font/google";
-import { getTranslations } from "next-intl/server";
+import { useTranslations } from "next-intl";
 
 const tinos = Tinos({
   subsets: ["latin"],
@@ -14,8 +16,8 @@ const montserrat = Montserrat({
   weight: ["300", "400"],
 });
 
-export default async function NotFound() {
-  const t = await getTranslations("404");
+export default function NotFound() {
+  const t = useTranslations("404");
 
   return (
     <section className={styles.errorContainer}>
