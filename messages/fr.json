@@ -133,6 +133,25 @@
     "Professionnals": {
       "title": "Nos solutions pour les professionnels",
       "subtitle": "Optimisez les déplacements de vos clients grâce à des solutions de chauffeur sur mesure, spécialement conçues pour les professionnels. Nous garantissons ponctualité, confort et discrétion, afin que vos invités puissent se concentrer sur l’essentiel."
+    },
+    "ProfessionnalsCards": {
+      "label_button": "En savoir plus sur nos services",
+
+      "title_wedding_planners": "Organisateurs de mariages",
+      "description_wedding_planners": "Offrez à vos clients une expérience inoubliable grâce à nos services de chauffeur élégants, conçus pour les mariages et célébrations privées, garantissant un timing impeccable et une touche de style.",
+      "button_text_wedding_planners": "pour organisateurs de mariages",
+
+      "title_event_organizers": "Organisateurs d’événements",
+      "description_event_organizers": "Comptez sur nos chauffeurs dédiés pour vos événements professionnels, galas ou logistique VIP, avec des solutions sur mesure reflétant votre excellence.",
+      "button_text_event_organizers": "pour organisateurs d’événements",
+
+      "title_travel_agencies": "Agences de voyage",
+      "description_travel_agencies": "Valorisez vos offres de voyage haut de gamme avec des transferts personnalisés, des chauffeurs multilingues et des véhicules premium, garantissant confort et tranquillité d’esprit à vos clients.",
+      "button_text_travel_agencies": "pour agences de voyage",
+
+      "title_conciergeries": "Conciergeries",
+      "description_conciergeries": "Faites confiance à notre équipe pour fournir des services de chauffeur discrets et flexibles, à la hauteur des standards de votre conciergerie et des attentes de vos clients les plus exigeants.",
+      "button_text_conciergeries": "pour conciergeries"
     }
   }
 }

@@ -5,6 +5,7 @@
   align-items: center;
   gap: 30px;
   margin-top: 250px;
+  position: relative;
 }
 
 .title {
@@ -24,4 +25,12 @@
   width: 118px;
   height: 1px;
   background: #000;
+}
+
+.professionalsServicesCardsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1084px;
+  justify-content: center;
+  gap: 80px;
 }
