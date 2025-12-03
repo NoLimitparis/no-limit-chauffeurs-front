@@ -137,25 +137,30 @@
       "subtitle": "Optimize your clients’ journeys with tailor-made chauffeur solutions designed for professionals. We guarantee punctuality, comfort and discretion, so your guests can focus on what truly matters to them."
     },
     "ProfessionnalsCards": {
+      "label_button": "Learn more about our services ",
 
-      "label_button" : "Learn more about our services ",
-
-      "title_wedding_planners" : "Wedding Planners",
+      "title_wedding_planners": "Wedding Planners",
       "description_wedding_planners": "Offer to your clients an unforgettable experience with elegant chauffeur services designed for weddings and private celebrations, ensuring flawless timing and style.",
-      "button_text_wedding_planners" : "for wedding planners",
+      "button_text_wedding_planners": "for wedding planners",
 
-      "title_event_organizers" : "Event Organizers",
+      "title_event_organizers": "Event Organizers",
       "description_event_organizers": "Rely on our dedicated chauffeurs for your corporate events, galas, or VIP logistics, with bespoke solutions that reflect your excellence.",
-      "button_text_event_organizers" : "for event organizers",
+      "button_text_event_organizers": "for event organizers",
 
-      "title_travel_agencies" : "Travel Agencies",
+      "title_travel_agencies": "Travel Agencies",
       "description_travel_agencies": "Enhance your premium travel offerings with personalized transfers, multilingual chauffeurs and high-end vehicles, ensuring comfort and peace of mind for your customers.",
-      "button_text_travel_agencies" : "for travel agencies",
+      "button_text_travel_agencies": "for travel agencies",
 
-      "title_conciergeries" : "Conciergeries",
+      "title_conciergeries": "Conciergeries",
       "description_conciergeries": "Trust our team to deliver discreet, flexible chauffeur services that extend the standards of your concierge experience and meet the expectations of your most demanding clients.",
-      "button_text_conciergeries" : "for conciergeries"
+      "button_text_conciergeries": "for conciergeries"
+    }
+  },
 
-    }       
+  "404": {
+    "code": "404",
+    "message": "error",
+    "information": "The page you are looking for cannot be found.",
+    "alt": "No Limit Chauffeur official logo"
   }
 }

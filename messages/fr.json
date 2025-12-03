@@ -153,5 +153,12 @@
       "description_conciergeries": "Faites confiance à notre équipe pour fournir des services de chauffeur discrets et flexibles, à la hauteur des standards de votre conciergerie et des attentes de vos clients les plus exigeants.",
       "button_text_conciergeries": "pour conciergeries"
     }
+  },
+
+  "404": {
+    "code": "404",
+    "message": "erreur",
+    "information": "Le page que vous recherchez n'existe pas",
+    "alt": "Logo officiel de No Limit Chauffeur"
   }
 }

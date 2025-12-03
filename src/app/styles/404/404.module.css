@@ -1,0 +1,33 @@
+.errorContainer {
+  width: 100%;
+  height: 100svh;
+  background: url("/404/background-404.svg");
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.errorAndCode {
+  display: flex;
+  gap: 45px;
+  align-items: center;
+
+  h1 {
+    font-size: 186px;
+  }
+
+  p {
+    font-size: 186px;
+    font-weight: 300;
+  }
+}
