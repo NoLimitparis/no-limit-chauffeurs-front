@@ -44,11 +44,25 @@
   border: 2px solid #fff;
   border-radius: 40px;
   font-size: 23px;
+  position: relative;
 
   a {
     color: #fff;
     text-decoration: none;
   }
+}
+
+.overlay {
+  position: absolute;
+  z-index: 100;
+  width: 90%;
+  height: 50%;
+  border-bottom: 1px solid #fff;
+  border-right: 1px solid #fff;
+  right: -5px;
+  top: calc(50% + 5px);
+  border-bottom-right-radius: 34px;
+  pointer-events: none;
 }
 
 .burgerIcon {

@@ -18,7 +18,10 @@ export default async function ProfessionnalsServicesContainer() {
   const tCards = await getTranslations("Home.ProfessionnalsCards");
 
   return (
-    <section className={styles.professionalsServicesContainer}>
+    <section
+      className={styles.professionalsServicesContainer}
+      id="professionnals"
+    >
       <div className={styles.title}>
         <h2 className={tinos.className}>
           <i>{t("title")}</i>

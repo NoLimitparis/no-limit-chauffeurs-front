@@ -33,7 +33,7 @@ export default async function Navbar() {
             <Link href={"#services"}>{t("menu_item1")}</Link>
           </li>
           <li>
-            <Link>{t("menu_item2")}</Link>
+            <Link href={"#professionnals"}>{t("menu_item2")}</Link>
           </li>
           <li>
             <Link>{t("menu_item4")}</Link>
@@ -49,6 +49,7 @@ export default async function Navbar() {
       />
       <div className={styles.contactContainer}>
         <div className={`${styles.buttonContact} ${roboto.className}`}>
+          <div className={styles.overlay}></div>
           <Link href={"/contact"}>{t("contact_button")}</Link>
         </div>
         <Image
