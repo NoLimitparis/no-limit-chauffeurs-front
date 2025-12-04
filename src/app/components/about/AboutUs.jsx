@@ -12,19 +12,34 @@ const montserrat = Montserrat({
   weight: ["700", "400"],
 });
 
-export default async function AboutUs({ variant }) {
+export default async function AboutUs({ variant, finalData }) {
   const t = await getTranslations("Home.AboutUs");
 
+  let paragraph = t.raw(
+    variant === "country"
+      ? "paragraph_country"
+      : variant === "city"
+      ? "paragraph_city"
+      : "paragraph"
+  );
+
+  if (variant === "country") {
+    paragraph = paragraph
+      .replaceAll("{country}", finalData.nom_pays)
+      .replaceAll("{countryAdjective}", finalData.adjectif_pays);
+  }
   return (
     <section className={styles.aboutUs}>
       <div className={styles.aboutUsContainer}>
         <h2 className={tinos.className}>
           <i dangerouslySetInnerHTML={{ __html: t("title") }} />
         </h2>
+
         <span className={styles.separator}></span>
+
         <p
           className={`${styles.paragraphAboutUs} ${montserrat.className}`}
-          dangerouslySetInnerHTML={{ __html: t.raw("paragraph") }}
+          dangerouslySetInnerHTML={{ __html: paragraph }}
         />
       </div>
     </section>

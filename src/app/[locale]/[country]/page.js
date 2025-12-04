@@ -2,6 +2,8 @@ import { notFound } from "next/navigation";
 import { getLocale } from "next-intl/server";
 import HeroCountry from "@/app/components/hero/HeroCountry";
 import Services from "@/app/components/services/Services";
+import AboutUs from "@/app/components/about/AboutUs";
+import Safety from "@/app/components/safety/Safety";
 
 export const generateMetadata = async ({ params }) => {
   const { country } = await params;
@@ -45,6 +47,8 @@ export default async function CountryPage({ params }) {
     <main>
       <HeroCountry finalData={finalData} />
       <Services variant={"country"} finalData={finalData} />
+      <AboutUs variant={"country"} finalData={finalData} />
+      <Safety variant={"country"} finalData={finalData} />
     </main>
   );
 }
