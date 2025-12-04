@@ -162,5 +162,14 @@
     "message": "error",
     "information": "The page you are looking for cannot be found.",
     "alt": "No Limit Chauffeur official logo"
+  },
+
+  "Country": {
+    "HeroCountry": {
+      "title": "Chauffeur service in",
+      "contact_text": "Contact us with this contact form",
+      "subtitle1": "Luxury transportation in {country}",
+      "subtitle2": "designed around people"
+    }
   }
 }

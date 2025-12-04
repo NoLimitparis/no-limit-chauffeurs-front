@@ -14,7 +14,7 @@ const tinos = Tinos({
   weight: ["400", "700"],
 });
 
-export default async function Services({ variant }) {
+export default async function Services({ variant, finalData }) {
   const t = await getTranslations("Home.Services");
   const tCards = await getTranslations("Home.ServicesCards");
 
@@ -23,7 +23,13 @@ export default async function Services({ variant }) {
       <div className={styles.servicesContainer}>
         <div className={styles.title}>
           <h2 className={tinos.className}>
-            <i>{t("title")}</i>
+            <i>
+              {variant === "country"
+                ? t("title_country", { country: finalData.nom_pays })
+                : variant === "city"
+                ? t("title_city")
+                : t("title")}
+            </i>
           </h2>
           <Image
             src={"/separator.svg"}
@@ -31,7 +37,13 @@ export default async function Services({ variant }) {
             height={1}
             alt="separator"
           />
-          <p className={montserrat.className}>{t("subtitle")}</p>
+          <p className={montserrat.className}>
+            {variant === "country"
+              ? t("subtitle_country", { country: finalData.nom_pays })
+              : variant === "city"
+              ? t("subtitle_city")
+              : t("subtitle")}
+          </p>
         </div>
         <div className={styles.servicesCardsContainer}>
           <ServiceCard
@@ -40,7 +52,15 @@ export default async function Services({ variant }) {
             height={95}
             alt={tCards("AirportTransfer.alt")}
             title={tCards("AirportTransfer.title")}
-            description={tCards("AirportTransfer.description")}
+            description={
+              variant === "country"
+                ? tCards("AirportTransfer.description_country", {
+                    country: finalData.nom_pays,
+                  })
+                : variant === "city"
+                ? tCards("AirportTransfer.description_city")
+                : tCards("AirportTransfer.description")
+            }
             cta={tCards("AirportTransfer.button_cta")}
           />
 
@@ -48,9 +68,17 @@ export default async function Services({ variant }) {
             icon={"/services/hourly-chauffeur-service.svg"}
             width={101}
             height={95}
-            alt={tCards("AirportTransfer.alt")}
+            alt={tCards("HourlyChauffeurService.alt")}
             title={tCards("HourlyChauffeurService.title")}
-            description={tCards("HourlyChauffeurService.description")}
+            description={
+              variant === "country"
+                ? tCards("HourlyChauffeurService.description_country", {
+                    countryAdjective: finalData.adjectif_pays,
+                  })
+                : variant === "city"
+                ? tCards("HourlyChauffeurService.description_city")
+                : tCards("HourlyChauffeurService.description")
+            }
             cta={tCards("HourlyChauffeurService.button_cta")}
           />
 
@@ -60,7 +88,15 @@ export default async function Services({ variant }) {
             height={95}
             alt={tCards("PrivateChauffeur.alt")}
             title={tCards("PrivateChauffeur.title")}
-            description={tCards("PrivateChauffeur.description")}
+            description={
+              variant === "country"
+                ? tCards("PrivateChauffeur.description_country", {
+                    countryAdjective: finalData.adjectif_pays,
+                  })
+                : variant === "city"
+                ? tCards("PrivateChauffeur.description_city")
+                : tCards("PrivateChauffeur.description")
+            }
             cta={tCards("PrivateChauffeur.button_cta")}
           />
 
@@ -70,7 +106,16 @@ export default async function Services({ variant }) {
             height={95}
             alt={tCards("LuxuryVtcService.alt")}
             title={tCards("LuxuryVtcService.title")}
-            description={tCards("LuxuryVtcService.description")}
+            description={
+              variant === "country"
+                ? tCards("LuxuryVtcService.description_country", {
+                    countryAdjective: finalData.adjectif_pays,
+                    country: finalData.nom_pays,
+                  })
+                : variant === "city"
+                ? tCards("LuxuryVtcService.description_city")
+                : tCards("LuxuryVtcService.description")
+            }
             cta={tCards("LuxuryVtcService.button_cta")}
           />
 
@@ -80,7 +125,15 @@ export default async function Services({ variant }) {
             height={95}
             alt={tCards("WeddingChauffeur.alt")}
             title={tCards("WeddingChauffeur.title")}
-            description={tCards("WeddingChauffeur.description")}
+            description={
+              variant === "country"
+                ? tCards("WeddingChauffeur.description_country", {
+                    countryAdjective: finalData.adjectif_pays,
+                  })
+                : variant === "city"
+                ? tCards("WeddingChauffeur.description_city")
+                : tCards("WeddingChauffeur.description")
+            }
             cta={tCards("WeddingChauffeur.button_cta")}
           />
         </div>

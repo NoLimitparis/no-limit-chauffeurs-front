@@ -1,0 +1,64 @@
+.heroCountryContainer {
+  width: 100%;
+  height: 865px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  background: linear-gradient(
+    0deg,
+    #000000 -3.74%,
+    rgba(102, 102, 102, 0) 100%
+  );
+
+  color: #fff;
+
+  h1 {
+    font-size: 50px;
+  }
+}
+
+.title {
+  padding: 20px 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+  justify-content: center;
+  align-items: center;
+  background: #0000006e;
+  backdrop-filter: blur(30.7px);
+  border-radius: 30px;
+}
+
+.button {
+  border: 1px solid #fff;
+  padding: 10px 17px;
+  border-radius: 40px;
+  position: relative;
+  background: #0000006e;
+
+  a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 23px;
+  }
+}
+
+.overlay {
+  width: 95%;
+  height: 50%;
+  position: absolute;
+  z-index: 100;
+  border-right: 1px solid #fff;
+  border-bottom: 1px solid #fff;
+  right: -5px;
+  top: calc(50% + 5px);
+  border-bottom-right-radius: 34px;
+}
+
+.subTitle {
+  position: absolute;
+  z-index: 150;
+  bottom: 86px;
+  font-size: 40px;
+}

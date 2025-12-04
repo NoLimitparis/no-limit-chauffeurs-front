@@ -1,0 +1,50 @@
+import { notFound } from "next/navigation";
+import { getLocale } from "next-intl/server";
+import HeroCountry from "@/app/components/hero/HeroCountry";
+import Services from "@/app/components/services/Services";
+
+export const generateMetadata = async ({ params }) => {
+  const { country } = await params;
+  const locale = await getLocale();
+
+  const res = await fetch(
+    `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${locale}&filters[slug][$eq]=${country}`
+  );
+  const data = await res.json();
+  const finalData = data.data?.[0];
+
+  return {
+    title: finalData.meta_title,
+    description: finalData.meta_descprtion,
+
+    alternates: {
+      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/${country}`,
+    },
+  };
+};
+
+export default async function CountryPage({ params }) {
+  const { country } = await params;
+  const locale = await getLocale();
+
+  const res = await fetch(
+    `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${locale}&filters[slug][$eq]=${country}&&populate=*`
+  );
+
+  const data = await res.json();
+
+  const finalData = data.data?.[0];
+
+  console.log(finalData);
+
+  if (!finalData) {
+    notFound();
+  }
+
+  return (
+    <main>
+      <HeroCountry finalData={finalData} />
+      <Services variant={"country"} finalData={finalData} />
+    </main>
+  );
+}

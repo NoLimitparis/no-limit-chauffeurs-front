@@ -160,5 +160,14 @@
     "message": "erreur",
     "information": "Le page que vous recherchez n'existe pas",
     "alt": "Logo officiel de No Limit Chauffeur"
+  },
+
+  "Country": {
+    "HeroCountry": {
+      "title": "Service de chauffeur en",
+      "contact_text": "Contactez-nous via notre formulaire",
+      "subtitle1": "Transport de luxe en {country}",
+      "subtitle2": "imaginé pour vous"
+    }
   }
 }
