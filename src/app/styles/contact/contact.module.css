@@ -51,6 +51,7 @@
   border-bottom-right-radius: 34px;
   right: -5px;
   top: calc(50% + 5px);
+  pointer-events: none;
 }
 
 @media screen and (max-width: 768px) {
