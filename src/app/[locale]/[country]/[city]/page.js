@@ -1,3 +1,4 @@
+import HeroCountry from "@/app/components/hero/HeroCountry";
 import { getLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 
@@ -37,5 +38,9 @@ export default async function CityPage({ params }) {
     notFound();
   }
 
-  return <main></main>;
+  return (
+    <main>
+      <HeroCountry variant={"city"} finalData={finalData} />
+    </main>
+  );
 }

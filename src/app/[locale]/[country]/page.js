@@ -50,7 +50,7 @@ export default async function CountryPage({ params }) {
 
   return (
     <main>
-      <HeroCountry finalData={finalData} />
+      <HeroCountry variant={country} finalData={finalData} />
       <Services variant={"country"} finalData={finalData} />
       <AboutUs variant={"country"} finalData={finalData} />
       <Safety variant={"country"} finalData={finalData} />
