@@ -30,6 +30,17 @@ export default async function Arguments({ variant, finalData }) {
       .replaceAll("{countryAdjective}", finalData.adjectif_pays);
   }
 
+  if (variant === "city") {
+    paragraphComplementary = paragraphComplementary
+      .replaceAll("{cityName}", finalData.nom_ville)
+      .replaceAll("{cityAdjective}", finalData.adjectif_ville);
+
+    paragraphPricing = paragraphPricing.replaceAll(
+      "{cityName}",
+      finalData.nom_ville
+    );
+  }
+
   return (
     <section className={styles.argumentsContainer}>
       <div className={styles.arguments}>

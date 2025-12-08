@@ -35,7 +35,10 @@ export default async function Services({ variant, finalData }) {
               {variant === "country"
                 ? t("title_country", { country: finalData.nom_pays })
                 : variant === "city"
-                ? t("title_city")
+                ? t("title_city", {
+                    cityName: finalData.nom_ville,
+                    citySlogan: finalData.slogan_ville,
+                  })
                 : t("title")}
             </i>
           </h2>
@@ -49,7 +52,7 @@ export default async function Services({ variant, finalData }) {
             {variant === "country"
               ? t("subtitle_country", { country: finalData.nom_pays })
               : variant === "city"
-              ? t("subtitle_city")
+              ? t("subtitle_city", { cityName: finalData.nom_ville })
               : t("subtitle")}
           </p>
         </div>
@@ -66,7 +69,9 @@ export default async function Services({ variant, finalData }) {
                     country: finalData.nom_pays,
                   })
                 : variant === "city"
-                ? tCards("AirportTransfer.description_city")
+                ? tCards("AirportTransfer.description_city", {
+                    cityName: finalData.nom_ville,
+                  })
                 : tCards("AirportTransfer.description")
             }
             cta={tCards("AirportTransfer.button_cta")}
@@ -84,7 +89,9 @@ export default async function Services({ variant, finalData }) {
                     countryAdjective: finalData.adjectif_pays,
                   })
                 : variant === "city"
-                ? tCards("HourlyChauffeurService.description_city")
+                ? tCards("HourlyChauffeurService.description_city", {
+                    cityName: finalData.nom_ville,
+                  })
                 : tCards("HourlyChauffeurService.description")
             }
             cta={tCards("HourlyChauffeurService.button_cta")}
@@ -102,7 +109,9 @@ export default async function Services({ variant, finalData }) {
                     countryAdjective: finalData.adjectif_pays,
                   })
                 : variant === "city"
-                ? tCards("PrivateChauffeur.description_city")
+                ? tCards("PrivateChauffeur.description_city", {
+                    cityName: finalData.nom_ville,
+                  })
                 : tCards("PrivateChauffeur.description")
             }
             cta={tCards("PrivateChauffeur.button_cta")}
@@ -121,7 +130,9 @@ export default async function Services({ variant, finalData }) {
                     country: finalData.nom_pays,
                   })
                 : variant === "city"
-                ? tCards("LuxuryVtcService.description_city")
+                ? tCards("LuxuryVtcService.description_city", {
+                    cityName: finalData.nom_ville,
+                  })
                 : tCards("LuxuryVtcService.description")
             }
             cta={tCards("LuxuryVtcService.button_cta")}
@@ -139,7 +150,9 @@ export default async function Services({ variant, finalData }) {
                     countryAdjective: finalData.adjectif_pays,
                   })
                 : variant === "city"
-                ? tCards("WeddingChauffeur.description_city")
+                ? tCards("WeddingChauffeur.description_city", {
+                    cityName: finalData.nom_ville,
+                  })
                 : tCards("WeddingChauffeur.description")
             }
             cta={tCards("WeddingChauffeur.button_cta")}

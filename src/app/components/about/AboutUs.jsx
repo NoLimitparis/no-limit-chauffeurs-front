@@ -28,6 +28,15 @@ export default async function AboutUs({ variant, finalData }) {
       .replaceAll("{country}", finalData.nom_pays)
       .replaceAll("{countryAdjective}", finalData.adjectif_pays);
   }
+
+  if (variant === "city") {
+    paragraph = paragraph
+      .replaceAll("{cityName}", finalData.nom_ville)
+      .replaceAll("{citySlogan}", finalData.slogan_ville)
+      .replaceAll("{cityAdjective}", finalData.adjectif_ville)
+      .replaceAll("{localEvent}", finalData.evenement_local)
+      .replaceAll("{cityAmbiance}", finalData.ambiance_ville);
+  }
   return (
     <section className={styles.aboutUs}>
       <div className={styles.aboutUsContainer}>

@@ -1,4 +1,12 @@
+import AboutUs from "@/app/components/about/AboutUs";
+import Arguments from "@/app/components/arguments/Arguments";
+import Contact from "@/app/components/contact/Contact";
+import Fleet from "@/app/components/fleet/Fleet";
 import HeroCountry from "@/app/components/hero/HeroCountry";
+import ProfessionnalsServicesContainer from "@/app/components/professionnals/ProfessionnalsServicesContainer";
+import Safety from "@/app/components/safety/Safety";
+import Services from "@/app/components/services/Services";
+import Why from "@/app/components/why/Why";
 import { getLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 
@@ -41,6 +49,14 @@ export default async function CityPage({ params }) {
   return (
     <main>
       <HeroCountry variant={"city"} finalData={finalData} />
+      <Services variant={"city"} finalData={finalData} />
+      <AboutUs variant={"city"} finalData={finalData} />
+      <Safety variant={"city"} finalData={finalData} />
+      <Why variant={"city"} finalData={finalData} />
+      <Fleet />
+      <Arguments variant={"city"} finalData={finalData} />
+      <ProfessionnalsServicesContainer />
+      <Contact variant={"city"} finalData={finalData} />
     </main>
   );
 }

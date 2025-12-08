@@ -27,6 +27,10 @@ export default async function Why({ variant, finalData }) {
     paragraph = paragraph.replaceAll("{country}", finalData.nom_pays);
   }
 
+  if (variant === "city") {
+    paragraph = paragraph.replaceAll("{cityName}", finalData.nom_ville);
+  }
+
   return (
     <section className={styles.whyContainer}>
       <h2 className={tinos.className}>

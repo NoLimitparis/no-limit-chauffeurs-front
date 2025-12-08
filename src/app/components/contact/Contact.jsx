@@ -20,13 +20,19 @@ export default async function Contact({ variant, finalData }) {
     variant === "country"
       ? t.raw("description_country")
       : variant === "city"
-      ? t.raw("descrption_city")
+      ? t.raw("description_city")
       : t("description");
 
   if (variant === "country") {
     paragraph = paragraph
       .replaceAll("{country}", finalData.nom_pays)
       .replaceAll("{countryAdjective}", finalData.adjectif_pays);
+  }
+
+  if (variant === "city") {
+    paragraph = paragraph
+      .replaceAll("{cityName}", finalData.nom_ville)
+      .replaceAll("{cityAdjective}", finalData.adjectif_ville);
   }
 
   return (
@@ -37,7 +43,7 @@ export default async function Contact({ variant, finalData }) {
             {variant === "country"
               ? t("title_country", { country: finalData.nom_pays })
               : variant === "city"
-              ? t("title_city")
+              ? t("title_city", { cityName: finalData.nom_ville })
               : t("title")}
           </i>
         </h2>

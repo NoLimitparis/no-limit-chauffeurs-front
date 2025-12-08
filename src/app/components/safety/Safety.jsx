@@ -28,6 +28,12 @@ export default async function Safety({ variant, finalData }) {
       .replaceAll("{countryAdjective}", finalData.adjectif_pays);
   }
 
+  if (variant === "city") {
+    paragraph = paragraph
+      .replaceAll("{cityName}", finalData.nom_ville)
+      .replaceAll("{cityAdjective}", finalData.adjectif_ville);
+  }
+
   let paragraph2 =
     variant === "country"
       ? t.raw("paragraph2_country")
@@ -37,6 +43,10 @@ export default async function Safety({ variant, finalData }) {
 
   if (variant === "country") {
     paragraph2 = paragraph2.replaceAll("{country}", finalData.nom_pays);
+  }
+
+  if (variant === "city") {
+    paragraph2 = paragraph2.replaceAll("{country}", finalData.country.nom_pays);
   }
 
   return (
@@ -50,7 +60,7 @@ export default async function Safety({ variant, finalData }) {
                     __html: t("title_country", { country: finalData.nom_pays }),
                   }
                 : variant === "city"
-                ? { __html: t("title_city") }
+                ? { __html: t("title_city", { cityName: finalData.nom_ville }) }
                 : { __html: t("title") }
             }
           />
@@ -67,7 +77,7 @@ export default async function Safety({ variant, finalData }) {
             {variant === "country"
               ? t("title2_country", { country: finalData.nom_pays })
               : variant === "city"
-              ? t("title2_city")
+              ? t("title2_city", { country: finalData.country.nom_pays })
               : t("title2")}
           </i>
         </h3>
