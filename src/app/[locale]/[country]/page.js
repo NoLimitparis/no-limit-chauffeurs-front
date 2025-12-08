@@ -8,6 +8,7 @@ import Why from "@/app/components/why/Why";
 import Fleet from "@/app/components/fleet/Fleet";
 import Arguments from "@/app/components/arguments/Arguments";
 import ProfessionnalsServicesContainer from "@/app/components/professionnals/ProfessionnalsServicesContainer";
+import Contact from "@/app/components/contact/Contact";
 
 export const generateMetadata = async ({ params }) => {
   const { country } = await params;
@@ -57,6 +58,7 @@ export default async function CountryPage({ params }) {
       <Fleet />
       <Arguments variant={"country"} finalData={finalData} />
       <ProfessionnalsServicesContainer />
+      <Contact variant={"country"} finalData={finalData} />
     </main>
   );
 }

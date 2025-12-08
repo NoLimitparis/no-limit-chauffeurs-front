@@ -13,17 +13,39 @@ const montserrat = Montserrat({
   weight: ["400", "600", "700"],
 });
 
-export default async function Contact() {
+export default async function Contact({ variant, finalData }) {
   const t = await getTranslations("Home.Contact");
+
+  let paragraph =
+    variant === "country"
+      ? t.raw("description_country")
+      : variant === "city"
+      ? t.raw("descrption_city")
+      : t("description");
+
+  if (variant === "country") {
+    paragraph = paragraph
+      .replaceAll("{country}", finalData.nom_pays)
+      .replaceAll("{countryAdjective}", finalData.adjectif_pays);
+  }
 
   return (
     <section className={styles.contactContainer}>
       <div className={styles.contact}>
         <h2 className={tinos.className}>
-          <i>{t("title")}</i>
+          <i>
+            {variant === "country"
+              ? t("title_country", { country: finalData.nom_pays })
+              : variant === "city"
+              ? t("title_city")
+              : t("title")}
+          </i>
         </h2>
         <div className={styles.separator}></div>
-        <p className={montserrat.className}>{t("description")}</p>
+        <p
+          className={montserrat.className}
+          dangerouslySetInnerHTML={{ __html: paragraph }}
+        />
         <div className={`${styles.ctaButton} ${montserrat.className}`}>
           <div className={styles.overlayButton}></div>
           <Link href={"/contact"}>{t("button_cta")}</Link>
