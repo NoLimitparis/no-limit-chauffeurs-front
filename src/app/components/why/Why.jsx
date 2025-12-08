@@ -13,8 +13,19 @@ const montserrat = Montserrat({
   weight: ["400", "600", "700"],
 });
 
-export default async function Why({ variant }) {
+export default async function Why({ variant, finalData }) {
   const t = await getTranslations("Home.Why");
+
+  let paragraph =
+    variant === "country"
+      ? t.raw("paragraph_country")
+      : variant === "city"
+      ? t.raw("paragraph_city")
+      : t.raw("paragraph");
+
+  if (variant === "country") {
+    paragraph = paragraph.replaceAll("{country}", finalData.nom_pays);
+  }
 
   return (
     <section className={styles.whyContainer}>
@@ -27,7 +38,7 @@ export default async function Why({ variant }) {
           <div className={styles.paragraphButton}>
             <p
               className={montserrat.className}
-              dangerouslySetInnerHTML={{ __html: t.raw("paragraph") }}
+              dangerouslySetInnerHTML={{ __html: paragraph }}
             />
             <div className={`${styles.buttonContact} ${montserrat.className}`}>
               <div className={styles.overlay}></div>

@@ -155,6 +155,15 @@
       "title_conciergeries": "Conciergeries",
       "description_conciergeries": "Trust our team to deliver discreet, flexible chauffeur services that extend the standards of your concierge experience and meet the expectations of your most demanding clients.",
       "button_text_conciergeries": "for conciergeries"
+    },
+    "Contact": {
+      "title": "Contact No Limit Chauffeur",
+      "description": "Every journey begins with a conversation. Share your plans with us, and we’ll take care of every detail, from pickup to arrival.",
+      "button_cta": "Request your personalized quote",
+      "title_country": "How to book your chauffeur in {country} ?",
+      "description_country": "Whether you’re ready to book or simply exploring your options in {country}, our team is here to assist you.<br/><br/>Fill out the form below with your travel details and preferences. The more we know, the better we can tailor <strong>your {countryAdjective} chauffeur experience.</strong> We’ll get back to you promptly with a personalized response.<br/><br/>For urgent requests, don’t hesitate to contact us directly via WhatsApp.",
+      "title_city": "How to book your chauffeur in {cityName} ?",
+      "description_city": "Whether you’re ready to book or simply exploring your options in {cityName}, our team is here to assist you.<br/><br/>Fill out the form below with your travel details and preferences. The more we know, the better we can tailor <strong>Your {cityAdjective} chauffeur experience.</strong> We’ll get back to you promptly with a personalized response.<br/><br/>For urgent requests, don’t hesitate to contact us directly via WhatsApp."
     }
   },
 

@@ -4,6 +4,10 @@ import HeroCountry from "@/app/components/hero/HeroCountry";
 import Services from "@/app/components/services/Services";
 import AboutUs from "@/app/components/about/AboutUs";
 import Safety from "@/app/components/safety/Safety";
+import Why from "@/app/components/why/Why";
+import Fleet from "@/app/components/fleet/Fleet";
+import Arguments from "@/app/components/arguments/Arguments";
+import ProfessionnalsServicesContainer from "@/app/components/professionnals/ProfessionnalsServicesContainer";
 
 export const generateMetadata = async ({ params }) => {
   const { country } = await params;
@@ -49,6 +53,10 @@ export default async function CountryPage({ params }) {
       <Services variant={"country"} finalData={finalData} />
       <AboutUs variant={"country"} finalData={finalData} />
       <Safety variant={"country"} finalData={finalData} />
+      <Why variant={"country"} finalData={finalData} />
+      <Fleet />
+      <Arguments variant={"country"} finalData={finalData} />
+      <ProfessionnalsServicesContainer />
     </main>
   );
 }
