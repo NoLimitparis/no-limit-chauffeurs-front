@@ -25,6 +25,7 @@ export default async function Contact() {
         <div className={styles.separator}></div>
         <p className={montserrat.className}>{t("description")}</p>
         <div className={`${styles.ctaButton} ${montserrat.className}`}>
+          <div className={styles.overlayButton}></div>
           <Link href={"/contact"}>{t("button_cta")}</Link>
         </div>
       </div>
