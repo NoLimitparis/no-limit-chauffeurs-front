@@ -2,7 +2,7 @@ import AboutUs from "@/app/components/about/AboutUs";
 import Arguments from "@/app/components/arguments/Arguments";
 import Contact from "@/app/components/contact/Contact";
 import Fleet from "@/app/components/fleet/Fleet";
-import HeroCountry from "@/app/components/hero/HeroCountry";
+import HeroCity from "@/app/components/hero/HeroCity";
 import ProfessionnalsServicesContainer from "@/app/components/professionnals/ProfessionnalsServicesContainer";
 import Safety from "@/app/components/safety/Safety";
 import Services from "@/app/components/services/Services";
@@ -48,7 +48,7 @@ export default async function CityPage({ params }) {
 
   return (
     <main>
-      <HeroCountry variant={"city"} finalData={finalData} />
+      <HeroCity finalData={finalData} />
       <Services variant={"city"} finalData={finalData} />
       <AboutUs variant={"city"} finalData={finalData} />
       <Safety variant={"city"} finalData={finalData} />

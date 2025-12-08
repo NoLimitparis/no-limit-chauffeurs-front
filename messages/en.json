@@ -181,5 +181,14 @@
       "subtitle1": "Luxury transportation in {country}",
       "subtitle2": "designed around people"
     }
+  },
+
+  "City": {
+    "HeroCity": {
+      "title": "Chauffeur service in",
+      "contact_text": "Contact us with this contact form",
+      "subtitle1": "Luxury transportation in {cityName}",
+      "subtitle2": "designed around people"
+    }
   }
 }
