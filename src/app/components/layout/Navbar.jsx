@@ -3,7 +3,6 @@ import Image from "next/image";
 import { Montserrat, Roboto } from "next/font/google";
 import { Link } from "@/i18n/nvavigation";
 import { getTranslations } from "next-intl/server";
-import { getLocale } from "next-intl/server";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -31,7 +30,7 @@ export default async function Navbar() {
         </Link>
         <ul className={montserrat.className}>
           <li>
-            <Link href={`#services`}>{t("menu_item1")}</Link>
+            <Link href={`/#services`}>{t("menu_item1")}</Link>
           </li>
           <li>
             <Link href={"/#professionnals"}>{t("menu_item2")}</Link>

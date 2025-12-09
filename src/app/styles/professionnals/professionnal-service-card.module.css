@@ -3,6 +3,8 @@
   height: 369px;
   border-radius: 30px;
   position: relative;
+  background-position: bottom;
+  background-size: cover;
 }
 
 .textContainer {
@@ -13,7 +15,7 @@
   position: absolute;
   z-index: 100;
   bottom: 0;
-  height: 229px;
+  height: 239px;
   text-align: center;
 
   h3 {

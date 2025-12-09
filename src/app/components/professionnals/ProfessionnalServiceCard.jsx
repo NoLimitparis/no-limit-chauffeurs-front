@@ -25,8 +25,6 @@ export default async function ProfessionnalServiceCard({
       className={styles.professionnalServiceCard}
       style={{
         backgroundImage: `linear-gradient(180deg, rgba(255, 255, 255, 0) 13.41%, #FFFFFF 47.15%), url(${background})`,
-        backgroundPosition: "bottom",
-        backgroundSize: "cover",
       }}
     >
       <div className={styles.textContainer}>
