@@ -1,0 +1,40 @@
+.cityCard {
+  width: 356px;
+  height: 225px;
+  border-radius: 30px;
+  display: flex;
+  align-items: flex-end;
+  border: 1px solid green;
+  background-size: cover;
+  background-position: center;
+  padding: 47px 15px;
+}
+
+.countryNameButton {
+  width: 100%;
+  padding: 12px 0;
+  display: flex;
+  position: relative;
+  justify-content: center;
+  background: #fff;
+  font-size: 18px;
+  border-radius: 40px;
+
+  a {
+    color: #000;
+    text-decoration: none;
+  }
+}
+
+.overlay {
+  position: absolute;
+  z-index: 100;
+  width: 95%;
+  height: 50%;
+  pointer-events: none;
+  top: calc(50% + 5px);
+  right: -5px;
+  border-bottom: 1px solid #fff;
+  border-right: 1px solid #fff;
+  border-bottom-right-radius: 34px;
+}

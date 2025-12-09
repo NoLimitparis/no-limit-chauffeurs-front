@@ -75,12 +75,12 @@
 
 @media screen and (max-width: 768px) {
   .safetyContainer {
-    height: 1450px;
+    height: 1580px;
   }
 }
 
-@media screen and (max-width: 400px) {
+@media screen and (max-width: 450px) {
   .safetyContainer {
-    height: 1580px;
+    height: 1850px;
   }
 }

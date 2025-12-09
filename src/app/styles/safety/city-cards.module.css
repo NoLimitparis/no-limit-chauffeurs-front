@@ -1,0 +1,20 @@
+.cityCardsContainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: -100px;
+}
+
+.cityCards {
+  max-width: 1138px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 35px;
+}
+
+@media screen and (max-width: 500px) {
+  .cityCardsContainer {
+    margin-top: -100px;
+  }
+}
