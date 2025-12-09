@@ -42,8 +42,6 @@ export default async function CountryPage({ params }) {
 
   const finalData = data.data?.[0];
 
-  console.log(finalData);
-
   if (!finalData) {
     notFound();
   }

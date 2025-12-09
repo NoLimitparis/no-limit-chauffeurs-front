@@ -3,6 +3,7 @@ import Image from "next/image";
 import { Montserrat, Roboto } from "next/font/google";
 import { Link } from "@/i18n/nvavigation";
 import { getTranslations } from "next-intl/server";
+import { getLocale } from "next-intl/server";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
