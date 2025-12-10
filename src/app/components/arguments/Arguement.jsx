@@ -30,7 +30,7 @@ export default function Arguement({
       <div className={styles.separator}></div>
 
       <div className={styles.paragraph}>
-        <p className={montserrat.className}>{htmlContent}</p>
+        <p className={montserrat.className}>{htmlContent && htmlContent}</p>
       </div>
     </div>
   );
