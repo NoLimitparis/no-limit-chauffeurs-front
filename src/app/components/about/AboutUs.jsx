@@ -16,11 +16,7 @@ const montserrat = Montserrat({
 export default async function AboutUs({ variant, finalData }) {
   const t = await getTranslations("Home.AboutUs");
 
-  let paragraph = t.rich("paragraph", {
-    link: (chunks) => <Link href={"/"}>{chunks}</Link>,
-    br: () => <br />,
-    strong: (chunks) => <strong>{chunks}</strong>,
-  });
+  let paragraph;
 
   if (variant === "country") {
     paragraph = t.rich("paragraph_country", {
@@ -30,9 +26,7 @@ export default async function AboutUs({ variant, finalData }) {
       country: finalData.nom_pays,
       countryAdjective: finalData.adjectif_pays,
     });
-  }
-
-  if (variant === "city") {
+  } else if (variant === "city") {
     paragraph = t.rich("paragraph_city", {
       link: (chunks) => <Link href={"/"}>{chunks}</Link>,
       br: () => <br />,
@@ -42,6 +36,12 @@ export default async function AboutUs({ variant, finalData }) {
       cityAdjective: finalData.adjectif_ville,
       localEvent: finalData.evenement_local,
       cityAmbiance: finalData.ambiance_ville,
+    });
+  } else {
+    paragraph = t.rich("paragraph", {
+      link: (chunks) => <Link href={"/"}>{chunks}</Link>,
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
     });
   }
 

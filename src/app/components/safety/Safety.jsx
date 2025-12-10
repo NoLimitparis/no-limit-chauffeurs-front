@@ -16,15 +16,9 @@ const montserrat = Montserrat({
 export default async function Safety({ variant, finalData }) {
   const t = await getTranslations("Home.Safety");
 
-  let paragraph = t.rich("paragraph", {
-    br: () => <br />,
-    strong: (chunks) => <strong>{chunks}</strong>,
-  });
+  let paragraph;
 
-  let paragraph2 = t.rich("paragraph2", {
-    br: () => <br />,
-    strong: (chunks) => <strong>{chunks}</strong>,
-  });
+  let paragraph2;
 
   if (variant === "country") {
     paragraph = t.rich("paragraph_country", {
@@ -39,9 +33,7 @@ export default async function Safety({ variant, finalData }) {
       strong: (chunks) => <strong>{chunks}</strong>,
       country: finalData.nom_pays,
     });
-  }
-
-  if (variant === "city") {
+  } else if (variant === "city") {
     paragraph = t.rich("paragraph_city", {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
@@ -56,6 +48,16 @@ export default async function Safety({ variant, finalData }) {
         <Link href={`/${finalData.country.slug}`}>{chunks}</Link>
       ),
       country: finalData.country.nom_pays,
+    });
+  } else {
+    paragraph = t.rich("paragraph", {
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
+    });
+
+    paragraph2 = t.rich("paragraph2", {
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
     });
   }
 

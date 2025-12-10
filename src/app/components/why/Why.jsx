@@ -16,24 +16,24 @@ const montserrat = Montserrat({
 export default async function Why({ variant, finalData }) {
   const t = await getTranslations("Home.Why");
 
-  let paragraph = t.rich("paragraph", {
-    br: () => <br />,
-    strong: (chunks) => <strong>{chunks}</strong>,
-  });
-
+  let paragraph;
   if (variant === "country") {
-    t.rich("paragraph_country", {
+    paragraph = t.rich("paragraph_country", {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
       countryAdjective: finalData.adjectif_pays,
+      country: finalData.nom_pays,
     });
-  }
-
-  if (variant === "city") {
-    t.rich("paragraph_city", {
+  } else if (variant === "city") {
+    paragraph = t.rich("paragraph_city", {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
       cityName: finalData.nom_ville,
+    });
+  } else {
+    paragraph = t.rich("paragraph", {
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
     });
   }
 
