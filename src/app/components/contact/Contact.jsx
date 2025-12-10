@@ -16,23 +16,26 @@ const montserrat = Montserrat({
 export default async function Contact({ variant, finalData }) {
   const t = await getTranslations("Home.Contact");
 
-  let paragraph =
-    variant === "country"
-      ? t.raw("description_country")
-      : variant === "city"
-      ? t.raw("description_city")
-      : t("description");
-
+  let paragraph;
   if (variant === "country") {
-    paragraph = paragraph
-      .replaceAll("{country}", finalData.nom_pays)
-      .replaceAll("{countryAdjective}", finalData.adjectif_pays);
-  }
-
-  if (variant === "city") {
-    paragraph = paragraph
-      .replaceAll("{cityName}", finalData.nom_ville)
-      .replaceAll("{cityAdjective}", finalData.adjectif_ville);
+    paragraph = t.rich("description_country", {
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
+      country: finalData.nom_pays,
+      countryAdjective: finalData.adjectif_pays,
+    });
+  } else if (variant === "city") {
+    paragraph = t.rich("description_city", {
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
+      cityName: finalData.nom_ville,
+      cityAdjective: finalData.adjectif_pays,
+    });
+  } else {
+    paragraph = t.rich("description", {
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
+    });
   }
 
   return (
@@ -48,10 +51,7 @@ export default async function Contact({ variant, finalData }) {
           </i>
         </h2>
         <div className={styles.separator}></div>
-        <p
-          className={montserrat.className}
-          dangerouslySetInnerHTML={{ __html: paragraph }}
-        />
+        <p className={montserrat.className}>{paragraph}</p>
         <div className={`${styles.ctaButton} ${montserrat.className}`}>
           <div className={styles.overlayButton}></div>
           <Link href={"/contact"}>{t("button_cta")}</Link>
