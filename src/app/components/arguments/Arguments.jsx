@@ -5,40 +5,49 @@ import Arguement from "./Arguement";
 export default async function Arguments({ variant, finalData }) {
   const t = await getTranslations("Home.Arguments");
 
-  let paragraphPricing =
-    variant === "country"
-      ? t.raw("paragraph_pricing_country")
-      : variant === "city"
-      ? t.raw("paragraph_pricing_city")
-      : t.raw("paragraph_pricing");
-
-  let paragraphComplementary =
-    variant === "country"
-      ? t.raw("paragraph_complementary_services_country")
-      : variant === "city"
-      ? t.raw("paragraph_complementary_services_city")
-      : t.raw("paragraph_complementary_services");
+  let paragraphPricing;
+  let paragraphComplementary;
 
   if (variant === "country") {
-    paragraphPricing = paragraphPricing.replaceAll(
-      "{country}",
-      finalData.nom_pays
+    paragraphPricing = t.rich("paragraph_pricing_country", {
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
+      country: finalData.nom_pays,
+      countryAdjective: finalData.adjectif_pays,
+    });
+
+    paragraphComplementary = t.rich(
+      "paragraph_complementary_services_country",
+      {
+        br: () => <br />,
+        strong: (chunks) => <strong>{chunks}</strong>,
+        country: finalData.nom_pays,
+        countryAdjective: finalData.adjectif_pays,
+      }
     );
+  } else if (variant === "city") {
+    paragraphPricing = t.rich("paragraph_pricing_country", {
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
+      cityName: finalData.nom_ville,
+    });
 
-    paragraphComplementary = paragraphComplementary
-      .replaceAll("{country}", finalData.nom_pays)
-      .replaceAll("{countryAdjective}", finalData.adjectif_pays);
-  }
+    paragraphComplementary = t.rich("paragraph_complementary_services_city", {
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
+      cityName: finalData.nom_pays,
+      cityAdjective: finalData.adjectif_ville,
+    });
+  } else {
+    paragraphComplementary = t.rich("paragraph_complementary_services", {
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
+    });
 
-  if (variant === "city") {
-    paragraphComplementary = paragraphComplementary
-      .replaceAll("{cityName}", finalData.nom_ville)
-      .replaceAll("{cityAdjective}", finalData.adjectif_ville);
-
-    paragraphPricing = paragraphPricing.replaceAll(
-      "{cityName}",
-      finalData.nom_ville
-    );
+    paragraphPricing = t.rich("paragraph_pricing", {
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
+    });
   }
 
   return (

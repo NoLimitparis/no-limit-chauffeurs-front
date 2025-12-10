@@ -30,12 +30,7 @@ export default function Arguement({
       <div className={styles.separator}></div>
 
       <div className={styles.paragraph}>
-        <p
-          className={montserrat.className}
-          dangerouslySetInnerHTML={{
-            __html: htmlContent,
-          }}
-        />
+        <p className={montserrat.className}>{htmlContent}</p>
       </div>
     </div>
   );
