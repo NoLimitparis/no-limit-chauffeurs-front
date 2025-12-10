@@ -16,19 +16,25 @@ const montserrat = Montserrat({
 export default async function Why({ variant, finalData }) {
   const t = await getTranslations("Home.Why");
 
-  let paragraph =
-    variant === "country"
-      ? t.raw("paragraph_country")
-      : variant === "city"
-      ? t.raw("paragraph_city")
-      : t.raw("paragraph");
+  let paragraph = t.rich("paragraph", {
+    br: () => <br />,
+    strong: (chunks) => <strong>{chunks}</strong>,
+  });
 
   if (variant === "country") {
-    paragraph = paragraph.replaceAll("{country}", finalData.nom_pays);
+    t.rich("paragraph_country", {
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
+      countryAdjective: finalData.adjectif_pays,
+    });
   }
 
   if (variant === "city") {
-    paragraph = paragraph.replaceAll("{cityName}", finalData.nom_ville);
+    t.rich("paragraph_city", {
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
+      cityName: finalData.nom_ville,
+    });
   }
 
   return (
@@ -40,10 +46,7 @@ export default async function Why({ variant, finalData }) {
       <div className={styles.whyContent}>
         <div className={styles.paragraphContainer}>
           <div className={styles.paragraphButton}>
-            <p
-              className={montserrat.className}
-              dangerouslySetInnerHTML={{ __html: paragraph }}
-            />
+            <p className={montserrat.className}>{paragraph}</p>
             <div className={`${styles.buttonContact} ${montserrat.className}`}>
               <div className={styles.overlay}></div>
               <Link href={"/contact"}>{t("button_text")}</Link>

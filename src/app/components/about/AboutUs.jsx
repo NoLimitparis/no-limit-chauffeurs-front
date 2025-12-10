@@ -1,5 +1,6 @@
 import styles from "@/app/styles/about/aboutus.module.css";
 import { Tinos, Montserrat } from "next/font/google";
+import { Link } from "@/i18n/nvavigation";
 import { getTranslations } from "next-intl/server";
 
 const tinos = Tinos({
@@ -15,41 +16,51 @@ const montserrat = Montserrat({
 export default async function AboutUs({ variant, finalData }) {
   const t = await getTranslations("Home.AboutUs");
 
-  let paragraph = t.raw(
-    variant === "country"
-      ? "paragraph_country"
-      : variant === "city"
-      ? "paragraph_city"
-      : "paragraph"
-  );
+  let paragraph = t.rich("paragraph", {
+    link: (chunks) => <Link href={"/"}>{chunks}</Link>,
+    br: () => <br />,
+    strong: (chunks) => <strong>{chunks}</strong>,
+  });
 
   if (variant === "country") {
-    paragraph = paragraph
-      .replaceAll("{country}", finalData.nom_pays)
-      .replaceAll("{countryAdjective}", finalData.adjectif_pays);
+    paragraph = t.rich("paragraph_country", {
+      link: (chunks) => <Link href={"/"}>{chunks}</Link>,
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
+      country: finalData.nom_pays,
+      countryAdjective: finalData.adjectif_pays,
+    });
   }
 
   if (variant === "city") {
-    paragraph = paragraph
-      .replaceAll("{cityName}", finalData.nom_ville)
-      .replaceAll("{citySlogan}", finalData.slogan_ville)
-      .replaceAll("{cityAdjective}", finalData.adjectif_ville)
-      .replaceAll("{localEvent}", finalData.evenement_local)
-      .replaceAll("{cityAmbiance}", finalData.ambiance_ville);
+    paragraph = t.rich("paragraph_city", {
+      link: (chunks) => <Link href={"/"}>{chunks}</Link>,
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
+      cityName: finalData.nom_ville,
+      citySlogan: finalData.slogan_ville,
+      cityAdjective: finalData.adjectif_ville,
+      localEvent: finalData.evenement_local,
+      cityAmbiance: finalData.ambiance_ville,
+    });
   }
+
+  const title = t.rich("title", {
+    br: () => <br />,
+  });
+
   return (
     <section className={styles.aboutUs}>
       <div className={styles.aboutUsContainer}>
         <h2 className={tinos.className}>
-          <i dangerouslySetInnerHTML={{ __html: t("title") }} />
+          <i>{title}</i>
         </h2>
 
         <span className={styles.separator}></span>
 
-        <p
-          className={`${styles.paragraphAboutUs} ${montserrat.className}`}
-          dangerouslySetInnerHTML={{ __html: paragraph }}
-        />
+        <p className={`${styles.paragraphAboutUs} ${montserrat.className}`}>
+          {paragraph}
+        </p>
       </div>
     </section>
   );

@@ -35,12 +35,14 @@ export default async function CountryPage({ params }) {
   const locale = await getLocale();
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${locale}&filters[slug][$eq]=${country}&&populate=*`
+    `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${locale}&filters[slug][$eq]=${country}&populate=*`
   );
 
   const data = await res.json();
 
   const finalData = data.data?.[0];
+
+  console.log(finalData);
 
   if (!finalData) {
     notFound();
@@ -48,7 +50,7 @@ export default async function CountryPage({ params }) {
 
   return (
     <main>
-      <HeroCountry variant={country} finalData={finalData} />
+      <HeroCountry variant={"country"} finalData={finalData} />
       <Services variant={"country"} finalData={finalData} />
       <AboutUs variant={"country"} finalData={finalData} />
       <Safety variant={"country"} finalData={finalData} />

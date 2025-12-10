@@ -1,6 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import styles from "@/app/styles/safety/safety.module.css";
 import { Tinos, Montserrat } from "next/font/google";
+import { Link } from "@/i18n/nvavigation";
 
 const tinos = Tinos({
   subsets: ["latin"],
@@ -15,38 +16,47 @@ const montserrat = Montserrat({
 export default async function Safety({ variant, finalData }) {
   const t = await getTranslations("Home.Safety");
 
-  let paragraph =
-    variant === "country"
-      ? t.raw("paragraph_country")
-      : variant === "city"
-      ? t.raw("paragraph_city")
-      : t.raw("paragraph");
+  let paragraph = t.rich("paragraph", {
+    br: () => <br />,
+    strong: (chunks) => <strong>{chunks}</strong>,
+  });
+
+  let paragraph2 = t.rich("paragraph2", {
+    br: () => <br />,
+    strong: (chunks) => <strong>{chunks}</strong>,
+  });
 
   if (variant === "country") {
-    paragraph = paragraph
-      .replaceAll("{country}", finalData.nom_pays)
-      .replaceAll("{countryAdjective}", finalData.adjectif_pays);
+    paragraph = t.rich("paragraph_country", {
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
+      country: finalData.nom_pays,
+      countryAdjective: finalData.adjectif_pays,
+    });
+
+    paragraph2 = t.rich("paragraph2_country", {
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
+      country: finalData.nom_pays,
+    });
   }
 
   if (variant === "city") {
-    paragraph = paragraph
-      .replaceAll("{cityName}", finalData.nom_ville)
-      .replaceAll("{cityAdjective}", finalData.adjectif_ville);
-  }
+    paragraph = t.rich("paragraph_city", {
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
+      cityName: finalData.nom_ville,
+      cityAdjective: finalData.adjectif_ville,
+    });
 
-  let paragraph2 =
-    variant === "country"
-      ? t.raw("paragraph2_country")
-      : variant === "city"
-      ? t.raw("paragraph2_city")
-      : t.raw("paragraph2");
-
-  if (variant === "country") {
-    paragraph2 = paragraph2.replaceAll("{country}", finalData.nom_pays);
-  }
-
-  if (variant === "city") {
-    paragraph2 = paragraph2.replaceAll("{country}", finalData.country.nom_pays);
+    paragraph2 = t.rich("paragraph2_city", {
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
+      link: (chunks) => (
+        <Link href={`/${finalData.country.slug}`}>{chunks}</Link>
+      ),
+      country: finalData.country.nom_pays,
+    });
   }
 
   return (
@@ -66,10 +76,7 @@ export default async function Safety({ variant, finalData }) {
           />
         </h2>
         <div className={styles.separator}></div>
-        <p
-          className={montserrat.className}
-          dangerouslySetInnerHTML={{ __html: paragraph }}
-        />
+        <p className={montserrat.className}>{paragraph}</p>
       </div>
       <div className={styles.destinations}>
         <h3 className={tinos.className}>
@@ -82,10 +89,7 @@ export default async function Safety({ variant, finalData }) {
           </i>
         </h3>
         <div className={styles.separator}></div>
-        <p
-          className={montserrat.className}
-          dangerouslySetInnerHTML={{ __html: paragraph2 }}
-        />
+        <p className={montserrat.className}>{paragraph2}</p>
       </div>
     </section>
   );
