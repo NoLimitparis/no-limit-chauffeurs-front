@@ -22,7 +22,20 @@ export default function NotFound() {
   return (
     <section className={styles.errorContainer}>
       <div className={styles.error}>
-        <Image src={"/logo.svg"} width={313} height={138} alt={t("alt")} />
+        <Image
+          className={styles.logoDesktop}
+          src={"/logo.svg"}
+          width={313}
+          height={138}
+          alt={t("alt")}
+        />
+        <Image
+          className={styles.logoMobile}
+          src={"/logo.svg"}
+          width={173}
+          height={76}
+          alt={t("alt")}
+        />
         <div className={styles.errorAndCode}>
           <h1 className={tinos.className}>{t("code")}</h1>
           <p className={montserrat.className}>{t("message")}</p>

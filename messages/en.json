@@ -194,5 +194,21 @@
       "subtitle1": "Luxury transportation in {cityName}",
       "subtitle2": "designed around people"
     }
+  },
+
+  "ContactPage": {
+    "title": "Contact us",
+    "label_firstname": "First name",
+    "label_phone": "Phone",
+    "label_email": "E-mail",
+    "label_departure_date": "Departure date",
+    "label_arrival_location": "Arrival location",
+    "label_train_flight_number": "Train or flight number",
+    "label_passengers": "Number of passengers ",
+    "label_vehicle_type": "Vehicle type ",
+    "label_additional_details": "Additional details",
+    "WhatsApp": "Or using WhatsApp",
+    "button_wa": "Contact us on WhatsApp",
+    "button_send": "Send"
   }
 }

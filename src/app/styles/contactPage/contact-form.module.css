@@ -1,0 +1,79 @@
+.contactFormContainer {
+  width: 1042px;
+  height: 622px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  background: #0000006e;
+  backdrop-filter: blur(30.7px);
+  border-radius: 30px;
+  color: #fff;
+  border: 1px solid red;
+}
+
+.contactForm {
+  width: 100%;
+  padding: 24px 59px;
+  border: 1px solid green;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  h1 {
+    font-size: 50px;
+  }
+
+  form {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    border: 1px solid yellow;
+  }
+}
+
+.textArea {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 18px;
+
+  textarea {
+    all: unset;
+    height: 103px;
+    border: 2px solid #fff;
+    background: #00000080;
+    border-radius: 15px;
+    padding: 10px;
+  }
+}
+
+.buttonContainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.buttonSubmit {
+  position: relative;
+  padding: 10px 33px;
+  border: 2px solid #fff;
+  display: flex;
+  border-radius: 40px;
+  cursor: pointer;
+}
+
+.overlay {
+  width: 95%;
+  height: 50%;
+  position: absolute;
+  z-index: 100;
+  right: -5px;
+  top: calc(50% + 5px);
+  border-right: 1px solid #fff;
+  border-bottom: 1px solid #fff;
+  border-bottom-right-radius: 34px;
+  pointer-events: none;
+}

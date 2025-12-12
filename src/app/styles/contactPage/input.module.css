@@ -1,0 +1,17 @@
+.inputContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 18px;
+
+  input {
+    all: unset;
+    width: 290px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    border: 2px solid #fff;
+    background: #00000080;
+    border-radius: 15px;
+  }
+}

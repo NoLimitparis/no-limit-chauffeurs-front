@@ -10,6 +10,10 @@
   color: #fff;
 }
 
+.logoMobile {
+  display: none;
+}
+
 .error {
   display: flex;
   flex-direction: column;
@@ -21,6 +25,8 @@
   display: flex;
   gap: 45px;
   align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
 
   h1 {
     font-size: 186px;
@@ -37,4 +43,30 @@
   font-size: 40px;
   max-width: 580px;
   text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+  .errorAndCode {
+    gap: 5px;
+
+    h1 {
+      font-size: 103px;
+    }
+
+    p {
+      font-size: 118px;
+    }
+  }
+
+  .logoDesktop {
+    display: none;
+  }
+
+  .logoMobile {
+    display: block;
+  }
+
+  .information {
+    font-size: 16px;
+  }
 }
