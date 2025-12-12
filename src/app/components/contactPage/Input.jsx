@@ -10,7 +10,7 @@ export default function Input({ label, value, onChange, type }) {
   return (
     <div className={`${styles.inputContainer} ${montserrat.className}`}>
       <span>{label && label}</span>
-      <input type={type} value={value} onChange={onChange}></input>
+      <input required type={type} value={value} onChange={onChange}></input>
     </div>
   );
 }

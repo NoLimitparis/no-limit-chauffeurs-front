@@ -9,3 +9,15 @@
   background-position: center;
   background-size: cover;
 }
+
+@media screen and (max-width: 1024px) {
+  .heroContact {
+    padding: 0 30px;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .heroContact {
+    height: 1580px;
+  }
+}
