@@ -184,6 +184,10 @@
       "contact_text": "Contact us with this contact form",
       "subtitle1": "Luxury transportation in {country}",
       "subtitle2": "designed around people"
+    },
+    "City_Country_Cards": {
+      "label_button": "Discover our chauffeur service ",
+      "button_text": " in {cityName}"
     }
   },
 

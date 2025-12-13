@@ -9,6 +9,7 @@ import Fleet from "@/app/components/fleet/Fleet";
 import Arguments from "@/app/components/arguments/Arguments";
 import ProfessionnalsServicesContainer from "@/app/components/professionnals/ProfessionnalsServicesContainer";
 import Contact from "@/app/components/contact/Contact";
+import CityCountryCards from "@/app/components/safety/CityCountryCards";
 
 export const generateMetadata = async ({ params }) => {
   const { country } = await params;
@@ -42,8 +43,6 @@ export default async function CountryPage({ params }) {
 
   const finalData = data.data?.[0];
 
-  console.log(finalData);
-
   if (!finalData) {
     notFound();
   }
@@ -54,6 +53,7 @@ export default async function CountryPage({ params }) {
       <Services variant={"country"} finalData={finalData} />
       <AboutUs variant={"country"} finalData={finalData} />
       <Safety variant={"country"} finalData={finalData} />
+      <CityCountryCards params={params} />
       <Why variant={"country"} finalData={finalData} />
       <Fleet />
       <Arguments variant={"country"} finalData={finalData} />
