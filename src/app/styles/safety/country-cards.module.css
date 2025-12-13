@@ -13,8 +13,8 @@
   gap: 50px;
 }
 
-@media screen and (max-width: 500px) {
+@media screen and (max-width: 849px) {
   .countryCardsContainer {
-    margin-top: -150px;
+    margin-top: -70px;
   }
 }
