@@ -1,0 +1,50 @@
+.mobileButton {
+  display: flex;
+  justify-content: center;
+  position: fixed;
+  width: 286px;
+  z-index: 250;
+  padding: 10px 0;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #232323;
+  border-radius: 35.5px;
+}
+
+.buttonsContainer {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.contactButton {
+  padding: 10px 21.5px;
+  border: 2px solid #fff;
+  border-radius: 40px;
+  position: relative;
+
+  a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 23px;
+  }
+}
+
+.overlay {
+  width: 90%;
+  height: 50%;
+  pointer-events: none;
+  position: absolute;
+  top: calc(50% + 5px);
+  right: -5px;
+  border-right: 1px solid #fff;
+  border-bottom: 1px solid #fff;
+  border-bottom-right-radius: 34px;
+}
+
+@media screen and (min-width: 1200px) {
+  .mobileButton {
+    display: none;
+  }
+}

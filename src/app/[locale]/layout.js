@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { getMessages } from "next-intl/server";
 import Navbar from "../components/layout/Navbar";
+import MobileButton from "../components/layout/MobileButton";
 
 export const metadata = {
   title: "No Limit Chauffeurs",
@@ -22,6 +23,7 @@ export default async function LocaleLayout({ children, params }) {
       <header>
         <Navbar />
       </header>
+      <MobileButton />
       {children}
     </NextIntlClientProvider>
   );
