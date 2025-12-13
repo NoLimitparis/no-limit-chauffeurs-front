@@ -1,8 +1,11 @@
+"use client";
+
 import styles from "@/app/styles/navbar/navbar.module.css";
 import Image from "next/image";
 import { Montserrat, Roboto } from "next/font/google";
 import { Link } from "@/i18n/nvavigation";
-import { getTranslations } from "next-intl/server";
+import { useTranslations } from "next-intl";
+import { useMenu } from "@/app/contexts/MobileMenuContext";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -14,8 +17,9 @@ const roboto = Roboto({
   weight: ["300"],
 });
 
-export default async function Navbar() {
-  const t = await getTranslations("Home.Navbar");
+export default function Navbar() {
+  const t = useTranslations("Home.Navbar");
+  const { open, setOpen } = useMenu();
 
   return (
     <nav className={`${styles.navbar}`}>
@@ -41,8 +45,9 @@ export default async function Navbar() {
         </ul>
       </div>
       <Image
+        onClick={() => setOpen(!open)}
         className={styles.burgerIcon}
-        src={"/navbar/burger-menu.svg"}
+        src={!open ? "/navbar/burger-menu.svg" : "/navbar/cross.svg"}
         width={45}
         height={32}
         alt="Burger menu icon"
