@@ -4,11 +4,28 @@
   background: #232323bf;
   backdrop-filter: blur(9.2);
   position: fixed;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
   z-index: 150;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 300px;
+
+  a {
+    color: #fff;
+    font-size: 20px;
+    text-decoration: none;
+  }
 }
 
 @media screen and (min-width: 1200px) {
   .mobileMenu {
-    display: none;
+    display: none !important;
   }
 }
