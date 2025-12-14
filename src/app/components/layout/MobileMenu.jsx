@@ -38,7 +38,7 @@ export default function MobileMenu() {
         <Link onClick={() => setOpen(false)} href={"/#professionnals"}>
           {t("menu_item2")}
         </Link>
-        <Link onClick={() => setOpen(false)} href={"/#contact"}>
+        <Link onClick={() => setOpen(false)} href={"/prices"}>
           {t("menu_item3")}
         </Link>
       </div>
