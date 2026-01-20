@@ -1,6 +1,6 @@
 import styles from "@/app/styles/services/services.module.css";
 import { getTranslations } from "next-intl/server";
-import { Tinos, Montserrat } from "next/font/google";
+import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import Image from "next/image";
 import ServiceCard from "./ServiceCard";
 
@@ -9,7 +9,7 @@ const montserrat = Montserrat({
   weight: ["400", "700"],
 });
 
-const tinos = Tinos({
+const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["400", "700"],
 });
@@ -30,7 +30,7 @@ export default async function Services({ variant, finalData }) {
     >
       <div className={styles.servicesContainer}>
         <div className={styles.title}>
-          <h2 className={tinos.className}>
+          <h2 className={noto.className}>
             <i>
               {variant === "country"
                 ? t("title_country", { country: finalData.nom_pays })

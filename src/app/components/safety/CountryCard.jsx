@@ -1,9 +1,9 @@
 import { getTranslations } from "next-intl/server";
 import styles from "@/app/styles/safety/country-card.module.css";
-import { Tinos, Montserrat } from "next/font/google";
+import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import { Link } from "@/i18n/nvavigation";
 
-const tinos = Tinos({
+const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["700"],
 });
@@ -24,7 +24,7 @@ export default async function CountryCard({ country }) {
     >
       <div className={styles.overlay}></div>
       <div className={styles.title}>
-        <h3 className={tinos.className}>{country.nom_pays}</h3>
+        <h3 className={noto.className}>{country.nom_pays}</h3>
         <span className={styles.separator}></span>
         <p className={montserrat.className}>{country.description_card}</p>
       </div>

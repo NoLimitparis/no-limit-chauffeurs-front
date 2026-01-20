@@ -1,11 +1,11 @@
 import styles from "@/app/styles/why/why.module.css";
 import { Link } from "@/i18n/nvavigation";
 import { getTranslations } from "next-intl/server";
-import { Tinos, Montserrat } from "next/font/google";
+import { Noto_Serif_Display, Montserrat } from "next/font/google";
 
-const tinos = Tinos({
+const noto = Noto_Serif_Display({
   subsets: ["latin"],
-  weight: ["700"],
+  weight: ["600"],
 });
 
 const montserrat = Montserrat({
@@ -39,7 +39,7 @@ export default async function Why({ variant, finalData }) {
 
   return (
     <section className={styles.whyContainer}>
-      <h2 className={tinos.className}>
+      <h2 className={noto.className}>
         <i>{t("title")}</i>
       </h2>
       <div className={styles.separator}></div>

@@ -1,11 +1,11 @@
 import { getTranslations } from "next-intl/server";
 import styles from "@/app/styles/fleet/fleet.module.css";
-import { Tinos, Montserrat } from "next/font/google";
+import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import VehiclesCardsContainer from "./VehiclesCardsContainer";
 
-const tinos = Tinos({
+const noto = Noto_Serif_Display({
   subsets: ["latin"],
-  weight: ["700"],
+  weight: ["600"],
 });
 
 const montserrat = Montserrat({
@@ -19,7 +19,7 @@ export default async function Fleet() {
   return (
     <section className={styles.fleetContainer}>
       <div className={styles.title}>
-        <h2 className={tinos.className}>
+        <h2 className={noto.className}>
           <i>{t("title")}</i>
         </h2>
         <span className={styles.separator}></span>

@@ -1,9 +1,9 @@
 import styles from "@/app/styles/safety/city-country-card.module.css";
-import { Tinos, Montserrat } from "next/font/google";
+import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import { Link } from "@/i18n/nvavigation";
 import { getTranslations } from "next-intl/server";
 
-const tinos = Tinos({
+const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["700"],
 });
@@ -30,7 +30,7 @@ export default async function CityCountryCard({ city, country }) {
     >
       <div className={styles.overlay}></div>
       <div className={styles.titleDescription}>
-        <h3 className={tinos.className}>{city.nom_ville}</h3>
+        <h3 className={noto.className}>{city.nom_ville}</h3>
         <p className={montserrat.className}>{city.description_ville}</p>
       </div>
       <div className={styles.ctaContainer}>

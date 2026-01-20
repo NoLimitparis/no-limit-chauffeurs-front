@@ -1,11 +1,11 @@
 import styles from "@/app/styles/professionnals/professionnals-services-container.module.css";
 import { getTranslations } from "next-intl/server";
-import { Tinos, Montserrat } from "next/font/google";
+import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import ProfessionnalServiceCard from "./ProfessionnalServiceCard";
 
-const tinos = Tinos({
+const noto = Noto_Serif_Display({
   subsets: ["latin"],
-  weight: ["700"],
+  weight: ["600"],
 });
 
 const montserrat = Montserrat({
@@ -23,7 +23,7 @@ export default async function ProfessionnalsServicesContainer() {
       id="professionnals"
     >
       <div className={styles.title}>
-        <h2 className={tinos.className}>
+        <h2 className={noto.className}>
           <i>{t("title")}</i>
         </h2>
         <span className={styles.separator}></span>

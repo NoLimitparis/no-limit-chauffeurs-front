@@ -1,8 +1,8 @@
-import { Montserrat, Tinos } from "next/font/google";
+import { Montserrat, Noto_Serif_Display } from "next/font/google";
 import Image from "next/image";
 import styles from "@/app/styles/arguments/argument.module.css";
 
-const tinos = Tinos({
+const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["400"],
 });
@@ -25,7 +25,7 @@ export default function Arguement({
     <div className={styles.argument}>
       <Image src={src} width={width} height={height} alt={alt} sizes={sizes} />
       <div className={styles.title}>
-        <h3 className={tinos.className}>{title && title}</h3>
+        <h3 className={noto.className}>{title && title}</h3>
       </div>
       <div className={styles.separator}></div>
 

@@ -1,11 +1,11 @@
 import { getTranslations } from "next-intl/server";
 import styles from "@/app/styles/safety/safety.module.css";
-import { Tinos, Montserrat } from "next/font/google";
+import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import { Link } from "@/i18n/nvavigation";
 
-const tinos = Tinos({
+const noto = Noto_Serif_Display({
   subsets: ["latin"],
-  weight: ["700"],
+  weight: ["600"],
 });
 
 const montserrat = Montserrat({
@@ -64,7 +64,7 @@ export default async function Safety({ variant, finalData }) {
   return (
     <section className={styles.safetyContainer}>
       <div className={styles.titleParagraph}>
-        <h2 className={tinos.className}>
+        <h2 className={noto.className}>
           <i
             dangerouslySetInnerHTML={
               variant === "country"
@@ -81,7 +81,7 @@ export default async function Safety({ variant, finalData }) {
         <p className={montserrat.className}>{paragraph}</p>
       </div>
       <div className={styles.destinations}>
-        <h3 className={tinos.className}>
+        <h3 className={noto.className}>
           <i>
             {variant === "country"
               ? t("title2_country", { country: finalData.nom_pays })

@@ -1,11 +1,11 @@
 import styles from "@/app/styles/contact/contact.module.css";
-import { Tinos, Montserrat } from "next/font/google";
+import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/nvavigation";
 
-const tinos = Tinos({
+const noto = Noto_Serif_Display({
   subsets: ["latin"],
-  weight: ["700"],
+  weight: ["600"],
 });
 
 const montserrat = Montserrat({
@@ -41,7 +41,7 @@ export default async function Contact({ variant, finalData }) {
   return (
     <section className={styles.contactContainer}>
       <div className={styles.contact}>
-        <h2 className={tinos.className}>
+        <h2 className={noto.className}>
           <i>
             {variant === "country"
               ? t("title_country", { country: finalData.nom_pays })

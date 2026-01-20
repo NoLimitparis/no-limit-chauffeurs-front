@@ -1,9 +1,9 @@
 import styles from "@/app/styles/services/servicecard.module.css";
-import { Tinos, Montserrat } from "next/font/google";
+import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 
-const tinos = Tinos({
+const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["400"],
 });
@@ -28,7 +28,7 @@ export default async function ServiceCard({
     <div className={styles.serviceCard}>
       <div className={styles.titleIconDescription}>
         <Image src={icon && icon} width={width} height={height} alt={alt} />
-        <h3 className={tinos.className}>{title && title}</h3>
+        <h3 className={noto.className}>{title && title}</h3>
         <p className={montserrat.className}>{description && description}</p>
       </div>
       <div className={styles.cta}>

@@ -1,9 +1,9 @@
 import styles from "@/app/styles/fleet/vehicle-card.module.css";
-import { Tinos, Montserrat } from "next/font/google";
+import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 
-const tinos = Tinos({
+const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["700"],
 });
@@ -19,8 +19,8 @@ export default async function VehicleCard({ vehicle }) {
   return (
     <div className={styles.cardContainer}>
       <div className={styles.title}>
-        <h3 className={tinos.className}>{vehicle.marque_vehicule}</h3>
-        <h4 className={tinos.className}>{vehicle.modele_vehicule}</h4>
+        <h3 className={noto.className}>{vehicle.marque_vehicule}</h3>
+        <h4 className={noto.className}>{vehicle.modele_vehicule}</h4>
       </div>
       <div
         className={styles.card}

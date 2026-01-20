@@ -2,10 +2,10 @@
 
 import styles from "@/app/styles/contactPage/contact-form.module.css";
 import { useTranslations } from "next-intl";
-import { Tinos, Montserrat } from "next/font/google";
+import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import Input from "./Input";
 
-const tinos = Tinos({
+const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["700"],
 });
@@ -21,7 +21,7 @@ export default function ContactForm() {
   return (
     <div className={styles.contactFormContainer}>
       <div className={styles.contactForm}>
-        <h1 className={tinos.className}>
+        <h1 className={noto.className}>
           <i>{t("title")}</i>
         </h1>
         <form className={styles.form}>

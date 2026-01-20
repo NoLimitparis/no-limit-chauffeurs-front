@@ -1,9 +1,9 @@
 import styles from "@/app/styles/about/aboutus.module.css";
-import { Tinos, Montserrat } from "next/font/google";
+import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import { Link } from "@/i18n/nvavigation";
 import { getTranslations } from "next-intl/server";
 
-const tinos = Tinos({
+const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["700"],
 });
@@ -52,7 +52,7 @@ export default async function AboutUs({ variant, finalData }) {
   return (
     <section className={styles.aboutUs}>
       <div className={styles.aboutUsContainer}>
-        <h2 className={tinos.className}>
+        <h2 className={noto.className}>
           <i>{title}</i>
         </h2>
 

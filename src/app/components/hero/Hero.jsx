@@ -1,5 +1,5 @@
 import styles from "@/app/styles/hero/hero.module.css";
-import { Montserrat, Tinos } from "next/font/google";
+import { Montserrat, Noto_Serif_Display } from "next/font/google";
 import { getTranslations } from "next-intl/server";
 
 const montserrat = Montserrat({
@@ -7,7 +7,7 @@ const montserrat = Montserrat({
   weight: ["300"],
 });
 
-const tinos = Tinos({
+const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["700"],
 });
@@ -18,7 +18,7 @@ export default async function Hero() {
   return (
     <section className={styles.heroContainer}>
       <div className={styles.hero}>
-        <h1 className={tinos.className}>
+        <h1 className={noto.className}>
           <i>{t("title")}</i>
         </h1>
         <h2 className={montserrat.className}>{t("subtitle")}</h2>

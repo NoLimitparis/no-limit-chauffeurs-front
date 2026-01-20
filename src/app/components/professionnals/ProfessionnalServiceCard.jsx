@@ -1,8 +1,8 @@
 import styles from "@/app/styles/professionnals/professionnal-service-card.module.css";
-import { Tinos, Montserrat } from "next/font/google";
+import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import Link from "next/link";
 
-const tinos = Tinos({
+const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["400"],
 });
@@ -28,7 +28,7 @@ export default async function ProfessionnalServiceCard({
       }}
     >
       <div className={styles.textContainer}>
-        <h3 className={tinos.className}>{title && title}</h3>
+        <h3 className={noto.className}>{title && title}</h3>
         <p className={montserrat.className}>{paragraph && paragraph}</p>
         <div className={styles.buttonLabel}>
           <i className={montserrat.className}>{label && label}</i>
