@@ -216,10 +216,13 @@
     "button_send": "Send"
   },
 
-  "PricesPage" : {
-
-    "title" : "Prices",
-    "subtitle" : "For any other requests, please contact us via WhatsApp or our contact form."
-
+  "PricesPage": {
+    "title": "Prices",
+    "subtitle": "For any other requests, please contact us via WhatsApp or our contact form.",
+    "alt_icon_bagages": "Icon representing a piece of luggage",
+    "alt_icon_places": "Icon representing a passenger",
+    "airport_transfer": "Airport transfer",
+    "city_transfer": "City transfer",
+    "car_at_disposal": "Car at disposal"
   }
 }
