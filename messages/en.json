@@ -214,5 +214,12 @@
     "WhatsApp": "Or using WhatsApp",
     "button_wa": "Contact us on WhatsApp",
     "button_send": "Send"
+  },
+
+  "PricesPage" : {
+
+    "title" : "Prices",
+    "subtitle" : "For any other requests, please contact us via WhatsApp or our contact form."
+
   }
 }
