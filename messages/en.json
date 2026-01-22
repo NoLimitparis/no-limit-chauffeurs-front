@@ -168,6 +168,18 @@
       "description_country": "Whether you’re ready to book or simply exploring your options in {country}, our team is here to assist you.<br></br><br></br>Fill out the form below with your travel details and preferences. The more we know, the better we can tailor <strong>your {countryAdjective} chauffeur experience.</strong> We’ll get back to you promptly with a personalized response.<br></br><br></br>For urgent requests, don’t hesitate to contact us directly via WhatsApp.",
       "title_city": "How to book your chauffeur in {cityName} ?",
       "description_city": "Whether you’re ready to book or simply exploring your options in {cityName}, our team is here to assist you.<br></br><br></br>Fill out the form below with your travel details and preferences. The more we know, the better we can tailor <strong>Your {cityAdjective} chauffeur experience.</strong> We’ll get back to you promptly with a personalized response.<br></br><br></br>For urgent requests, don’t hesitate to contact us directly via WhatsApp."
+    },
+
+    "Footer": {
+      "Menu": {
+        "title_services": "Our services",
+        "li_airport_transfer": "Airport transfer",
+        "li_hourly_chauffeur": "Hourly chauffeur service",
+        "li_private_chauffeur": "Private chauffeur",
+        "li_luxury_vtc": "Luxury VTC service",
+        "li_wedding_chauffeur": "Wedding chauffeur",
+        "title_destinations": "Our destinations"
+      }
     }
   },
 
@@ -213,7 +225,8 @@
     "label_additional_details": "Additional details",
     "WhatsApp": "Or using WhatsApp",
     "button_wa": "Contact us on WhatsApp",
-    "button_send": "Send"
+    "button_send": "Send",
+    "button_loading": "Loading ..."
   },
 
   "PricesPage": {
@@ -224,5 +237,31 @@
     "airport_transfer": "Airport transfer",
     "city_transfer": "City transfer",
     "car_at_disposal": "Car at disposal"
+  },
+
+  "Services": {
+    "Airport-transfer": {
+      "Hero": {
+        "title_service": "Airport Transfer Service",
+        "title_service_city": "Airport Transfer Service in {cityName}",
+        "title_paragraph": "A peaceful airport Ride, from Arrival to Destination",
+        "title_paragraph_city": "A peaceful airport Ride in {cityName}, from Arrival to Destination",
+        "paragraph": "From the moment you land, <strong>your airport transfer should feel effortless.</strong> With No Limit Chauffeur, every detail is handled with care and precision. Our professional chauffeurs ensure your comfort and punctuality, while our flight monitoring service adjusts your pickup time automatically in case of delays. Whether you’re traveling alone or with family, you’ll <strong>enjoy a stress-free airport pickup</strong> that lets you focus on what matters most.<br></br><br></br>From arrival to destination, our mission is to provide reliable transportation with the same standard of excellence that defines every No Limit Chauffeur journey.<br></br><br></br>Discover our <strong>Private Chauffeur Service</strong>, the ideal service for city transfers or on-demand trips once you’ve arrived.",
+        "paragraph_city": "From the moment you land, <strong>your transfer to {cityName} should feel effortless.</strong> With No Limit Chauffeur, every detail is handled with care and precision. Our professional chauffeurs ensure your comfort and punctuality, while our real-time flight monitoring system automatically adjusts your pickup time in case of delays.<br></br><br></br>Whether you’re traveling alone, with family, or for business, you’ll <strong>enjoy a stress-free airport pickup</strong> that lets you focus on what truly matters.<br></br><br></br>From arrival to destination, our mission is to provide reliable transportation with the same standard of excellence that defines every No Limit Chauffeur journey.<br></br><br></br>Once in {cityName}, continue your travels in style with our <strong>Private Chauffeur Service in {cityName}</strong>, ideal for your city transfers or on-demand trips throughout {cityName} and its surroundings."
+      },
+
+      "AboutUs": {
+        "title": "Travel without limits with No Limit Chauffeur",
+        "paragraph": "At <strong>No Limit Chauffeur</strong>, we offer more than just a ride : we craft experiences.<br></br><br></br>We believe <strong>luxury lies in the details</strong> : in the way you are welcomed, driven and cared for.<br></br><br></br>Whether you’re traveling for business or leisure, our mission is to transform every journey into <strong>a tailored experience</strong>, where time, comfort and discretion come together seamlessly.<br></br><br></br>Our chauffeurs are more than <strong>VTC driver</strong>, they are <strong>professionals devoted to excellence</strong>. Fluent in English and attentive to every request, they deliver a refined, personalized service from start to finish.<br></br><br></br>From Paris to Europe’s most prestigious destinations, we ensure that every mile reflect the same refinement and peace of mind as your destination itself.",
+        "paragraph_city": "At <link><strong>No Limit Chauffeur</strong></link>, we offer more than a transfer — we create experiences in {cityName}, {citySlogan}.<br></br><br></br>We believe true {cityAdjective} elegance lies in the details: in the way you’re welcomed, driven, and cared for.<br></br><br></br>Whether you’re visiting {cityName} for {localEvent}, business meetings, or leisure, <strong>every journey becomes a tailored experience</strong> where comfort, discretion, and punctuality meet.<br></br><br></br>Our chauffeurs are more than drivers — they are <strong>trained professionals fluent in English</strong>, attentive to your needs, and ambassadors of {cityName}’s {cityAmbiance}.<br></br><br></br>From iconic landmarks to hidden streets known only to locals, we ensure your travel reflects the sophistication and serenity of {cityName}."
+      },
+
+      "Safety": {
+        "title": "Your safety, handled by a security-trained chauffeur",
+        "title_city": "Your safety in {cityName}, handled by a security-trained chauffeur",
+        "paragraph": "Our chauffeurs have completed specialized training in <strong>executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation.<br></br><br></br>Trained to manage stress and adapt to unexpected conditions, they <strong>combine security awareness with the calm precision</strong> of a professional chauffeur.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind.",
+        "paragraph_city": "Your safety during your journeys in <strong>{cityName}</strong> is our highest priority.<br></br><br></br>Our chauffeurs have completed <strong>specialized training in executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation in {cityName}.<br></br><br></br>Trained to manage stress and adapt to unexpected conditions, our <strong>{cityAdjective} chauffeurs</strong> combine security awareness with the calm precision of seasoned professionals.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind throughout {cityName}."
+      }
+    }
   }
 }

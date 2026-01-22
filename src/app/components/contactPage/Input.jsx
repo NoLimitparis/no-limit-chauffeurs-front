@@ -6,11 +6,18 @@ const montserrat = Montserrat({
   weight: ["400"],
 });
 
-export default function Input({ label, value, onChange, type }) {
+export default function Input({ label, value, onChange, type, min, max }) {
   return (
     <div className={`${styles.inputContainer} ${montserrat.className}`}>
       <span>{label && label}</span>
-      <input required type={type} value={value} onChange={onChange}></input>
+      <input
+        min={min}
+        max={max}
+        required
+        type={type}
+        value={value}
+        onChange={onChange}
+      ></input>
     </div>
   );
 }

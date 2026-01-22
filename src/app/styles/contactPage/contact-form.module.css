@@ -53,6 +53,7 @@
 }
 
 .buttonSubmit {
+  all: unset;
   position: relative;
   padding: 10px 33px;
   border: 2px solid #fff;

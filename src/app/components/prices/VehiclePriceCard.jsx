@@ -66,7 +66,7 @@ export default async function VehiclePriceCard({ vehicle }) {
             </span>
             <span>
               <p>{t("car_at_disposal")}</p>
-              {vehicle.prix_voiture_disposition}€
+              {vehicle.prix_voiture_disposition}€/H
             </span>
           </div>
         </div>

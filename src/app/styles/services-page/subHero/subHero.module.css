@@ -1,0 +1,28 @@
+.subHeroContainer {
+  width: 100%;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 143px;
+  padding-bottom: 169px;
+  color: #fff;
+  text-align: center;
+}
+
+.separator {
+  width: 118px;
+  height: 1px;
+  background: #fff;
+}
+
+.paragraphContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  h2 {
+    max-width: 670px;
+    font-size: 45px;
+  }
+}

@@ -1,0 +1,26 @@
+import styles from "@/app/styles/footer/footer-menu.module.css";
+import FooterServicesMenu from "./FooterServicesMenu";
+import FooterDestinationsMenu from "./FooterDestinationsMenu";
+import Link from "next/link";
+import { Montserrat } from "next/font/google";
+
+const montserrat = Montserrat({
+  subsets: ["latin"],
+  weight: ["400", "700"],
+});
+
+export default async function FooterMenu() {
+  return (
+    <div className={styles.footerMenu}>
+      <FooterServicesMenu />
+      <FooterDestinationsMenu />
+      <ul className={`${styles.menu} ${montserrat.className}`}>
+        <li>
+          <Link href={"/prices"}>
+            <strong>Prices</strong>
+          </Link>
+        </li>
+      </ul>
+    </div>
+  );
+}

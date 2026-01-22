@@ -1,11 +1,11 @@
 import styles from "@/app/styles/hero/hero-country.module.css";
 import { Link } from "@/i18n/nvavigation";
 import { getTranslations } from "next-intl/server";
-import { Tinos, Montserrat, Roboto } from "next/font/google";
+import { Noto_Serif_Display, Montserrat, Roboto } from "next/font/google";
 
-const tinos = Tinos({
+const noto = Noto_Serif_Display({
   subsets: ["latin"],
-  weight: ["700"],
+  weight: ["600"],
   style: ["italic"],
 });
 
@@ -31,7 +31,7 @@ export default async function HeroCountry({ variant, finalData }) {
       }}
     >
       <div className={styles.title}>
-        <h1 className={tinos.className}>
+        <h1 className={noto.className}>
           {t("title")}{" "}
           <span className={roboto.className}>{finalData.nom_pays}</span>
         </h1>
@@ -43,7 +43,7 @@ export default async function HeroCountry({ variant, finalData }) {
         </div>
       </div>
       <div className={styles.subTitle}>
-        <h2 className={tinos.className}>
+        <h2 className={noto.className}>
           {t("subtitle1", { country: finalData.nom_pays })}{" "}
           <span className={montserrat.className}>{t("subtitle2")}</span>
         </h2>
