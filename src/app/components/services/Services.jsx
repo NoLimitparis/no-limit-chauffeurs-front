@@ -35,11 +35,11 @@ export default async function Services({ variant, finalData }) {
               {variant === "country"
                 ? t("title_country", { country: finalData.nom_pays })
                 : variant === "city"
-                ? t("title_city", {
-                    cityName: finalData.nom_ville,
-                    citySlogan: finalData.slogan_ville,
-                  })
-                : t("title")}
+                  ? t("title_city", {
+                      cityName: finalData.nom_ville,
+                      citySlogan: finalData.slogan_ville,
+                    })
+                  : t("title")}
             </i>
           </h2>
           <Image
@@ -52,8 +52,8 @@ export default async function Services({ variant, finalData }) {
             {variant === "country"
               ? t("subtitle_country", { country: finalData.nom_pays })
               : variant === "city"
-              ? t("subtitle_city", { cityName: finalData.nom_ville })
-              : t("subtitle")}
+                ? t("subtitle_city", { cityName: finalData.nom_ville })
+                : t("subtitle")}
           </p>
         </div>
         <div className={styles.servicesCardsContainer}>
@@ -69,12 +69,17 @@ export default async function Services({ variant, finalData }) {
                     country: finalData.nom_pays,
                   })
                 : variant === "city"
-                ? tCards("AirportTransfer.description_city", {
-                    cityName: finalData.nom_ville,
-                  })
-                : tCards("AirportTransfer.description")
+                  ? tCards("AirportTransfer.description_city", {
+                      cityName: finalData.nom_ville,
+                    })
+                  : tCards("AirportTransfer.description")
             }
             cta={tCards("AirportTransfer.button_cta")}
+            link={
+              variant === "city"
+                ? `/${finalData.country.slug}/${finalData.slug}/services/airport-transfer`
+                : "/services/airport-transfer"
+            }
           />
 
           <ServiceCard
@@ -89,10 +94,10 @@ export default async function Services({ variant, finalData }) {
                     countryAdjective: finalData.adjectif_pays,
                   })
                 : variant === "city"
-                ? tCards("HourlyChauffeurService.description_city", {
-                    cityName: finalData.nom_ville,
-                  })
-                : tCards("HourlyChauffeurService.description")
+                  ? tCards("HourlyChauffeurService.description_city", {
+                      cityName: finalData.nom_ville,
+                    })
+                  : tCards("HourlyChauffeurService.description")
             }
             cta={tCards("HourlyChauffeurService.button_cta")}
           />
@@ -109,10 +114,10 @@ export default async function Services({ variant, finalData }) {
                     countryAdjective: finalData.adjectif_pays,
                   })
                 : variant === "city"
-                ? tCards("PrivateChauffeur.description_city", {
-                    cityName: finalData.nom_ville,
-                  })
-                : tCards("PrivateChauffeur.description")
+                  ? tCards("PrivateChauffeur.description_city", {
+                      cityName: finalData.nom_ville,
+                    })
+                  : tCards("PrivateChauffeur.description")
             }
             cta={tCards("PrivateChauffeur.button_cta")}
           />
@@ -130,10 +135,10 @@ export default async function Services({ variant, finalData }) {
                     country: finalData.nom_pays,
                   })
                 : variant === "city"
-                ? tCards("LuxuryVtcService.description_city", {
-                    cityName: finalData.nom_ville,
-                  })
-                : tCards("LuxuryVtcService.description")
+                  ? tCards("LuxuryVtcService.description_city", {
+                      cityName: finalData.nom_ville,
+                    })
+                  : tCards("LuxuryVtcService.description")
             }
             cta={tCards("LuxuryVtcService.button_cta")}
           />
@@ -150,10 +155,10 @@ export default async function Services({ variant, finalData }) {
                     countryAdjective: finalData.adjectif_pays,
                   })
                 : variant === "city"
-                ? tCards("WeddingChauffeur.description_city", {
-                    cityName: finalData.nom_ville,
-                  })
-                : tCards("WeddingChauffeur.description")
+                  ? tCards("WeddingChauffeur.description_city", {
+                      cityName: finalData.nom_ville,
+                    })
+                  : tCards("WeddingChauffeur.description")
             }
             cta={tCards("WeddingChauffeur.button_cta")}
           />

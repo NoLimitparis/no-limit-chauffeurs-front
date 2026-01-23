@@ -2,6 +2,7 @@ import styles from "@/app/styles/services/servicecard.module.css";
 import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
+import { Link } from "@/i18n/nvavigation";
 
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
@@ -21,6 +22,7 @@ export default async function ServiceCard({
   title,
   description,
   cta,
+  link,
 }) {
   const tCards = await getTranslations("Home.ServicesCards");
 
@@ -35,7 +37,7 @@ export default async function ServiceCard({
         <p className={montserrat.className}>{tCards("label_button")}</p>
         <div className={`${styles.buttonCta} ${montserrat.className}`}>
           <div className={styles.buttonCtaOverlay}></div>
-          {cta && cta}
+          <Link href={link && link}>{cta && cta}</Link>
         </div>
       </div>
     </div>

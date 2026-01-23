@@ -4,6 +4,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  gap: 100px;
   padding-top: 143px;
   padding-bottom: 169px;
   color: #fff;
@@ -21,8 +22,29 @@
   flex-direction: column;
   gap: 16px;
   align-items: center;
+  max-width: 882px;
   h2 {
     max-width: 670px;
     font-size: 45px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 820px) {
+  .subHeroContainer {
+    padding: 80px 20px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .paragraphContainer {
+    gap: 40px;
+
+    h2 {
+      font-size: 30px;
+    }
   }
 }

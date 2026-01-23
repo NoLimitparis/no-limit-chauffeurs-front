@@ -39,6 +39,11 @@
   border-radius: 34px;
   cursor: pointer;
   position: relative;
+
+  a {
+    text-decoration: none;
+    color: #fff;
+  }
 }
 
 .buttonCtaOverlay {
@@ -53,6 +58,7 @@
   bottom: -4px;
   right: -5px;
   border-bottom: 1px solid #fff;
+  pointer-events: none;
 }
 
 @media screen and (max-width: 768px) {

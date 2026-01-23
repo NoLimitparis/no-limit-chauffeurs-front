@@ -72,8 +72,12 @@ export default async function Safety({ variant, finalData }) {
                     __html: t("title_country", { country: finalData.nom_pays }),
                   }
                 : variant === "city"
-                ? { __html: t("title_city", { cityName: finalData.nom_ville }) }
-                : { __html: t("title") }
+                  ? {
+                      __html: t("title_city", {
+                        cityName: finalData.nom_ville,
+                      }),
+                    }
+                  : { __html: t("title") }
             }
           />
         </h2>
@@ -86,8 +90,8 @@ export default async function Safety({ variant, finalData }) {
             {variant === "country"
               ? t("title2_country", { country: finalData.nom_pays })
               : variant === "city"
-              ? t("title2_city", { country: finalData.country.nom_pays })
-              : t("title2")}
+                ? t("title2_city", { country: finalData.country.nom_pays })
+                : t("title2")}
           </i>
         </h3>
         <div className={styles.separator}></div>

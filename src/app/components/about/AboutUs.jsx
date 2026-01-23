@@ -36,6 +36,7 @@ export default async function AboutUs({ variant, finalData }) {
       cityAdjective: finalData.adjectif_ville,
       localEvent: finalData.evenement_local,
       cityAmbiance: finalData.ambiance_ville,
+      iconicPlace: finalData.lieu_emblematique,
     });
   } else {
     paragraph = t.rich("paragraph", {
