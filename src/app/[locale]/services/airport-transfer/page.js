@@ -8,6 +8,7 @@ import styles from "@/app/styles/services-page/airport-transfer.module.css";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
 import Argument from "@/app/components/services-page/Argument";
 import { getElements } from "@/app/lib/airport-transfer/copywriting-airport-transfer";
+import { el } from "date-fns/locale";
 
 export default async function AirportTransferPage() {
   const t = await getTranslations("Services.Airport-transfer");
@@ -39,6 +40,7 @@ export default async function AirportTransferPage() {
           paragraph={elements.Europe.paragraph}
           marginTop={"240px"}
           marginBottom={"250px"}
+          maxWidth={"838px"}
         />
       </section>
       <section className={styles.complementaryServicesContainer}>
@@ -49,6 +51,7 @@ export default async function AirportTransferPage() {
           alt={elements.Europe.alt}
           title={elements.ComplementaryPremiumServices.title}
           paragraph={elements.ComplementaryPremiumServices.paragraph}
+          maxWidth={"838px"}
         />
         <div className={styles.argumentsContainer}>
           <Argument
@@ -73,6 +76,7 @@ export default async function AirportTransferPage() {
           alt={elements.preBook.pricing.alt}
           title={elements.preBook.pricing.title}
           paragraph={elements.preBook.pricing.paragraph}
+          maxWidth={"715px"}
         />
         <ComplementaryCard
           image={"/pages-services/airport-transfer/pre-book.svg"}
@@ -81,6 +85,18 @@ export default async function AirportTransferPage() {
           alt={elements.preBook.whyPreBook.alt}
           title={elements.preBook.whyPreBook.title}
           paragraph={elements.preBook.whyPreBook.paragraph}
+          maxWidth={"715px"}
+        />
+      </section>
+      <section className={styles.cta}>
+        <ComplementaryCard
+          title={elements.Cta.title}
+          paragraph={elements.Cta.paragraph}
+          maxWidth={"838px"}
+          button={elements.Cta.cta}
+          link={"/contact"}
+          marginBottom={"200px"}
+          marginTop={"200px"}
         />
       </section>
     </main>

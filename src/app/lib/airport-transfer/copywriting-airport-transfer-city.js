@@ -153,4 +153,17 @@ export const getElements = (t, city) => ({
       alt: t("Pre-book.why-pre-book.alt_icon_booking"),
     },
   },
+
+  Cta: {
+    title: t.rich("Cta.title_city", {
+      cityName: city.nom_ville,
+    }),
+    paragraph: t.rich("Cta.paragraph_city", {
+      strong: (chunks) => <strong>{chunks}</strong>,
+      br: () => <br />,
+      cityName: city.nom_ville,
+    }),
+
+    cta: t("Cta.cta"),
+  },
 });

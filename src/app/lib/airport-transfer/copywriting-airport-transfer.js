@@ -99,4 +99,14 @@ export const getElements = (t) => ({
       alt: t("Pre-book.why-pre-book.alt_icon_booking"),
     },
   },
+
+  Cta: {
+    title: t("Cta.title"),
+    paragraph: t.rich("Cta.paragraph", {
+      strong: (chunks) => <strong>{chunks}</strong>,
+      br: () => <br />,
+    }),
+
+    cta: t("Cta.cta"),
+  },
 });

@@ -29,3 +29,9 @@
   justify-content: center;
   margin-top: 200px;
 }
+
+.cta {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
