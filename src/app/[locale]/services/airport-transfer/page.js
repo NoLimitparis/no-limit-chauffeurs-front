@@ -1,44 +1,17 @@
-import AboutUs from "@/app/components/about/AboutUs";
 import Fleet from "@/app/components/fleet/Fleet";
 import About from "@/app/components/services-page/About";
 import Hero from "@/app/components/services-page/Hero";
 import SafetyService from "@/app/components/services-page/SafetyService";
 import SubHero from "@/app/components/services-page/SubHero";
 import { getTranslations } from "next-intl/server";
+import styles from "@/app/styles/services-page/airport-transfer.module.css";
+import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
+import Argument from "@/app/components/services-page/Argument";
+import { getElements } from "@/app/lib/airport-transfer/copywriting-airport-transfer";
 
 export default async function AirportTransferPage() {
   const t = await getTranslations("Services.Airport-transfer");
-
-  const elements = {
-    Hero: {
-      title: t("Hero.title_service"),
-    },
-
-    subHero: {
-      title: t("Hero.title_paragraph"),
-
-      paragraph: t.rich("Hero.paragraph", {
-        br: () => <br />,
-        strong: (chunks) => <strong>{chunks}</strong>,
-      }),
-    },
-
-    About: {
-      title: t("About.title"),
-      paragraph: t.rich("About.paragraph", {
-        br: () => <br />,
-        strong: (chunks) => <strong>{chunks}</strong>,
-      }),
-    },
-
-    SafetyService: {
-      title: t("Safety.title"),
-      paragraph: t.rich("Safety.paragraph", {
-        strong: (chunks) => <strong>{chunks}</strong>,
-        br: () => <br />,
-      }),
-    },
-  };
+  const elements = getElements(t);
 
   return (
     <main>
@@ -56,6 +29,60 @@ export default async function AirportTransferPage() {
         paragraph={elements.SafetyService.paragraph}
       />
       <Fleet />
+      <section className={styles.complementarySingleCardContainer}>
+        <ComplementaryCard
+          image={"/pages-services/airport-transfer/europe-icon.svg"}
+          width={138}
+          height={173}
+          alt={elements.Europe.alt}
+          title={elements.Europe.title}
+          paragraph={elements.Europe.paragraph}
+          marginTop={"240px"}
+          marginBottom={"250px"}
+        />
+      </section>
+      <section className={styles.complementaryServicesContainer}>
+        <ComplementaryCard
+          image={"/arguments/icon-complementary-services.svg"}
+          width={140}
+          height={150}
+          alt={elements.Europe.alt}
+          title={elements.ComplementaryPremiumServices.title}
+          paragraph={elements.ComplementaryPremiumServices.paragraph}
+        />
+        <div className={styles.argumentsContainer}>
+          <Argument
+            title={elements.Arguments.meetGreetService.title}
+            paragraph={elements.Arguments.meetGreetService.paragraph}
+          />
+          <Argument
+            title={elements.Arguments.flightMonitoring.title}
+            paragraph={elements.Arguments.flightMonitoring.paragraph}
+          />
+          <Argument
+            title={elements.Arguments.bodyGuard.title}
+            paragraph={elements.Arguments.bodyGuard.paragraph}
+          />
+        </div>
+      </section>
+      <section className={styles.why}>
+        <ComplementaryCard
+          image={"/arguments/icon-pricing.svg"}
+          width={150}
+          height={150}
+          alt={elements.preBook.pricing.alt}
+          title={elements.preBook.pricing.title}
+          paragraph={elements.preBook.pricing.paragraph}
+        />
+        <ComplementaryCard
+          image={"/pages-services/airport-transfer/pre-book.svg"}
+          width={171}
+          height={150}
+          alt={elements.preBook.whyPreBook.alt}
+          title={elements.preBook.whyPreBook.title}
+          paragraph={elements.preBook.whyPreBook.paragraph}
+        />
+      </section>
     </main>
   );
 }

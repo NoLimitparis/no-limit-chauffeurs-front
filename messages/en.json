@@ -261,6 +261,57 @@
         "title_city": "Your safety in {cityName}, handled by a security-trained chauffeur",
         "paragraph": "Our chauffeurs have completed specialized training in <strong>executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation.<br></br><br></br>Trained to manage stress and adapt to unexpected conditions, they <strong>combine security awareness with the calm precision</strong> of a professional chauffeur.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind.",
         "paragraph_city": "Your safety during your journeys in <strong>{cityName}</strong> is our highest priority.<br></br><br></br>Our chauffeurs have completed <strong>specialized training in executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation in {cityName}.<br></br><br></br>Trained to manage stress and adapt to unexpected conditions, our <strong>{cityAdjective} chauffeurs</strong> combine security awareness with the calm precision of seasoned professionals.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind throughout {cityName}."
+      },
+
+      "Europe": {
+        "title": "We provide airport transfer service across Europe",
+        "paragraph": "Wherever you travel across Europe, our airport transfer service guarantees the <strong>same level of comfort, reliability, and discretion</strong>. Whether you’re arriving in <strong>France, Spain, Italy, England or Switzerland</strong>, each transfer is handled by professional drivers who know the local airports and routes perfectly.<br></br><br></br>We offer <strong>door-to-door transfers</strong>, flight monitoring and assistance to make every arrival smooth even when plans change. From private airport transfers in Paris to on-demand rides in Milan, you can count on <strong>fixed-rate pricing, flexible booking</strong>, and a truly <strong>stress-free travel experience</strong>.",
+        "paragraph_city": "In addition to our airport transfer service in {cityName}, No Limit Chauffeur remains at your disposal for <strong>exclusive premium options that enhance your {cityAdjective} journey</strong>.<br></br><br></br>Whether you require a <link1><strong>wedding chauffeur service in {cityName}</strong></link1> for your special occasion or an <link2><strong>hourly chauffeur service in {cityName}</strong></link2>, each service is designed to offer the same level of comfort, discretion, and reliability that defines our brand.",
+        "alt": "icon representing Europe map"
+      },
+
+      "Complementary_premium_services": {
+        "title": "Complementary premium services",
+        "paragraph": "In addition to our airport transfer service, No Limit Chauffeur remains at your disposal for <strong>exclusive premium options that enhance your journey</strong>. Whether you require a <strong>wedding chauffeur service</strong> for your special occasion or an <strong>hourly chauffeur service</strong>, each service is designed to offer the same level of comfort, discretion, and reliability that defines our brand.",
+        "paragraph_city": "In addition to our airport transfer service in {cityName}, No Limit Chauffeur remains at your disposal for <strong>exclusive premium options that enhance your {cityAdjective} journey</strong>.<br></br><br></br>Whether you require a <link1><strong>wedding chauffeur service in {cityName}</strong></link1> for your special occasion or an <link2><strong>hourly chauffeur service in {cityName}</strong></link2>, each service is designed to offer the same level of comfort, discretion, and reliability that defines our brand.",
+        "alt": "Icon representing premium complementary services",
+
+        "Arguments": {
+          "meet_greet_service": {
+            "title": "Meet & Greet service",
+            "paragraph": "Begin your journey with ease thanks to our meet and greet service. <strong>Your personal chauffeur will welcome you directly at the arrivals hall</strong>, assist with your luggage and escort you to your vehicle.",
+            "paragraph_city": "Begin your journey in {citySlogan} with ease thanks to our meet and greet service. <strong>Your personal chauffeur will welcome you directly</strong> at the arrivals hall, assist with your luggage and escort you to your vehicle."
+          },
+
+          "flight_monitoring": {
+            "title": "Flight monitoring",
+            "paragraph": "Our flight monitoring service <strong>ensures that your chauffeur is always informed of any delay or early arrival</strong>. Your pickup time automatically adjusts, allowing your private airport transfer to remain perfectly on schedule, whatever happens.",
+            "paragraph_city": "Our flight monitoring system <strong>ensures that your chauffeur in {cityName} is always informed of any delay or early arrival</strong>. Your pickup time automatically adjusts, guaranteeing your private airport transfer remains perfectly on schedule, no matter what happens."
+          },
+
+          "bodyguard": {
+            "title": "Bodyguard & Close protection",
+            "paragraph": "For clients seeking an additional layer of security or privacy, we offer <strong>professional close protection agents to accompany you</strong> during your transfers or private events. Trained in VIP and executive protection, they ensure your safety with complete discretion and professionalism.",
+            "paragraph_city": "For clients seeking an additional layer of security or privacy in {cityName}, we offer <strong>professional close protection agents to accompany you</strong> during your transfers or private events. Trained in VIP and executive protection, they ensure your safety with complete discretion and professionalism."
+          }
+        }
+      },
+
+      "Pre-book": {
+        "pricing": {
+          "title": "Transparent & tailored pricing",
+          "paragraph": "Our pricing <strong>reflects the bespoke nature of every journey</strong>. While we provide general guidance to help you plan your budget, <strong>each service is unique</strong>, shaped by distance, duration, vehicle category, location and any additional requests. As a result, every quote is fully tailored to your specific needs.<br></br><br></br>We believe in <strong>clear and transparent communication</strong>. There are <strong>no hidden fees</strong>, only a premium service calibrated to the level of comfort, privacy and attention you deserve.<br></br><br></br>For any request, we invite you to reach out through our quote form or via WhatsApp. Our team <strong>will respond promptly</strong> with a personalized proposal.",
+          "paragraph_city": "Our pricing <strong>reflects the bespoke nature of every journey</strong>. While we provide general guidance to help you plan your budget, <strong>each service is unique</strong>, shaped by distance, duration, vehicle category, location and any additional requests. As a result, every quote is fully tailored to your specific needs.<br></br><br></br>We believe in <strong>clear and transparent communication</strong>. There are no hidden fees, only a premium service calibrated to the level of comfort, privacy and attention you deserve. For any request about your trip in {cityName}, we invite you to reach out through our quote form or via WhatsApp. Our team <strong>will respond promptly</strong> with a personalized proposal.",
+          "alt_icon_pricing": "Icon representing transparent and tailored pricing"
+        },
+
+        "why-pre-book": {
+          "title": "Why pre-book your airport transfer ?",
+          "title_city": "Why pre-book your airport transfer in {cityName} ?",
+          "paragraph": "Pre-booking your airport transfer service <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.<br></br><br></br>By booking in advance, you also gain <strong>access to our luxury vehicle options</strong>, flexible booking policies and customer support. For frequent travelers, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>.",
+          "paragraph_city": "Pre-booking your airport transfer service in {cityName} <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.<br></br><br></br>By booking in advance, you also gain <strong>access to our luxury vehicle options</strong>, flexible booking policies and customer support. For frequent travelers to {cityName}, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>.",
+          "alt_icon_booking": "Icon representing a flying airplane in a computer screen"
+        }
       }
     }
   }
