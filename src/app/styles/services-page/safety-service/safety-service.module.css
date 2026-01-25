@@ -65,14 +65,20 @@
 @media screen and (max-width: 1084px) {
   .safetyServiceContainer {
     padding: 152px 30px 152px 30px;
+    gap: 100px;
   }
 }
 
 @media screen and (max-width: 768px) {
   .safetyParagraphContainer {
     padding: 80px 20px;
-    gap: 100px;
 
+    h2 {
+      font-size: 30px;
+    }
+  }
+
+  .optionalParagraph {
     h2 {
       font-size: 30px;
     }
