@@ -146,6 +146,11 @@ export default async function Services({ variant, finalData }) {
                   : tCards("LuxuryVtcService.description")
             }
             cta={tCards("LuxuryVtcService.button_cta")}
+            link={
+              variant === "city"
+                ? `/${finalData.country.slug}/${finalData.slug}/services/luxury-vtc`
+                : "/services/luxury-vtc"
+            }
           />
 
           <ServiceCard
