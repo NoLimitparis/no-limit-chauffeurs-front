@@ -8,7 +8,6 @@ import styles from "@/app/styles/services-page/airport-transfer.module.css";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
 import Argument from "@/app/components/services-page/Argument";
 import { getElements } from "@/app/lib/airport-transfer/copywriting-airport-transfer";
-import { el } from "date-fns/locale";
 
 export default async function AirportTransferPage() {
   const t = await getTranslations("Services.Airport-transfer");
@@ -16,7 +15,10 @@ export default async function AirportTransferPage() {
 
   return (
     <main>
-      <Hero title={elements.Hero.title} />
+      <Hero
+        title={elements.Hero.title}
+        background={"/pages-services/airport-transfer/hero-bg.svg"}
+      />
       <SubHero
         title={elements.subHero.title}
         paragraph={elements.subHero.paragraph}

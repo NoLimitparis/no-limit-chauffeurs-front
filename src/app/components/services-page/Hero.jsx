@@ -7,9 +7,18 @@ const noto = Noto_Serif_Display({
   style: ["italic"],
 });
 
-export default function Hero({ title }) {
+export default function Hero({ title, background }) {
   return (
-    <section className={styles.heroContainer}>
+    <section
+      style={
+        background && {
+          background: `url(${background})`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+        }
+      }
+      className={styles.heroContainer}
+    >
       <div className={styles.heroTitle}>
         <h1 className={noto.className}>{title && title}</h1>
       </div>
