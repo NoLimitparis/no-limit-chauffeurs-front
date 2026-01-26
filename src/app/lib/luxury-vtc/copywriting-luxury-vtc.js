@@ -61,4 +61,47 @@ export const getElements = (t) => ({
       alt: t("Complementary.alt_complementary_icon"),
     },
   },
+
+  HowToBook: {
+    Limousine: {
+      title: t("HowToBook.title_limousine"),
+      paragraph: t.rich("HowToBook.paragraph_limousine", {
+        br: () => <br />,
+        strong: (chunks) => <strong>{chunks}</strong>,
+      }),
+      alt: t("HowToBook.alt_limousine"),
+    },
+
+    HowTo: {
+      title: t("HowToBook.title_howto"),
+      paragraph: t.rich("HowToBook.paragraph_howto", {
+        br: () => <br />,
+        strong: (chunks) => <strong>{chunks}</strong>,
+      }),
+      alt: t("HowToBook.alt_howto"),
+      button: t("HowToBook.button_howto"),
+    },
+  },
+
+  Faq: {
+    Question1: {
+      title: t("Faq.Question1.title"),
+      paragraph: t("Faq.Question1.paragraph"),
+    },
+
+    Question2: {
+      title: t("Faq.Question2.title"),
+      paragraph: t("Faq.Question2.paragraph"),
+    },
+
+    Question3: {
+      title: t("Faq.Question3.title"),
+      paragraph: t("Faq.Question3.paragraph"),
+    },
+
+    Question4: {
+      title: t("Faq.Question4.title"),
+      paragraph: t("Faq.Question4.paragraph"),
+    },
+  },
 });

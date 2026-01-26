@@ -106,4 +106,79 @@ export const getElements = (city, t) => ({
       alt: t("Complementary.alt_complementary_icon"),
     },
   },
+
+  HowToBook: {
+    Limousine: {
+      title: t.rich("HowToBook.title_limousine_city", {
+        cityName: city.nom_ville,
+      }),
+      paragraph: t.rich("HowToBook.paragraph_limousine_city", {
+        br: () => <br />,
+        strong: (chunks) => <strong>{chunks}</strong>,
+        link: (chunks) => (
+          <Link
+            href={`/${city.country.slug}/${city.slug}/services/hourly-chauffeur`}
+          >
+            {chunks}
+          </Link>
+        ),
+        cityName: city.nom_ville,
+        cityAmbiance: city.ambiance_ville,
+        iconicPlace: city.lieu_emblematique,
+      }),
+      alt: t("HowToBook.alt_limousine"),
+    },
+
+    HowTo: {
+      title: t.rich("HowToBook.title_howto_city", {
+        cityName: city.nom_ville,
+      }),
+      paragraph: t.rich("HowToBook.paragraph_howto_city", {
+        br: () => <br />,
+        strong: (chunks) => <strong>{chunks}</strong>,
+        cityName: city.nom_ville,
+      }),
+      alt: t("HowToBook.alt_howto"),
+      button: t("HowToBook.button_howto"),
+    },
+  },
+
+  Faq: {
+    Question1: {
+      title: t.rich("Faq.Question1.title_city", {
+        cityName: city.nom_ville,
+      }),
+      paragraph: t.rich("Faq.Question1.paragraph_city", {
+        iconicPlace: city.lieu_emblematique,
+        cityName: city.nom_ville,
+      }),
+    },
+
+    Question2: {
+      title: t.rich("Faq.Question2.title_city", {
+        cityName: city.nom_ville,
+      }),
+      paragraph: t.rich("Faq.Question2.paragraph_city", {
+        cityName: city.nom_ville,
+      }),
+    },
+
+    Question3: {
+      title: t.rich("Faq.Question3.title_city", {
+        cityName: city.nom_ville,
+      }),
+      paragraph: t.rich("Faq.Question3.paragraph_city", {
+        cityName: city.nom_ville,
+      }),
+    },
+
+    Question4: {
+      title: t.rich("Faq.Question4.title_city", {
+        cityName: city.nom_ville,
+      }),
+      paragraph: t.rich("Faq.Question4.paragraph_city", {
+        cityName: city.nom_ville,
+      }),
+    },
+  },
 });
