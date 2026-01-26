@@ -100,6 +100,11 @@ export default async function Services({ variant, finalData }) {
                   : tCards("HourlyChauffeurService.description")
             }
             cta={tCards("HourlyChauffeurService.button_cta")}
+            link={
+              variant === "city"
+                ? `/${finalData.country.slug}/${finalData.slug}/services/hourly-chauffeur`
+                : "/services/hourly-chauffeur"
+            }
           />
 
           <ServiceCard
