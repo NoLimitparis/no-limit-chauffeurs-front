@@ -38,7 +38,11 @@ export const getElements = (t, city) => ({
     paragraph2: t.rich("Hero.paragraph2_city", {
       strong: (chunks) => <strong>{chunks}</strong>,
       br: () => <br />,
-      link: (chunks) => <Link href={"/services/luxury-vtc"}>{chunks}</Link>,
+      link: (chunks) => (
+        <Link href={`/${city.country.slug}/${city.slug}/services/luxury-vtc`}>
+          {chunks}
+        </Link>
+      ),
       cityName: city.nom_ville,
       cityAmbiance: city.ambiance_ville,
     }),
