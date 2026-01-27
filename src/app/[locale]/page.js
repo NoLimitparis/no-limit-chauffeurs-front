@@ -35,7 +35,6 @@ export default async function Home() {
       <Why />
       <Fleet />
       <Arguments />
-      <ProfessionnalsServicesContainer />
       <Contact />
     </main>
   );

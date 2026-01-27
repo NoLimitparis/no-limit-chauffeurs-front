@@ -17,7 +17,7 @@ export async function generateMetadata({ params }) {
   const locale = await getLocale();
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?locale=${locale}&filters[country][slug][$eq]=${country}&filters[slug][$eq]=${city}&populate=*`
+    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?locale=${locale}&filters[country][slug][$eq]=${country}&filters[slug][$eq]=${city}&populate=*`,
   );
   const data = await res.json();
   const finalData = data.data?.[0];
@@ -37,7 +37,7 @@ export default async function CityPage({ params }) {
   const locale = await getLocale();
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?locale=${locale}&filters[country][slug][$eq]=${country}&filters[slug][$eq]=${city}&populate=*`
+    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?locale=${locale}&filters[country][slug][$eq]=${country}&filters[slug][$eq]=${city}&populate=*`,
   );
 
   const data = await res.json();
@@ -57,7 +57,6 @@ export default async function CityPage({ params }) {
       <Why variant={"city"} finalData={finalData} />
       <Fleet />
       <Arguments variant={"city"} finalData={finalData} />
-      <ProfessionnalsServicesContainer />
       <Contact variant={"city"} finalData={finalData} />
     </main>
   );

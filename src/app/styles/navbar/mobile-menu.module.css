@@ -14,8 +14,7 @@
 .menu {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  height: 300px;
+  gap: 50px;
 
   a {
     color: #fff;

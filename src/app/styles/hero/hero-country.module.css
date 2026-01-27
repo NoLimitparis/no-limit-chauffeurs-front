@@ -4,6 +4,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  text-align: center;
   position: relative;
   background: linear-gradient(
     0deg,
@@ -58,7 +59,27 @@
 
 .subTitle {
   position: absolute;
-  z-index: 150;
+  z-index: 100;
   bottom: 86px;
   font-size: 40px;
+  text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+  .heroCountryContainer {
+    height: 100svh;
+    h1 {
+      font-size: 30px;
+    }
+  }
+
+  .subTitle {
+    font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 890px) {
+  .heroCountryContainer {
+    padding: 0 30px;
+  }
 }

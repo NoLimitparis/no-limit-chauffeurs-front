@@ -37,10 +37,7 @@ export default function Navbar() {
             <Link href={`/#services`}>{t("menu_item1")}</Link>
           </li>
           <li>
-            <Link href={"/#professionnals"}>{t("menu_item2")}</Link>
-          </li>
-          <li>
-            <Link href={'/prices'}>{t("menu_item3")}</Link>
+            <Link href={"/prices"}>{t("menu_item3")}</Link>
           </li>
         </ul>
       </div>

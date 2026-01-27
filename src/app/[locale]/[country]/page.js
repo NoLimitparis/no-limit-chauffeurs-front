@@ -16,7 +16,7 @@ export const generateMetadata = async ({ params }) => {
   const locale = await getLocale();
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${locale}&filters[slug][$eq]=${country}`
+    `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${locale}&filters[slug][$eq]=${country}`,
   );
   const data = await res.json();
   const finalData = data.data?.[0];
@@ -36,7 +36,7 @@ export default async function CountryPage({ params }) {
   const locale = await getLocale();
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${locale}&filters[slug][$eq]=${country}&populate=*`
+    `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${locale}&filters[slug][$eq]=${country}&populate=*`,
   );
 
   const data = await res.json();
@@ -57,7 +57,6 @@ export default async function CountryPage({ params }) {
       <Why variant={"country"} finalData={finalData} />
       <Fleet />
       <Arguments variant={"country"} finalData={finalData} />
-      <ProfessionnalsServicesContainer />
       <Contact variant={"country"} finalData={finalData} />
     </main>
   );
