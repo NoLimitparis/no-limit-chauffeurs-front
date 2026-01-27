@@ -83,7 +83,7 @@
     "AboutUs": {
       "title": "Travel without limits with <br></br> No Limit Chauffeur",
       "paragraph": "<link>At No Limit Chauffeur</link>, we offer more than just a ride: we craft experiences.<br></br><br></br>We believe <strong>luxury lies in the details</strong>: in the way you are welcomed, driven and cared for.<br></br><br></br>Whether you’re traveling for business or leisure, our mission is to transform every journey into a <strong>tailored experience</strong>, where time, comfort and discretion come together seamlessly.<br></br><br></br>Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence</strong>. Fluent in English and attentive to every request, they deliver a refined, personalized service from start to finish.<br></br><br></br>From Paris to Europe’s most prestigious destinations, we ensure that every mile reflects the same refinement and peace of mind as your destination itself.",
-      "paragraph_city": "<link>At No Limit Chauffeur</link>, we offer more than a transfer — we create experiences in {cityName}, {citySlogan}.<br></br><br></br>We believe true {cityAdjective} elegance lies in the details: in the way you’re welcomed, driven, and cared for.<br></br><br></br>Whether you’re visiting {cityName} for {localEvent}, business meetings, or leisure, every journey becomes a tailored experience where comfort, discretion, and punctuality meet.<br></br><br></br>Our chauffeurs are more than drivers — they are trained professionals fluent in English, attentive to your needs, and ambassadors of {cityName}’s {cityAmbiance}.<br></br><br></br>From <strong>{iconicPlace}</strong> to hidden streets known only to locals, we ensure your travel reflects the sophistication and serenity of {cityName}.",
+      "paragraph_city": "<link>At No Limit Chauffeur</link>, we offer more than a transfer we create experiences in {cityName}, {citySlogan}.<br></br><br></br>We believe true {cityAdjective} elegance lies in the details: in the way you’re welcomed, driven, and cared for.<br></br><br></br>Whether you’re visiting {cityName} for {localEvent}, business meetings, or leisure, every journey becomes a tailored experience where comfort, discretion, and punctuality meet.<br></br><br></br>Our chauffeurs are more than drivers they are trained professionals fluent in English, attentive to your needs, and ambassadors of {cityName}’s {cityAmbiance}.<br></br><br></br>From <strong>{iconicPlace}</strong> to hidden streets known only to locals, we ensure your travel reflects the sophistication and serenity of {cityName}.",
       "paragraph_country": "<link>At No Limit Chauffeur</link>, we offer more than just a ride: we craft experiences across {country}.<br></br><br></br>We believe true <strong>{countryAdjective} luxury lies in the details</strong>: in the way you are welcomed, driven and cared for.<br></br><br></br>Whether you’re traveling in {country} for business or leisure, our mission is to transform every trip into <strong>a tailored experience</strong>, where time, comfort and discretion come together seamlessly.<br></br><br></br>Our chauffeurs are more than drivers, they are trained <strong>professionals devoted to excellence.</strong> Fluent in English and attentive to every request, they deliver a personalized service that reflects the sophistication and spirit of {country}.<br></br><br></br>From its vibrant cities to its scenic landscapes, we ensure your journeys in {country} are as refined and serene as your destination itself."
     },
 
@@ -469,6 +469,79 @@
         "title": "Travel without limits with No Limit Chauffeur",
         "paragraph": "At <strong>No Limit Chauffeur</strong>, we offer more than just a ride : we craft experiences.<br></br><br></br>We believe <strong>luxury lies in the details</strong> : in the way you are welcomed, driven and cared for.<br></br><br></br>Whether you’re traveling for business or leisure, our mission is to transform every journey into a <strong>tailored experience</strong>, where time, comfort and discretion come together seamlessly.<br></br><br></br>Our chauffeurs are more than driver, they are <strong>professionals devoted to excellence</strong>. Fluent in English and attentive to every request, they deliver a refined, personalized service from start to finish.<br></br><br></br>From Paris to Europe’s most prestigious destinations, we ensure that every mile reflect the same refinement and peace of mind as your destination itself.",
         "paragraph_city": "At <link><strong>No Limit Chauffeur</strong></link>, we offer more than transportation in {cityName}. We craft experiences shaped around your time, comfort, and expectations. True luxury reveals itself in the details: in the quality of the welcome, the smoothness of each drive, and the care given to every moment of your journey.<br></br><br></br>Whether your stay in {cityName} is driven by business, leisure, or a special occasion such as {localEvent}, <strong>each ride is designed as a tailored experience</strong> where discretion and efficiency come together naturally.<br></br><br></br>Our chauffeurs are not simply drivers but seasoned professionals, <strong>fluent in English and deeply attentive</strong>, reflecting the {cityAmbiance} atmosphere that defines the city. From the streets surrounding {iconicPlace} to onward journeys across {country}, every mile is delivered with the same sense of refinement, calm, and peace of mind that defines No Limit Chauffeur."
+      },
+
+      "Safety": {
+        "title": "Your safety, handled by a security-trained chauffeur",
+        "paragraph": "Our chauffeurs have completed specialized training in <strong>executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation.<br></br><br></br>Trained to manage stress and adapt to unexpected conditions, they <strong>combine security awareness with the calm</strong> precision of a professional chauffeur.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind.",
+        "optional_title": "How our hourly chauffeur service works ?",
+        "optional_paragraph": "Our <strong>hourly chauffeur service</strong> is built around flexibility and simplicity: you choose the number of hours you need, and a <link><strong>private chauffeur</strong></link> remains at your disposal for the entire duration. Your <strong>professional driver by the hour</strong> arrives at the agreed time with a premium vehicle from our <strong>luxury fleet</strong>, ready to follow your itinerary.<br></br><br></br><strong>Waiting time is included</strong>, allowing you to move at your own pace without added stress. You can adjust your schedule at any moment, as our chauffeurs handle <strong>last-minute itinerary changes</strong> and ensure <strong>seamless transitions</strong> between each stop.<br></br><br></br>With <strong>transparent pricing</strong>, <strong>predictable hourly rates</strong>, and <strong>no hidden fees</strong>, you enjoy a fully <strong>on-demand chauffeur</strong> service designed to support your day with comfort, discretion, and efficiency.",
+        "title_city": "Your safety in {cityName}, handled by a security-trained chauffeur",
+        "paragraph_city": "Your safety during your journeys in <strong>{cityName}</strong> is our highest priority.<br></br><br></br>Our chauffeurs have completed <strong>specialized training in executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation in {cityName}.<br></br><br></br>Trained to manage stress and adapt to unexpected conditions, our <strong>{cityAdjective} chauffeurs</strong> combine security awareness with the calm precision of seasoned professionals.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind throughout {cityName}.",
+        "optional_title_city": "How our hourly chauffeur service in {cityName} works ?",
+        "optional_paragraph_city": "Built around flexibility and ease, our hourly chauffeur service in {cityName} allows you to <strong>define the number of hours required</strong> while a dedicated <link>private {cityAdjective}'s chauffeur in {cityName}</link> remains entirely at your disposal throughout the service.<br></br><br></br>Your chauffeur arrives at the agreed time with a premium vehicle from our luxury fleet, <strong>ready to follow your itinerary</strong> and adapt naturally to the rhythm of your day. Waiting time is included, giving you the freedom to move at your own pace and adjust plans as needed, whether between meetings, appointments, or moments of leisure near <strong>{iconicPlace}</strong>.<br></br><br></br>Last-minute changes are handled smoothly, without disruption or pressure. With <strong>transparent pricing, predictable hourly rates, and no hidden fees</strong>, this on-demand service offers a refined way to experience {cityName}, combining discretion, efficiency, and the calm confidence expected from a premium chauffeur experience."
+      },
+
+      "Complementary": {
+        "title": "Complementary premium services",
+        "paragraph": "In addition to our chauffeur services, <strong>we offer exclusive options</strong> designed to elevate your travel experience.<br></br><br></br>From personalized airport assistance to discreet close protection, <strong>every detail can be arranged</strong> to provide complete peace of mind throughout your journey.<br></br><br></br>Our <strong>professional greeter welcomes you personally</strong> at the airport, train station or hotel entrance, assisting with luggage and formalities to ensure a seamless arrival.<br></br><br></br>If you require enhanced security, our <strong>bodyguards provide discreet and professional protection</strong>. Each agent operates with the utmost confidentiality, ensuring your safety without ever compromising your comfort or privacy.",
+        "paragraph_city": "To further enhance your experience in {cityName}, we offer a <strong>selection of complementary premium services</strong> designed to support your journey with the same level of care and discretion.<br></br><br></br>From seamless assistance upon arrival to tailored protection solutions, <strong>every detail is managed</strong> to ensure comfort, safety, and peace of mind throughout your {cityAdjective} stay.<br></br><br></br>A <strong>professional meet-and-greet service</strong> is available at the airport, train station, or your hotel, where a dedicated representative assists with luggage and arrival formalities, allowing you to settle into your journey effortlessly from the very first moment.<br></br><br></br>For clients requiring heightened security, our <strong>professional bodyguards provide discreet protection</strong> alongside your transportation, safeguarding your privacy while preserving the calm, refined atmosphere that defines a true luxury chauffeur experience in {cityName}.",
+        "alt": "Icon representing premium complementary services"
+      },
+
+      "WhoIs": {
+        "title": "Who is our hourly chauffeur service for ?",
+
+        "Argument1": {
+          "title": "Business travelers",
+          "paragraph": "For professionals with tight schedules, our hourly chauffeur service provides a private chauffeur who adapts to meetings, last-minute changes, and multi-stop days. You benefit from reliable and punctual service that keeps your agenda running smoothly.",
+          "paragraph_city": "For business travelers in {cityName}, our hourly chauffeur service supports demanding agendas with precision and flexibility. A dedicated chauffeur adapts seamlessly to meetings, multi-stop schedules, and last-minute changes, ensuring punctual arrivals and smooth transitions throughout the day, while you remain focused on what matters most.t"
+        },
+
+        "Argument2": {
+          "title": "VIP guests & delegations",
+          "paragraph": "High-profile clients enjoy discreet assistance, premium comfort, and luxury transportation service with a dedicated car and driver. Our fluent multilingual chauffeurs ensure seamless coordination for events, transfers, and official visits.",
+          "paragraph_city": "VIP guests and delegations benefit from discreet assistance, premium comfort, and a level of coordination aligned with high-profile expectations. With a dedicated vehicle and experienced, multilingual chauffeurs, events, official visits, and private engagements in {cityName} are handled with confidentiality, efficiency, and calm professionalism."
+        },
+
+        "Argument3": {
+          "title": "Premium tourists",
+          "paragraph": "Travelers looking for a refined experience can explore the city with a professional driver by the hour, perfect for sightseeing tours or exclusive luxury journeys. Flexible itineraries and local insights make every outing effortless and enjoyable.",
+          "paragraph_city": "Premium tourists seeking a refined way to discover {cityName} enjoy the freedom of a professional driver by the hour, ideal for sightseeing, cultural visits, or exclusive experiences near {iconicPlace}. Flexible itineraries and local expertise allow each outing to unfold naturally, in harmony with the city’s {cityAmbiance}."
+        },
+
+        "Argument4": {
+          "title": "Shopping & personal errands",
+          "paragraph": "For appointments, shopping sprees, or day-to-day mobility, our service offers a chauffeur at your disposal with waiting time included. Move freely with comfortable vehicles and a stress-free, on-demand chauffeur service tailored to your needs."
+        }
+      },
+
+      "howTo": {
+        "title": "How to book your hourly chauffeur service ?",
+        "title_city": "How to book your hourly chauffeur service in {cityName} ?",
+        "paragraph": "Booking your <strong>hourly chauffeur service</strong> is simple and quick.<br></br><br></br>Just send us your schedule, preferred pickup point, and the number of hours you need using the form below. This helps us shape a <strong>personalized chauffeur service</strong> that fits your day perfectly.<br></br><br></br>You’ll receive a fast, tailored response with clear rates, <strong>flexible hourly booking</strong>, and the option to choose from our luxury fleet of vehicles.<br></br><br></br>If you need urgent assistance or last-minute availability, you can reach us instantly on WhatsApp, our team will arrange your <strong>professional driver by the hour</strong> and organize your journey without delay.",
+        "paragraph_city": "Arranging your <strong>hourly chauffeur service in {cityName}</strong> is designed to be effortless and efficient.<br></br><br></br>By simply <strong>sharing your schedule, preferred pickup location, and the number of hours required</strong>, our team can tailor a chauffeur experience perfectly aligned with your day.<br></br><br></br>You will receive a prompt and personalized response detailing clear rates, flexible hourly options, and access to our luxury fleet, ensuring full transparency from the outset.<br></br><br></br>For urgent requests or <strong>last-minute needs, direct contact via WhatsApp</strong> allows us to quickly assign a professional chauffeur and organize your journey without delay, so you can move through {cityName} with confidence, comfort, and complete peace of mind.",
+        "button": "Request your personalized quote",
+        "alt": "Icon representing a computer screen with a limousine in the background"
+      },
+
+      "Faq": {
+        "title": "Frequently Asked Questions",
+
+        "Question1": {
+          "title": "What is the minimum booking duration ?",
+          "paragraph": "The minimum duration for our hourly chauffeur service is 4 hours, which ensures you have a fully dedicated driver at your disposal. This fixed duration allows us to deliver a smooth, reliable service for business needs, events, or even a <link>wedding chauffeur service.</link>"
+        },
+
+        "Question2": {
+          "title": "Can I change my itinerary during the service ?",
+          "paragraph": "Yes !  you decide, and your chauffeur executes. You can adjust your itinerary at any time, add stops, or change plans as needed, as long as it remains compatible with the duration and general feasibility of the service. There are no extra conditions unless the changes significantly alter time or distance."
+        },
+
+        "Question3": {
+          "title": "Can I extend my booking in real time ?",
+          "paragraph": "Yes, you can extend your booking at any moment. Additional hours are simply added to the final invoice, as long as the chauffeur is available to continue. You can start with 4 hours and keep the service for as long as you need. Your comfort and flexibility come first."
+        }
       }
     }
   }

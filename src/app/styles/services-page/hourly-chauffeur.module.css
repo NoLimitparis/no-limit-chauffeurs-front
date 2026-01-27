@@ -1,0 +1,78 @@
+.complementaryContainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.whoIsContainer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 200px;
+  text-align: center;
+  margin-bottom: 200px;
+
+  h2 {
+    font-size: 45px;
+  }
+}
+
+.separator {
+  width: 118px;
+  height: 1px;
+  background: #000;
+}
+
+.WhoIs {
+  max-width: 1340px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+}
+
+.howTo {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.faqContainer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 200px;
+  text-align: center;
+  margin-bottom: 200px;
+
+  h2 {
+    font-size: 45px;
+  }
+}
+
+.faq {
+  max-width: 1340px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+}
+@media screen and (max-width: 768px) {
+  .whoIsContainer {
+    h2 {
+      font-size: 30px;
+    }
+  }
+
+  .faqContainer {
+    h2 {
+      font-size: 30px;
+    }
+  }
+}
