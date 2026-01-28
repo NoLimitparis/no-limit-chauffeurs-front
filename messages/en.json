@@ -1,8 +1,8 @@
 {
   "Home": {
     "metadata": {
-      "metadescription": "Premium private chauffeur service in Europe. Luxury, comfort, and professional drivers for all your travels.",
-      "metatitle": "No Limit Chauffeur | Private chauffeurs service "
+      "metadescription": "Experience the luxury of a private chauffeur service across Europe. Professional drivers, luxury vehicles and bespoke service across Europe !",
+      "metatitle": "No Limit Chauffeur : Luxury Private Driver Services Across Europe "
     },
 
     "Navbar": {
@@ -241,6 +241,13 @@
 
   "Services": {
     "Airport-transfer": {
+      "metadata": {
+        "metatitle": "Airport Transfer – Luxury Car & Private Driver",
+        "metadescription": "No Limit Chauffeur offers premium airport transfers with luxury vehicles and professional drivers. Punctual, comfortable, stress-free travel to and from airport.",
+        "metatitle_city": "{cityName} Airport Transfer – Luxury Car & Private Driver",
+        "metadescription_city": "A No Limit Chauffeur service is the most comfortable way to travel to or from {cityName} Airport. Book your private transfer today and enjoy peace of mind."
+      },
+
       "Hero": {
         "title_service": "Airport Transfer Service",
         "title_service_city": "Airport Transfer Service in {cityName}",
@@ -324,6 +331,13 @@
     },
 
     "Private-chauffeur": {
+      "metadata": {
+        "metatitle": "Private Chauffeur – Luxury Car & Private Driver",
+        "metadescription": "Book your private chauffeur with No Limit Chauffeur. Discretion, comfort and flexibility for business, city tours or any journey requiring personal attention.",
+        "metatitle_city": "Private Chauffeur {cityName} – Luxury Car & Private Driver",
+        "metadescription_city": "Discover {cityName} with No Limit Chauffeur, your private driver service offering comfort, discretion, and flexibility for every journey, from meetings to leisure rides."
+      },
+
       "Hero": {
         "title_service": "Professional Private Chauffeur Service",
         "title_service_city": "Professional Private Chauffeur in {cityName}",
@@ -370,6 +384,13 @@
     },
 
     "LuxuryVtc": {
+      "metadata": {
+        "metatitle": "Limousine Service – Luxury Car & Private Driver",
+        "metadescription": "Experience refined limousine service with No Limit Chauffeur. Premium vehicles and professional drivers for corporate events, galas or executive travel.",
+        "metatitle_city": "Limousine Service {cityName} – Luxury Car & Private Driver",
+        "metadescription_city": "Discover refined limousine service in {cityName} with luxury vehicles, professional chauffeurs, and seamless comfort for business, events, or VIP travel."
+      },
+
       "Hero": {
         "title_service": "Limousine service",
         "title_service_city": "Limousine service in {cityName}",
@@ -453,6 +474,13 @@
     },
 
     "Hourly_Chauffeur": {
+      "metadata": {
+        "metatitle": "Hourly Chauffeur Service – Luxury Car & Private Driver",
+        "metadescription": "Hire a chauffeur by the hour with No Limit Chauffeur. Luxury vehicles at your disposal for business appointments, shopping trips or VIP transport needs.",
+        "metatitle_city": "Hourly Private Chauffeur {cityName} – Luxury Car & Private Driver",
+        "metadescription_city": "Experience flexible, luxury travel with our hourly chauffeur service in {cityName}. Ideal for business, leisure, or VIP needs."
+      },
+
       "Hero": {
         "title": "Hourly chauffeur service",
         "title_city": "Hourly chauffeur service in {cityName}",

@@ -17,19 +17,27 @@ export default async function FooterServicesMenu() {
         <strong>{t("title_services")}</strong>
       </li>
       <li>
-        <Link>{t("li_airport_transfer")}</Link>
+        <Link href={"/services/airport-transfer"}>
+          {t("li_airport_transfer")}
+        </Link>
       </li>
       <li>
-        <Link>{t("li_hourly_chauffeur")}</Link>
+        <Link href={"/services/hourly-chauffeur"}>
+          {t("li_hourly_chauffeur")}
+        </Link>
       </li>
       <li>
-        <Link>{t("li_private_chauffeur")}</Link>
+        <Link href={"/services/private-chauffeur"}>
+          {t("li_private_chauffeur")}
+        </Link>
       </li>
       <li>
-        <Link>{t("li_luxury_vtc")}</Link>
+        <Link href={"/services/luxury-vtc"}>{t("li_luxury_vtc")}</Link>
       </li>
       <li>
-        <Link>{t("li_wedding_chauffeur")}</Link>
+        <Link href={"/services/wedding-chauffeur"}>
+          {t("li_wedding_chauffeur")}
+        </Link>
       </li>
     </ul>
   );

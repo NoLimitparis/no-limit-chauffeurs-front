@@ -16,6 +16,35 @@ const noto = Noto_Serif_Display({
   style: ["italic"],
 });
 
+export const generateMetadata = async ({ params }) => {
+  const t = await getTranslations("Services.LuxuryVtc");
+  const locale = await getLocale();
+
+  const p = await params;
+
+  const res = await fetch(
+    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${locale}&populate=*`,
+  );
+
+  const data = await res.json();
+
+  const city = data.data[0];
+
+  return {
+    title: t.rich("metadata.metatitle_city", {
+      cityName: city.nom_ville,
+    }),
+
+    description: t.rich("metadata.metadescription_city", {
+      cityName: city.nom_ville,
+    }),
+
+    alternates: {
+      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/${city.country.slug}/${city.slug}/services/luxury-vtc`,
+    },
+  };
+};
+
 export default async function LuxuryVtcCityPage({ params }) {
   const t = await getTranslations("Services.LuxuryVtc");
 

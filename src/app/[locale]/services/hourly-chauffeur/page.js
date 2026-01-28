@@ -4,11 +4,25 @@ import Hero from "@/app/components/services-page/Hero";
 import SafetyService from "@/app/components/services-page/SafetyService";
 import SubHero from "@/app/components/services-page/SubHero";
 import { getElements } from "@/app/lib/hourly-chauffeur/copywriting-hourly-chauffeur";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import styles from "@/app/styles/services-page/hourly-chauffeur.module.css";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
 import { Noto_Serif_Display } from "next/font/google";
 import Argument from "@/app/components/services-page/Argument";
+
+export async function generateMetadata() {
+  const t = await getTranslations("Services.Hourly_Chauffeur");
+  const locale = await getLocale();
+
+  return {
+    title: t("metadata.metatitle"),
+    description: t("metadata.metadescription"),
+
+    alternates: {
+      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/services/hourly-chauffeur`,
+    },
+  };
+}
 
 const noto = Noto_Serif_Display({
   subsets: ["latin"],

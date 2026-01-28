@@ -9,6 +9,20 @@ import ComplementaryCard from "@/app/components/services-page/ComplementaryCard"
 import { getLocale } from "next-intl/server";
 import SafetyService from "@/app/components/services-page/SafetyService";
 
+export async function generateMetadata() {
+  const t = await getTranslations("Services.Private-chauffeur");
+  const locale = await getLocale();
+
+  return {
+    title: t("metadata.metatitle"),
+    description: t("metadata.metadescription"),
+
+    alternates: {
+      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/services/private-chauffeur`,
+    },
+  };
+}
+
 export default async function PrivateChauffeurPage() {
   const t = await getTranslations("Services.Private-chauffeur");
   const locale = await getLocale();

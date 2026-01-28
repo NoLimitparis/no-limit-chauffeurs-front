@@ -3,11 +3,25 @@ import About from "@/app/components/services-page/About";
 import Hero from "@/app/components/services-page/Hero";
 import SafetyService from "@/app/components/services-page/SafetyService";
 import SubHero from "@/app/components/services-page/SubHero";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import styles from "@/app/styles/services-page/airport-transfer.module.css";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
 import Argument from "@/app/components/services-page/Argument";
 import { getElements } from "@/app/lib/airport-transfer/copywriting-airport-transfer";
+
+export async function generateMetadata() {
+  const t = await getTranslations("Services.Airport-transfer");
+  const locale = await getLocale();
+
+  return {
+    title: t("metadata.metatitle"),
+    description: t("metadata.metadescription"),
+
+    alternates: {
+      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/services/airport-transfer`,
+    },
+  };
+}
 
 export default async function AirportTransferPage() {
   const t = await getTranslations("Services.Airport-transfer");
