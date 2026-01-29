@@ -5,6 +5,12 @@
       "metatitle": "No Limit Chauffeur : Luxury Private Driver Services Across Europe "
     },
 
+    "Cookies": {
+      "cookie_consent_text": "We use <strong>cookies</strong> that are necessary for the proper functioning of the website. Other cookies are used only with your consent.",
+      "cookie_accept_all": "Accept all",
+      "cookie_decline_all": "Decline all"
+    },
+
     "Navbar": {
       "menu_item1": "Our services",
       "menu_item2": "For Professionals",

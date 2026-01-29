@@ -6,13 +6,13 @@ import Navbar from "../components/layout/Navbar";
 import MobileButton from "../components/layout/MobileButton";
 import MobileMenu from "../components/layout/MobileMenu";
 import Footer from "../components/footer/Footer";
+import CookieBanner from "../components/cookie-banner/CookieBanner";
 
 export const metadata = {
   title: "No Limit Chauffeurs",
 };
 
 export default async function LocaleLayout({ children, params }) {
-  // Ensure that the incoming `locale` is valid
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) {
     notFound();
@@ -28,6 +28,7 @@ export default async function LocaleLayout({ children, params }) {
       <MobileButton />
       <MobileMenu />
       {children}
+      <CookieBanner />
       <Footer />
     </NextIntlClientProvider>
   );
