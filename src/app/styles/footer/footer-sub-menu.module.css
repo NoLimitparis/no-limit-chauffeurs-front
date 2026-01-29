@@ -1,0 +1,98 @@
+.submenuContainer {
+  width: 100%;
+  background: #000;
+}
+
+.subMenu {
+  display: flex;
+  gap: 150px;
+  color: #fff;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  h2 {
+    font-size: 30px;
+    font-weight: 700;
+  }
+}
+
+.social {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  p {
+    font-size: 20px;
+  }
+}
+
+.iconsSocial {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.terms {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+
+  a {
+    color: #fff;
+    font-size: 20px;
+  }
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+  }
+
+  button {
+    all: unset;
+    padding: 12px 18.5px;
+    background: #fff;
+    border-radius: 40px;
+    position: relative;
+
+    a {
+      color: #000;
+      font-size: 18px;
+      font-weight: 600;
+    }
+  }
+}
+
+.overlay {
+  position: absolute;
+  width: 95%;
+  height: 50%;
+  border-bottom: 1px solid #fff;
+  border-right: 1px solid #fff;
+  top: calc(50% + 5px);
+  right: -5px;
+  border-bottom-right-radius: 34px;
+}
+
+@media screen and (max-width: 768px) {
+  .submenu {
+    flex-direction: column;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .submenu {
+    gap: 50px;
+  }
+}

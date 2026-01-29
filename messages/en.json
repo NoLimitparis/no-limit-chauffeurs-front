@@ -185,6 +185,31 @@
         "li_luxury_vtc": "Luxury VTC service",
         "li_wedding_chauffeur": "Wedding chauffeur",
         "title_destinations": "Our destinations"
+      },
+
+      "subMenu": {
+        "social": {
+          "title": "Our social medias",
+          "alt_insta": "Instagram logo",
+          "alt_fb": "Facebook logo",
+          "alt_snap": "SnapChat logo",
+          "alt_ytb": "YouTube logo"
+        },
+        "terms": {
+          "title": "Terms and conditions <br></br> & Privacy policy",
+          "link1": "Terms and conditions of use ",
+          "link2": "Personal Data Protection Policy",
+          "link3": "Sitemap"
+        },
+
+        "contact": {
+          "title": "Contact",
+          "button_text": "Request your personalized quote"
+        },
+        "partner": {
+          "title": "Partner",
+          "alt_nla": "Logo of the National Limousine Association"
+        }
       }
     }
   },
