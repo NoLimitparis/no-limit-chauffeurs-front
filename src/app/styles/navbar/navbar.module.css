@@ -36,6 +36,11 @@
 .contactContainer {
   display: flex;
   gap: 50px;
+
+  a {
+    display: flex;
+    align-items: center;
+  }
 }
 
 .buttonContact {

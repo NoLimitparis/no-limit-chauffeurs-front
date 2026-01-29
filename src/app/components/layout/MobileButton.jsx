@@ -19,12 +19,14 @@ export default async function MobileButton() {
           <div className={styles.overlay}></div>
           <Link href={"/contact"}>{t("contact_button")}</Link>
         </div>
-        <Image
-          src={"/navbar/whatsapp.svg"}
-          width={45}
-          height={45}
-          alt="WhatsApp logo"
-        />
+        <Link href={"https://wa.link/capvtd"} target="_blank">
+          <Image
+            src={"/navbar/whatsapp.svg"}
+            width={45}
+            height={45}
+            alt="WhatsApp logo"
+          />
+        </Link>
       </div>
     </div>
   );
