@@ -83,6 +83,7 @@
   top: calc(50% + 5px);
   right: -5px;
   border-bottom-right-radius: 34px;
+  pointer-events: none;
 }
 
 @media screen and (max-width: 768px) {
