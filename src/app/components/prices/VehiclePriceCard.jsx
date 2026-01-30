@@ -28,7 +28,7 @@ export default async function VehiclePriceCard({ vehicle }) {
         <div
           className={styles.imageVehicle}
           style={{
-            background: `url(${process.env.NEXT_PUBLIC_API_URL}${vehicle.image_vehicule.url})`,
+            background: `url(${vehicle.image_vehicule.url})`,
             backgroundSize: "cover",
             backgroundPosition: "center",
           }}

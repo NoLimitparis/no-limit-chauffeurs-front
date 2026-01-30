@@ -12,7 +12,7 @@ export default async function CityCard({ city, country }) {
     <div
       className={styles.cityCard}
       style={{
-        backgroundImage: `url(${process.env.NEXT_PUBLIC_API_URL}${city.image_hero.url})`,
+        backgroundImage: `url(${city.image_hero.url})`,
       }}
     >
       <div className={`${styles.countryNameButton} ${montserrat.className}`}>

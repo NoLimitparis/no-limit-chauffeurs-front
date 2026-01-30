@@ -19,7 +19,7 @@ export default async function CountryCard({ country }) {
     <div
       className={styles.countryCard}
       style={{
-        background: `url(${process.env.NEXT_PUBLIC_API_URL}${country.image_carte.url})`,
+        background: `url(${country.image_carte.url})`,
       }}
     >
       <div className={styles.overlay}></div>

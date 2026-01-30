@@ -25,7 +25,7 @@ export default async function HeroCountry({ variant, finalData }) {
     <section
       className={styles.heroCountryContainer}
       style={{
-        background: `url(${process.env.NEXT_PUBLIC_API_URL}${finalData.image_hero.url})`,
+        background: `url(${finalData.image_hero.url})`,
         backgroundPosition: "center",
         backgroundSize: "cover",
       }}

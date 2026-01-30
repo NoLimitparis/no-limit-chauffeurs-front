@@ -25,7 +25,7 @@ export default async function CityCountryCard({ city, country }) {
       rgba(56, 56, 56, 0.06) 14.79%,
       rgba(56, 56, 56, 0.87) 65.98%
     ),
-    url("${process.env.NEXT_PUBLIC_API_URL}${city.image_hero.url}")`,
+    url("${city.image_hero.url}")`,
       }}
     >
       <div className={styles.overlay}></div>
