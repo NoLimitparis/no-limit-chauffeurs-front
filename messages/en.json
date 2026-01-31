@@ -602,6 +602,54 @@
           "paragraph": "Yes, you can extend your booking at any moment. Additional hours are simply added to the final invoice, as long as the chauffeur is available to continue. You can start with 4 hours and keep the service for as long as you need. Your comfort and flexibility come first."
         }
       }
+    },
+    "Wedding-chauffeur": {
+      "Hero": {
+        "title": "Wedding chauffeur car rental",
+        "title_city": "Wedding chauffeur car rental in {cityName}",
+        "title_paragraph": "What our wedding chauffeur service includes ?",
+        "title_paragraph_city": "What our wedding chauffeur service in {cityName} includes",
+        "paragraph": "Our <strong>wedding chauffeur service</strong> offers a refined, stress-free transportation solution designed for your most important day.<br></br><br></br>Each booking includes a chauffeur-driven luxury vehicle, an experienced driver trained in premium service standards, and fully personalized coordination from ceremony to reception.<br></br><br></br>Whether you need elegant bridal car transportation, a <link>hourly chauffeur service</link> for your wedding guests, or seamless photo shoot and destination transfers, every detail is tailored to your schedule and expectations.<br></br><br></br>With a fleet of prestigious vehicles, real-time logistics coordination, and flexible booking options, our wedding chauffeur service adapts to intimate ceremonies, grand celebrations, and destination weddings with the same level of discretion and care.<br></br><br></br>From the bride and groom’s arrival to the last guest departure, every moment is handled to ensure a smooth, elegant experience.",
+        "paragraph_city": "Designed to reflect the pace and expectations of {cityName}, {citySlogan}, our wedding chauffeur service delivers a seamless, elegant transportation experience combining comfort, discretion, and flawless coordination for your special day.<br></br><br></br>Every booking includes a chauffeur-driven luxury vehicle, an experienced driver trained to premium service standards, and fully personalized support from ceremony to reception. Whether you require elegant bridal car transportation, a <link>hourly chauffeur service in {cityName}</link> for your wedding guests, or seamless photo shoot and destination transfers, each service is carefully tailored to your schedule and the {cityAmbiance} atmosphere that defines {cityName}.<br></br><br></br>Supported by a fleet of prestigious vehicles, real-time coordination, and flexible booking options, our wedding chauffeur service in {cityName} adapts naturally to intimate ceremonies, grand celebrations, or destination weddings. From the bride and groom’s arrival near {iconicPlace} to the last guest departure, every moment is managed with precision and care."
+      },
+
+      "About": {
+        "title": "Travel without limits with No Limit Chauffeur",
+        "paragraph": "At <link><strong>No Limit Chauffeur</strong></link>, we offer more than just wedding day transport: we craft unforgettable experiences.<br></br><br></br>We believe luxury wedding car rental lies in the details: in the way you are welcomed, driven, and cared for on your special day.<br></br><br></br>Whether you need elegant bridal transport coordination or a shuttle service for wedding guests, our mission is to transform every journey into a tailored experience where comfort, timing, and discretion come together seamlessly.<br></br><br></br>Our experienced wedding chauffeurs are more than drivers; they are <strong>professionals devoted to excellence</strong>. Fluent in English and attentive to every request, they deliver refined, personalized wedding transport from ceremony to celebration.<br></br><br></br>From Paris wedding car service to Europe’s most prestigious destinations, we ensure that every mile reflects the same elegance and peace of mind as your wedding day itself.",
+        "paragraph_city": "At <link>No Limit Chauffeur</link>, we offer more than wedding day transport in {cityName}. We craft unforgettable experiences shaped around your celebration.<br></br><br></br>True luxury reveals itself in the details: in the quality of the welcome, the smoothness of each drive, and the care given to every moment of your journey. Whether your wedding in {cityName} is an intimate affair or a grand celebration, each ride is designed as a tailored experience where comfort, timing, and discretion come together naturally.<br></br><br></br>Our experienced wedding chauffeurs are not simply drivers but seasoned professionals, fluent in English and deeply attentive, reflecting the {cityAmbiance} atmosphere that defines {cityName}. From the streets surrounding {iconicPlace} to onward journeys across {country} and beyond, every mile is delivered with the same sense of refinement, calm, and peace of mind."
+      },
+
+      "Safety": {
+        "title": "Your safety, handled by a security-trained chauffeur",
+        "title_city": "Your safety in {cityName}, handled by a security-trained chauffeur",
+        "paragraph_city": "Your safety during your wedding day in {cityName} is our highest priority.<br></br><br></br>Our chauffeurs have completed specialized training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation.<br></br><br></br>Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision required for flawless wedding day transport. This expertise guarantees a smooth, discreet, and reassuring experience, allowing the bride, groom, and guests to travel with complete confidence throughout {cityName}.",
+        "paragraph": "Our chauffeurs have completed specialized training in <strong>executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation.<br></br><br></br>Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision required for flawless wedding day transport planning.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing the bride, groom, and guests to travel with complete confidence and peace of mind."
+      },
+
+      "Options": {
+        "title": "Wedding transport options tailored to your needs",
+        "title_city": "Wedding transport options tailored to your needs in {cityName}",
+        "paragraph": "Every wedding is unique, and your transport should reflect that. Our wedding car rental packages adapt to your schedule, your venues, and your vision, whether you're planning an intimate ceremony or a grand celebration across multiple locations.<br></br><br></br>From chauffeur-driven wedding cars for the bride and groom to a complete wedding day shuttle service for your guests, we handle every detail of your wedding day transport logistics.",
+        "paragraph_city": "Every wedding is unique, and your transport in {cityName} should reflect that. Our wedding car rental packages adapt to your schedule, your venues near {iconicPlace}, and your vision, whether you're planning an intimate ceremony or a grand {cityAdjective} celebration across multiple locations.<br></br><br></br>From chauffeur-driven wedding cars for the bride and groom to a complete wedding day shuttle service for your guests, we handle every detail of your wedding day transport logistics in {cityName}.",
+        "alt_icon_wedding": "Icon representing a wedding ring with a heart",
+
+        "BridalCar": {
+          "title": "Bridal car with chauffeur",
+          "paragraph": "Your entrance deserves to be unforgettable. Our private driver for bride and groom ensures a smooth, elegant arrival at your ceremony, and a relaxed departure as newlyweds. <br></br><br></br> Select from our fleet of luxurious vehicles, add floral decorations for cars or champagne service in wedding car, and enjoy every moment without stress. Your chauffeur handles wedding ceremony logistics while you focus on what matters most.",
+          "paragraph_city": "Your entrance deserves to be unforgettable. Our <link>private chauffeur in {cityName}</link> for bride and groom ensures a smooth, elegant arrival at your {cityName} ceremony, and a relaxed departure as newlyweds.<br></br><br></br>Select from our fleet of luxurious vehicles, add floral decorations or champagne service, and enjoy every moment without stress. Your chauffeur handles wedding ceremony logistics while you focus on what matters most."
+        },
+
+        "ShuttleService": {
+          "title": "Shuttle service for your wedding guests",
+          "paragraph": "Coordinate your guests' arrivals and departures with ease. Our wedding day shuttle service transports your party between ceremony, reception, hotel, <link>airport transfer</link>, and any venue in between.<br></br><br></br>With wedding party vehicle hire options ranging from executive sedans to spacious Mercedes V-Class, everyone travels comfortably and arrives on time.",
+          "paragraph_city": "Coordinate your guests' arrivals and departures with ease. Our wedding day shuttle service transports your party between ceremony, reception, hotel, and <link>airport transfer in {cityName}</link>.<br></br><br></br>With wedding party vehicle hire options ranging from executive sedans to spacious Mercedes V-Class, everyone travels comfortably throughout {cityName}."
+        },
+        "PhotoShoot": {
+          "title": "Photo shoot and destination transfers",
+          "paragraph": "Capture your best moments without watching the clock. Our photo shoot transport for weddings gives you and your photographer complete flexibility: scenic detours, golden hour locations, unexpected stops.<br></br><br></br>Planning a destination wedding? Our chauffeur hire for weddings extends across Europe’s most prestigious locations. From wedding car rental in Paris to the Côte d’Azur, your limo service for special events is handled with the same attention to detail.",
+          "paragraph_city": "Capture your best moments in {cityName} without watching the clock. Our photo shoot transport gives you and your photographer complete flexibility: scenic detours near {iconicPlace}, golden hour locations, unexpected stops.<br></br><br></br>Planning a destination wedding? Our <link>wedding chauffeur service</link> extends across {country} and Europe’s most prestigious locations."
+        }
+      }
     }
   }
 }

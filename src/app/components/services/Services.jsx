@@ -176,6 +176,11 @@ export default async function Services({ variant, finalData }) {
                   : tCards("WeddingChauffeur.description")
             }
             cta={tCards("WeddingChauffeur.button_cta")}
+            link={
+              variant === "city"
+                ? `/${finalData.country.slug}/${finalData.slug}/services/wedding-chauffeur`
+                : "/services/wedding-chauffeur"
+            }
           />
         </div>
       </div>
