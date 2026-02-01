@@ -76,10 +76,22 @@
   padding: 12px 0;
   border-radius: 40px;
   position: relative;
+  transition: all 0.3s ease-in-out;
+  border: 1px solid transparent;
 
   a {
     text-decoration: none;
     color: #000;
+    transition: all 0.3s ease-in-out;
+  }
+}
+
+.button:hover {
+  background: #000;
+  border: 1px solid #fff;
+
+  a {
+    color: #fff;
   }
 }
 

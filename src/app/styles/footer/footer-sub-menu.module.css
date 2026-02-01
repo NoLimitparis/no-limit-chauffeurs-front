@@ -65,15 +65,26 @@
     background: #fff;
     border-radius: 40px;
     position: relative;
+    transition: all 0.3s ease-in-out;
+    border: 1px solid transparent;
 
     a {
       color: #000;
       font-size: 18px;
       font-weight: 600;
+      transition: all 0.3s ease-in-out;
     }
   }
 }
 
+button:hover {
+  background: #000;
+  border: 1px solid #fff;
+
+  a {
+    color: #fff;
+  }
+}
 .overlay {
   position: absolute;
   width: 95%;

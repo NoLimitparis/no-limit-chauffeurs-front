@@ -51,10 +51,20 @@
   border-radius: 40px;
   font-size: 23px;
   position: relative;
+  transition: all 0.3s ease-in-out;
 
   a {
     color: #fff;
     text-decoration: none;
+    transition: all 0.3s ease-in-out;
+  }
+}
+
+.buttonContact:hover {
+  background: #fff;
+
+  a {
+    color: #000;
   }
 }
 

@@ -37,11 +37,21 @@
   border-radius: 40px;
   position: relative;
   background: #0000006e;
+  transition: all 0.3s ease-in-out;
 
   a {
     color: #fff;
     text-decoration: none;
     font-size: 23px;
+    transition: all 0.3s ease-in-out;
+  }
+}
+
+.button:hover {
+  background: #fff;
+
+  a {
+    color: #000;
   }
 }
 

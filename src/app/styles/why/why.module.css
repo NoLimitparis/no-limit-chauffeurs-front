@@ -54,12 +54,24 @@
   padding: 12px 19px;
   background: #fff;
   position: relative;
+  transition: all 0.3s ease-in-out;
+  border: 1px solid transparent;
 
   a {
     color: #000;
     font-weight: 600;
     font-size: 18px;
     text-decoration: none;
+    transition: all 0.3s ease-in-out;
+  }
+}
+
+.buttonContact:hover {
+  background: #000;
+  border: 1px solid #fff;
+
+  a {
+    color: #fff;
   }
 }
 

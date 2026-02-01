@@ -33,12 +33,24 @@
   padding: 12px 18.5px;
   position: relative;
   border-radius: 40px;
+  transition: all 0.3s ease-in-out;
+  border: 1px solid #fff;
 
   a {
     color: #fff;
     text-decoration: none;
     font-weight: 600;
     font-size: 18px;
+    transition: all 0.3s ease-in-out;
+  }
+}
+
+.ctaButton:hover {
+  background: #fff;
+  border: 1px solid black;
+
+  a {
+    color: #000;
   }
 }
 
