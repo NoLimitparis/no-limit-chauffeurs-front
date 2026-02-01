@@ -649,6 +649,60 @@
           "paragraph": "Capture your best moments without watching the clock. Our photo shoot transport for weddings gives you and your photographer complete flexibility: scenic detours, golden hour locations, unexpected stops.<br></br><br></br>Planning a destination wedding? Our chauffeur hire for weddings extends across Europe’s most prestigious locations. From wedding car rental in Paris to the Côte d’Azur, your limo service for special events is handled with the same attention to detail.",
           "paragraph_city": "Capture your best moments in {cityName} without watching the clock. Our photo shoot transport gives you and your photographer complete flexibility: scenic detours near {iconicPlace}, golden hour locations, unexpected stops.<br></br><br></br>Planning a destination wedding? Our <link>wedding chauffeur service</link> extends across {country} and Europe’s most prestigious locations."
         }
+      },
+
+      "Why": {
+        "Premium_addons": {
+          "title": "Premium add-ons for an unforgettable experience",
+          "title_city": "Premium add-ons for an unforgettable wedding in {cityName}",
+          "paragraph": "Make your wedding day even more memorable with refined finishing touches. Our wedding car decoration service adds elegant floral arrangements, ribbons, and personalized accents tailored to your theme. Whether you arrive in a sleek sedan or classic wedding car, every detail reflects the style of your celebration.<br></br><br></br>Once inside, take a moment to breathe. Chilled champagne awaits in crystal glassware, ready for your first toast as newlyweds. As your chauffeur drives you from ceremony to reception, enjoy these quiet, intimate moments together — a private celebration before the festivities begin.<br></br><br></br>These add-ons transform an elegant wedding car rental into something truly personal. Small details, handled with care, that make all the difference.",
+          "paragraph_city": "Make your {cityName} wedding day even more memorable with refined finishing touches. Our wedding car decoration service adds elegant floral arrangements, ribbons, and personalized accents tailored to your theme. Whether you arrive in a sleek sedan or prestigious SUV, every detail reflects the style of your {cityAdjective} celebration.<br></br><br></br>Once inside, take a moment to breathe. Chilled champagne awaits in crystal glassware, ready for your first toast as newlyweds. As your chauffeur drives you through {cityName} from ceremony to reception, enjoy these quiet, intimate moments together a private celebration before the festivities begin.<br></br><br></br>These add-ons transform an elegant wedding car rental into something truly personal. Small details, handled with care, that make all the difference.",
+          "alt_icon_pricing": "Icon representing transparent and tailored pricing"
+        },
+        "WhyChoose": {
+          "title": "Why choose our wedding chauffeur service?",
+          "title_city": "Why choose our wedding chauffeur service in {cityName}?",
+          "paragraph": "Choosing our wedding chauffeur service means benefiting from a level of elegance, reliability, and professionalism that goes far beyond standard transportation. You will travel in luxurious vehicles driven by experienced chauffeurs trained to deliver a discreet, smooth, and personalized experience on your special day.<br></br><br></br>Every detail is handled with the same high standards, from real-time coordination to tailored pickup solutions for bride, groom, and guests. With the expertise of a <link>private chauffeur</link> dedicated entirely to your celebration, nothing is left to chance.<br></br><br></br>Our premium wedding car fleet includes prestigious car brands like Mercedes-Benz and Range Rover, offering the refinement your celebration deserves. With flexible booking options, destination wedding transportation across Europe, and a client-focused approach trusted for exclusive transportation services, we also provide complete peace of mind.",
+          "paragraph_city": "Choosing our wedding chauffeur service in {cityName} means benefiting from a level of elegance, reliability, and professionalism that naturally exceeds standard transportation, fully aligned with the expectations of couples seeking a {cityAdjective} celebration.<br></br><br></br>You travel in luxurious vehicles driven by experienced chauffeurs trained to deliver a discreet, smooth, and personalized experience on your special day. Every detail is managed with precision, from real-time coordination to tailored pickup solutions for bride, groom, and guests throughout {cityName}.<br></br><br></br>Our premium wedding car fleet includes prestigious brands like Mercedes-Benz and Range Rover.",
+          "alt": "Icon respresenting a limousine with a chauffeur"
+        }
+      },
+      "HowTo": {
+        "title": "How to book your wedding car rental?",
+        "paragraph": "Whether your wedding plans are set or still taking shape, booking your wedding car rental is quick and straightforward.<br></br><br></br>Share your wedding date, preferred vehicle, and any specific requests through the form below. Let us know about timings, venues, number of guests to transport, and details like floral decorations or champagne service. This helps us craft a luxurious transport solution tailored to your celebration.<br></br><br></br>Our team will get back to you promptly with a personalized proposal, including clear pricing and flexible booking options that match your vision. Planning a destination wedding or need immediate assistance? Simply reach out via WhatsApp and we'll arrange your exclusive wedding vehicle hire without delay.",
+        "button_text": "Request your personalized quote",
+        "title_city": "How to book your wedding car rental in {cityName}?",
+        "paragraph_city": "Booking your wedding car rental in {cityName} is designed to be seamless, whether your plans are fully defined or still taking shape.<br></br><br></br>Share your wedding date, preferred vehicle, and any specific requests through the form. Let us know about timings, venues near {iconicPlace}, number of guests to transport, and details like floral decorations or champagne service. This helps us craft a luxurious transport solution tailored to your {cityAdjective} celebration.<br></br><br></br>Our team will get back to you promptly with a personalized proposal, including clear pricing and flexible booking options that match your vision.<br></br><br></br>Planning a destination wedding or need immediate assistance? Simply reach out via WhatsApp and we'll arrange your exclusive wedding vehicle hire in {cityName} without delay.",
+        "alt": "Icon representing a computer screen with a limousine in the background"
+      },
+      "Faq": {
+        "title": "Frequently Asked Questions",
+
+        "Question1": {
+          "title": "What vehicles are available for weddings ?",
+          "title_city": "What vehicles are available for weddings in {cityName}?",
+          "paragraph": "Our premium fleet includes Mercedes-Benz E-Class and S-Class sedans, the spacious V-Class for groups, the prestigious Mercedes-Maybach, and the refined Range Rover. Looking for vintage wedding car rental? While our fleet focuses on modern luxury, we can also help source vintage and classic cars, including Porsche coupé or cabriolet models, through our trusted partners.",
+          "paragraph_city": "Our premium fleet in {cityName} includes Mercedes-Benz E-Class and S-Class sedans, the spacious V-Class for groups, the prestigious Mercedes-Maybach, and the refined Range Rover. Looking for vintage wedding car rental? While our fleet focuses on modern luxury, we can help source vintage and classic cars through our trusted {cityAdjective} partners."
+        },
+
+        "Question2": {
+          "title": "How far in advance should I book for my wedding ?",
+          "title_city": "How far in advance should I book for my wedding in {cityName}?",
+          "paragraph": "We recommend booking at least two to three months ahead, especially for peak wedding season or destination celebrations. Early booking ensures availability of your preferred vehicle and gives us time to coordinate all details.<br></br>Last-minute requests? Reach out anyway, we'll do our best to accommodate your needs.",
+          "paragraph_city": "We recommend booking at least two to three months ahead, especially during peak wedding season or when major events like {localEvent} take place in {cityName}. Early booking ensures availability of your preferred vehicle and gives us time to coordinate all details. Last-minute requests? Reach out anyway, we'll do our best to accommodate your needs."
+        },
+
+        "Question3": {
+          "title": "Can you transport both the couple and guests ?",
+          "title_city": "Can you transport both the couple and guests in {cityName}?",
+          "paragraph": "Absolutely. Beyond bridal car service, we offer shuttle solutions for your entire wedding party. Our <link>limousine service</link> allows you to rent multiple vehicles and coordinate guest transfers between ceremony, reception, and accommodations. Our team handles all logistics so arrivals and departures run smoothly throughout the day.",
+          "paragraph_city": "Absolutely. Beyond bridal car service, we offer shuttle solutions for your entire wedding party in {cityName}. <link>Our {cityAdjective} limousine service</link> allows you to rent multiple vehicles and coordinate guest transfers between ceremony, reception, and accommodations. Our team handles all logistics so arrivals and departures run smoothly throughout the day."
+        },
+
+        "Question4": {
+          "title": "Is car decoration included in the service ?",
+          "paragraph": "Car decoration is available as a premium add-on. Choose from elegant floral arrangements, ribbons, and personalized touches tailored to your wedding theme. Simply share your preferences when booking, and we'll prepare everything in advance. Champagne service on board is also available to complete the experience."
+        }
       }
     }
   }

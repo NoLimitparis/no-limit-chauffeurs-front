@@ -63,4 +63,58 @@ export const getElements = (t) => ({
       }),
     },
   },
+
+  Why: {
+    PremiumAddons: {
+      title: t("Why.Premium_addons.title"),
+      paragraph: t.rich("Why.Premium_addons.paragraph", {
+        br: () => <br />,
+      }),
+      alt: t("Why.Premium_addons.alt_icon_pricing"),
+    },
+    WhyChoose: {
+      title: t("Why.WhyChoose.title"),
+      paragraph: t.rich("Why.WhyChoose.paragraph", {
+        br: () => <br />,
+        link: (chunks) => (
+          <Link href={"/services/private-chauffeur"}>{chunks}</Link>
+        ),
+      }),
+      alt: t("Why.WhyChoose.alt"),
+    },
+  },
+  HowTo: {
+    title: t("HowTo.title"),
+    paragraph: t.rich("HowTo.paragraph", {
+      br: () => <br />,
+    }),
+
+    alt: t("HowTo.alt"),
+    button: t("HowTo.button_text"),
+  },
+  Faq: {
+    title: t("Faq.title"),
+
+    Question1: {
+      title: t("Faq.Question1.title"),
+      paragraph: t("Faq.Question1.paragraph"),
+    },
+
+    Question2: {
+      title: t("Faq.Question2.title"),
+      paragraph: t.rich("Faq.Question2.paragraph", {
+        br: () => <br />,
+      }),
+    },
+    Question3: {
+      title: t("Faq.Question3.title"),
+      paragraph: t.rich("Faq.Question3.paragraph", {
+        link: (chunks) => <Link href={"/services/luxury-vtc"}>{chunks}</Link>,
+      }),
+    },
+    Question4: {
+      title: t("Faq.Question4.title"),
+      paragraph: t("Faq.Question4.paragraph"),
+    },
+  },
 });

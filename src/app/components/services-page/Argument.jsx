@@ -11,9 +11,12 @@ const montserrat = Montserrat({
   weight: ["400", "700"],
 });
 
-export default function Argument({ title, paragraph }) {
+export default function Argument({ title, paragraph, maxWidth }) {
   return (
-    <div className={styles.argumentContainer}>
+    <div
+      style={maxWidth && { maxWidth: maxWidth }}
+      className={styles.argumentContainer}
+    >
       <h2 className={noto.className}>{title && title}</h2>
       <span className={styles.separator} />
       <p className={montserrat.className}>{paragraph && paragraph}</p>

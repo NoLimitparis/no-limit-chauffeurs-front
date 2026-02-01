@@ -82,7 +82,11 @@ export const getElements = (t, city) => ({
       paragraph: t.rich("Options.ShuttleService.paragraph_city", {
         br: () => <br />,
         link: (chunks) => (
-          <Link href={"/services/airport-transfer"}>{chunks}</Link>
+          <Link
+            href={`/${city.country.slug}/${city.slug}/services/airport-transfer`}
+          >
+            {chunks}
+          </Link>
         ),
         cityName: city.nom_ville,
       }),
@@ -98,6 +102,93 @@ export const getElements = (t, city) => ({
         ),
         country: city.country.nom_pays,
       }),
+    },
+  },
+  Why: {
+    PremiumAddons: {
+      title: t.rich("Why.Premium_addons.title_city", {
+        cityName: city.nom_ville,
+      }),
+      paragraph: t.rich("Why.Premium_addons.paragraph_city", {
+        br: () => <br />,
+        cityName: city.nom_ville,
+        cityAdjective: city.adjectif_ville,
+      }),
+      alt: t("Why.Premium_addons.alt_icon_pricing"),
+    },
+    WhyChoose: {
+      title: t.rich("Why.WhyChoose.title_city", {
+        cityName: city.nom_ville,
+      }),
+      paragraph: t.rich("Why.WhyChoose.paragraph_city", {
+        br: () => <br />,
+        link: (chunks) => (
+          <Link
+            href={`${city.country.slug}/${city.slug}/services/private-chauffeur`}
+          >
+            {chunks}
+          </Link>
+        ),
+        cityName: city.nom_ville,
+        cityAdjective: city.adjectif_ville,
+      }),
+      alt: t("Why.WhyChoose.alt"),
+    },
+  },
+  HowTo: {
+    title: t.rich("HowTo.title_city", {
+      cityName: city.nom_ville,
+    }),
+    paragraph: t.rich("HowTo.paragraph_city", {
+      br: () => <br />,
+      cityName: city.nom_ville,
+      cityAdjective: city.adjectif_ville,
+      iconicPlace: city.lieu_emblematique,
+    }),
+
+    alt: t("HowTo.alt"),
+    button: t("HowTo.button_text"),
+  },
+  Faq: {
+    title: t("Faq.title"),
+
+    Question1: {
+      title: t.rich("Faq.Question1.title_city", {
+        cityName: city.nom_ville,
+      }),
+      paragraph: t.rich("Faq.Question1.paragraph_city", {
+        cityName: city.nom_ville,
+        cityAdjective: city.adjectif_ville,
+      }),
+    },
+
+    Question2: {
+      title: t.rich("Faq.Question2.title_city", {
+        cityName: city.nom_ville,
+      }),
+      paragraph: t.rich("Faq.Question2.paragraph_city", {
+        localEvent: city.evenement_local,
+        cityName: city.nom_ville,
+        br: () => <br />,
+      }),
+    },
+    Question3: {
+      title: t.rich("Faq.Question3.title_city", {
+        cityName: city.nom_ville,
+      }),
+      paragraph: t.rich("Faq.Question3.paragraph_city", {
+        link: (chunks) => (
+          <Link href={`${city.country.slug}/${city.slug}/services/luxury-vtc`}>
+            {chunks}
+          </Link>
+        ),
+        cityName: city.nom_ville,
+        cityAdjective: city.adjectif_ville,
+      }),
+    },
+    Question4: {
+      title: t("Faq.Question4.title"),
+      paragraph: t("Faq.Question4.paragraph"),
     },
   },
 });

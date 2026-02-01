@@ -8,6 +8,13 @@ import SubHero from "@/app/components/services-page/SubHero";
 import { getElements } from "@/app/lib/wedding-chauffeur/copywriting-wedding-chauffeur";
 import { getTranslations } from "next-intl/server";
 import styles from "@/app/styles/services-page/wedding-chauffeur.module.css";
+import { Noto_Serif_Display } from "next/font/google";
+
+const noto = Noto_Serif_Display({
+  subsets: ["latin"],
+  weight: ["600"],
+  style: ["italic"],
+});
 
 export default async function WeddingChauffeurPage() {
   const t = await getTranslations("Services.Wedding-chauffeur");
@@ -55,6 +62,67 @@ export default async function WeddingChauffeurPage() {
           <Argument
             title={elements.Options.PhotoShoot.title}
             paragraph={elements.Options.PhotoShoot.paragraph}
+          />
+        </div>
+      </section>
+      <section className={styles.why}>
+        <ComplementaryCard
+          image={"/arguments/icon-complementary-services.svg"}
+          width={140}
+          height={150}
+          alt={elements.Why.PremiumAddons.alt}
+          title={elements.Why.PremiumAddons.title}
+          paragraph={elements.Why.PremiumAddons.paragraph}
+          maxWidth={"715px"}
+        />
+        <ComplementaryCard
+          image={
+            "/pages-services/wedding-chauffeur/icon-limousine-wedding-chauffeur.svg"
+          }
+          width={213}
+          height={150}
+          alt={elements.Why.WhyChoose.alt}
+          title={elements.Why.WhyChoose.title}
+          paragraph={elements.Why.WhyChoose.paragraph}
+          maxWidth={"715px"}
+        />
+      </section>
+      <section className={styles.howTo}>
+        <ComplementaryCard
+          image={"/pages-services/wedding-chauffeur/icon-booking.svg"}
+          width={213}
+          height={150}
+          alt={elements.HowTo.alt}
+          title={elements.HowTo.title}
+          paragraph={elements.HowTo.paragraph}
+          maxWidth={"715px"}
+          button={elements.HowTo.button}
+          link={"/contact"}
+        />
+      </section>
+      <section className={styles.faqContainer}>
+        <h2 className={noto.className}>{elements.Faq.title}</h2>
+        <span className={styles.separator} />
+        <div className={styles.faq}>
+          <Argument
+            title={elements.Faq.Question1.title}
+            paragraph={elements.Faq.Question1.paragraph}
+            maxWidth={"520px"}
+          />
+          <Argument
+            title={elements.Faq.Question2.title}
+            paragraph={elements.Faq.Question2.paragraph}
+            maxWidth={"520px"}
+          />
+          <Argument
+            title={elements.Faq.Question3.title}
+            paragraph={elements.Faq.Question3.paragraph}
+            maxWidth={"520px"}
+          />
+          <Argument
+            title={elements.Faq.Question4.title}
+            paragraph={elements.Faq.Question4.paragraph}
+            maxWidth={"520px"}
           />
         </div>
       </section>
