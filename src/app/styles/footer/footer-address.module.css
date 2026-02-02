@@ -1,0 +1,32 @@
+.footerAddressContainer {
+  width: 100%;
+  height: 380px;
+  display: flex;
+  align-items: center;
+  background: url("/footer/bg-footer-address.svg");
+  background-size: cover;
+  background-position: center;
+}
+
+.address {
+  margin-left: 115px;
+
+  p {
+    font-size: 25px;
+    a {
+      color: #fff;
+      text-decoration: none;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .footerAddressContainer {
+    justify-content: center;
+    padding: 0 30px;
+  }
+
+  .address {
+    margin: 0;
+  }
+}
