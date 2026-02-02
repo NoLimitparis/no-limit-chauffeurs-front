@@ -90,23 +90,23 @@ export default async function sitemap() {
     return cities.flatMap((city) => {
       return [
         {
-          url: `${SITE_URL}/${locale}/${city.country.slug}/${city.slug}/airport-transfer`,
+          url: `${SITE_URL}/${locale}/${city.country.slug}/${city.slug}/services/airport-transfer`,
           lastModified: new Date(),
         },
         {
-          url: `${SITE_URL}/${locale}/${city.country.slug}/${city.slug}/private-chauffeur`,
+          url: `${SITE_URL}/${locale}/${city.country.slug}/${city.slug}/services/private-chauffeur`,
           lastModified: new Date(),
         },
         {
-          url: `${SITE_URL}/${locale}/${city.country.slug}/${city.slug}/hourly-chauffeur`,
+          url: `${SITE_URL}/${locale}/${city.country.slug}/${city.slug}/services/hourly-chauffeur`,
           lastModified: new Date(),
         },
         {
-          url: `${SITE_URL}/${locale}/${city.country.slug}/${city.slug}/wedding-chauffeur`,
+          url: `${SITE_URL}/${locale}/${city.country.slug}/${city.slug}/services/wedding-chauffeur`,
           lastModified: new Date(),
         },
         {
-          url: `${SITE_URL}/${locale}/${city.country.slug}/${city.slug}/luxury-vtc`,
+          url: `${SITE_URL}/${locale}/${city.country.slug}/${city.slug}/services/luxury-vtc`,
           lastModified: new Date(),
         },
       ];
