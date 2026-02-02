@@ -1,0 +1,122 @@
+const SITE_URL = process.env.SITE_URL;
+const STRAPI_URL = process.env.STRAPI_URL;
+
+export default async function sitemap() {
+  const LOCALES = ["en"];
+
+  //Pages statiques
+
+  const staticUrls = LOCALES.flatMap((locale) => {
+    return [
+      {
+        url: SITE_URL,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/prices`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/contact`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/terms-and-conditions`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/services/wedding-chauffeur`,
+        lastModified: new Date(),
+      },
+
+      {
+        url: `${SITE_URL}/${locale}/services/airport-transfer`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/services/private-chauffeur`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/services/hourly-chauffeur`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/services/luxury-vtc`,
+        lastModified: new Date(),
+      },
+    ];
+  });
+
+  // Pages pays
+
+  const countriesRes = await fetch(`${STRAPI_URL}/api/countries`, {
+    next: { revalidate: 3600 },
+  });
+  const countriesData = await countriesRes.json();
+  const countries = countriesData.data;
+
+  const countriesPages = LOCALES.flatMap((locale) => {
+    return countries.flatMap((country) => {
+      return [
+        {
+          url: `${SITE_URL}/${locale}/${country.slug}`,
+          lastModified: new Date(),
+        },
+      ];
+    });
+  });
+
+  //Pages villes
+
+  const citiesRes = await fetch(`${STRAPI_URL}/api/cities?populate=*`, {
+    next: { revalidate: 3600 },
+  });
+  const citiesData = await citiesRes.json();
+  const cities = citiesData.data;
+
+  const citiesPage = LOCALES.flatMap((locale) => {
+    return cities.flatMap((city) => {
+      return [
+        {
+          url: `${SITE_URL}/${locale}/${city.country.slug}/${city.slug}`,
+          lastModified: new Date(),
+        },
+      ];
+    });
+  });
+
+  const cityServicesPages = LOCALES.flatMap((locale) => {
+    return cities.flatMap((city) => {
+      return [
+        {
+          url: `${SITE_URL}/${locale}/${city.country.slug}/${city.slug}/airport-transfer`,
+          lastModified: new Date(),
+        },
+        {
+          url: `${SITE_URL}/${locale}/${city.country.slug}/${city.slug}/private-chauffeur`,
+          lastModified: new Date(),
+        },
+        {
+          url: `${SITE_URL}/${locale}/${city.country.slug}/${city.slug}/hourly-chauffeur`,
+          lastModified: new Date(),
+        },
+        {
+          url: `${SITE_URL}/${locale}/${city.country.slug}/${city.slug}/wedding-chauffeur`,
+          lastModified: new Date(),
+        },
+        {
+          url: `${SITE_URL}/${locale}/${city.country.slug}/${city.slug}/luxury-vtc`,
+          lastModified: new Date(),
+        },
+      ];
+    });
+  });
+
+  return [
+    ...staticUrls,
+    ...countriesPages,
+    ...citiesPage,
+    ...cityServicesPages,
+  ];
+}
