@@ -7,7 +7,6 @@ import MobileButton from "../components/layout/MobileButton";
 import MobileMenu from "../components/layout/MobileMenu";
 import Footer from "../components/footer/Footer";
 import CookieBanner from "../components/cookie-banner/CookieBanner";
-import Script from "next/script";
 import GoogleAnalytics from "../components/GoogleAnalytics/GoogleAnalytcis";
 
 export const metadata = {
@@ -24,18 +23,6 @@ export default async function LocaleLayout({ children, params }) {
 
   return (
     <NextIntlClientProvider locale={locale} messages={messages}>
-      <head>
-        <Script
-          src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA_ID}`}
-          strategy="afterInteractive"
-        />
-        <Script id="ga-init" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-          `}
-        </Script>
-      </head>
       <header>
         <Navbar />
       </header>
