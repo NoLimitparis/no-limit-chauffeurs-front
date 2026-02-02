@@ -94,18 +94,21 @@ export default function ContactForm() {
             onChange={(e) => setName(e.target.value)}
             type={"text"}
             label={t("label_firstname")}
+            required
           />
           <Input
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             type={"text"}
             label={t("label_phone")}
+            required
           />
           <Input
             value={mail}
             onChange={(e) => setMail(e.target.value)}
             type={"email"}
             label={t("label_email")}
+            required
           />
           <DateInput
             selected={selectedDate}
@@ -117,6 +120,7 @@ export default function ContactForm() {
             onChange={(e) => setArrivalLocation(e.target.value)}
             type={"text"}
             label={t("label_arrival_location")}
+            required
           />
           <Input
             value={trainNumber}
@@ -131,12 +135,14 @@ export default function ContactForm() {
             onChange={(e) => setNumberOfPassengers(e.target.value)}
             type={"number"}
             label={t("label_passengers")}
+            required
           />
           <Input
             value={vehicleType}
             onChange={(e) => setVehicleType(e.target.value)}
             type={"text"}
             label={t("label_vehicle_type")}
+            required
           />
           <div className={`${styles.textArea} ${montserrat.className}`}>
             <span>{t("label_additional_details")}</span>
