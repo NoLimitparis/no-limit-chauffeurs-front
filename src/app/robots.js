@@ -1,5 +1,5 @@
 export default function robots() {
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL;
+  const SITE = process.env.SITE_URL;
 
   return {
     rules: {
@@ -7,6 +7,6 @@ export default function robots() {
       allow: "/",
       disallow: ["/api", "/_next"],
     },
-    sitemap: `${baseUrl}/sitemap.xml`,
+    sitemap: `${SITE}/sitemap.xml`,
   };
 }

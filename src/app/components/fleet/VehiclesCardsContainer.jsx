@@ -6,7 +6,8 @@ export default async function VehiclesCardsContainer() {
   const locale = await getLocale();
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/vehicles?locale=${locale}&populate=*`
+    `${process.env.NEXT_PUBLIC_API_URL}/api/vehicles?locale=${locale}&populate=*`,
+    { next: { revalidate: 3600 } },
   );
   const data = await res.json();
   const vehicles = data.data;

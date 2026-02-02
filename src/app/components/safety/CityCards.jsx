@@ -7,7 +7,8 @@ export default async function CityCards({ params }) {
   const locale = await getLocale();
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?locale=${locale}&filters[country][slug][$eq]=${country}&filters[slug][$ne]=${city}&populate=*`
+    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?locale=${locale}&filters[country][slug][$eq]=${country}&filters[slug][$ne]=${city}&populate=*`,
+    { next: { revalidate: 3600 } },
   );
   const data = await res.json();
   const cities = data.data;
