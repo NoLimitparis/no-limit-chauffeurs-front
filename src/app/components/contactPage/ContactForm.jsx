@@ -35,6 +35,10 @@ export default function ContactForm() {
     e.preventDefault();
     setLoading(true);
 
+    const strapiUrl =
+      process.env.NEXT_PUBLIC_API_URL ??
+      "https://wise-treasure-6a6758646d.strapiapp.com";
+
     try {
       const payload = {
         prenom: name,
@@ -50,16 +54,13 @@ export default function ContactForm() {
         details,
       };
 
-      const res = await fetch(
-        `${process.env.NEXT_PUBLIC_API_URL}/api/messages`,
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify({ data: payload }),
+      const res = await fetch(`${strapiUrl}/api/messages`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
         },
-      );
+        body: JSON.stringify({ data: payload }),
+      });
 
       if (!res.ok) {
         throw new Error("Erreur lors de l’envoi");
