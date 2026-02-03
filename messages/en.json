@@ -705,5 +705,11 @@
         }
       }
     }
+  },
+
+  "TermsAndConditions": {
+    "Hero": {
+      "title": "Cookie & Privacy policy"
+    }
   }
 }
