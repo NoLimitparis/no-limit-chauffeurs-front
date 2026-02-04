@@ -710,6 +710,144 @@
   "TermsAndConditions": {
     "Hero": {
       "title": "Cookie & Privacy policy"
+    },
+    "CookiePolicy": {
+      "title": "Cookie Policy",
+      "subtitle": "This cookie policy was last updated on January 31, 2026 and applies to citizens and legal permanent residents of the European Economic Area and the United Kingdom.",
+
+      "Introduction": {
+        "title": "1. Introduction",
+        "paragraph": "The website www.nolimitchauffeur.com (hereinafter: the website) uses cookies and other related technologies (for convenience, all such technologies are referred to as cookies). Cookies are also placed by third parties we have engaged. In the document below, we inform you about the use of cookies on our website."
+      },
+
+      "WhatIsCookie": {
+        "title": "2. What is a cookie?",
+        "paragraph": "A cookie is a small, simple file that is sent along with pages of this website and stored by your browser on the hard drive of your computer or another device. The information stored therein may be sent back to our servers or to the servers of the relevant third parties during a subsequent visit."
+      },
+
+      "WhatIsScript": {
+        "title": "3. What is a script?",
+        "paragraph": "A script is a piece of code used to make our website function properly and interactively. This code is executed on our server or on your device."
+      },
+
+      "WhatIsWebBeacon": {
+        "title": "4. What is a web beacon?",
+        "paragraph": "A web beacon (or pixel tag) is a small, invisible piece of text or image on a website, used to monitor traffic on a website. To do this, various data about you is stored using web beacons."
+      },
+      "Cookies": {
+        "principal_title": "5. Cookies",
+        "subtitle1": "5.1 Technical or functional cookies",
+        "paragraph1": "Some cookies ensure that certain parts of the website work properly and that your user preferences remain known. By placing functional cookies, we make it easier for you to visit our website. This way, you do not need to repeatedly enter the same information when visiting our website. We may place these cookies without your consent.",
+        "subtitle2": "5.2 Statistical cookies",
+        "paragraph2": "We use statistical cookies to optimize the website experience for our users. With these statistical cookies, we obtain insights into the usage of our website. We ask your permission to place statistical cookies.",
+        "subtitle3": "5.3 Marketing/tracking cookies",
+        "paragraph3": "Marketing/tracking cookies are cookies or any other form of local storage, used to create user profiles to display advertising or to track the user on this website or across several websites for similar marketing purposes."
+      },
+
+      "CookiesPlaced": {
+        "title": "6. Cookies placed",
+        "paragraph": "Google Analytics (GA4) <br></br> Purpose: To collect anonymous statistics about how visitors use our website <br></br> Type: Statistical cookies <br></br> Retention period: Up to 2 years"
+      },
+      "Consent": {
+        "title": "7. Consent",
+        "paragraph": "When you visit our website for the first time, we will show you a pop-up with an explanation about cookies. As soon as you click on Save preferences, you consent to us using the categories of cookies and plug-ins you selected in the pop-up, as described in this cookie policy. You can disable the use of cookies via your browser, but please note that our website may no longer work properly."
+      },
+
+      "Rights": {
+        "title": "8. Your rights regarding personal data",
+        "subtitle": "You have the following rights with respect to your personal data:",
+        "li1": "<strong>Right to know:</strong> You have the right to know why your personal data is needed, what will happen to it, and how long it will be retained.",
+        "li2": "<strong>Right of access:</strong> You have the right to access your personal data that is known to us.",
+        "li3": "<strong>Right to rectification:</strong> You have the right to supplement, correct, have deleted, or block your personal data whenever you wish.",
+        "li4": "<strong>Right to withdraw consent:</strong> If you give us your consent to process your data, you have the right to revoke that consent and to have your personal data deleted.",
+        "li5": "<strong>Right to data portability:</strong> You have the right to request all your personal data from the controller and transfer it in its entirety to another controller.",
+        "li6": "<strong>Right to object:</strong> You may object to the processing of your data. We comply with this, unless there are justified grounds for processing.",
+        "paragraph": "To exercise these rights, please contact us. Please refer to the contact details at the bottom of this cookie policy. If you have a complaint about how we handle your data, we would like to hear from you, but you also have the right to submit a complaint to the supervisory authority (the Data Protection Authority)."
+      },
+
+      "EnablingDisabling": {
+        "title": "9. Enabling/disabling and deleting cookies",
+        "paragraph": "You can use your internet browser to automatically or manually delete cookies. You can also specify that certain cookies may not be placed. Another option is to change the settings of your internet browser so that you receive a message each time a cookie is placed. For more information about these options, please refer to the instructions in the Help section of your browser.<br></br><br></br>Please note that our website may not work properly if all cookies are disabled. If you delete the cookies in your browser, they will be placed again after your consent when you revisit our website."
+      },
+
+      "ContactDetails": {
+        "title": "10. Contact details",
+        "paragraph": "For questions and/or comments about our cookie policy and this statement, please contact us using the following contact details:<br></br>NO LIMIT PARIS Website: <link1>www.nolimitchauffeur.com</link1><br></br>Email: <link2>contact@nls.cab</link2><br></br>Phone: <link3>+33 6 68 36 54 18</link3>"
+      }
+    },
+
+    "LegalNotice": {
+      "title": "Legal Notice",
+
+      "Publisher": {
+        "title": "Website Publisher",
+        "li1": "This website is published by:",
+        "li2": "NO LIMIT PARIS",
+        "li3": "Legal form: SASU",
+        "li4": "Share capital: €15,000.00",
+        "li5": "Registered office: 5 rue Guy de Maupassant, 75016 Paris, France",
+        "li6": "SIREN: 848 231 726",
+        "li7": "SIRET: 848 231 726 00029",
+        "li8": "VAT Number: FR03848231726",
+        "li9": "RCS Paris: 848 231 726 NAF",
+        "li10": "Code: 49.32Z (Passenger transport by taxis)",
+        "li11": "Email: contact@nls.cab Phone: +33 6 68 36 54 18",
+        "li12": "This website is published by:",
+        "li13": "Publication Director: Yann Ruchpaul, President"
+      },
+
+      "Hosting": {
+        "title": "Hosting Provider",
+        "paragraph": "OVH SAS 2 rue Kellermann 59100 Roubaix, France Phone: +33 9 72 10 10 07 Website: www.ovh.com"
+      },
+
+      "WebsitePurpose": {
+        "title": "Website Purpose",
+        "paragraph": "The website nolimitchauffeur.com aims to present the chauffeur-driven car services offered by NO LIMIT PARIS. It allows visitors to learn about our services, request quotes, and make reservations. Any use of this website constitutes acceptance of these legal notices."
+      },
+
+      "IntellectualProperty": {
+        "title": "Intellectual Property",
+        "paragraph": "All content on this website (texts, images, videos, graphics, code, logo, etc.) is protected by intellectual property law and remains the exclusive property of NO LIMIT PARIS, unless otherwise stated. Any unauthorized reproduction or use is strictly prohibited."
+      },
+
+      "PersonalData": {
+        "title": "Personal Data Collection",
+        "subtitle": "As part of its business activities, the website nolimitchauffeur.com may collect certain personal data through contact and booking forms (name, email, phone number, pickup/drop-off addresses, etc.).<br></br><br></br>",
+        "title_list": "This data is processed solely to:<br></br>",
+        "li1": "Respond to inquiries",
+        "li2": "Process and manage reservations",
+        "li3": "Provide chauffeur services",
+        "li4": "Conduct marketing analysis (Google Analytics)",
+        "end": "<br></br><br></br>This information will never be used for purposes other than those specified above."
+      },
+
+      "DataController": {
+        "title": "Data Controller",
+        "paragraph": "NO LIMIT PARIS Email: contact@nls.cab"
+      },
+
+      "Compliance": {
+        "title": "GDPR Compliance",
+        "paragraph": "In accordance with the General Data Protection Regulation (GDPR), you have the right to access, rectify, object to, delete, and transfer your personal data. To exercise your rights, please contact: contact@nls.cab<br></br><br></br>No data is transferred or sold to third parties."
+      },
+      "Cookies": {
+        "title": "Cookies",
+        "title_list": "Cookies may be automatically installed during your browsing in order to:<br></br>",
+        "li1": "Measure website traffic (Google Analytics)",
+        "li2": "Facilitate your navigation",
+        "li3": "Improve user experience",
+        "end": "<br></br><br></br>An information banner allows you to manage your consent upon your first visit. You may also modify your preferences in your browser settings."
+      },
+      "ExternalLinks": {
+        "title": "External Links",
+        "paragraph": "This website may contain links to other websites. NO LIMIT PARIS disclaims any responsibility for their content or privacy policy."
+      },
+
+      "Liability": {
+        "title": "Liability",
+        "paragraph": "Despite the care taken in updating and ensuring the reliability of the content, NO LIMIT PARIS cannot be held responsible for errors, omissions, or malfunctions related to the use of this website."
+      }
     }
   }
 }

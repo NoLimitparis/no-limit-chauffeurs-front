@@ -1,0 +1,52 @@
+.LegalNoticeContainer {
+  display: flex;
+  flex-direction: column;
+  max-width: 835px;
+  gap: 26px;
+
+  h2 {
+    font-size: 50px;
+  }
+}
+
+.LegalNotice {
+  display: flex;
+  flex-direction: column;
+  gap: 46px;
+}
+
+.sectionList {
+  h3 {
+    font-size: 25px;
+  }
+
+  ul {
+    margin-left: 25px;
+  }
+
+  li::marker {
+    font-size: 10px;
+  }
+}
+
+.separator {
+  width: 100%;
+  height: 2px;
+  background: #000;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+
+  h3 {
+    font-size: 25px;
+  }
+
+  ul {
+    margin-left: 25px;
+  }
+  li::marker {
+    font-size: 10px;
+  }
+}
