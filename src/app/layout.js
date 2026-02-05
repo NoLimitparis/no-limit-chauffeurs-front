@@ -2,11 +2,14 @@ import "@/app/styles/globals.css";
 import { NextIntlClientProvider } from "next-intl";
 import { MobileMenuContextProvider } from "./contexts/MobileMenuContext";
 import Script from "next/script";
+import { getLocale } from "next-intl/server";
 
-export default function RootLayout({ children }) {
+export default async function RootLayout({ children }) {
+  const locale = await getLocale();
+
   return (
-    <html>
-      <NextIntlClientProvider>
+    <NextIntlClientProvider>
+      <html lang={locale}>
         <MobileMenuContextProvider>
           <head>
             <Script
@@ -22,7 +25,7 @@ export default function RootLayout({ children }) {
           </head>
           <body>{children}</body>
         </MobileMenuContextProvider>
-      </NextIntlClientProvider>
-    </html>
+      </html>
+    </NextIntlClientProvider>
   );
 }
