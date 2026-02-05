@@ -14,13 +14,16 @@ export default async function FooterMenu() {
     <div className={styles.footerMenu}>
       <FooterServicesMenu />
       <FooterDestinationsMenu />
-      <ul className={`${styles.menu} ${montserrat.className}`}>
+      {/* 
+            <ul className={`${styles.menu} ${montserrat.className}`}>
         <li>
           <Link href={"/prices"}>
             <strong>Prices</strong>
           </Link>
         </li>
       </ul>
+      
+      */}
     </div>
   );
 }
