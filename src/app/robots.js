@@ -1,5 +1,5 @@
 export default function robots() {
-  const SITE = process.env.SITE_URL ?? "http://nolimitchauffeur.com";
+  const SITE = process.env.SITE_URL ?? "https://nolimitchauffeur.com";
 
   return {
     rules: {
