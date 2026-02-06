@@ -124,7 +124,7 @@ export const getElements = (t, city) => ({
         br: () => <br />,
         link: (chunks) => (
           <Link
-            href={`${city.country.slug}/${city.slug}/services/private-chauffeur`}
+            href={`/${city.country.slug}/${city.slug}/services/private-chauffeur`}
           >
             {chunks}
           </Link>
@@ -178,7 +178,7 @@ export const getElements = (t, city) => ({
       }),
       paragraph: t.rich("Faq.Question3.paragraph_city", {
         link: (chunks) => (
-          <Link href={`${city.country.slug}/${city.slug}/services/luxury-vtc`}>
+          <Link href={`/${city.country.slug}/${city.slug}/services/luxury-vtc`}>
             {chunks}
           </Link>
         ),
