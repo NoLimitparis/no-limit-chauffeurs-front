@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 import styles from "@/app/styles/cookie-banner/cookie-banner.module.css";
 import Image from "next/image";
 import { Montserrat } from "next/font/google";
-import { useRouter } from "next/router";
+import { useRouter } from "next/navigation";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
