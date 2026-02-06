@@ -14,15 +14,15 @@ export default function GoogleAnalytics() {
 
     const consent = getCookieConsentValue();
 
-    if (consent !== "true") return;
+    if (consent === "true") {
+      window.gtag("consent", "update", {
+        analytics_storage: "granted",
+      });
 
-    window.gtag("consent", "update", {
-      analytics_storage: "granted",
-    });
-
-    window.gtag("event", "page_view", {
-      page_path: pathname,
-    });
+      window.gtag("config", GA_ID, {
+        page_path: pathname,
+      });
+    }
   }, [pathname]);
 
   return null;

@@ -14,6 +14,14 @@ const montserrat = Montserrat({
 export default function CookieBanner() {
   const t = useTranslations("Home");
 
+  const handleAccept = () => {
+    if (typeof window !== "undefined" && window.gtag) {
+      window.gtag("consent", "update", {
+        analytics_storage: "granted",
+      });
+    }
+  };
+
   return (
     <CookieConsent
       cookieName="cookie-consent"
@@ -21,6 +29,7 @@ export default function CookieBanner() {
       enableDeclineButton
       buttonText={t("Cookies.cookie_accept_all")}
       declineButtonText={t("Cookies.cookie_decline_all")}
+      onAccept={handleAccept}
       containerClasses={styles.container}
       buttonClasses={`${styles.acceptButton} ${montserrat.className}`}
       buttonWrapperClasses={`${styles.buttonsContainer} ${montserrat.className}`}
