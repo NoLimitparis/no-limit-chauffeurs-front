@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import styles from "@/app/styles/cookie-banner/cookie-banner.module.css";
 import Image from "next/image";
 import { Montserrat } from "next/font/google";
+import { useRouter } from "next/router";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -14,12 +15,14 @@ const montserrat = Montserrat({
 export default function CookieBanner() {
   const t = useTranslations("Home");
 
+  const router = useRouter();
+
   const handleAccept = () => {
-    if (typeof window !== "undefined" && window.gtag) {
-      window.gtag("consent", "update", {
-        analytics_storage: "granted",
-      });
-    }
+    router.refresh();
+  };
+
+  const handleDecline = () => {
+    router.refresh();
   };
 
   return (
@@ -27,9 +30,10 @@ export default function CookieBanner() {
       cookieName="cookie-consent"
       disableStyles
       enableDeclineButton
+      onAccept={handleAccept}
+      onDecline={handleDecline}
       buttonText={t("Cookies.cookie_accept_all")}
       declineButtonText={t("Cookies.cookie_decline_all")}
-      onAccept={handleAccept}
       containerClasses={styles.container}
       buttonClasses={`${styles.acceptButton} ${montserrat.className}`}
       buttonWrapperClasses={`${styles.buttonsContainer} ${montserrat.className}`}
