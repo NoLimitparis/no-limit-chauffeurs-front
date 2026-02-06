@@ -14,10 +14,6 @@ export default async function sitemap() {
         lastModified: new Date(),
       },
       {
-        url: `${SITE_URL}/${locale}/prices`,
-        lastModified: new Date(),
-      },
-      {
         url: `${SITE_URL}/${locale}/contact`,
         lastModified: new Date(),
       },

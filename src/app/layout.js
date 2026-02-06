@@ -4,6 +4,7 @@ import { MobileMenuContextProvider } from "./contexts/MobileMenuContext";
 import { getLocale } from "next-intl/server";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import { cookies } from "next/headers";
+import Script from "next/script";
 
 export default async function RootLayout({ children }) {
   const locale = await getLocale();
