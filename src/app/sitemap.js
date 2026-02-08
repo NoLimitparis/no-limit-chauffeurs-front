@@ -10,7 +10,7 @@ export default async function sitemap() {
   const staticUrls = LOCALES.flatMap((locale) => {
     return [
       {
-        url: SITE_URL,
+        url: `${SITE_URL}/${locale}`,
         lastModified: new Date(),
       },
       {
