@@ -38,6 +38,11 @@ export default async function LegalNotice() {
             <li>{t("Publisher.li11")}</li>
             <li>{t("Publisher.li12")}</li>
             <li>{t("Publisher.li13")}</li>
+            <li>
+              {t.rich("Publisher.li14", {
+                strong: (chunks) => <strong>{chunks}</strong>,
+              })}
+            </li>
           </ul>
         </div>
         <span className={styles.separator}></span>
