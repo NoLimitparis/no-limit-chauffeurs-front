@@ -3,6 +3,8 @@
   height: 380px;
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 110px;
   background: url("/footer/bg-footer-address.svg");
   background-size: cover;
   background-position: center;
@@ -21,12 +23,24 @@
 }
 
 @media screen and (max-width: 768px) {
-  .footerAddressContainer {
-    justify-content: center;
-    padding: 0 30px;
-  }
-
   .address {
     margin: 0;
+    width: 342px;
+
+    p {
+      font-size: 20px;
+    }
+  }
+
+  .footerAddressContainer {
+    justify-content: center;
+  }
+}
+
+@media screen and (max-width: 1280px) {
+  .footerAddressContainer {
+    gap: 50px;
+    height: auto;
+    padding: 50px 30px;
   }
 }

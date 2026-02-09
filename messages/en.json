@@ -197,7 +197,7 @@
         },
         "terms": {
           "title": "Terms and conditions <br></br> & Privacy policy",
-          "link1": "Terms and conditions of use ",
+          "link1": "Termes and conditions of use",
           "link2": "Personal Data Protection Policy",
           "link3": "Sitemap"
         },
@@ -210,6 +210,11 @@
           "title": "Partner",
           "alt_nla": "Logo of the National Limousine Association"
         }
+      },
+
+      "Address": {
+        "paris_address": "<strong>No Limit Chauffeur : Paris office</strong><br></br>5 Rue Guy De Maupassant<br></br>Paris, 75016",
+        "riviera_address": "<strong>No Limit Chauffeur : French Riviera office</strong><br></br>Le Forum, 33 boulevard du Général Leclerc, <br></br>06240 Beausoleil"
       }
     }
   },

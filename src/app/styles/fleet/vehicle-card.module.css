@@ -100,6 +100,6 @@
 
 @media screen and (max-width: 400px) {
   .cardContainer {
-    width: 341px;
+    width: calc(341px - 17.5px);
   }
 }
