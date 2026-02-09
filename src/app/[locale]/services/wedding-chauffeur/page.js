@@ -16,6 +16,19 @@ const noto = Noto_Serif_Display({
   style: ["italic"],
 });
 
+export const generateMetadata = async () => {
+  const t = await getTranslations("Services.Wedding-chauffeur.metadata");
+
+  return {
+    title: t("metatitle"),
+    description: t("metadescription"),
+
+    alternates: {
+      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/services/wedding-chauffeur`,
+    },
+  };
+};
+
 export default async function WeddingChauffeurPage() {
   const t = await getTranslations("Services.Wedding-chauffeur");
 

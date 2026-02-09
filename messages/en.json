@@ -609,6 +609,12 @@
       }
     },
     "Wedding-chauffeur": {
+      "metadata": {
+        "metatitle": "Wedding Chauffeur Car Rental – Luxury Car & Private Driver",
+        "metadescription": "Arrive in style on your wedding day with No Limit Chauffeur. Elegant vehicles, attentive drivers and seamless coordination for an unforgettable celebration.",
+        "metatitle_city": "Wedding Chauffeur Car Rental {cityName} – Luxury Car & Private Driver",
+        "metadescription_city": "Make your {cityName} wedding unforgettable with elegant chauffeur service. Luxury vehicles, attentive drivers, and seamless coordination for your special day."
+      },
       "Hero": {
         "title": "Wedding chauffeur car rental",
         "title_city": "Wedding chauffeur car rental in {cityName}",
