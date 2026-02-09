@@ -1,8 +1,8 @@
 .footerMenu {
   display: flex;
   gap: 120px;
-  margin-left: 155px;
   width: 100%;
+  padding-left: 155px;
 }
 
 .menu {
@@ -32,5 +32,12 @@
 
   .menu {
     width: 244px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .footerMenu {
+    padding-left: 0;
+    justify-content: center;
   }
 }
