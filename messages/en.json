@@ -66,13 +66,13 @@
       },
 
       "LuxuryVtcService": {
-        "title": "Luxury VTC service",
+        "title": "Limousine service",
         "description": "Enjoy the freedom of on-demand rides, enhanced by the excellence of luxury vehicles and professional chauffeurs.",
         "description_country": "Enjoy the freedom of on-demand rides across {country}, enhanced by the excellence of {countryAdjective} luxury vehicles and professional chauffeurs.",
-        "description_city": "Enjoy on-demand rides across {cityName} with our luxury VTC service, offering premium vehicles and professional chauffeurs.",
-        "alt": "Luxury VTC service icon with a premium car and stars",
-        "button_cta": "Luxury VTC service",
-        "button_cta_city": "Luxury VTC service in {city}"
+        "description_city": "Enjoy on-demand rides across {cityName} with our limousine service, offering premium vehicles and professional chauffeurs.",
+        "alt": "Limousine service icon with a premium car and stars",
+        "button_cta": "Limousine service",
+        "button_cta_city": "Limousine service in {city}"
       },
 
       "WeddingChauffeur": {
@@ -182,7 +182,7 @@
         "li_airport_transfer": "Airport transfer",
         "li_hourly_chauffeur": "Hourly chauffeur service",
         "li_private_chauffeur": "Private chauffeur",
-        "li_luxury_vtc": "Luxury VTC service",
+        "li_luxury_vtc": "Limousine service",
         "li_wedding_chauffeur": "Wedding chauffeur",
         "title_destinations": "Our destinations"
       },
