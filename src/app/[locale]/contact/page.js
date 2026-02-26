@@ -1,5 +1,7 @@
 import HeroContact from "@/app/components/hero/HeroContact";
 import { getLocale } from "next-intl/server";
+import { FormPopUpProvider } from "@/app/contexts/FormPopUpContext";
+import PopUp from "@/app/components/contactPage/PopUp";
 
 export const generateMetadata = async () => {
   const locale = await getLocale();
@@ -15,8 +17,11 @@ export const generateMetadata = async () => {
 
 export default function contactPage() {
   return (
-    <main>
-      <HeroContact />
-    </main>
+    <FormPopUpProvider>
+      <main>
+        <PopUp />
+        <HeroContact />
+      </main>
+    </FormPopUpProvider>
   );
 }

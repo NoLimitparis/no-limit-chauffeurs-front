@@ -1,0 +1,44 @@
+.popupOverlay {
+  display: none;
+  position: fixed;
+  z-index: 300;
+  width: 100svw;
+  height: 100svh;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.popupContainer {
+  width: 395px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  padding: 40px 0;
+  background: #00000099;
+  backdrop-filter: blur(30);
+  border: 2px solid #fff;
+  border-radius: 30px;
+
+  p {
+    font-size: 18px;
+    max-width: 275px;
+    text-align: center;
+    color: #fff;
+  }
+}
+
+.cta {
+  all: unset;
+  padding: 10px 30px;
+  background: #00000099;
+  backdrop-filter: blur(30);
+  border-radius: 40px;
+  color: #fff;
+  border: 2px solid #fff;
+  cursor: pointer;
+
+  &:hover {
+    border: 2px solid #fff;
+  }
+}

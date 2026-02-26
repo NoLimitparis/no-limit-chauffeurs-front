@@ -6,6 +6,7 @@ import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import Input from "./Input";
 import DateInput from "./DateInput";
 import { useState } from "react";
+import { usePopUp } from "@/app/contexts/FormPopUpContext";
 
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
@@ -19,6 +20,7 @@ const montserrat = Montserrat({
 
 export default function ContactForm() {
   const t = useTranslations("ContactPage");
+  const { setIsOpenPopUp, isOpenPopUp } = usePopUp();
 
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
@@ -79,6 +81,7 @@ export default function ContactForm() {
       console.error("Submit error:", error);
     } finally {
       setLoading(false);
+      setIsOpenPopUp(true);
     }
   };
 

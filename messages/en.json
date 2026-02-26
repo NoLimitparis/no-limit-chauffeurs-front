@@ -262,7 +262,13 @@
     "WhatsApp": "Or using WhatsApp",
     "button_wa": "Contact us on WhatsApp",
     "button_send": "Send",
-    "button_loading": "Loading ..."
+    "button_loading": "Loading ...",
+
+    "PopUp": {
+      "text": "Thank you for your request. Your message has been sent.",
+      "alt": "Icon representing envelop",
+      "cta": "Close"
+    }
   },
 
   "PricesPage": {
