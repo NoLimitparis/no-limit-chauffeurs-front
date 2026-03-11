@@ -16,7 +16,7 @@ export const getElements = (t, city) => ({
       strong: (chunks) => <strong>{chunks}</strong>,
       link: (chunks) => (
         <Link
-          href={`${city.country.slug}/${city.slug}/services/hourly-chauffeur`}
+          href={`/${city.country.slug}/${city.slug}/services/hourly-chauffeur`}
         >
           {chunks}
         </Link>
