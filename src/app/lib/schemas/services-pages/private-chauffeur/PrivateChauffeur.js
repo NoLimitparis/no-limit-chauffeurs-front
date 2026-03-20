@@ -11,12 +11,12 @@ export const PrivateChauffeurSchema = async () => {
     name: "Private Chauffeur Service",
     description:
       "Dedicated private chauffeur for business travel, daily rides, and personal occasions. Professional, multilingual drivers with luxury vehicles including Mercedes-Benz and Range Rover.",
-    url: `${NEXT_PUBLIC_BASE_URL}/en/services/private-chauffeur`,
+    url: `${process.env.NEXT_PUBLIC_BASE_URL}/en/services/private-chauffeur`,
     serviceType: "Private Chauffeur",
     provider: {
       "@type": "Organization",
       name: "No Limit Chauffeur",
-      url: `${NEXT_PUBLIC_BASE_URL}`,
+      url: `${process.env.NEXT_PUBLIC_BASE_URL}`,
     },
     areaServed: countries.map((country) => ({
       "@type": "Country",

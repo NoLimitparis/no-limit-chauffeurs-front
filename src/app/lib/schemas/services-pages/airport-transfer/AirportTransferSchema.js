@@ -11,7 +11,7 @@ export const GenerateAiportTransferSchema = async () => {
     name: "Airport Transfer Service",
     description:
       "Professional airport transfer with luxury vehicles and private chauffeur. Fixed-rate pricing, flight monitoring, meet and greet at arrivals, and door-to-door service across European airports.",
-    url: `${NEXT_PUBLIC_BASE_URL}/en/services/airport-transfer`,
+    url: `${process.env.NEXT_PUBLIC_BASE_URL}/en/services/airport-transfer`,
     serviceType: "Airport Transfer",
     provider: {
       "@type": "Organization",

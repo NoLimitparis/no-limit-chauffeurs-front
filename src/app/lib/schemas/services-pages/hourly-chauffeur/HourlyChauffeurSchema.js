@@ -11,12 +11,12 @@ export const HourlyChauffeurSchema = async () => {
     name: "Hourly Chauffeur Service",
     description:
       "Flexible hourly chauffeur hire with luxury vehicles. Minimum 4-hour booking, dedicated driver on demand for business meetings, events, shopping, and city exploration.",
-    url: `${NEXT_PUBLIC_BASE_URL}/en/services/hourly-chauffeur`,
+    url: `${process.env.NEXT_PUBLIC_BASE_URL}/en/services/hourly-chauffeur`,
     serviceType: "Hourly Chauffeur",
     provider: {
       "@type": "Organization",
       name: "No Limit Chauffeur",
-      url: `${NEXT_PUBLIC_BASE_URL}`,
+      url: `${process.env.NEXT_PUBLIC_BASE_URL}`,
     },
     areaServed: countries.map((country) => ({
       "@type": "Country",

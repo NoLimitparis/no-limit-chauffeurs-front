@@ -11,12 +11,12 @@ export const WeddingChauffeurSchema = async () => {
     name: "Wedding Chauffeur Service",
     description:
       "Luxury wedding transportation with professional chauffeur. Bridal car service, guest shuttles, photo shoot transfers, and car decoration options with premium vehicles.",
-    url: `${NEXT_PUBLIC_BASE_URL}/en/services/wedding-chauffeur`,
+    url: `${process.env.NEXT_PUBLIC_BASE_URL}/en/services/wedding-chauffeur`,
     serviceType: "Wedding Transportation",
     provider: {
       "@type": "Organization",
       name: "No Limit Chauffeur",
-      url: `${NEXT_PUBLIC_BASE_URL}`,
+      url: `${process.env.NEXT_PUBLIC_BASE_URL}`,
     },
     areaServed: countries.map((country) => ({
       "@type": "Country",
