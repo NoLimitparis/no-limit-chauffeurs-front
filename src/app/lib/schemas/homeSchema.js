@@ -1,5 +1,7 @@
 export const generateHomeSchema = async () => {
-  const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/countries`);
+  const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/countries`, {
+    next: { revalidate: 3600 },
+  });
   const data = await res.json();
   const countries = data.data;
   return {
