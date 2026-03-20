@@ -11,6 +11,8 @@ import styles from "@/app/styles/services-page/airport-transfer.module.css";
 import { getElements } from "@/app/lib/airport-transfer/copywriting-airport-transfer-city";
 import Argument from "@/app/components/services-page/Argument";
 
+export const revalidate = 3600;
+
 export const generateMetadata = async ({ params }) => {
   const t = await getTranslations("Services.Airport-transfer");
   const locale = await getLocale();

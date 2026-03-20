@@ -10,6 +10,8 @@ import ComplementaryCard from "@/app/components/services-page/ComplementaryCard"
 import Argument from "@/app/components/services-page/Argument";
 import { Noto_Serif_Display } from "next/font/google";
 
+export const revalidate = 3600;
+
 export async function generateMetadata() {
   const t = await getTranslations("Services.LuxuryVtc");
   const locale = await getLocale();

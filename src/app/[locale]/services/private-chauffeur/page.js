@@ -9,6 +9,8 @@ import ComplementaryCard from "@/app/components/services-page/ComplementaryCard"
 import { getLocale } from "next-intl/server";
 import SafetyService from "@/app/components/services-page/SafetyService";
 
+export const revalidate = 3600;
+
 export async function generateMetadata() {
   const t = await getTranslations("Services.Private-chauffeur");
   const locale = await getLocale();

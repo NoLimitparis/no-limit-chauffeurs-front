@@ -10,6 +10,8 @@ import ComplementaryCard from "@/app/components/services-page/ComplementaryCard"
 import { Noto_Serif_Display } from "next/font/google";
 import Argument from "@/app/components/services-page/Argument";
 
+export const revalidate = 3600;
+
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["600"],

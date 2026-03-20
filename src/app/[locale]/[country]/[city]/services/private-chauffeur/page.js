@@ -8,6 +8,8 @@ import { getLocale, getTranslations } from "next-intl/server";
 import styles from "@/app/styles/services-page/private-chauffeur.module.css";
 import SafetyService from "@/app/components/services-page/SafetyService";
 
+export const revalidate = 3600;
+
 export const generateMetadata = async ({ params }) => {
   const t = await getTranslations("Services.Private-chauffeur");
   const locale = await getLocale();

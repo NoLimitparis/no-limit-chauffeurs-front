@@ -3,6 +3,8 @@ import { getLocale } from "next-intl/server";
 import { FormPopUpProvider } from "@/app/contexts/FormPopUpContext";
 import PopUp from "@/app/components/contactPage/PopUp";
 
+export const revalidate = 3600;
+
 export const generateMetadata = async () => {
   const locale = await getLocale();
 

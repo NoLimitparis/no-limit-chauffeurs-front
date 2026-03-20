@@ -5,6 +5,8 @@ import styles from "@/app/styles/terms-and-conditions/terms-and-conditions.modul
 import { getLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
 
+export const revalidate = 3600;
+
 export const generateMetadata = async () => {
   const locale = await getLocale();
   const t = await getTranslations("TermsAndConditions");

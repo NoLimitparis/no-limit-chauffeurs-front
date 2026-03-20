@@ -10,6 +10,8 @@ import Why from "@/app/components/why/Why";
 import { getLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 
+export const revalidate = 3600;
+
 export async function generateMetadata({ params }) {
   const { country, city } = await params;
 

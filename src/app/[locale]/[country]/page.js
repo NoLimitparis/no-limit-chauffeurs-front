@@ -11,6 +11,8 @@ import ProfessionnalsServicesContainer from "@/app/components/professionnals/Pro
 import Contact from "@/app/components/contact/Contact";
 import CityCountryCards from "@/app/components/safety/CityCountryCards";
 
+export const revalidate = 3600;
+
 export const generateMetadata = async ({ params }) => {
   const { country } = await params;
   const locale = await getLocale();

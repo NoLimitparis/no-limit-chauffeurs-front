@@ -11,6 +11,8 @@ import Arguments from "../components/arguments/Arguments";
 import ProfessionnalsServicesContainer from "../components/professionnals/ProfessionnalsServicesContainer";
 import Contact from "../components/contact/Contact";
 
+export const revalidate = 3600;
+
 export async function generateMetadata() {
   const t = await getTranslations("Home.metadata");
   const locale = await getLocale();

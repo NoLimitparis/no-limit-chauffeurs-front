@@ -9,6 +9,8 @@ import ComplementaryCard from "@/app/components/services-page/ComplementaryCard"
 import Argument from "@/app/components/services-page/Argument";
 import { getElements } from "@/app/lib/airport-transfer/copywriting-airport-transfer";
 
+export const revalidate = 3600;
+
 export async function generateMetadata() {
   const t = await getTranslations("Services.Airport-transfer");
   const locale = await getLocale();
