@@ -9,6 +9,9 @@ import styles from "@/app/styles/services-page/luxury-vtc.module.css";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
 import Argument from "@/app/components/services-page/Argument";
 import { Noto_Serif_Display } from "next/font/google";
+import { generateBreadCrumbServiceCity } from "@/app/lib/schemas/services-pages/serviceBreadCrumbCity";
+import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { LimousineService } from "@/app/lib/services-list-breadcrumb/servicesList";
 
 export const revalidate = 3600;
 
@@ -68,89 +71,97 @@ export default async function LuxuryVtcCityPage({ params }) {
 
   const elements = getElements(city, t);
 
+  const breadCrumb = await generateBreadCrumbServiceCity(
+    city,
+    LimousineService,
+  );
+
   return (
-    <main>
-      <Hero
-        title={elements.Hero.title}
-        background={"/pages-services/luxury-vtc/hero-bg.avif"}
-      />
-      <SubHero
-        title={elements.subHero.title}
-        paragraph={elements.subHero.paragraph}
-      />
-      <About
-        title={elements.About.title}
-        paragraph={elements.About.paragraph}
-      />
-      <SafetyService
-        title={elements.Safety.title}
-        paragraph={elements.Safety.paragraph}
-      />
-      <Fleet />
-      <section className={styles.complementaryContainer}>
-        <ComplementaryCard
-          image={"/pages-services/luxury-vtc/limousine-with-chauffeur.svg"}
-          width={255}
-          height={173}
-          alt={elements.Complementary.Limousine.alt}
-          title={elements.Complementary.Limousine.title}
-          paragraph={elements.Complementary.Limousine.paragraph}
-          maxWidth={750}
+    <>
+      <JsonLd data={breadCrumb} />
+      <main>
+        <Hero
+          title={elements.Hero.title}
+          background={"/pages-services/luxury-vtc/hero-bg.avif"}
         />
-        <ComplementaryCard
-          image={"/arguments/icon-complementary-services.svg"}
-          width={161}
-          height={173}
-          alt={elements.Complementary.ComplementaryServices.alt}
-          title={elements.Complementary.ComplementaryServices.title}
-          paragraph={elements.Complementary.ComplementaryServices.paragraph}
-          maxWidth={750}
+        <SubHero
+          title={elements.subHero.title}
+          paragraph={elements.subHero.paragraph}
         />
-      </section>
-      <section className={styles.complementaryContainer}>
-        <ComplementaryCard
-          image={"/pages-services/luxury-vtc/limousine-question.svg"}
-          width={243}
-          height={151}
-          alt={elements.HowToBook.Limousine.alt}
-          title={elements.HowToBook.Limousine.title}
-          paragraph={elements.HowToBook.Limousine.paragraph}
-          maxWidth={750}
+        <About
+          title={elements.About.title}
+          paragraph={elements.About.paragraph}
         />
-        <ComplementaryCard
-          image={"/pages-services/luxury-vtc/book-limousine.svg"}
-          width={213}
-          height={150}
-          alt={elements.HowToBook.HowTo.alt}
-          title={elements.HowToBook.HowTo.title}
-          paragraph={elements.HowToBook.HowTo.paragraph}
-          maxWidth={750}
-          button={elements.HowToBook.HowTo.button}
-          link={"/contact"}
+        <SafetyService
+          title={elements.Safety.title}
+          paragraph={elements.Safety.paragraph}
         />
-      </section>
-      <section className={styles.faqContainer}>
-        <h2 className={noto.className}>{t("Faq.title")}</h2>
-        <div className={styles.separator} />
-        <div className={styles.faq}>
-          <Argument
-            title={elements.Faq.Question1.title}
-            paragraph={elements.Faq.Question1.paragraph}
+        <Fleet />
+        <section className={styles.complementaryContainer}>
+          <ComplementaryCard
+            image={"/pages-services/luxury-vtc/limousine-with-chauffeur.svg"}
+            width={255}
+            height={173}
+            alt={elements.Complementary.Limousine.alt}
+            title={elements.Complementary.Limousine.title}
+            paragraph={elements.Complementary.Limousine.paragraph}
+            maxWidth={750}
           />
-          <Argument
-            title={elements.Faq.Question2.title}
-            paragraph={elements.Faq.Question2.paragraph}
+          <ComplementaryCard
+            image={"/arguments/icon-complementary-services.svg"}
+            width={161}
+            height={173}
+            alt={elements.Complementary.ComplementaryServices.alt}
+            title={elements.Complementary.ComplementaryServices.title}
+            paragraph={elements.Complementary.ComplementaryServices.paragraph}
+            maxWidth={750}
           />
-          <Argument
-            title={elements.Faq.Question3.title}
-            paragraph={elements.Faq.Question3.paragraph}
+        </section>
+        <section className={styles.complementaryContainer}>
+          <ComplementaryCard
+            image={"/pages-services/luxury-vtc/limousine-question.svg"}
+            width={243}
+            height={151}
+            alt={elements.HowToBook.Limousine.alt}
+            title={elements.HowToBook.Limousine.title}
+            paragraph={elements.HowToBook.Limousine.paragraph}
+            maxWidth={750}
           />
-          <Argument
-            title={elements.Faq.Question4.title}
-            paragraph={elements.Faq.Question4.paragraph}
+          <ComplementaryCard
+            image={"/pages-services/luxury-vtc/book-limousine.svg"}
+            width={213}
+            height={150}
+            alt={elements.HowToBook.HowTo.alt}
+            title={elements.HowToBook.HowTo.title}
+            paragraph={elements.HowToBook.HowTo.paragraph}
+            maxWidth={750}
+            button={elements.HowToBook.HowTo.button}
+            link={"/contact"}
           />
-        </div>
-      </section>
-    </main>
+        </section>
+        <section className={styles.faqContainer}>
+          <h2 className={noto.className}>{t("Faq.title")}</h2>
+          <div className={styles.separator} />
+          <div className={styles.faq}>
+            <Argument
+              title={elements.Faq.Question1.title}
+              paragraph={elements.Faq.Question1.paragraph}
+            />
+            <Argument
+              title={elements.Faq.Question2.title}
+              paragraph={elements.Faq.Question2.paragraph}
+            />
+            <Argument
+              title={elements.Faq.Question3.title}
+              paragraph={elements.Faq.Question3.paragraph}
+            />
+            <Argument
+              title={elements.Faq.Question4.title}
+              paragraph={elements.Faq.Question4.paragraph}
+            />
+          </div>
+        </section>
+      </main>
+    </>
   );
 }

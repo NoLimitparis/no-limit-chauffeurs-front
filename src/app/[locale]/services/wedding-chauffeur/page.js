@@ -12,6 +12,7 @@ import { Noto_Serif_Display } from "next/font/google";
 import { WeddingChauffeur } from "@/app/lib/services-list-breadcrumb/servicesList";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { generateBreadCrumbService } from "@/app/lib/schemas/services-pages/serviceBreadCrumb";
+import { WeddingChauffeurSchema } from "@/app/lib/schemas/services-pages/wedding-chauffeur/WeddingChauffeur";
 
 export const revalidate = 3600;
 
@@ -40,9 +41,11 @@ export default async function WeddingChauffeurPage() {
   const elements = getElements(t);
 
   const BreadcrumbService = await generateBreadCrumbService(WeddingChauffeur);
+  const dataJsonLd = await WeddingChauffeurSchema();
 
   return (
     <>
+      <JsonLd data={dataJsonLd} />
       <JsonLd data={BreadcrumbService} />
       <main>
         <Hero

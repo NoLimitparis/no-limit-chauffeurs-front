@@ -11,6 +11,7 @@ import { getElements } from "@/app/lib/airport-transfer/copywriting-airport-tran
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { generateBreadCrumbService } from "@/app/lib/schemas/services-pages/serviceBreadCrumb";
 import { AirportTransfer } from "@/app/lib/services-list-breadcrumb/servicesList";
+import { GenerateAiportTransferSchema } from "@/app/lib/schemas/services-pages/airport-transfer/AirportTransferSchema";
 
 export const revalidate = 3600;
 
@@ -32,9 +33,11 @@ export default async function AirportTransferPage() {
   const t = await getTranslations("Services.Airport-transfer");
   const elements = getElements(t);
   const BreadcrumbService = await generateBreadCrumbService(AirportTransfer);
+  const dataJsonld = await GenerateAiportTransferSchema();
 
   return (
     <>
+      <JsonLd data={dataJsonld} />
       <JsonLd data={BreadcrumbService} />
       <main>
         <Hero

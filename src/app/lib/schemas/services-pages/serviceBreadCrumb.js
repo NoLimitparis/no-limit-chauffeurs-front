@@ -7,13 +7,13 @@ export const generateBreadCrumbService = (service) => {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://nolimitchauffeur.com/en",
+        item: `${process.env.NEXT_PUBLIC_BASE_URL}/en`,
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Services",
-        item: "https://nolimitchauffeur.com/en/services",
+        item: `${process.env.NEXT_PUBLIC_BASE_URL}/en/services`,
       },
       {
         "@type": "ListItem",

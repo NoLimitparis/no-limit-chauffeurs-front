@@ -12,6 +12,7 @@ import { Noto_Serif_Display } from "next/font/google";
 import { generateBreadCrumbService } from "@/app/lib/schemas/services-pages/serviceBreadCrumb";
 import { LimousineService } from "@/app/lib/services-list-breadcrumb/servicesList";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { HourlyChauffeurSchema } from "@/app/lib/schemas/services-pages/hourly-chauffeur/HourlyChauffeurSchema";
 
 export const revalidate = 3600;
 
@@ -40,9 +41,11 @@ export default async function LuxuryVtcPage() {
   const elements = getElements(t);
 
   const BreadcrumbService = await generateBreadCrumbService(LimousineService);
+  const dataJsonLd = await HourlyChauffeurSchema();
 
   return (
     <>
+      <JsonLd data={dataJsonLd} />
       <JsonLd data={BreadcrumbService} />
       <main>
         <Hero

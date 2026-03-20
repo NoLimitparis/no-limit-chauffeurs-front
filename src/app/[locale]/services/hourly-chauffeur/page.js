@@ -12,6 +12,7 @@ import Argument from "@/app/components/services-page/Argument";
 import { generateBreadCrumbService } from "@/app/lib/schemas/services-pages/serviceBreadCrumb";
 import { HourlyChauffeur } from "@/app/lib/services-list-breadcrumb/servicesList";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { HourlyChauffeurSchema } from "@/app/lib/schemas/services-pages/hourly-chauffeur/HourlyChauffeurSchema";
 
 export const revalidate = 3600;
 
@@ -40,9 +41,11 @@ export default async function HourlyChauffeurPage() {
   const elements = getElements(t);
 
   const BreadcrumbService = await generateBreadCrumbService(HourlyChauffeur);
+  const dataJsonLd = await HourlyChauffeurSchema();
 
   return (
     <>
+      <JsonLd data={dataJsonLd} />
       <JsonLd data={BreadcrumbService} />
       <main>
         <Hero
