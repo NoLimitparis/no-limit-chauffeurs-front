@@ -13,6 +13,7 @@ import { generateBreadCrumbService } from "@/app/lib/schemas/services-pages/serv
 import { LimousineService } from "@/app/lib/services-list-breadcrumb/servicesList";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { HourlyChauffeurSchema } from "@/app/lib/schemas/services-pages/hourly-chauffeur/HourlyChauffeurSchema";
+import { LimousineFaqSchema } from "@/app/lib/schemas/services-pages/luxury-vtc/LimousineFaqSchema";
 
 export const revalidate = 3600;
 
@@ -47,6 +48,7 @@ export default async function LuxuryVtcPage() {
     <>
       <JsonLd data={dataJsonLd} />
       <JsonLd data={BreadcrumbService} />
+      <JsonLd data={LimousineFaqSchema} />
       <main>
         <Hero
           title={elements.Hero.title}
