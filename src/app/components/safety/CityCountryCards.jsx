@@ -12,7 +12,6 @@ export default async function CityCountryCards({ params }) {
   );
   const data = await res.json();
   const cities = data.data;
-  console.log(data);
 
   return (
     <div className={styles.cityCountryCardsContainer}>
