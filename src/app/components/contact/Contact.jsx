@@ -6,11 +6,13 @@ import { Link } from "@/i18n/nvavigation";
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["600"],
+  preload: false,
 });
 
 const montserrat = Montserrat({
   subsets: ["latin"],
   weight: ["400", "600", "700"],
+  preload: false,
 });
 
 export default async function Contact({ variant, finalData }) {
@@ -46,8 +48,8 @@ export default async function Contact({ variant, finalData }) {
             {variant === "country"
               ? t("title_country", { country: finalData.nom_pays })
               : variant === "city"
-              ? t("title_city", { cityName: finalData.nom_ville })
-              : t("title")}
+                ? t("title_city", { cityName: finalData.nom_ville })
+                : t("title")}
           </i>
         </h2>
         <div className={styles.separator}></div>

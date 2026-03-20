@@ -10,6 +10,7 @@ import Image from "next/image";
 const montserrat = Montserrat({
   subsets: ["latin"],
   weight: ["700"],
+  preload: false,
 });
 
 export default function PopUp() {

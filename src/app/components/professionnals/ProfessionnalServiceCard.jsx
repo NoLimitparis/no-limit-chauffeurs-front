@@ -5,11 +5,13 @@ import Link from "next/link";
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["400"],
+  preload: false,
 });
 
 const montserrat = Montserrat({
   subsets: ["latin"],
   weight: ["400", "700"],
+  preload: false,
 });
 
 export default async function ProfessionnalServiceCard({

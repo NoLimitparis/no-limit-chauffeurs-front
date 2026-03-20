@@ -5,6 +5,7 @@ import { Montserrat } from "next/font/google";
 const montserrat = Montserrat({
   subsets: ["latin"],
   weight: ["600"],
+  preload: false,
 });
 
 export default async function CityCard({ city, country }) {

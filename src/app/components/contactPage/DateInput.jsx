@@ -8,6 +8,7 @@ import "react-datepicker/dist/react-datepicker.css";
 const montserrat = Montserrat({
   subsets: ["latin"],
   weight: ["400"],
+  preload: false,
 });
 
 export default function DateInput({ label, selected, onChange }) {

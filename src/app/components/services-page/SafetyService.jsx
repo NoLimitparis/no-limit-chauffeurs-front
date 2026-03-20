@@ -5,11 +5,13 @@ const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["600"],
   style: ["italic"],
+  preload: false,
 });
 
 const montserrat = Montserrat({
   subsets: ["latin"],
   weight: ["400", "700"],
+  preload: false,
 });
 
 export default function SafetyService({

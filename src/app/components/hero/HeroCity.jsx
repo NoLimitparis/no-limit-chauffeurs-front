@@ -7,16 +7,19 @@ const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["600"],
   style: ["italic"],
+  preload: false,
 });
 
 const montserrat = Montserrat({
   subsets: ["latin"],
   weight: ["400"],
+  preload: false,
 });
 
 const roboto = Roboto({
   subsets: ["latin"],
   weight: ["300"],
+  preload: false,
 });
 
 export default async function HeroCountry({ finalData }) {

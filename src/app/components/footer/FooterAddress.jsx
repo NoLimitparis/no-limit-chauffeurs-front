@@ -5,6 +5,7 @@ import { Roboto } from "next/font/google";
 
 const roboto = Roboto({
   weight: ["700", "400"],
+  preload: false,
 });
 
 export default async function FooterAddress() {

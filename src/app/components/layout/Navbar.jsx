@@ -10,11 +10,13 @@ import { useMenu } from "@/app/contexts/MobileMenuContext";
 const montserrat = Montserrat({
   subsets: ["latin"],
   weight: ["400"],
+  preload: false,
 });
 
 const roboto = Roboto({
   subsets: ["latin"],
   weight: ["300"],
+  preload: false,
 });
 
 export default function Navbar() {

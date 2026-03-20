@@ -7,11 +7,13 @@ import ServiceCard from "./ServiceCard";
 const montserrat = Montserrat({
   subsets: ["latin"],
   weight: ["400", "700"],
+  preload: false,
 });
 
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["400", "700"],
+  preload: false,
 });
 
 export default async function Services({ variant, finalData }) {

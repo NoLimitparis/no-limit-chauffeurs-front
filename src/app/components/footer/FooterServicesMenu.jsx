@@ -6,6 +6,7 @@ import { getTranslations } from "next-intl/server";
 const montserrat = Montserrat({
   subsets: ["latin"],
   weight: ["400", "700"],
+  preload: false,
 });
 
 export default async function FooterServicesMenu() {

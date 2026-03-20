@@ -7,6 +7,7 @@ import { Link } from "@/i18n/nvavigation";
 const montserrat = Montserrat({
   subsets: ["latin"],
   weight: ["400", "700"],
+  preload: false,
 });
 
 export default async function FooterDestinationsMenu() {

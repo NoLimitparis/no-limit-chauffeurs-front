@@ -7,11 +7,13 @@ import Image from "next/image";
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["700"],
+  preload: false,
 });
 
 const montserrat = Montserrat({
   subsets: ["latin"],
   weight: ["300", "400", "600"],
+  preload: false,
 });
 
 export default async function FooterSubMenu() {

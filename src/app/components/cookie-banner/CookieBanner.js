@@ -10,6 +10,7 @@ import { useRouter } from "next/navigation";
 const montserrat = Montserrat({
   subsets: ["latin"],
   weight: ["400", "700"],
+  preload: false,
 });
 
 export default function CookieBanner() {

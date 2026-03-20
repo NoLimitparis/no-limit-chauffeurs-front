@@ -6,11 +6,13 @@ import { Link } from "@/i18n/nvavigation";
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["600"],
+  preload: false,
 });
 
 const montserrat = Montserrat({
   subsets: ["latin"],
   weight: ["400", "700"],
+  preload: false,
 });
 
 export default async function Safety({ variant, finalData }) {
