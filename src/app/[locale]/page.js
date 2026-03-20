@@ -8,8 +8,10 @@ import CountryCards from "../components/safety/CountryCards";
 import Why from "../components/why/Why";
 import Fleet from "../components/fleet/Fleet";
 import Arguments from "../components/arguments/Arguments";
-import ProfessionnalsServicesContainer from "../components/professionnals/ProfessionnalsServicesContainer";
 import Contact from "../components/contact/Contact";
+import JsonLd from "../components/JsonLd/JsonLd";
+import { breadCrumbHome } from "../lib/schemas/breadCrumbHome";
+import { generateHomeSchema } from "../lib/schemas/homeSchema";
 
 export const revalidate = 3600;
 
@@ -27,17 +29,23 @@ export async function generateMetadata() {
 }
 
 export default async function Home() {
+  const schemaData = await generateHomeSchema();
+
   return (
-    <main>
-      <Hero />
-      <Services />
-      <AboutUs />
-      <Safety />
-      <CountryCards />
-      <Why />
-      <Fleet />
-      <Arguments />
-      <Contact />
-    </main>
+    <>
+      <JsonLd data={schemaData} />
+      <JsonLd data={breadCrumbHome} />
+      <main>
+        <Hero />
+        <Services />
+        <AboutUs />
+        <Safety />
+        <CountryCards />
+        <Why />
+        <Fleet />
+        <Arguments />
+        <Contact />
+      </main>
+    </>
   );
 }

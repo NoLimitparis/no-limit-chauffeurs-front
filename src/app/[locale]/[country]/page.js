@@ -9,6 +9,8 @@ import Fleet from "@/app/components/fleet/Fleet";
 import Arguments from "@/app/components/arguments/Arguments";
 import Contact from "@/app/components/contact/Contact";
 import CityCountryCards from "@/app/components/safety/CityCountryCards";
+import { generateBreadCrumbCountry } from "@/app/lib/schemas/country/breadCrumbCountry";
+import JsonLd from "@/app/components/JsonLd/JsonLd";
 
 export const revalidate = 3600;
 
@@ -49,17 +51,22 @@ export default async function CountryPage({ params }) {
     notFound();
   }
 
+  const breadCrumbCountry = await generateBreadCrumbCountry(finalData);
+
   return (
-    <main>
-      <HeroCountry variant={"country"} finalData={finalData} />
-      <Services variant={"country"} finalData={finalData} />
-      <AboutUs variant={"country"} finalData={finalData} />
-      <Safety variant={"country"} finalData={finalData} />
-      <CityCountryCards params={params} />
-      <Why variant={"country"} finalData={finalData} />
-      <Fleet />
-      <Arguments variant={"country"} finalData={finalData} />
-      <Contact variant={"country"} finalData={finalData} />
-    </main>
+    <>
+      <JsonLd data={breadCrumbCountry} />
+      <main>
+        <HeroCountry variant={"country"} finalData={finalData} />
+        <Services variant={"country"} finalData={finalData} />
+        <AboutUs variant={"country"} finalData={finalData} />
+        <Safety variant={"country"} finalData={finalData} />
+        <CityCountryCards params={params} />
+        <Why variant={"country"} finalData={finalData} />
+        <Fleet />
+        <Arguments variant={"country"} finalData={finalData} />
+        <Contact variant={"country"} finalData={finalData} />
+      </main>
+    </>
   );
 }

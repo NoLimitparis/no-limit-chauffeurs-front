@@ -3,10 +3,12 @@ import Arguments from "@/app/components/arguments/Arguments";
 import Contact from "@/app/components/contact/Contact";
 import Fleet from "@/app/components/fleet/Fleet";
 import HeroCity from "@/app/components/hero/HeroCity";
+import JsonLd from "@/app/components/JsonLd/JsonLd";
 import CityCards from "@/app/components/safety/CityCards";
 import Safety from "@/app/components/safety/Safety";
 import Services from "@/app/components/services/Services";
 import Why from "@/app/components/why/Why";
+import { generateBreadCrumbCity } from "@/app/lib/schemas/city/breadCrumbCity";
 import { getLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 
@@ -49,17 +51,22 @@ export default async function CityPage({ params }) {
     notFound();
   }
 
+  const breadCrumbCity = await generateBreadCrumbCity(finalData);
+
   return (
-    <main>
-      <HeroCity finalData={finalData} />
-      <Services variant={"city"} finalData={finalData} />
-      <AboutUs variant={"city"} finalData={finalData} />
-      <Safety variant={"city"} finalData={finalData} />
-      <CityCards params={params} />
-      <Why variant={"city"} finalData={finalData} />
-      <Fleet />
-      <Arguments variant={"city"} finalData={finalData} />
-      <Contact variant={"city"} finalData={finalData} />
-    </main>
+    <>
+      <JsonLd data={breadCrumbCity} />
+      <main>
+        <HeroCity finalData={finalData} />
+        <Services variant={"city"} finalData={finalData} />
+        <AboutUs variant={"city"} finalData={finalData} />
+        <Safety variant={"city"} finalData={finalData} />
+        <CityCards params={params} />
+        <Why variant={"city"} finalData={finalData} />
+        <Fleet />
+        <Arguments variant={"city"} finalData={finalData} />
+        <Contact variant={"city"} finalData={finalData} />
+      </main>
+    </>
   );
 }

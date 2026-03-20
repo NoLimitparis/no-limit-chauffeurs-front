@@ -7,6 +7,8 @@ import MobileButton from "../components/layout/MobileButton";
 import MobileMenu from "../components/layout/MobileMenu";
 import Footer from "../components/footer/Footer";
 import CookieBanner from "../components/cookie-banner/CookieBanner";
+import JsonLd from "../components/JsonLd/JsonLd";
+import { layoutSchema } from "../lib/schemas/layoutSchema";
 
 export const metadata = {
   title: "No Limit Chauffeurs",
@@ -28,6 +30,7 @@ export default async function LocaleLayout({ children, params }) {
       <MobileButton />
       <MobileMenu />
       <CookieBanner />
+      <JsonLd data={layoutSchema} />
       {children}
       <Footer />
     </NextIntlClientProvider>
