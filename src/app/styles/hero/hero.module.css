@@ -4,7 +4,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  background: url("/hero/background-hero.svg");
+  background: url("/hero/background-hero.avif");
   background-size: cover;
   background-position: center;
 }

@@ -26,7 +26,7 @@ export default async function Services({ variant, finalData }) {
         variant === "country" || variant === "city"
           ? { background: "#000" }
           : {
-              background: "url('/services/background-services.svg')",
+              background: "url('/services/background-services.avif')",
               backgroundPosition: "center",
               backgroundSize: "cover",
             }
