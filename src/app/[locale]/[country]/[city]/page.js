@@ -3,7 +3,6 @@ import Arguments from "@/app/components/arguments/Arguments";
 import Contact from "@/app/components/contact/Contact";
 import Fleet from "@/app/components/fleet/Fleet";
 import HeroCity from "@/app/components/hero/HeroCity";
-import ProfessionnalsServicesContainer from "@/app/components/professionnals/ProfessionnalsServicesContainer";
 import CityCards from "@/app/components/safety/CityCards";
 import Safety from "@/app/components/safety/Safety";
 import Services from "@/app/components/services/Services";
@@ -28,7 +27,7 @@ export async function generateMetadata({ params }) {
     description: finalData.meta_description,
 
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${country}/${city}`,
+      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/${country}/${city}`,
     },
   };
 }

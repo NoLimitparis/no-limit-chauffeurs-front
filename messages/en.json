@@ -725,6 +725,11 @@
   },
 
   "TermsAndConditions": {
+    "metadata": {
+      "title": "No Limit Chauffeur - Terms and conditions",
+      "description": "Read our Terms and Conditions to understand the rules, guidelines, and legal agreements governing the use of our website and services."
+    },
+
     "Hero": {
       "title": "Cookie & Privacy policy"
     },
