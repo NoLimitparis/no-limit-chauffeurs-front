@@ -40,7 +40,7 @@ export default async function HourlyChauffeurPage() {
     <main>
       <Hero
         title={elements.Hero.title}
-        background={"/pages-services/hourly-chauffeur/hero-bg.svg"}
+        background={"/pages-services/hourly-chauffeur/hero-bg.avif"}
       />
       <SubHero
         title={elements.SubHero.title1}

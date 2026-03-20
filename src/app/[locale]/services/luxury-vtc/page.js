@@ -40,7 +40,7 @@ export default async function LuxuryVtcPage() {
     <main>
       <Hero
         title={elements.Hero.title}
-        background={"/pages-services/luxury-vtc/hero-bg.svg"}
+        background={"/pages-services/luxury-vtc/hero-bg.avif"}
       />
       <SubHero
         title={elements.subHero.title}

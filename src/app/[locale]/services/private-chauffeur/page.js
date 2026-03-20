@@ -35,7 +35,7 @@ export default async function PrivateChauffeurPage() {
     <main>
       <Hero
         title={elements.Hero.title}
-        background={"/pages-services/private-chauffeur/hero-bg.svg"}
+        background={"/pages-services/private-chauffeur/hero-bg.avif"}
       />
       <SubHero
         title={elements.subHero.title}

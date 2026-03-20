@@ -33,7 +33,7 @@ export default async function AirportTransferPage() {
     <main>
       <Hero
         title={elements.Hero.title}
-        background={"/pages-services/airport-transfer/hero-bg.svg"}
+        background={"/pages-services/airport-transfer/hero-bg.avif"}
       />
       <SubHero
         title={elements.subHero.title}

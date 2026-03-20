@@ -1,6 +1,6 @@
 .safetyContainer {
   width: 100%;
-  background: url("/safety/background-safety.avif");
+  background: url("/safety/background-safety.svg");
   background-size: cover;
   background-position: bottom;
   display: flex;

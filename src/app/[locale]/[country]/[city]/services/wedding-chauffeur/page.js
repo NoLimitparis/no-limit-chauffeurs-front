@@ -69,7 +69,7 @@ export default async function WeddingChauffeurCityPage({ params }) {
     <main>
       <Hero
         title={elements.Hero.title}
-        background={"/pages-services/wedding-chauffeur/hero-bg.svg"}
+        background={"/pages-services/wedding-chauffeur/hero-bg.avif"}
       />
       <SubHero
         title={elements.subHero.title}
