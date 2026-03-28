@@ -1,0 +1,51 @@
+.inputPhoneContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 18px;
+}
+
+.inputsContainer {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 290px;
+
+  input {
+    all: unset;
+    width: 100%;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    border: 2px solid #fff;
+    background: #00000080;
+    border-radius: 15px;
+  }
+}
+
+.dialCode {
+  display: flex;
+  align-items: center;
+  position: relative;
+  gap: 10px;
+  height: 43px;
+  padding: 0 12px;
+  cursor: pointer;
+  border: 2px solid #fff;
+  background: #00000080;
+  border-radius: 15px;
+  font-size: 18px;
+}
+
+.selectorMenu {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  z-index: 150;
+  bottom: -300px;
+  max-height: 300px;
+  width: 100%;
+  overflow: scroll;
+  background: #fff;
+  align-items: center;
+}

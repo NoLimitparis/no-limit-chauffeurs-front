@@ -7,6 +7,7 @@ import Input from "./Input";
 import DateInput from "./DateInput";
 import { useState } from "react";
 import { usePopUp } from "@/app/contexts/FormPopUpContext";
+import PhoneInput from "./PhoneInput";
 
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
@@ -26,6 +27,7 @@ export default function ContactForm() {
 
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
+  const [dial, setDial] = useState("");
   const [mail, setMail] = useState("");
   const [selectedDate, setSelectedDate] = useState(null);
   const [arrivalLocation, setArrivalLocation] = useState("");
@@ -46,7 +48,7 @@ export default function ContactForm() {
     try {
       const payload = {
         prenom: name,
-        telephone: phone,
+        telephone: dial + phone,
         email: mail,
         date_depart: selectedDate
           ? selectedDate.toISOString().split("T")[0]
@@ -101,12 +103,12 @@ export default function ContactForm() {
             label={t("label_firstname")}
             required
           />
-          <Input
-            value={phone}
-            onChange={(e) => setPhone(e.target.value)}
-            type={"text"}
+          <PhoneInput
+            dial={dial}
+            phone={phone}
+            setDial={setDial}
+            setPhone={setPhone}
             label={t("label_phone")}
-            required
           />
           <Input
             value={mail}

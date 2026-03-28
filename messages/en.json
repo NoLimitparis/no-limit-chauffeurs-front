@@ -263,6 +263,7 @@
     "button_wa": "Contact us on WhatsApp",
     "button_send": "Send",
     "button_loading": "Loading ...",
+    "alt_icon_dropdown_phone": "Icon representing an arrow pointing in the bottom to open the dropdown menu",
 
     "PopUp": {
       "text": "Thank you for your request. Your message has been sent.",
