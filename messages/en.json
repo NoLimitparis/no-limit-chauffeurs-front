@@ -250,7 +250,7 @@
 
   "ContactPage": {
     "title": "Contact us",
-    "label_firstname": "First name*",
+    "label_firstname": "Fullname*",
     "label_phone": "Phone*",
     "label_email": "E-mail*",
     "label_departure_date": "Pick up date*",
