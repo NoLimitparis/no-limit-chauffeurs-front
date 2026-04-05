@@ -36,6 +36,7 @@ export default function ContactForm() {
   const [vehicleType, setVehicleType] = useState("");
   const [details, setDetails] = useState("");
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState(null);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -45,47 +46,53 @@ export default function ContactForm() {
       process.env.NEXT_PUBLIC_API_URL ??
       "https://wise-treasure-6a6758646d.strapiapp.com";
 
-    try {
-      const payload = {
-        prenom: name,
-        telephone: dial + phone,
-        email: mail,
-        date_depart: selectedDate
-          ? selectedDate.toISOString().split("T")[0]
-          : null,
-        lieu_arrivee: arrivalLocation,
-        numero_train_vol: trainNumber,
-        nombre_passagers: Number(numberOfPassengers),
-        modele_vehicule: vehicleType,
-        details,
-      };
-
-      const res = await fetch(`${strapiUrl}/api/messages`, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({ data: payload }),
-      });
-
-      if (!res.ok) {
-        throw new Error("Erreur lors de l’envoi");
-      }
-
-      setName("");
-      setPhone("");
-      setMail("");
-      setSelectedDate(null);
-      setArrivalLocation("");
-      setTrainNumber("");
-      setNumberOfPassengers(1);
-      setVehicleType("");
-      setDetails("");
-    } catch (error) {
-      console.error("Submit error:", error);
-    } finally {
+    if (!selectedDate) {
+      setError(t("Errors.required_date"));
       setLoading(false);
-      setIsOpenPopUp(true);
+    } else {
+      try {
+        const payload = {
+          prenom: name,
+          telephone: dial + phone,
+          email: mail,
+          date_depart: selectedDate
+            ? selectedDate.toISOString().split("T")[0]
+            : null,
+          lieu_arrivee: arrivalLocation,
+          numero_train_vol: trainNumber,
+          nombre_passagers: Number(numberOfPassengers),
+          modele_vehicule: vehicleType,
+          details,
+        };
+
+        const res = await fetch(`${strapiUrl}/api/messages`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ data: payload }),
+        });
+
+        if (!res.ok) {
+          throw new Error("Erreur lors de l’envoi");
+        }
+
+        setName("");
+        setPhone("");
+        setMail("");
+        setSelectedDate(null);
+        setArrivalLocation("");
+        setTrainNumber("");
+        setNumberOfPassengers(1);
+        setVehicleType("");
+        setDetails("");
+      } catch (error) {
+        console.error("Submit error:", error);
+      } finally {
+        setLoading(false);
+        setIsOpenPopUp(true);
+        error && setError(null);
+      }
     }
   };
 
@@ -166,6 +173,7 @@ export default function ContactForm() {
               {loading ? t("button_loading") : t("button_send")}
             </button>
           </div>
+          {error && <p className={montserrat.className}>{error}</p>}
         </form>
       </div>
     </div>

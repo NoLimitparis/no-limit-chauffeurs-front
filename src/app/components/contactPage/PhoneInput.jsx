@@ -2,7 +2,7 @@
 
 import { Montserrat } from "next/font/google";
 import styles from "@/app/styles/contactPage/phone-input.module.css";
-import { useEffect, useState } from "react";
+import { useState, useEffect } from "react";
 import { getCountries, getCountryCallingCode } from "libphonenumber-js";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
@@ -30,7 +30,10 @@ export default function PhoneInput({ label, phone, setPhone, dial, setDial }) {
   const [selectedCountry, setSelectedCountry] = useState(
     data.find((country) => country.country === "US"),
   );
-  setDial(selectedCountry.dial);
+
+  useEffect(() => {
+    setDial(selectedCountry.dial);
+  }, []);
 
   const handleSelectCountry = (country) => {
     setSelectedCountry(country);

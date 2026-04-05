@@ -253,7 +253,7 @@
     "label_firstname": "First name*",
     "label_phone": "Phone*",
     "label_email": "E-mail*",
-    "label_departure_date": "Departure date*",
+    "label_departure_date": "Pick up date*",
     "label_arrival_location": "Arrival location*",
     "label_train_flight_number": "Train or flight number",
     "label_passengers": "Number of passengers*",
@@ -264,6 +264,10 @@
     "button_send": "Send",
     "button_loading": "Loading ...",
     "alt_icon_dropdown_phone": "Icon representing an arrow pointing in the bottom to open the dropdown menu",
+
+    "Errors": {
+      "required_date": "Date is required"
+    },
 
     "PopUp": {
       "text": "Thank you for your request. Your message has been sent.",
