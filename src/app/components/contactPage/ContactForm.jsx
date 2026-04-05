@@ -8,7 +8,7 @@ import DateInput from "./DateInput";
 import { useState } from "react";
 import { usePopUp } from "@/app/contexts/FormPopUpContext";
 import PhoneInput from "./PhoneInput";
-import { startOfDay } from "date-fns";
+import { startOfDay, format } from "date-fns";
 
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
@@ -56,7 +56,7 @@ export default function ContactForm() {
           prenom: name,
           telephone: dial + phone,
           email: mail,
-          date_depart: selectedDate ? selectedDate.getTime() : null,
+          date_depart: selectedDate ? format(selectedDate, "yyyy-MM-dd") : null,
           lieu_arrivee: arrivalLocation,
           numero_train_vol: trainNumber,
           nombre_passagers: Number(numberOfPassengers),
