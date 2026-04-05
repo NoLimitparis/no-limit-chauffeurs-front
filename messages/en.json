@@ -255,7 +255,7 @@
     "label_email": "E-mail*",
     "label_departure_date": "Pick up date*",
     "label_arrival_location": "Arrival location*",
-    "label_train_flight_number": "Train or flight number",
+    "label_train_flight_number": "Train or flight number*",
     "label_passengers": "Number of passengers*",
     "label_vehicle_type": "Vehicle type*",
     "label_additional_details": "Additional details",

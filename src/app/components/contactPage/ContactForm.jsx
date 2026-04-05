@@ -140,6 +140,7 @@ export default function ContactForm() {
             onChange={(e) => setTrainNumber(e.target.value)}
             type={"text"}
             label={t("label_train_flight_number")}
+            required
           />
           <Input
             value={numberOfPassengers}
