@@ -27,12 +27,9 @@ export default function Navbar() {
 
   useEffect(() => {
     const fetchCountries = async () => {
-      const res = await fetch(
-        `${process.env.NEXT_PUBLIC_API_URL}/api/countries`,
-        {
-          next: { revalidate: 3600 },
-        },
-      );
+      const res = await fetch(`${process.env.API_URL}/api/countries`, {
+        next: { revalidate: 3600 },
+      });
 
       const data = await res.json();
       setCountries(data.data);
