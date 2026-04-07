@@ -15,7 +15,16 @@
       "menu_item1": "Our services",
       "menu_item2": "For Professionals",
       "menu_item3": "Prices",
-      "contact_button": "Contact us"
+      "menu_item4": "Our destinations",
+      "contact_button": "Contact us",
+
+      "Dropdown_services": {
+        "item1": "Aiport Transfer",
+        "item2": "Hourly chauffeur service",
+        "item3": "Private chauffeur",
+        "item4": "Limousine service",
+        "item5": "Wedding chauffeur"
+      }
     },
 
     "Hero": {

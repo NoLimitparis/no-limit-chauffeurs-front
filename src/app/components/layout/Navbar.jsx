@@ -6,6 +6,7 @@ import { Montserrat, Roboto } from "next/font/google";
 import { Link } from "@/i18n/nvavigation";
 import { useTranslations } from "next-intl";
 import { useMenu } from "@/app/contexts/MobileMenuContext";
+import { useEffect, useState } from "react";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -22,6 +23,24 @@ const roboto = Roboto({
 export default function Navbar() {
   const t = useTranslations("Home.Navbar");
   const { open, setOpen } = useMenu();
+  const [countries, setCountries] = useState([]);
+
+  useEffect(() => {
+    const fetchCountries = async () => {
+      const res = await fetch(
+        `${process.env.NEXT_PUBLIC_API_URL}/api/countries`,
+        {
+          next: { revalidate: 3600 },
+        },
+      );
+
+      const data = await res.json();
+      setCountries(data.data);
+      console.log(data.data);
+    };
+
+    fetchCountries();
+  }, []);
 
   return (
     <nav className={`${styles.navbar}`}>
@@ -35,8 +54,47 @@ export default function Navbar() {
           />
         </Link>
         <ul className={montserrat.className}>
-          <li>
-            <Link href={`/#services`}>{t("menu_item1")}</Link>
+          <li className={styles.servicesMenu}>
+            {t("menu_item1")}
+            <div className={styles.dropdownServices}>
+              <p>
+                <Link href={"/services/airport-transfer"}>
+                  {t("Dropdown_services.item1")}
+                </Link>
+              </p>
+              <p>
+                <Link href={"/services/hourly-chauffeur"}>
+                  {t("Dropdown_services.item2")}
+                </Link>
+              </p>
+              <p>
+                <Link href={"/services/private-chauffeur"}>
+                  {t("Dropdown_services.item3")}
+                </Link>
+              </p>
+              <p>
+                <Link href={"/services/luxury-vtc"}>
+                  {t("Dropdown_services.item4")}
+                </Link>
+              </p>
+              <p>
+                <Link href={"/services/wedding-chauffeur"}>
+                  {t("Dropdown_services.item5")}
+                </Link>
+              </p>
+            </div>
+          </li>
+          <li className={styles.destinationsMenu}>
+            {t("menu_item4")}
+            <div className={styles.dropdownDestinations}>
+              {countries.map((country) => {
+                return (
+                  <p key={country.id}>
+                    <Link href={country.slug}>{country.nom_pays}</Link>
+                  </p>
+                );
+              })}
+            </div>
           </li>
         </ul>
       </div>
