@@ -89,7 +89,7 @@ export default function Navbar() {
               {countries.map((country) => {
                 return (
                   <p key={country.id}>
-                    <Link href={country.slug}>{country.nom_pays}</Link>
+                    <Link href={`/${country.slug}`}>{country.nom_pays}</Link>
                   </p>
                 );
               })}
