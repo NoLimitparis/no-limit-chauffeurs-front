@@ -36,7 +36,6 @@ export default function Navbar() {
 
       const data = await res.json();
       setCountries(data.data);
-      console.log(data.data);
     };
 
     fetchCountries();
