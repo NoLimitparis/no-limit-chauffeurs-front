@@ -15,9 +15,50 @@ const montserrat = Montserrat({
   preload: false,
 });
 
-export default async function ProfessionnalsServicesContainer() {
+export default async function ProfessionnalsServicesContainer({
+  variant,
+  finalData,
+}) {
   const t = await getTranslations("Home.Professionnals");
   const tCards = await getTranslations("Home.ProfessionnalsCards");
+
+  let paragraphWedding;
+  let paragraphEvent;
+  let paragraphTravel;
+  let paragraphConciergeries;
+
+  if (variant === "city") {
+    paragraphWedding = tCards.rich("description_wedding_planners_city", {
+      cityName: finalData.nom_ville,
+    });
+  } else {
+    paragraphWedding = tCards("description_wedding_planners");
+  }
+
+  if (variant === "city") {
+    paragraphEvent = tCards.rich("description_event_organizers_city", {
+      cityName: finalData.nom_ville,
+    });
+  } else {
+    paragraphEvent = tCards("description_event_organizers");
+  }
+
+  if (variant === "city") {
+    paragraphTravel = tCards.rich("description_travel_agencies_city", {
+      cityAdjective: finalData.adjectif_ville,
+      country: finalData.country.nom_pays,
+    });
+  } else {
+    paragraphTravel = tCards("description_travel_agencies_city");
+  }
+
+  if (variant === "city") {
+    paragraphConciergeries = tCards.rich("description_conciergeries_city", {
+      cityName: finalData.nom_ville,
+    });
+  } else {
+    paragraphConciergeries = tCards("description_conciergeries");
+  }
 
   return (
     <section
@@ -35,7 +76,7 @@ export default async function ProfessionnalsServicesContainer() {
         <ProfessionnalServiceCard
           background={"/professionnals/wedding-planners.jpg"}
           title={tCards("title_wedding_planners")}
-          paragraph={tCards("description_wedding_planners")}
+          paragraph={paragraphWedding}
           label={tCards("label_button")}
           textButton={tCards("button_text_wedding_planners")}
           link={"/wedding-planners"}
@@ -43,7 +84,7 @@ export default async function ProfessionnalsServicesContainer() {
         <ProfessionnalServiceCard
           background={"/professionnals/event-organizers.jpg"}
           title={tCards("title_event_organizers")}
-          paragraph={tCards("description_event_organizers")}
+          paragraph={paragraphEvent}
           label={tCards("label_button")}
           textButton={tCards("button_text_event_organizers")}
           link={"/event-organizers"}
@@ -51,7 +92,7 @@ export default async function ProfessionnalsServicesContainer() {
         <ProfessionnalServiceCard
           background={"/professionnals/travel-agencies.jpg"}
           title={tCards("title_travel_agencies")}
-          paragraph={tCards("description_travel_agencies")}
+          paragraph={paragraphTravel}
           label={tCards("label_button")}
           textButton={tCards("button_text_travel_agencies")}
           link={"/travel_agencies"}
@@ -59,7 +100,7 @@ export default async function ProfessionnalsServicesContainer() {
         <ProfessionnalServiceCard
           background={"/professionnals/conciergeries.jpg"}
           title={tCards("title_conciergeries")}
-          paragraph={tCards("description_conciergeries")}
+          paragraph={paragraphConciergeries}
           label={tCards("label_button")}
           textButton={tCards("button_text_conciergeries")}
           link={"/conciergeries"}

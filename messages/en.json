@@ -160,18 +160,22 @@
 
       "title_wedding_planners": "Wedding Planners",
       "description_wedding_planners": "Offer to your clients an unforgettable experience with elegant chauffeur services designed for weddings and private celebrations, ensuring flawless timing and style.",
+      "description_wedding_planners_city": "Offer your clients an unforgettable experience with elegant chauffeur services crafted for weddings and private celebrations across {cityName}, ensuring flawless timing, comfort, and style.",
       "button_text_wedding_planners": "for wedding planners",
 
       "title_event_organizers": "Event Organizers",
       "description_event_organizers": "Rely on our dedicated chauffeurs for your corporate events, galas, or VIP logistics, with bespoke solutions that reflect your excellence.",
+      "description_event_organizers_city": "Rely on our professional chauffeurs for corporate events, galas, and VIP logistics throughout {cityName}, with bespoke solutions that reflect your commitment to excellence.",
       "button_text_event_organizers": "for event organizers",
 
       "title_travel_agencies": "Travel Agencies",
       "description_travel_agencies": "Enhance your premium travel offerings with personalized transfers, multilingual chauffeurs and high-end vehicles, ensuring comfort and peace of mind for your customers.",
+      "description_travel_agencies_city": "Enhance your premium travel packages in {country} with personalized transfers, multilingual chauffeurs, and luxury vehicles. Offer to your clients the best of {cityAdjective} hospitality and peace of mind.",
       "button_text_travel_agencies": "for travel agencies",
 
       "title_conciergeries": "Conciergeries",
       "description_conciergeries": "Trust our team to deliver discreet, flexible chauffeur services that extend the standards of your concierge experience and meet the expectations of your most demanding clients.",
+      "description_conciergeries_city": "Trust our team to provide discreet, flexible chauffeur services that elevate your concierge offering and meet the expectations of your most demanding guests in {cityName}.",
       "button_text_conciergeries": "for conciergeries"
     },
 

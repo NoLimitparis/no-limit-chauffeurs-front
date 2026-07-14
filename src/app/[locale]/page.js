@@ -12,6 +12,7 @@ import Contact from "../components/contact/Contact";
 import JsonLd from "../components/JsonLd/JsonLd";
 import { breadCrumbHome } from "../lib/schemas/breadCrumbHome";
 import { generateHomeSchema } from "../lib/schemas/homeSchema";
+import ProfessionnalsServicesContainer from "../components/professionnals/ProfessionnalsServicesContainer";
 
 export const revalidate = 3600;
 
@@ -44,6 +45,7 @@ export default async function Home() {
         <Why />
         <Fleet />
         <Arguments />
+        <ProfessionnalsServicesContainer />
         <Contact />
       </main>
     </>
