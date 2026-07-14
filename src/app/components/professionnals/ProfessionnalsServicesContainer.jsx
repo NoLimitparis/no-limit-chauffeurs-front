@@ -49,7 +49,7 @@ export default async function ProfessionnalsServicesContainer({
       country: finalData.country.nom_pays,
     });
   } else {
-    paragraphTravel = tCards("description_travel_agencies_city");
+    paragraphTravel = tCards("description_travel_agencies");
   }
 
   if (variant === "city") {
