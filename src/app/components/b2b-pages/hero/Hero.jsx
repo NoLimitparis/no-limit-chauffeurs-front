@@ -5,6 +5,7 @@ import { Noto_Serif_Display, Montserrat } from "next/font/google";
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
   weight: ["700"],
+  style: ["italic"],
   preload: false,
 });
 

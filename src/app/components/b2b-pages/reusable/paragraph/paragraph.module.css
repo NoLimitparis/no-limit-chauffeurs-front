@@ -1,0 +1,17 @@
+.paragraph {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  color: #fff;
+
+  h2 {
+    font-size: 45px;
+  }
+}
+
+.separator {
+  width: 118px;
+  height: 1px;
+  background: #fff;
+}

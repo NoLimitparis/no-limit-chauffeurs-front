@@ -52,7 +52,7 @@ export default async function CityPage({ params }) {
     notFound();
   }
 
-  const breadCrumbCity = await generateBreadCrumbCity(finalData);
+  const breadCrumbCity = generateBreadCrumbCity(finalData);
 
   return (
     <>

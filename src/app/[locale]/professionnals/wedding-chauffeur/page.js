@@ -1,3 +1,4 @@
+import About from "@/app/components/b2b-pages/about/About";
 import Hero from "@/app/components/b2b-pages/hero/Hero";
 import { getTraduction } from "@/app/lib/b2b/wedding-chauffeur/copywriting-wedding-chauffeur";
 import { getTranslations } from "next-intl/server";
@@ -14,6 +15,15 @@ export default async function page() {
         paragraph={traduction.Hero.paragraph}
         beforeCta={traduction.Hero.beforeCta}
         cta={traduction.Hero.cta}
+      />
+      <About
+        background={"/pages-b2b/wedding-chauffeur/about-bg.png"}
+        mainTitle={traduction.About.title1}
+        mainParagraph={traduction.About.paragraph1}
+        title2={traduction.About.title2}
+        paragraph2={traduction.About.paragraph2}
+        title3={traduction.About.title3}
+        paragraph3={traduction.About.paragraph3}
       />
     </main>
   );

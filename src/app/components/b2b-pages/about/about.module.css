@@ -1,0 +1,22 @@
+.aboutContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 180px 20px;
+}
+
+.about {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 1440px;
+  background: rgba(45, 45, 45, 0.5);
+  backdrop-filter: blur(30.7px);
+  border-radius: 30px;
+  padding: 47px 74px;
+  text-align: center;
+  gap: 30px;
+}
