@@ -890,5 +890,16 @@
         "paragraph": "Despite the care taken in updating and ensuring the reliability of the content, NO LIMIT PARIS cannot be held responsible for errors, omissions, or malfunctions related to the use of this website."
       }
     }
+  },
+
+  "B2B": {
+    "Wedding": {
+      "Hero": {
+        "title": "Wedding event transport with a private chauffeur and luxury car",
+        "paragraph": "Your reputation rests on flawless execution: punctual arrivals, comfortable transfers, and seamless coordination from ceremony to reception. No Limit Chauffeur provides professional wedding transportation designed for wedding planners, <link>event organizers</link>, and coordinators who need a chauffeur partner they can count on.<br></br><br></br> A single luxury sedan for the bride and groom, a full guest shuttle service across multiple venues, or both: every vehicle is confirmed, every chauffeur briefed, and every detail aligned with your timeline. <strong>Your events deserve transportation that reflects the same standard you set for everything else.</strong>",
+        "before_cta": " Share your travel plans and let us arrange",
+        "cta": "your private chauffeur"
+      }
+    }
   }
 }
