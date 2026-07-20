@@ -1,5 +1,18 @@
 import { Link } from "@/i18n/nvavigation";
 import styles from "./hero.module.css";
+import { Noto_Serif_Display, Montserrat } from "next/font/google";
+
+const noto = Noto_Serif_Display({
+  subsets: ["latin"],
+  weight: ["700"],
+  preload: false,
+});
+
+const montserrat = Montserrat({
+  subsets: ["latin"],
+  weight: ["400", "600", "700"],
+  preload: false,
+});
 
 export default function Hero({ background, title, paragraph, cta, beforeCta }) {
   return (
@@ -16,9 +29,9 @@ export default function Hero({ background, title, paragraph, cta, beforeCta }) {
       }}
       className={styles.heroContainer}
     >
-      <div className={styles.heroTitle}>
+      <div className={`${styles.heroTitle} ${montserrat.className}`}>
         <div className={styles.title}>
-          <h1>{title}</h1>
+          <h1 className={noto.className}>{title}</h1>
         </div>
         <span className={styles.separator} />
         <p className={styles.paragraph}>{paragraph}</p>
