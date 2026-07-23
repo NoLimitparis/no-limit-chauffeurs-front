@@ -6,6 +6,8 @@ import Fleet from "@/app/components/fleet/Fleet";
 import { getTraduction } from "@/app/lib/b2b/wedding-chauffeur/copywriting-wedding-chauffeur";
 import { getTranslations } from "next-intl/server";
 
+export const revalidate = 3600;
+
 export default async function page() {
   const t = await getTranslations("B2B.Wedding");
   const traduction = getTraduction(t);
