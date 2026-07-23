@@ -87,6 +87,10 @@
 }
 
 @media screen and (max-width: 768px) {
+  .heroContainer {
+    height: 1368px;
+  }
+
   .heroTitle {
     h1 {
       font-size: 30px;

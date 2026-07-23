@@ -20,3 +20,9 @@
   text-align: center;
   gap: 30px;
 }
+
+@media screen and (max-width: 768px) {
+  .about {
+    padding: 47px 10px;
+  }
+}

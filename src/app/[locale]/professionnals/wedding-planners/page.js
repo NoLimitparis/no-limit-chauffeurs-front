@@ -1,5 +1,8 @@
+import AboutUsPro from "@/app/components/b2b-pages/about-us-pro/AboutUsPro";
 import About from "@/app/components/b2b-pages/about/About";
 import Hero from "@/app/components/b2b-pages/hero/Hero";
+import SafetyPro from "@/app/components/b2b-pages/safety/SafetyPro";
+import Fleet from "@/app/components/fleet/Fleet";
 import { getTraduction } from "@/app/lib/b2b/wedding-chauffeur/copywriting-wedding-chauffeur";
 import { getTranslations } from "next-intl/server";
 
@@ -25,6 +28,15 @@ export default async function page() {
         title3={traduction.About.title3}
         paragraph3={traduction.About.paragraph3}
       />
+      <AboutUsPro
+        title={traduction.AboutUs.title}
+        paragraph={traduction.AboutUs.paragraph}
+      />
+      <SafetyPro
+        title={traduction.Safety.title}
+        paragraph={traduction.Safety.paragraph}
+      />
+      <Fleet />
     </main>
   );
 }

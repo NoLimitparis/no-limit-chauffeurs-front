@@ -26,4 +26,20 @@ export const getTraduction = (t) => ({
     title3: t("About.title3"),
     paragraph3: t("About.paragraph3"),
   },
+
+  Safety: {
+    title: t("Safety.title"),
+    paragraph: t.rich("Safety.paragraph", {
+      br: () => <br />,
+    }),
+  },
+
+  AboutUs: {
+    title: t("AboutUs.title"),
+    paragraph: t.rich("AboutUs.paragraph", {
+      br: () => <br />,
+      link: (chunks) => <Link href={"/"}>{chunks}</Link>,
+      strong: (chunks) => <strong>{chunks}</strong>,
+    }),
+  },
 });
