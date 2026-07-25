@@ -5,9 +5,9 @@
   align-items: center;
   gap: 150px;
   padding: 150px 20px;
-  background: url("/pages-b2b/bg-services.jpg");
-  background-position: left;
+  background: url("/pages-b2b/bg-services.webp");
   background-size: cover;
+  background-position: bottom;
   text-align: center;
 }
 
@@ -21,4 +21,10 @@
   background: rgba(45, 45, 45, 0.5);
   backdrop-filter: blur(30.7px);
   border-radius: 30px;
+}
+
+@media screen and (max-width: 768px) {
+  .whatContainer {
+    padding: 47px 10px;
+  }
 }
