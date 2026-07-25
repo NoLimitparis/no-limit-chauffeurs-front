@@ -41,6 +41,15 @@ export const getTraduction = (t) => ({
     }),
     title2: t("Services.title2"),
     paragraph2: t("Services.paragraph2"),
+    titleHow: t("Services.titleHow"),
+    howTitle1: t("Services.howTitle1"),
+    howParagraph1: t("Services.howParagraph1"),
+    howTitle2: t("Services.howTitle2"),
+    howParagraph2: t.rich("Services.howParagraph2", {
+      br: () => <br />,
+    }),
+    howTitle3: t("Services.howTitle3"),
+    howParagraph3: t("Services.howParagraph3"),
   },
   Safety: {
     title: t("Safety.title"),

@@ -36,6 +36,13 @@ export default async function page() {
         paragraph1={traduction.Services.paragraph1}
         title2={traduction.Services.title2}
         paragraph2={traduction.Services.paragraph2}
+        titleHow={traduction.Services.titleHow}
+        howTitle1={traduction.Services.howTitle1}
+        howParagraph1={traduction.Services.howParagraph1}
+        howTitle2={traduction.Services.howTitle2}
+        howParagraph2={traduction.Services.howParagraph2}
+        howTitle3={traduction.Services.howTitle3}
+        howParagraph3={traduction.Services.howParagraph3}
       />
       <AboutUsPro
         title={traduction.AboutUs.title}
