@@ -34,6 +34,14 @@ export const getTraduction = (t) => ({
       strong: (chunks) => <strong>{chunks}</strong>,
     }),
   },
+  Services: {
+    title1: t("Services.title1"),
+    paragraph1: t.rich("Services.paragraph1", {
+      br: () => <br />,
+    }),
+    title2: t("Services.title2"),
+    paragraph2: t("Services.paragraph2"),
+  },
   Safety: {
     title: t("Safety.title"),
     paragraph: t.rich("Safety.paragraph", {

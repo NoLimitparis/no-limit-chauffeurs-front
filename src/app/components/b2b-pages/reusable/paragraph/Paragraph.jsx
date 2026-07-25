@@ -19,11 +19,16 @@ export default function Paragraph({
   maxWidthTitle,
   maxWidthParagraph,
   fontSize,
+  fontStyle,
 }) {
   return (
     <div className={`${styles.paragraph} ${montserrat.className}`}>
       <h2
-        style={{ maxWidth: maxWidthTitle, fontSize: fontSize }}
+        style={{
+          maxWidth: maxWidthTitle,
+          fontSize: fontSize,
+          fontStyle: fontStyle,
+        }}
         className={noto.className}
       >
         {title}

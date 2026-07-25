@@ -34,6 +34,7 @@ export default function About({
     >
       <div className={styles.about}>
         <Paragraph
+          fontStyle={"italic"}
           title={mainTitle}
           paragraph={mainParagraph}
           maxWidthTitle={"1294px"}
