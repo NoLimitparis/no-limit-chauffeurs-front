@@ -61,6 +61,12 @@ export default async function page() {
         width1={164}
         height1={150}
         alt1={traduction.Complementary.alt1}
+        title2={traduction.Complementary.title2}
+        paragraph2={traduction.Complementary.paragraph2}
+        alt2={traduction.Complementary.alt2}
+        image2={"/pages-b2b/wedding-chauffeur/icon-limousine.svg"}
+        width2={213}
+        height2={150}
       />
     </main>
   );

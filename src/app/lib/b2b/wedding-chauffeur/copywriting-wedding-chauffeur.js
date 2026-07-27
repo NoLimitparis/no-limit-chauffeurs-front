@@ -70,5 +70,13 @@ export const getTraduction = (t) => ({
       ),
     }),
     alt1: t("Complementary.alt1"),
+    title2: t("Complementary.title2"),
+    paragraph2: t.rich("Complementary.paragraph2", {
+      br: () => <br />,
+      strong: (chunks) => <strong>{chunks}</strong>,
+      link: (chunks) => (
+        <Link href={"/services/wedding-chauffeur"}>{chunks}</Link>
+      ),
+    }),
   },
 });
