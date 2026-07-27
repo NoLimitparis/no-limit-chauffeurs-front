@@ -8,6 +8,12 @@ export default function Complementary({
   width1,
   height1,
   alt1,
+  title2,
+  paragraph2,
+  image2,
+  width2,
+  height2,
+  alt2,
 }) {
   return (
     <section className={styles.complementaryContainer}>
@@ -19,6 +25,15 @@ export default function Complementary({
         width={width1}
         height={height1}
         alt={alt1}
+      />
+      <ComplementaryCard
+        maxWidth={"715px"}
+        title={title2}
+        paragraph={paragraph2}
+        image={image2}
+        width={width2}
+        height={height2}
+        alt={alt2}
       />
     </section>
   );
