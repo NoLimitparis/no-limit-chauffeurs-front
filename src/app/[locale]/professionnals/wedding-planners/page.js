@@ -1,5 +1,6 @@
 import AboutUsPro from "@/app/components/b2b-pages/about-us-pro/AboutUsPro";
 import About from "@/app/components/b2b-pages/about/About";
+import Complementary from "@/app/components/b2b-pages/complementary/Complementary";
 import Hero from "@/app/components/b2b-pages/hero/Hero";
 import SafetyPro from "@/app/components/b2b-pages/safety/SafetyPro";
 import Services from "@/app/components/b2b-pages/services/Services";
@@ -53,6 +54,14 @@ export default async function page() {
         paragraph={traduction.Safety.paragraph}
       />
       <Fleet />
+      <Complementary
+        title1={traduction.Complementary.title1}
+        paragraph1={traduction.Complementary.paragraph1}
+        image1={"/pages-b2b/wedding-chauffeur/icon-wedding.svg"}
+        width1={164}
+        height1={150}
+        alt1={traduction.Complementary.alt1}
+      />
     </main>
   );
 }

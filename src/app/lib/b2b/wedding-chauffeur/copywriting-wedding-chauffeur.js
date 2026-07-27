@@ -57,4 +57,18 @@ export const getTraduction = (t) => ({
       br: () => <br />,
     }),
   },
+  Complementary: {
+    title1: t("Complementary.title1"),
+    paragraph1: t.rich("Complementary.paragraph1", {
+      strong: (chunks) => <strong>{chunks}</strong>,
+      br: () => <br />,
+      link1: (chunks) => (
+        <Link href={"/professionnals/travel-agencies"}>{chunks}</Link>
+      ),
+      link2: (chunks) => (
+        <Link href={"/professionnals/conciergeries"}>{chunks}</Link>
+      ),
+    }),
+    alt1: t("Complementary.alt1"),
+  },
 });
