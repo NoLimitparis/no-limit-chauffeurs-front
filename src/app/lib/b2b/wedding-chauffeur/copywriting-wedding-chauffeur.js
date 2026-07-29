@@ -7,7 +7,7 @@ export const getTraduction = (t) => ({
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
       link: (chunks) => (
-        <Link href={"/professionnals/event-organisers"}>{chunks}</Link>
+        <Link href={"/professionals/event-organisers"}>{chunks}</Link>
       ),
     }),
     beforeCta: t("Hero.before_cta"),
@@ -63,10 +63,10 @@ export const getTraduction = (t) => ({
       strong: (chunks) => <strong>{chunks}</strong>,
       br: () => <br />,
       link1: (chunks) => (
-        <Link href={"/professionnals/travel-agencies"}>{chunks}</Link>
+        <Link href={"/professionals/travel-agencies"}>{chunks}</Link>
       ),
       link2: (chunks) => (
-        <Link href={"/professionnals/conciergeries"}>{chunks}</Link>
+        <Link href={"/professionals/conciergeries"}>{chunks}</Link>
       ),
     }),
     alt1: t("Complementary.alt1"),
