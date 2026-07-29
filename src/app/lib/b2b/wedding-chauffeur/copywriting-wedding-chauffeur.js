@@ -80,4 +80,22 @@ export const getTraduction = (t) => ({
     }),
     cta: t("Complementary.cta"),
   },
+  Faq: {
+    Question1: {
+      question: t("Faq.Question1.question"),
+      response: t("Faq.Question1.response"),
+    },
+    Question2: {
+      question: t("Faq.Question2.question"),
+      response: t("Faq.Question2.response"),
+    },
+    Question3: {
+      question: t("Faq.Question3.question"),
+      response: t("Faq.Question3.response"),
+    },
+    Question4: {
+      question: t("Faq.Question4.question"),
+      response: t("Faq.Question4.response"),
+    },
+  },
 });
