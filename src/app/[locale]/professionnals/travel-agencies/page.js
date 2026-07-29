@@ -1,6 +1,7 @@
 import AboutUsPro from "@/app/components/b2b-pages/about-us-pro/AboutUsPro";
 import About from "@/app/components/b2b-pages/about/About";
 import Complementary from "@/app/components/b2b-pages/complementary/Complementary";
+import Faq from "@/app/components/b2b-pages/faq/Faq";
 import Hero from "@/app/components/b2b-pages/hero/Hero";
 import SafetyPro from "@/app/components/b2b-pages/safety/SafetyPro";
 import Services from "@/app/components/b2b-pages/services/Services";
@@ -75,6 +76,17 @@ export default async function Page() {
         alt2={traduction.Complementary.alt2}
         link={"/contact"}
         button={traduction.Complementary.cta}
+      />
+      <Faq
+        title={traduction.Faq.title}
+        question1={traduction.Faq.Question1.question}
+        response1={traduction.Faq.Question1.response}
+        question2={traduction.Faq.Question2.question}
+        response2={traduction.Faq.Question2.response}
+        question3={traduction.Faq.Question3.question}
+        response3={traduction.Faq.Question3.response}
+        question4={traduction.Faq.Question4.question}
+        response4={traduction.Faq.Question4.response}
       />
     </main>
   );

@@ -940,6 +940,8 @@
         "cta": "Request your personalized quote"
       },
       "Faq": {
+        "title": "Frequently asked questions about wedding event transport",
+
         "Question1": {
           "question": "How far in advance should I book wedding transportation?",
           "response": "We recommend securing your vehicles 2 to 6 months before the event, especially during peak season from May to September. Early booking guarantees your preferred fleet and gives both teams time to finalize routes, timings, and contingency plans."
@@ -1020,6 +1022,8 @@
         "cta": "Request your personalized quote"
       },
       "Faq": {
+        "title": "Frequently asked questions about chauffeur services for travel agencies",
+
         "Question1": {
           "question": "What types of services can your chauffeur service provide for travel agency clients?",
           "response": "Our personalized service covers airport transfers, train station pickups, city-to-city transfers, regional sightseeing drives, wine tours, conference transfers, trade show transport, and special occasion logistics. We also support team building events and offer corporate account management for agencies with recurring needs. From a single luxury sedan for an executive traveler to a full fleet for a group itinerary, we adapt to every format your agency requires."
@@ -1099,6 +1103,8 @@
         "cta": "Request your personalized quote"
       },
       "Faq": {
+        "title": "Frequently asked questions about event transportation",
+
         "Question1": {
           "question": "How far in advance should I book a private chauffeur for my guests?",
           "response": "For standard transfers, 48 hours is typically sufficient. For multi-day itineraries, peak season, or specific vehicle requirements, we recommend booking 1 to 4 weeks in advance. Early confirmation guarantees your preferred vehicles and gives both teams time to refine every detail."
