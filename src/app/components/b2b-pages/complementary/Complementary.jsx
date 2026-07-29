@@ -14,6 +14,8 @@ export default function Complementary({
   width2,
   height2,
   alt2,
+  button,
+  link,
 }) {
   return (
     <section className={styles.complementaryContainer}>
@@ -34,6 +36,8 @@ export default function Complementary({
         width={width2}
         height={height2}
         alt={alt2}
+        button={button}
+        link={link}
       />
     </section>
   );

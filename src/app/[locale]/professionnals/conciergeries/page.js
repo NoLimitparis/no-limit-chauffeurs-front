@@ -1,0 +1,81 @@
+import AboutUsPro from "@/app/components/b2b-pages/about-us-pro/AboutUsPro";
+import About from "@/app/components/b2b-pages/about/About";
+import Complementary from "@/app/components/b2b-pages/complementary/Complementary";
+import Hero from "@/app/components/b2b-pages/hero/Hero";
+import SafetyPro from "@/app/components/b2b-pages/safety/SafetyPro";
+import Services from "@/app/components/b2b-pages/services/Services";
+import Fleet from "@/app/components/fleet/Fleet";
+import { getTraduction } from "@/app/lib/b2b/conciergeries/copywriting-conciergeries";
+import { getTranslations } from "next-intl/server";
+
+export const revalidate = 3600;
+
+export default async function Page() {
+  const t = await getTranslations("B2B.Concierge");
+  const traduction = getTraduction(t);
+
+  return (
+    <main>
+      <Hero
+        background={"/pages-b2b/conciergeries/hero-bg.png"}
+        title={traduction.Hero.title}
+        paragraph={traduction.Hero.paragraph}
+        beforeCta={traduction.Hero.beforeCta}
+        cta={traduction.Hero.cta}
+      />
+
+      <About
+        background={"/pages-b2b/conciergeries/about-bg.png"}
+        mainTitle={traduction.About.title1}
+        mainParagraph={traduction.About.paragraph1}
+        title2={traduction.About.title2}
+        paragraph2={traduction.About.paragraph2}
+        title3={traduction.About.title3}
+        paragraph3={traduction.About.paragraph3}
+      />
+
+      <Services
+        title1={traduction.Services.title1}
+        paragraph1={traduction.Services.paragraph1}
+        title2={traduction.Services.title2}
+        paragraph2={traduction.Services.paragraph2}
+        titleHow={traduction.Services.titleHow}
+        howTitle1={traduction.Services.howTitle1}
+        howParagraph1={traduction.Services.howParagraph1}
+        howTitle2={traduction.Services.howTitle2}
+        howParagraph2={traduction.Services.howParagraph2}
+        howTitle3={traduction.Services.howTitle3}
+        howParagraph3={traduction.Services.howParagraph3}
+      />
+
+      <AboutUsPro
+        title={traduction.AboutUs.title}
+        paragraph={traduction.AboutUs.paragraph}
+      />
+
+      <SafetyPro
+        title={traduction.Safety.title}
+        paragraph={traduction.Safety.paragraph}
+      />
+
+      <Fleet />
+
+      <Complementary
+        title1={traduction.Complementary.title1}
+        paragraph1={traduction.Complementary.paragraph1}
+        image1={"/pages-b2b/conciergeries/icon-concierge.svg"}
+        width1={301}
+        height1={150}
+        alt1={traduction.Complementary.alt1}
+        title2={traduction.Complementary.title2}
+        paragraph2={traduction.Complementary.paragraph2}
+        image2={"/pages-b2b/conciergeries/icon-booking.svg"}
+        width2={213}
+        height2={150}
+        alt2={traduction.Complementary.alt2}
+        link={"/contact"}
+        button={traduction.Complementary.cta}
+      />
+    </main>
+  );
+}

@@ -10,6 +10,10 @@
   background-position: bottom;
   text-align: center;
   color: #fff;
+
+  a {
+    color: #fff;
+  }
 }
 
 .whatContainer {

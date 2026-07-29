@@ -936,7 +936,185 @@
         "alt1": "Icon representing a wedding ring",
         "title2": "How to book your chauffeur for a wedding event ?",
         "paragraph2": "Every partnership begins with a conversation. Share your wedding date, venue locations, guest numbers, and any specific requirements through our form. Our team responds promptly with a <strong>personalized proposal</strong>, including vehicle options, chauffeur assignments, decoration supplements, and flexible pricing tailored to your event. Package options adapt to every scale, from an intimate ceremony transfer to a full-day multi-venue operation. <br></br><br></br>For celebrations requiring a <link>wedding chauffeur</link> for the couple alongside full guest transport logistics, we prepare a comprehensive plan covering every transfer of the day. For immediate assistance, reach out via WhatsApp. We respond with clear pricing, flexible scheduling, and a transport plan designed entirely around your event.",
-        "alt2": "Icon representing a limousine in a screen computer"
+        "alt2": "Icon representing a limousine in a screen computer",
+        "cta": "Request your personalized quote"
+      },
+      "Faq": {
+        "Question1": {
+          "question": "How far in advance should I book wedding transportation?",
+          "response": "We recommend securing your vehicles 2 to 6 months before the event, especially during peak season from May to September. Early booking guarantees your preferred fleet and gives both teams time to finalize routes, timings, and contingency plans."
+        },
+        "Question2": {
+          "question": "What destinations and regions do you cover?",
+          "response": "Our private car service for weddings covers Paris and Ile-de-France, Lyon, Marseille, Bordeaux, Lille, Strasbourg, the French Riviera, Provence, the Loire Valley, and the Savoie and Haute-Savoie regions. We also reach rural and country village venues across France. For European celebrations, we serve Monaco, Barcelona, Milan, Rome, and London. For multi-day events spanning several locations, we coordinate the full itinerary."
+        },
+        "Question3": {
+          "question": "Can you accommodate last-minute schedule changes on the wedding day?",
+          "response": "Yes. Our chauffeurs are briefed to expect adjustments. Whether a ceremony runs long, a photo session shifts location, or a guest pickup is added, we adapt in real time. Flexibility is built into every booking at no additional charge."
+        },
+        "Question4": {
+          "question": "Are your vehicles professionally insured?",
+          "response": "Every vehicle in our fleet carries full professional liability and passenger insurance. Partner vehicles sourced through our network meet the same coverage standards, so you and your guests are fully protected throughout the event."
+        }
+      }
+    },
+
+    "TravelAgency": {
+      "Hero": {
+        "title": "Private chauffeur for travel agency with a private chauffeur and luxury car",
+        "paragraph": "Your clients expect more than a transfer: they expect punctuality, comfort, and a premium experience from the moment they land. No Limit Chauffeur provides a professional private chauffeur service designed for travel agencies who need a reliable ground transportation partner across France and Europe.<br></br><br></br>A luxury sedan for a business traveler, a spacious van for a family group, or a full fleet for a multi-day itinerary: every vehicle is confirmed, every experienced chauffeur briefed, and every detail aligned with your clients' schedule. Our private chauffeur service gives you the confidence of working with a dedicated partner. <strong>Your clients deserve luxury transportation that reflects the same standard you set for every trip you plan.</strong>",
+        "before_cta": "Share your travel plans and let us arrange",
+        "cta": "your private chauffeur"
+      },
+
+      "About": {
+        "title1": "A chauffeur partner travel agencies can rely on",
+        "paragraph1": "As a travel agency, you coordinate complex itineraries across multiple destinations for increasingly demanding travelers. France alone welcomed over 102 million international visitors in 2025, and your clients expect ground transport that matches the destination. No Limit Chauffeur works alongside you as a dedicated private service partner: a single point of contact, a confirmed fleet ready on the day, and a shared commitment to keeping your clients' schedules on track.<br></br><br></br>We understand what is at stake. A late airport transfer can disrupt an entire business trip. Every booking includes advance route planning, real-time coordination with your team, and professional drivers who arrive early, dressed in formal attire, and briefed on every detail of the journey.",
+
+        "title2": "Seamless coordination for your clients' itineraries",
+        "paragraph2": "Our team coordinates multiple vehicles across your clients' travel schedules, ensuring every connection runs smoothly. Your itinerary may require a Mercedes S-Class for a VIP arrival, a V-Class for a family transfer, and a fleet of sedans for a corporate delegation. We handle the logistics as a unified operation, from the first airport pickup to the final departure.<br></br><br></br>For larger groups requiring minibus or coach capacity, we source complementary transport through our trusted partner network. Additional vehicles, specialty requests, or extended coverage: you get one single point of contact for every chauffeur-driven transfer on the itinerary.",
+
+        "title3": "Availability and dedicated support",
+        "paragraph3": "Travel agencies serve clients year-round, and peak periods bring concentrated demand. We recommend booking 2 to 6 months in advance for high-season travel, especially for multi-vehicle operations during summer or major events. Early confirmation means guaranteed availability, your preferred luxury vehicles, and time to refine every detail of the transport schedule alongside your planning team. Our responsive support adapts to your workflow, 7 days a week."
+      },
+
+      "Services": {
+        "title1": "What your private chauffeur service includes",
+        "paragraph1": "Your dedicated chauffeurs collect your clients from airports, train stations, hotels, or any departure point, accompanying them throughout their stay. From meet and greet arrivals to city-to-city transfers and regional sightseeing journeys, each ride is handled with <strong>comfort, discretion, and precision.</strong> Whether your clients need a private car hire for a week or a single door-to-door airport service, we adapt to every format.<br></br><br></br>Each booking includes: a professional chauffeur in formal attire, a luxury vehicle from our own fleet, real-time coordination with your agency team, flexible timing for schedule adjustments, and comfortable, air-conditioned seating for every passenger. Your chauffeur adapts to the pace of the day, ensuring <strong>peace of mind</strong> for you and a refined experience for every traveler.",
+
+        "title2": "Vehicle personalization and premium touches",
+        "paragraph2": "Welcome boards with your client's name, bottled water, Wi-Fi connectivity, and climate-controlled comfort throughout the ride: every vehicle can be personalized to match the level of service your agency promises. Luggage assistance at every stop, welcome gifts for special occasions, or a discreet private driver for a business trip: we prepare each detail in advance. Share your requirements, and we tailor the setup to each booking.",
+
+        "titleHow": "How we support your travel agency operations",
+
+        "howTitle1": "Airport transfers and meet and greet services",
+        "howParagraph1": "First impressions set the tone for an entire trip. Professional chauffeur services consistently achieve 95 to 99 percent on-time pickup rates, a standard that rideshare alternatives cannot match. Your chauffeur waits in the arrivals hall with a personalized welcome sign, assists with luggage, and ensures a smooth, stress-free transition from terminal to vehicle.<br></br><br></br>Flight monitoring is included: if a plane lands early or late, we adjust pickup timing automatically, with complimentary wait time so your clients never feel rushed. Fast track airport privileges can be arranged for VIP arrivals. For clients arriving at Charles de Gaulle, Orly, Nice, or any major European hub, the experience is consistently seamless.",
+
+        "howTitle2": "City to city transfers and regional discovery",
+        "howParagraph2": "Multi-destination itineraries are central to your agency's offering. Your chauffeur drives your clients from Paris to the Loire Valley, from Bordeaux wine country to the Côte d'Azur, or from Cannes and Saint-Tropez to the Alpilles. Cross-border transfers to Milan, Barcelona, or Geneva are equally seamless. Every city-to-city transfer combines the comfort of a high-end luxury sedan with the flexibility of a personalized service. <br></br><br></br>Your clients visit chateaux, vineyards, and coastal villages at their own pace.",
+
+        "howTitle3": "Flexible scheduling and last minute adjustments",
+        "howParagraph3": "Travel rarely follows a script to the minute. Our chauffeurs are trained to adapt: waiting during extended visits, adjusting routes for last-minute itinerary changes, or accommodating unplanned stops. This flexibility is built into every booking, because your reputation depends on smooth recoveries, not rigid schedules."
+      },
+      "Safety": {
+        "title": "Your safety, handled by a security-trained chauffeur",
+        "paragraph": "Our chauffeurs have completed specialized training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing your clients to travel with complete confidence, comfort, and safety throughout their journey."
+      },
+
+      "AboutUs": {
+        "title": "Travel without limits with No Limit Chauffeur",
+        "paragraph": "<link>At No Limit Chauffeur,</link> we offer more than luxury transfers: <strong>we craft seamless transport experiences</strong> for the most discerning travelers across France and Europe. From airport transfers in Paris and wine tours through Bordeaux and the Bassin d'Arcachon to scenic drives along the Côte d'Azur, Monaco, and the Italian Riviera, we believe excellence lies in the details: in the way your clients are welcomed, driven, and cared for.<br></br><br></br>Our chauffeurs are more than drivers. They are <strong>professionals devoted to excellence,</strong> fluent in English, trained in executive protection, and attentive to every request. Every vehicle carries full professional liability coverage, and every journey reflects the same refinement and <strong>peace of mind</strong> that your agency is known for."
+      },
+
+      "Complementary": {
+        "title1": "Why choose No Limit Chauffeur for your travel agency?",
+        "paragraph1": "As an independent provider, No Limit Chauffeur brings the agility and personal attention that larger operators cannot match. Agencies that work with us once come back: long-term partnerships built on trust, consistent quality, and a team that already knows your standards. We <strong>tailor every detail</strong> to your specifications, from vehicle selection to the final drop-off. Whether you also coordinate with <link1>wedding planners,</link1> <link2>event organizers</link2>, or concierge services, we integrate seamlessly into your workflow.<br></br><br></br>Our chauffeurs embody <strong>courtesy, discretion, and professionalism:</strong> your clients project the right image, reclaim time in transit, and arrive without stress. With multilingual private chauffeur services, security-trained professionals, and coverage from Paris to the Riviera, from Bordeaux to Courchevel, your only concern is delivering the perfect trip.",
+
+        "alt1": "Icon representing travel planning",
+
+        "title2": "How to book your chauffeur for travel agency clients",
+        "paragraph2": "Every partnership begins with a conversation. Share your clients' travel dates, destinations, group sizes, and any specific requirements through our form. Our team responds promptly with a <strong>personalized proposal</strong>, including vehicle options, chauffeur assignments, and all-inclusive pricing with no hidden charges. Flexible cancellation terms and complimentary wait time are built into every booking. Options adapt to every scale, from a single airport ride to a full multi-day, multi-city operation with hourly chauffeur service included.<br></br><br></br>For immediate assistance, reach out via WhatsApp. Whether you need airport transfer rates, regional pricing, competitive group rates, or long-distance quotes, we respond with a transparent fee structure and a transport plan designed entirely around your clients' journey.",
+
+        "alt2": "Icon representing chauffeur booking",
+
+        "cta": "Request your personalized quote"
+      },
+      "Faq": {
+        "Question1": {
+          "question": "What types of services can your chauffeur service provide for travel agency clients?",
+          "response": "Our personalized service covers airport transfers, train station pickups, city-to-city transfers, regional sightseeing drives, wine tours, conference transfers, trade show transport, and special occasion logistics. We also support team building events and offer corporate account management for agencies with recurring needs. From a single luxury sedan for an executive traveler to a full fleet for a group itinerary, we adapt to every format your agency requires."
+        },
+        "Question2": {
+          "question": "How far in advance should I book chauffeur services for my clients?",
+          "response": "We recommend securing vehicles 2 to 6 months before travel, especially during peak summer season or major events. Early booking guarantees your preferred fleet and gives both teams time to finalize routes, timings, and contingency plans."
+        },
+        "Question3": {
+          "question": "What destinations and regions do you cover?",
+          "response": "Our chauffeur service covers Paris and Ile-de-France, Lyon, Marseille, Bordeaux, Lille, Strasbourg, the French Riviera including Cannes and Saint-Tropez, Provence and the Alpilles, the Bassin d'Arcachon, the Loire Valley, and the Alps. For European itineraries, we handle cross-border transfers to Monaco, Barcelona, Milan, Rome, London, Geneva, and Zurich. For multi-day trips spanning several destinations, we coordinate the entire itinerary."
+        },
+        "Question4": {
+          "question": "Are your vehicles professionally insured?",
+          "response": "Every vehicle in our fleet carries full professional liability and passenger insurance. Partner vehicles sourced through our network meet the same coverage standards, so your clients are fully protected throughout their journey."
+        }
+      }
+    },
+    "Concierge": {
+      "Hero": {
+        "title": "Private chauffeur for concierge service with a luxury car",
+        "paragraph": "Your guests expect flawless experiences: punctual arrivals, refined vehicles, and a private driver service that reflects the standard your luxury concierge service is known for. No Limit Chauffeur provides professional chauffeur solutions designed for hotel concierges, private concierges, and lifestyle managers who need a transport partner they can trust without hesitation.<br></br><br></br>A single airport transfer for a VIP guest, a full-day city tour with a dedicated chauffeur, or a week-long itinerary across multiple destinations: each vehicle is confirmed, each driver briefed, and each detail aligned with your guests' expectations. <strong>Your concierge service deserves transportation that matches the excellence you deliver in everything else.</strong>",
+        "before_cta": "Share your travel plans and let us arrange",
+        "cta": "your private chauffeur"
+      },
+
+      "About": {
+        "title1": "A chauffeur partner concierge services can rely on",
+        "paragraph1": "As a concierge professional, you coordinate countless requests for demanding guests. Transport should never become a source of concern. No Limit Chauffeur works alongside you as a dedicated logistics partner: a single point of contact, confirmed vehicles ready when needed, and a shared commitment to discretion and punctuality.<br></br><br></br>We understand the stakes. A late pickup, an unpresentable vehicle, or an unprofessional driver can undermine the trust your guests place in you. Each booking includes advance route planning, real-time coordination with your team, and experienced drivers who arrive early, impeccably presented, and briefed on each detail.",
+
+        "title2": "Seamless coordination for every guest request",
+        "paragraph2": "Your guests' itineraries are rarely simple. Multi-stop journeys, custom routes, last-minute changes, or unplanned detours: our chauffeurs adapt in real time to deliver a tailor-made service that feels effortless. You share the schedule, and we handle each transition with precision and confidentiality.<br></br><br></br>For complex requests spanning multiple days or cities, your dedicated coordinator manages the full itinerary. One call, one contact, one confirmed plan: seamless coordination from first pickup to final drop-off.",
+
+        "title3": "Flexible scheduling and advance booking",
+        "paragraph3": "Our chauffeurs are available 7 days a week, with flexible scheduling that adapts to your guests' rhythms. Early morning flight arrivals, late evening returns, and everything in between: we align with the pace your guests set, not the other way around.<br></br><br></br>During peak season and major events, we recommend advance booking to guarantee availability of premium vehicles and preferred chauffeurs. Early confirmation gives both teams time to refine routes and contingency plans."
+      },
+
+      "Services": {
+        "title1": "What your concierge chauffeur service includes",
+        "paragraph1": "Each booking includes a professional chauffeur in formal attire, a luxury vehicle from our own fleet, real-time coordination with your concierge team, and flexible timing for schedule adjustments. Your chauffeur provides luggage assistance at every stop, ensures comfortable air-conditioned seating, and adapts to the day's pace with calm professionalism.<br></br><br></br>Our car concierge service is built for personalized service at every level. From business travel requiring strict punctuality to leisure journeys calling for a relaxed pace, each ride is handled with comfort and elegance. Your guests experience the same refinement whether they travel for one hour or one week.",
+
+        "title2": "On-board amenities and personalized touches",
+        "paragraph2": "Every vehicle offers Wi-Fi on board, international press, phone charging, and privacy screens so your guests travel in comfort and discretion. Oshibori refreshing wipes, bottled water, and a customized selection of refreshments are prepared before each journey. Child seats, climate preferences, and specific accessibility requirements are available on request. Share your guests' preferences, and we prepare every detail before pickup.",
+
+        "titleHow": "How we support your concierge operations",
+
+        "howTitle1": "Airport transfers and VIP reception",
+        "howParagraph1": "First impressions define the guest experience. Our <link>airport transfer</link> service includes meet and greet with a personalized name sign, real-time flight tracking, luggage assistance from terminal to vehicle, and guidance through customs and terminal procedures. For VIP reception, we coordinate fast-track services and lounge access through our airport partners. We also handle hotel transfers, train station pickups, and provide real-time ETA updates to your concierge team.<br></br><br></br>Your guest steps off the plane and into the care of a multilingual chauffeur who knows the route, the schedule, and the standard expected. <strong>Discretion, punctuality, and a flawless welcome</strong> set the tone for the entire stay.",
+
+        "howTitle2": "Corporate events and special occasions",
+        "howParagraph2": "When your guests attend corporate events, galas, sporting events, cultural festivals, or business seminars, we provide multi-vehicle coordination managed through a single dedicated contact. Whether the occasion calls for one sedan or a fleet of vehicles for large-scale event mobility, every chauffeur is briefed on dress code, timing, and venue logistics.<br></br><br></br>For events requiring additional capacity, we source minibus and coach options through our trusted partner network. All vehicles are coordinated as a unified operation, giving you one point of contact for every transport need on the day.",
+
+        "howTitle3": "City tours and lifestyle experiences",
+        "howParagraph3": "Your guests want to discover Paris, the French Riviera, Bordeaux, or the Loire Valley at their own pace. An hourly chauffeur with local knowledge of routes, timing, and access points ensures your guests arrive comfortably at every destination. You set the itinerary; your private chauffeur handles the road.<br></br><br></br>From restaurant reservations and theater shows to shopping destinations and cultural attractions, your chauffeur ensures punctual, comfortable arrivals wherever your concierge planning takes your guests. The chauffeur adapts to the rhythm of the day, allowing your guests to enjoy each stop without watching the clock."
+      },
+      "Safety": {
+        "title": "Your safety, handled by a security-trained chauffeur",
+        "paragraph": "Our chauffeurs have completed specialized training in executive protection driving, mastering defensive and anticipatory techniques for total control in any situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with calm precision.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing your guests to travel with complete confidence. For guests requiring close protection, armored vehicles, police escort coordination, or secure convoy arrangements, we coordinate tailored solutions through our specialized network. All operations respect strict confidentiality protocols at every level."
+      },
+
+      "AboutUs": {
+        "title": "Travel without limits with No Limit Chauffeur",
+        "paragraph": "<link>At No Limit Chauffeur,</link> we offer more than luxury transportation: <strong>we craft seamless transport experiences</strong> for the most demanding guests across France and Europe. From Paris and the Riviera to Monaco, Courchevel, Barcelona, Milan, and London, we believe excellence lies in the details: in the way guests are welcomed, driven, and cared for.<br></br><br></br>Our chauffeurs are more than professional drivers. They are <strong>professionals devoted to excellence,</strong> fluent in French, English, Arabic, and Spanish, selected through a rigorous recruitment process and committed to continuous professional development. Trained in executive protection and attentive to every request, every journey reflects the refinement and <strong>peace of mind</strong> that your concierge service promises its guests."
+      },
+
+      "Complementary": {
+        "title1": "Why choose No Limit Chauffeur for your concierge service?",
+        "paragraph1": "As an independent provider, No Limit Chauffeur brings the agility and personal attention larger operators cannot match. Your guests' transport is yours to shape: we <strong>tailor every detail</strong> to your specifications, from vehicle selection to chauffeur assignment. Whether you coordinate with <link1>wedding planners,</link1> <link2>event organizers</link2>, or travel agencies, we integrate seamlessly into your workflow with transparent pricing and reliable execution.<br></br><br></br>Our multilingual drivers embody <strong>courtesy, discretion, and professionalism,</strong> ensuring your guests travel in comfort while you maintain full control. With security-trained chauffeurs, coverage from Paris to the Riviera, from Bordeaux to Courchevel, and a commitment to confidentiality at every level, your only concern is delivering the perfect guest experience.",
+
+        "alt1": "Icon representing concierge services",
+
+        "title2": "How to book your chauffeur for concierge services",
+        "paragraph2": "Every partnership begins with a conversation. Share your guests' dates, destinations, preferences, and any specific requirements through our form. Our team responds promptly with a <strong>personalized proposal</strong>, including vehicle options, chauffeur assignments, and flexible pricing tailored to your needs: hourly, daily, or weekly rates with no hidden fees. Flexible payment methods and corporate account options are available for regular partners. Whether the request is a single airport transfer or a full-week itinerary, we adapt to your scale.<br></br><br></br>For immediate assistance, reach out via WhatsApp. We respond with clear pricing, flexible scheduling, and a transport plan designed entirely around your guests' journey. Cancellation flexibility is built into every agreement.",
+
+        "alt2": "Icon representing chauffeur booking",
+
+        "cta": "Request your personalized quote"
+      },
+      "Faq": {
+        "Question1": {
+          "question": "How far in advance should I book a private chauffeur for my guests?",
+          "response": "For standard transfers, 48 hours is typically sufficient. For multi-day itineraries, peak season, or specific vehicle requirements, we recommend booking 1 to 4 weeks in advance. Early confirmation guarantees your preferred vehicles and gives both teams time to refine every detail."
+        },
+        "Question2": {
+          "question": "What destinations and regions do you cover?",
+          "response": "Our private chauffeur service covers Paris and Ile-de-France, Lyon, Marseille, Bordeaux, Lille, Strasbourg, the French Riviera, Provence, the Loire Valley, and the Alps. Across Europe, we serve Monaco, Barcelona, Madrid, Milan, Rome, London, and Geneva. For multi-destination itineraries, we coordinate the full journey."
+        },
+        "Question3": {
+          "question": "Can your chauffeurs handle last-minute changes to the itinerary?",
+          "response": "Yes. Our chauffeurs are briefed to expect adjustments. Whether your guest adds a stop, extends a journey, or changes the destination, we adapt in real time. Flexibility is built into every booking."
+        },
+        "Question4": {
+          "question": "Do you offer dedicated account management for concierge partners?",
+          "response": "Yes. Regular partners benefit from a dedicated coordinator who knows your standards, your guest profiles, and your preferred way of working. One contact, consistent quality, and streamlined communication."
+        }
       }
     }
   }

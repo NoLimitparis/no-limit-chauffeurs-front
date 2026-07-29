@@ -78,5 +78,6 @@ export const getTraduction = (t) => ({
         <Link href={"/services/wedding-chauffeur"}>{chunks}</Link>
       ),
     }),
+    cta: t("Complementary.cta"),
   },
 });

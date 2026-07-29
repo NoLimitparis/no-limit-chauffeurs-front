@@ -67,6 +67,8 @@ export default async function page() {
         image2={"/pages-b2b/wedding-chauffeur/icon-limousine.svg"}
         width2={213}
         height2={150}
+        link={"/contact"}
+        button={traduction.Complementary.cta}
       />
     </main>
   );
