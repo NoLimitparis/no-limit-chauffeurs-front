@@ -24,6 +24,13 @@
         "item3": "Private chauffeur",
         "item4": "Limousine service",
         "item5": "Wedding chauffeur"
+      },
+
+      "Dropdown_professionals": {
+        "item1": "Wedding planners",
+        "item2": "Event organizers",
+        "item3": "Travel agencies",
+        "item4": "Conciergeries"
       }
     },
 
@@ -197,7 +204,13 @@
         "li_private_chauffeur": "Private chauffeur",
         "li_luxury_vtc": "Limousine service",
         "li_wedding_chauffeur": "Wedding chauffeur",
-        "title_destinations": "Our destinations"
+        "title_destinations": "Our destinations",
+
+        "title_pro": "For professionals",
+        "li_wedding_planners": "Wedding planners",
+        "li_event_organizers": "Event organizers",
+        "li_travel_agencies": "Travel agencies",
+        "li_conciergeries": "Conciergeries"
       },
 
       "subMenu": {

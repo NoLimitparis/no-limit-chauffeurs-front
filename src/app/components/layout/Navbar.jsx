@@ -95,6 +95,31 @@ export default function Navbar() {
               })}
             </div>
           </li>
+          <li className={styles.servicesMenu}>
+            {t("menu_item2")}
+            <div className={styles.dropdownServices}>
+              <p>
+                <Link href={"/professionals/wedding-planners"}>
+                  {t("Dropdown_professionals.item1")}
+                </Link>
+              </p>
+              <p>
+                <Link href={"/professionals/event-organizers"}>
+                  {t("Dropdown_professionals.item2")}
+                </Link>
+              </p>
+              <p>
+                <Link href={"/professionals/travel-agencies"}>
+                  {t("Dropdown_professionals.item3")}
+                </Link>
+              </p>
+              <p>
+                <Link href={"/professionals/conciergeries"}>
+                  {t("Dropdown_professionals.item4")}
+                </Link>
+              </p>
+            </div>
+          </li>
         </ul>
       </div>
       <Image

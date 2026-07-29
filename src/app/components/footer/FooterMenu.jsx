@@ -3,6 +3,7 @@ import FooterServicesMenu from "./FooterServicesMenu";
 import FooterDestinationsMenu from "./FooterDestinationsMenu";
 import Link from "next/link";
 import { Montserrat } from "next/font/google";
+import FooterProMenu from "./FooterProMenu";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -15,6 +16,7 @@ export default async function FooterMenu() {
     <div className={styles.footerMenu}>
       <FooterServicesMenu />
       <FooterDestinationsMenu />
+      <FooterProMenu />
       {/* 
             <ul className={`${styles.menu} ${montserrat.className}`}>
         <li>
