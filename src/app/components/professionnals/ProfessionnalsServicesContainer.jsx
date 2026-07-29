@@ -79,7 +79,7 @@ export default async function ProfessionnalsServicesContainer({
           paragraph={paragraphWedding}
           label={tCards("label_button")}
           textButton={tCards("button_text_wedding_planners")}
-          link={"/professionnals/wedding-planners"}
+          link={"/professionals/wedding-planners"}
         />
         <ProfessionnalServiceCard
           background={"/professionnals/event-organizers.jpg"}
@@ -87,7 +87,7 @@ export default async function ProfessionnalsServicesContainer({
           paragraph={paragraphEvent}
           label={tCards("label_button")}
           textButton={tCards("button_text_event_organizers")}
-          link={"/professionnals/event-organizers"}
+          link={"/professionals/event-organizers"}
         />
         <ProfessionnalServiceCard
           background={"/professionnals/travel-agencies.jpg"}
@@ -95,7 +95,7 @@ export default async function ProfessionnalsServicesContainer({
           paragraph={paragraphTravel}
           label={tCards("label_button")}
           textButton={tCards("button_text_travel_agencies")}
-          link={"/professionnals/travel-agencies"}
+          link={"/professionals/travel-agencies"}
         />
         <ProfessionnalServiceCard
           background={"/professionnals/conciergeries.jpg"}
@@ -103,7 +103,7 @@ export default async function ProfessionnalsServicesContainer({
           paragraph={paragraphConciergeries}
           label={tCards("label_button")}
           textButton={tCards("button_text_conciergeries")}
-          link={"/professionnals/conciergeries"}
+          link={"/professionals/conciergeries"}
         />
       </div>
     </section>

@@ -82,6 +82,9 @@ export const getTraduction = (t) => ({
       link2: (chunks) => (
         <Link href={"/professionals/event-organizers"}>{chunks}</Link>
       ),
+      link3: (chunks) => (
+        <Link href={"/professionals/travel-agencies"}>{chunks}</Link>
+      ),
     }),
     alt1: t("Complementary.alt1"),
     title2: t("Complementary.title2"),

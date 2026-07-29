@@ -42,6 +42,22 @@ export default async function sitemap() {
         url: `${SITE_URL}/${locale}/services/luxury-vtc`,
         lastModified: new Date(),
       },
+      {
+        url: `${SITE_URL}/${locale}/professionals/wedding-planners`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/professionals/event-organizers`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/professionals/travel-agencies`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/professionals/conciergeries`,
+        lastModified: new Date(),
+      },
     ];
   });
 
