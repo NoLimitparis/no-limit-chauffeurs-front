@@ -907,6 +907,11 @@
 
   "B2B": {
     "Wedding": {
+      "metadata": {
+        "title": "Wedding event transport with a private chauffeur and luxury car - No Limit Chauffeurs",
+        "description": "Luxury chauffeur services for wedding planners. Elegant vehicles, flawless coordination, and professional chauffeurs for seamless wedding transportation across Europe."
+      },
+
       "Hero": {
         "title": "Wedding event transport with a private chauffeur and luxury car",
         "paragraph": "Your reputation rests on flawless execution: punctual arrivals, comfortable transfers, and seamless coordination from ceremony to reception. No Limit Chauffeur provides professional wedding transportation designed for wedding planners, <link>event organizers</link>, and coordinators who need a chauffeur partner they can count on.<br></br><br></br> A single luxury sedan for the bride and groom, a full guest shuttle service across multiple venues, or both: every vehicle is confirmed, every chauffeur briefed, and every detail aligned with your timeline. <strong>Your events deserve transportation that reflects the same standard you set for everything else.</strong>",
@@ -975,6 +980,11 @@
     },
 
     "TravelAgency": {
+      "metadata": {
+        "title": "Private chauffeur for travel agency with a private chauffeur and luxury car - No Limit Chauffeurs",
+        "description": "Partner with No Limit Chauffeur for premium chauffeur services. Luxury vehicles, multilingual drivers, and seamless transfers for your travel agency clients across Europe."
+      },
+
       "Hero": {
         "title": "Private chauffeur for travel agency with a private chauffeur and luxury car",
         "paragraph": "Your clients expect more than a transfer: they expect punctuality, comfort, and a premium experience from the moment they land. No Limit Chauffeur provides a professional private chauffeur service designed for travel agencies who need a reliable ground transportation partner across France and Europe.<br></br><br></br>A luxury sedan for a business traveler, a spacious van for a family group, or a full fleet for a multi-day itinerary: every vehicle is confirmed, every experienced chauffeur briefed, and every detail aligned with your clients' schedule. Our private chauffeur service gives you the confidence of working with a dedicated partner. <strong>Your clients deserve luxury transportation that reflects the same standard you set for every trip you plan.</strong>",
@@ -1056,6 +1066,11 @@
       }
     },
     "Concierge": {
+      "metadata": {
+        "title": "Private chauffeur for concierge service with a luxury car - No Limit Chauffeurs",
+        "description": "Offer your guests a premium private chauffeur service with luxury vehicles, professional drivers, and seamless transportation tailored for concierge services."
+      },
+
       "Hero": {
         "title": "Private chauffeur for concierge service with a luxury car",
         "paragraph": "Your guests expect flawless experiences: punctual arrivals, refined vehicles, and a private driver service that reflects the standard your luxury concierge service is known for. No Limit Chauffeur provides professional chauffeur solutions designed for hotel concierges, private concierges, and lifestyle managers who need a transport partner they can trust without hesitation.<br></br><br></br>A single airport transfer for a VIP guest, a full-day city tour with a dedicated chauffeur, or a week-long itinerary across multiple destinations: each vehicle is confirmed, each driver briefed, and each detail aligned with your guests' expectations. <strong>Your concierge service deserves transportation that matches the excellence you deliver in everything else.</strong>",

@@ -11,6 +11,19 @@ import { getTranslations } from "next-intl/server";
 
 export const revalidate = 3600;
 
+export const generateMetadata = async () => {
+  const t = await getTranslations("B2B.Wedding");
+
+  return {
+    title: t("metadata.title"),
+    description: t("metadata.description"),
+
+    alternates: {
+      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/professionals/wedding-planners`,
+    },
+  };
+};
+
 export default async function page() {
   const t = await getTranslations("B2B.Wedding");
   const traduction = getTraduction(t);
