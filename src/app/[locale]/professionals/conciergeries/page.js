@@ -7,7 +7,7 @@ import SafetyPro from "@/app/components/b2b-pages/safety/SafetyPro";
 import Services from "@/app/components/b2b-pages/services/Services";
 import Fleet from "@/app/components/fleet/Fleet";
 import { getTraduction } from "@/app/lib/b2b/conciergeries/copywriting-conciergeries";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 
 export const revalidate = 3600;
 
