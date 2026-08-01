@@ -14,10 +14,14 @@ export default function Faq({
   question2,
   question3,
   question4,
+  question5,
+  question6,
   response1,
   response2,
   response3,
   response4,
+  response5,
+  response6,
 }) {
   return (
     <section className={styles.faqContainer}>
@@ -28,6 +32,8 @@ export default function Faq({
         <Argument maxWidth={"580px"} title={question2} paragraph={response2} />
         <Argument maxWidth={"580px"} title={question3} paragraph={response3} />
         <Argument maxWidth={"580px"} title={question4} paragraph={response4} />
+        <Argument maxWidth={"580px"} title={question5} paragraph={response5} />
+        <Argument maxWidth={"580px"} title={question6} paragraph={response6} />
       </div>
     </section>
   );
