@@ -11,6 +11,19 @@ import Faq from "@/app/components/b2b-pages/faq/Faq";
 
 export const revalidate = 3600;
 
+export const generateMetadata = async () => {
+  const t = await getTranslations("B2B.EventOrganizers");
+
+  return {
+    title: t("metadata.title"),
+    description: t("metadata.description"),
+
+    alternates: {
+      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/professionals/event-organizers`,
+    },
+  };
+};
+
 export default async function Page() {
   const t = await getTranslations("B2B.EventOrganizers");
   const traduction = getTraduction(t);
