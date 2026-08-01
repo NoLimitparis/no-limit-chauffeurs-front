@@ -32,8 +32,20 @@ export default function Faq({
         <Argument maxWidth={"580px"} title={question2} paragraph={response2} />
         <Argument maxWidth={"580px"} title={question3} paragraph={response3} />
         <Argument maxWidth={"580px"} title={question4} paragraph={response4} />
-        <Argument maxWidth={"580px"} title={question5} paragraph={response5} />
-        <Argument maxWidth={"580px"} title={question6} paragraph={response6} />
+        {question5 && (
+          <Argument
+            maxWidth={"580px"}
+            title={question5}
+            paragraph={response5}
+          />
+        )}
+        {question6 && (
+          <Argument
+            maxWidth={"580px"}
+            title={question6}
+            paragraph={response6}
+          />
+        )}
       </div>
     </section>
   );
