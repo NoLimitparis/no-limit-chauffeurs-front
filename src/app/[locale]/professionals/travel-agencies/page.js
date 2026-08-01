@@ -13,13 +13,14 @@ export const revalidate = 3600;
 
 export const generateMetadata = async () => {
   const t = await getTranslations("B2B.TravelAgency");
+  const locale = await getLocale();
 
   return {
     title: t("metadata.title"),
     description: t("metadata.description"),
 
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/professionals/travel-agencies`,
+      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}professionals/travel-agencies`,
     },
   };
 };

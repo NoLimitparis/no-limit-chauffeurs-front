@@ -6,12 +6,15 @@ import SafetyPro from "@/app/components/b2b-pages/safety/SafetyPro";
 import Services from "@/app/components/b2b-pages/services/Services";
 import Fleet from "@/app/components/fleet/Fleet";
 import { getTraduction } from "../../../lib/b2b/event-organizers/copywriting-event-organizers";
+import { getLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
 import Faq from "@/app/components/b2b-pages/faq/Faq";
 
 export const revalidate = 3600;
 
 export const generateMetadata = async () => {
+  const locale = await getLocale();
+
   const t = await getTranslations("B2B.EventOrganizers");
 
   return {
@@ -19,7 +22,7 @@ export const generateMetadata = async () => {
     description: t("metadata.description"),
 
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/professionals/event-organizers`,
+      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/professionals/event-organizers`,
     },
   };
 };
