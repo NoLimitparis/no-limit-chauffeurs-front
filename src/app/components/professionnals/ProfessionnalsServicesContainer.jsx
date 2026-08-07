@@ -2,6 +2,7 @@ import styles from "@/app/styles/professionnals/professionnals-services-containe
 import { getTranslations } from "next-intl/server";
 import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import ProfessionnalServiceCard from "./ProfessionnalServiceCard";
+import { getLocale } from "next-intl/server";
 
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
@@ -21,6 +22,7 @@ export default async function ProfessionnalsServicesContainer({
 }) {
   const t = await getTranslations("Home.Professionnals");
   const tCards = await getTranslations("Home.ProfessionnalsCards");
+  const locale = await getLocale();
 
   let paragraphWedding;
   let paragraphEvent;
@@ -79,7 +81,7 @@ export default async function ProfessionnalsServicesContainer({
           paragraph={paragraphWedding}
           label={tCards("label_button")}
           textButton={tCards("button_text_wedding_planners")}
-          link={"/professionals/wedding-planners"}
+          link={`${locale}/professionals/wedding-planners`}
         />
         <ProfessionnalServiceCard
           background={"/professionnals/event-organizers.jpg"}
@@ -87,7 +89,7 @@ export default async function ProfessionnalsServicesContainer({
           paragraph={paragraphEvent}
           label={tCards("label_button")}
           textButton={tCards("button_text_event_organizers")}
-          link={"/professionals/event-organizers"}
+          link={`${locale}/professionals/event-organizers`}
         />
         <ProfessionnalServiceCard
           background={"/professionnals/travel-agencies.jpg"}
@@ -95,7 +97,7 @@ export default async function ProfessionnalsServicesContainer({
           paragraph={paragraphTravel}
           label={tCards("label_button")}
           textButton={tCards("button_text_travel_agencies")}
-          link={"/professionals/travel-agencies"}
+          link={`${locale}/professionals/travel-agencies`}
         />
         <ProfessionnalServiceCard
           background={"/professionnals/conciergeries.jpg"}
@@ -103,7 +105,7 @@ export default async function ProfessionnalsServicesContainer({
           paragraph={paragraphConciergeries}
           label={tCards("label_button")}
           textButton={tCards("button_text_conciergeries")}
-          link={"/professionals/conciergeries"}
+          link={`${locale}/professionals/conciergeries`}
         />
       </div>
     </section>
