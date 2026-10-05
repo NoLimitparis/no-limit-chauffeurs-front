@@ -1256,5 +1256,42 @@
         }
       }
     }
+  },
+  "Vineyards": {
+    "Bordeaux": {
+      "metadata": {
+        "title": "Wine Tours in Bordeaux – Luxury Car & Private Driver",
+        "description": "Book a chauffeured wine tour in Bordeaux with Grand Cru château visits, Left Bank and Right Bank tastings, and seamless comfort from Saint-Émilion to Médoc."
+      },
+      "Hero": {
+        "title": "Wine Tours in Bordeaux with a Private Chauffeur and Luxury Car",
+        "paragraph": "From the gravel slopes of Médoc to the limestone plateaus of Saint-Émilion, Bordeaux holds the world's largest fine wine region. With a <strong>private chauffeur at your service</strong>, you move between classified châteaux, Right Bank estates, and family cellars at your own pace, with the <strong>comfort and peace of mind</strong> that only a private chauffeur service can provide.",
+        "before_cta": " Share your travel plans and let us arrange",
+        "cta": "your private chauffeur"
+      },
+      "About": {
+        "title1": "Wine tours in Bordeaux across the Left Bank and Right Bank",
+        "paragraph1": "The vineyards of Bordeaux stretch either side of the Gironde, Garonne, and Dordogne rivers, split between the Left Bank (Médoc, Graves, Sauternes) and the Right Bank (Saint-Émilion, Pomerol, Fronsac). More than 7,000 Bordeaux wine châteaux produce here, ranked at the top by the <strong>legendary 1855 Classification</strong> and making the region one of France's leading tourist attractions. Your chauffeur drives you between Bordeaux city, Margaux, Pauillac, and the grand villages in between. <br></br><br></br>Bordeaux is also the capital of château culture in France, a heritage shared with wine tours in the <link>Loire Valley</link>, where Renaissance residences meet Sancerre and Vouvray vineyards. The Bordeaux wine routes connect these estates with the city's UNESCO-listed river port and the modern Cité du Vin.",
+
+        "title2": "The Left Bank",
+        "paragraph2": "The Left Bank rises along gravel beds between the Médoc peninsula and Graves, where Cabernet Sauvignon, Merlot, Cabernet Franc, and Petit Verdot are the signature grape varieties. Pauillac alone holds <strong>three of the five Premier Crus Classés:</strong> Château Lafite Rothschild, Château Latour, and Château Mouton Rothschild. Where the 1855 Classification ranks individual estates, <link>wine tours in Burgundy</link> show the opposite approach, with climats defined plot by plot.<br></br><br></br>From Pauillac, your chauffeur drives you to Sauternes for the sweet wines of Château d'Yquem, or to Graves for the dry whites of Pessac-Léognan. Between château visits, scenic vineyard views open across the Gironde estuary. Médoc wine experiences pair naturally with Bordeaux gastronomy: canelés, entrecôte, and oysters from the Arcachon basin, matched with Bordeaux wine tastings at family-run historic wineries.",
+
+        "title3": "The Right Bank",
+        "paragraph3": "Across the Gironde, the Right Bank shifts to clay and limestone soils where Merlot dominates. Saint-Émilion is the historic heart, its medieval village surrounded by the Saint-Émilion tours that draw visitors year-round, with Premier Grand Cru Classé estates such as Château Ausone and Château Cheval Blanc. Pomerol follows immediately north, producing the <strong>most sought-after Merlots</strong> at Château Pétrus and Château Le Pin.<br></br><br></br>Smaller, family-owned estates define the Right Bank spirit of wine tourism Bordeaux, where local wine producers welcome you for intimate tastings in hand-carved cellars. Your chauffeur drives between Saint-Émilion, Pomerol, Fronsac, and Castillon on private wine tours, stopping wherever your itinerary calls for the next grands crus."
+      },
+      "Complementary": {
+        "title1": "Why choose  No Limit Chauffeur for your Bordeaux wine tour ?",
+        "paragraph1": "Behind every journey through Bordeaux lies a team that listens, anticipates, and adapts. Your Bordeaux wine tour is yours to shape: we <strong>tailor every detail</strong> to your preferences, from the châteaux you visit to the pace of your tastings. Our chauffeurs embody courtesy, discretion, and professionalism, ensuring you travel in comfort while they handle the road.<br></br><br></br>With multilingual service, security-trained professionals, and seamless coverage across France and Europe, your chauffeur adapts to every profile: collectors seeking grands crus at classified estates, visitors exploring wine workshops and food pairing sessions, or groups on gourmet experiences across the Right Bank.",
+
+        "alt1": "Icon representing a limo with a wine bottle",
+
+        "title2": "How to book your chauffeur for a Bordeaux wine tour ?",
+        "paragraph2": "Every journey begins with a conversation. Share your preferred villages, travel dates, and any special requests through our form, and our team will respond promptly with a personalized proposal, including vehicle, chauffeur, and pricing tailored to your Bordeaux trip.<br></br><br></br>For immediate assistance, reach out via WhatsApp. We respond promptly with clear pricing, vehicle options, and a flexible itinerary designed around you.",
+
+        "alt2": "Icon representing chauffeur booking",
+
+        "cta": "Request your personalized quote"
+      }
+    }
   }
 }

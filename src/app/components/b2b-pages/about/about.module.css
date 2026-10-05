@@ -19,6 +19,10 @@
   padding: 47px 74px;
   text-align: center;
   gap: 30px;
+
+  a {
+    color: #fff;
+  }
 }
 
 @media screen and (max-width: 768px) {

@@ -1,0 +1,76 @@
+import About from "@/app/components/b2b-pages/about/About";
+import Complementary from "@/app/components/b2b-pages/complementary/Complementary";
+import Hero from "@/app/components/b2b-pages/hero/Hero";
+import SafetyPro from "@/app/components/b2b-pages/safety/SafetyPro";
+import Fleet from "@/app/components/fleet/Fleet";
+import { getTraduction } from "@/app/lib/vineyards/bordeaux/copywriting-bordeaux";
+import { getLocale, getTranslations } from "next-intl/server";
+
+export const revalidate = 3600;
+
+export const generateMetadata = async () => {
+  const t = await getTranslations("Vineyards.Bordeaux");
+  const locale = await getLocale();
+
+  return {
+    title: t("metadata.title"),
+    description: t("metadata.description"),
+
+    alternates: {
+      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/wine-tours/bordeaux`,
+    },
+  };
+};
+
+export default async function BordeauxPage() {
+  const t = await getTranslations("Vineyards.Bordeaux");
+  const traduction = getTraduction(t);
+
+  return (
+    <main>
+      <Hero
+        background={"/vineyards/bordeaux/hero-bg.jpg"}
+        title={traduction.Hero.title}
+        paragraph={traduction.Hero.paragraph}
+        beforeCta={traduction.Hero.beforeCta}
+        cta={traduction.Hero.cta}
+      />
+
+      <About
+        background={"/vineyards/bordeaux/about-bg.png"}
+        mainTitle={traduction.About.title1}
+        mainParagraph={traduction.About.paragraph1}
+        title2={traduction.About.title2}
+        paragraph2={traduction.About.paragraph2}
+        title3={traduction.About.title3}
+        paragraph3={traduction.About.paragraph3}
+        
+      />
+
+      <SafetyPro
+        title={traduction.Safety.title}
+        paragraph={traduction.Safety.paragraph}
+        
+      />
+
+      <Fleet />
+
+      <Complementary
+        title1={traduction.Complementary.title1}
+        paragraph1={traduction.Complementary.paragraph1}
+        image1={"/vineyards/bordeaux/icon-wine-limo.svg"}
+        width1={301}
+        height1={150}
+        alt1={traduction.Complementary.alt1}
+        title2={traduction.Complementary.title2}
+        paragraph2={traduction.Complementary.paragraph2}
+        image2={"/vineyards/bordeaux/booking-icon.svg"}
+        width2={213}
+        height2={150}
+        alt2={traduction.Complementary.alt2}
+        link={"/contact"}
+        button={traduction.Complementary.cta}
+      />
+    </main>
+  );
+}
