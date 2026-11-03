@@ -4,6 +4,7 @@ import { MobileMenuContextProvider } from "./contexts/MobileMenuContext";
 import { getLocale } from "next-intl/server";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import { cookies } from "next/headers";
+import Script from "next/script";
 
 export default async function RootLayout({ children }) {
   const locale = await getLocale();
@@ -20,6 +21,25 @@ export default async function RootLayout({ children }) {
             )}
             {children}
           </MobileMenuContextProvider>
+          <Script id="metricool-tracker" strategy="afterInteractive">
+            {`
+            (function() {
+              var script = document.createElement("script");
+              script.src = "https://tracker.metricool.com/resources/be.js";
+              script.async = true;
+
+              script.onload = function() {
+                if (typeof beTracker !== "undefined") {
+                  beTracker.t({
+                    hash: "b1c40d04e1af8c8072be1cbff22fa10a"
+                  });
+                }
+              };
+
+              document.head.appendChild(script);
+            })();
+          `}
+          </Script>
         </body>
       </html>
     </NextIntlClientProvider>
