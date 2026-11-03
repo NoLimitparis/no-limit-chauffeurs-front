@@ -25,7 +25,6 @@ export default async function Fleet() {
           <i>{t("title")}</i>
         </h2>
         <span className={styles.separator}></span>
-        <p className={montserrat.className}>{t("subtitle")}</p>
       </div>
       <VehiclesCardsContainer />
     </section>
