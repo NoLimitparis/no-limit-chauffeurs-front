@@ -1,7 +1,7 @@
 import About from "@/app/components/b2b-pages/about/About";
 import Complementary from "@/app/components/b2b-pages/complementary/Complementary";
 import Hero from "@/app/components/b2b-pages/hero/Hero";
-import SafetyPro from "@/app/components/b2b-pages/safety/SafetyPro";
+import SafetyVineyards from "@/app/components/vineyards-pages/safety/SafetyVineyards";
 import Fleet from "@/app/components/fleet/Fleet";
 import { getTraduction } from "@/app/lib/vineyards/bordeaux/copywriting-bordeaux";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -44,13 +44,15 @@ export default async function BordeauxPage() {
         paragraph2={traduction.About.paragraph2}
         title3={traduction.About.title3}
         paragraph3={traduction.About.paragraph3}
-        
       />
 
-      <SafetyPro
-        title={traduction.Safety.title}
-        paragraph={traduction.Safety.paragraph}
-        
+      <SafetyVineyards
+        firstTitle={traduction.Safety.firstTitle}
+        firstParagraph={traduction.Safety.firstParagraph}
+        secondTitle={traduction.Safety.secondTitle}
+        secondParagraph={traduction.Safety.secondParagraph}
+        thirdTitle={traduction.Safety.thirdTitle}
+        thirdParagraph={traduction.Safety.thirdParagraph}
       />
 
       <Fleet />

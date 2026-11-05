@@ -1,0 +1,63 @@
+.safetyServiceContainer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 150px;
+  padding: 193px 0 216px 0;
+  background: url("/pages-b2b/wedding-chauffeur/bg-safety.svg");
+  background-size: cover;
+  background-position: bottom;
+
+  text-align: center;
+
+  a {
+    color: #fff;
+  }
+}
+
+.safetyParagraphContainer {
+  display: flex;
+  max-width: 928px;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  padding: 35px 74px;
+  background: #3838383b;
+  backdrop-filter: blur(30.7);
+  border-radius: 30px;
+  color: #fff;
+  text-align: center;
+
+  h2 {
+    font-size: 45px;
+    max-width: 671px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+}
+
+.separator {
+  width: 118px;
+  height: 1px;
+  background: #fff;
+}
+
+@media screen and (max-width: 1084px) {
+  .safetyServiceContainer {
+    padding: 152px 30px 152px 30px;
+    gap: 100px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .safetyParagraphContainer {
+    padding: 80px 20px;
+
+    h2 {
+      font-size: 30px;
+    }
+  }
+}
