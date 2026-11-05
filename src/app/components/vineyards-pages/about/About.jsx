@@ -64,7 +64,15 @@ export default function About({
             />
           </div>
         )}
-        {paragraph4 && <Paragraph title={title4} paragraph={paragraph4} />}
+        {paragraph4 && (
+          <Paragraph
+            maxWidthTitle={"746px"}
+            maxWidthParagraph={"740px"}
+            fontSize={"40px"}
+            title={title4}
+            paragraph={paragraph4}
+          />
+        )}
       </div>
     </section>
   );
