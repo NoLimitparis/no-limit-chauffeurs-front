@@ -66,10 +66,6 @@ export default async function CityPage({ params }) {
         <Why variant={"city"} finalData={finalData} />
         <Fleet />
         <Arguments variant={"city"} finalData={finalData} />
-        <ProfessionnalsServicesContainer
-          finalData={finalData}
-          variant={"city"}
-        />
         <Contact variant={"city"} finalData={finalData} />
       </main>
     </>
