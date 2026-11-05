@@ -60,13 +60,13 @@ export default async function BordeauxPage() {
       <Complementary
         title1={traduction.Complementary.title1}
         paragraph1={traduction.Complementary.paragraph1}
-        image1={"/vineyards/bordeaux/icon-wine-limo.svg"}
+        image1={"/vineyards/icon-wine-limo.svg"}
         width1={301}
         height1={150}
         alt1={traduction.Complementary.alt1}
         title2={traduction.Complementary.title2}
         paragraph2={traduction.Complementary.paragraph2}
-        image2={"/vineyards/bordeaux/booking-icon.svg"}
+        image2={"/vineyards/booking-icon.svg"}
         width2={213}
         height2={150}
         alt2={traduction.Complementary.alt2}

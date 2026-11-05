@@ -1300,6 +1300,43 @@
 
         "cta": "Request your personalized quote"
       }
+    },
+    "Burgundy": {
+      "metadata": {
+        "title": "Wine Tours in Burgundy – Luxury Car & Private Driver",
+        "description": "Discover Burgundy wine tours with a private chauffeur and luxury car. Explore Côte de Nuits, Côte de Beaune, Pinot Noir and Chardonnay vineyards in comfort."
+      },
+      "Hero": {
+        "title": "Wine Tours in Burgundy with a Private Chauffeur and Luxury Car",
+        "paragraph": "From the historic vineyards of the Côte d'Or to the prestigious estates of Beaune, Burgundy is renowned for its exceptional wines and timeless landscapes. With a <strong>private chauffeur</strong> at your service, you move through centuries of Grand Cru tradition, and family-run wineries at your own pace, in your own schedule, with the <strong>comfort and peace of mind</strong> that only a private chauffeur service can provide.",
+        "before_cta": "Share your travel plans and let us arrange",
+        "cta": "your private chauffeur"
+      },
+      "About": {
+        "title1": "Wine tours in Burgundy across the Côte d'Or",
+        "paragraph1": "Burgundy's heart lies in the Côte d'Or, divided into two legendary wine regions: the Côte de Nuits to the north and the Côte de Beaune to the south. Here, the world's most celebrated <strong>UNESCO World Heritage vineyards</strong> reveal the remarkable diversity of Burgundy wines. From the elegant Pinot Noir of the Côte de Nuits to the celebrated Chardonnay of the Côte de Beaune, each village and vineyard tells its own story.<br></br><br></br>These historic slopes are home to renowned appellations, classified vineyards, and family-run wine estates. Your private chauffeur takes you along the Route des Grands Crus, through picturesque villages and past centuries-old stone walls, giving you the freedom to discover Burgundy's wine heritage at your own pace.",
+        "title2": "Côte de Nuits and Pinot Noir",
+        "paragraph2": "The Côte de Nuits produces the world's most sought-after red wines, crafted from the Pinot Noir grape. From Gevrey-Chambertin to Chambolle-Musigny, Vosne-Romanée, and Nuits-Saint-Georges, its legendary vineyards include some of Burgundy's most prestigious Grand Cru appellations. Discover the exceptional terroirs of Romanée-Conti, Clos de Vougeot, and Chambertin, where centuries of winemaking tradition meet extraordinary craftsmanship.<br></br><br></br>Your chauffeur guides you between Burgundy's historic villages and family-owned estates, allowing you to enjoy private tastings, discover local wine producers, and explore the region's distinctive vineyard landscapes. With a flexible itinerary, every château visit and wine tasting reflects the character of this remarkable wine region.",
+        "title3": "Côte de Beaune and Chardonnay",
+        "paragraph3": "Further south, the Côte de Beaune reveals the exceptional white wines of Burgundy, where <strong>Chardonnay</strong> expresses itself through some of the world's most celebrated appellations. From Meursault to Puligny-Montrachet and Chassagne-Montrachet, these prestigious vineyards produce wines renowned for their elegance, complexity, and remarkable aging potential.<br></br><br></br>The historic town of Beaune offers a cultural heart to your journey, with its famous Hospices de Beaune and centuries of wine-trading heritage. Your chauffeur connects the vineyards, traditional cellars, and renowned domaines, allowing you to experience Burgundy's wine culture in complete comfort and discretion."
+      },
+      "Safety": {
+        "title1": "What Your Private Chauffeur Service Includes",
+        "paragraph1": "Your dedicated chauffeur collects you from your hotel in Dijon, Beaune, or any departure point. From village to village, estate to estate, every transfer is handled with <strong>comfort, discretion, and precision.</strong> You set the itinerary: a Grand Cru domaine in Vosne-Romanée, a vineyard walk in Gevrey-Chambertin, a long lunch in Beaune, or a Burgundy wine tasting at a family-owned estate.<br></br><br></br>Your chauffeur adapts to your pace, from intimate wine tastings to full-day journeys across Burgundy's celebrated wine routes. Whether you are a wine collector, a couple seeking a refined escape, or a group of friends discovering the region, every experience is designed around your preferences, with your comfort and peace of mind ensured throughout.",
+        "title2": "Travel without limits with No Limit Chauffeur",
+        "paragraph2": "At No Limit Chauffeur, we offer more than just a ride: <strong>we craft refined Burgundy wine experiences</strong> across the Côte d'Or. Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence.</strong> Fluent in English and attentive to every request, they deliver a personalized service that honors Burgundy's exceptional wine heritage.<br></br><br></br>From Paris to Beaune, Dijon to Mâcon, every journey reflects the same refinement and peace of mind as the prestigious estates you discover, with the same standard across every destination covered by our <link>wine tours in France.</link>",
+        "title3": "Your Safety, Handled by a Security-Trained Chauffeur",
+        "paragraph3": "Our chauffeurs have completed specialized training in <strong>executive protection driving</strong>, with defensive and anticipatory techniques for every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind throughout Burgundy's vineyard landscapes."
+      },
+      "Complementary": {
+        "title1": "Why choose No Limit Chauffeur for your Burgundy wine tour ?",
+        "paragraph1": "Behind every journey through Burgundy lies a team that listens, anticipates, and adapts. Your Burgundy wine tour is yours to shape: we <strong>tailor every detail</strong> to your preferences, from the domaines you visit to the pace of your tastings. Our chauffeurs embody courtesy, discretion, and professionalism, ensuring you travel in comfort while they handle the road.<br></br><br></br>With multilingual service, security-trained professionals, and seamless coverage across France and Europe, your chauffeur adapts to every profile: wine collectors seeking rare vintages, visitors discovering traditional wine estates, and groups exploring Burgundy's exceptional gastronomy and vineyard heritage.",
+        "alt1": "Icon representing a luxury limousine with a wine bottle",
+        "title2": "How to book your chauffeur for a Burgundy wine tour ?",
+        "paragraph2": "Every journey begins with a conversation. Share your preferred villages, travel dates, and any special requests through our form, and our team will respond promptly with a personalized proposal, including vehicle, chauffeur, and pricing tailored to your Burgundy experience.<br></br><br></br>For immediate assistance, reach out via WhatsApp. We respond promptly with clear pricing, vehicle options, and a flexible itinerary designed around you.",
+        "alt2": "Icon representing chauffeur booking",
+        "cta": "Request your personalized quote"
+      }
     }
   }
 }
