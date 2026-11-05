@@ -20,7 +20,7 @@ export const generateMetadata = async () => {
     description: t("metadata.description"),
 
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}professionals/travel-agencies`,
+      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/professionals/travel-agencies`,
     },
   };
 };

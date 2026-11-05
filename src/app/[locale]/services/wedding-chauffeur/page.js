@@ -6,7 +6,7 @@ import Hero from "@/app/components/services-page/Hero";
 import SafetyService from "@/app/components/services-page/SafetyService";
 import SubHero from "@/app/components/services-page/SubHero";
 import { getElements } from "@/app/lib/wedding-chauffeur/copywriting-wedding-chauffeur";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import styles from "@/app/styles/services-page/wedding-chauffeur.module.css";
 import { Noto_Serif_Display } from "next/font/google";
 import { WeddingChauffeur } from "@/app/lib/services-list-breadcrumb/servicesList";
@@ -24,13 +24,14 @@ const noto = Noto_Serif_Display({
 
 export const generateMetadata = async () => {
   const t = await getTranslations("Services.Wedding-chauffeur.metadata");
+  const locale = await getLocale();
 
   return {
     title: t("metatitle"),
     description: t("metadescription"),
 
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/services/wedding-chauffeur`,
+      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/services/wedding-chauffeur`,
     },
   };
 };
