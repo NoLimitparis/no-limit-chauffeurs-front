@@ -1,0 +1,36 @@
+.aboutContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 180px 20px;
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  background: rgba(45, 45, 45, 0.5);
+  backdrop-filter: blur(30.7px);
+  border-radius: 30px;
+  padding: 47px 74px;
+  text-align: center;
+  gap: 30px;
+
+  a {
+    color: #fff;
+  }
+}
+
+.midParagraphs {
+  display: flex;
+  gap: 30px;
+}
+
+@media screen and (max-width: 768px) {
+  .about {
+    padding: 47px 10px;
+  }
+}

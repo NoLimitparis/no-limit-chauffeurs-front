@@ -1,4 +1,4 @@
-import About from "@/app/components/b2b-pages/about/About";
+import About from "@/app/components/vineyards-pages/about/About";
 import Complementary from "@/app/components/b2b-pages/complementary/Complementary";
 import Hero from "@/app/components/b2b-pages/hero/Hero";
 import SafetyVineyards from "@/app/components/vineyards-pages/safety/SafetyVineyards";
