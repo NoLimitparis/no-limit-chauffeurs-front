@@ -1381,7 +1381,7 @@
     "Provence": {
       "metadata": {
         "title": "Wine Tours in Provence – Luxury Car & Private Chauffeur",
-        "description": "Discover wine tours in Provence with a private chauffeur and luxury car. Explore Côtes de Provence, Bandol, Aix-en-Provence and Châteauneuf-du-Pape with personalized wine tastings."
+        "description": "Book a chauffeured wine tour in Provence with Côtes de Provence rosés, Bandol reds, and seamless comfort from Aix-en-Provence to Châteauneuf-du-Pape."
       },
       "Hero": {
         "title": "Wine Tours in Provence with a Private Chauffeur and Luxury Car",
@@ -1413,6 +1413,39 @@
         "alt1": "Icon representing a limo with a wine bottle",
         "title2": "How to book your chauffeur for a Provence wine tour",
         "paragraph2": "Every journey begins with a conversation. Share your preferred villages, travel dates, and any special requests through our form, and our team will respond promptly with a personalized proposal, including vehicle, chauffeur, and pricing tailored to your Provence trip.<br></br><br></br>For immediate assistance, reach out via WhatsApp. We respond promptly with clear pricing, vehicle options, and a flexible itinerary designed around you.",
+        "alt2": "Icon representing chauffeur booking",
+        "cta": "Request your personalized quote"
+      }
+    },
+    "LoireValley": {
+      "metadata": {
+        "title": "Wine Tours in the Loire Valley – Private Chauffeur & Luxury Car",
+        "description": "Discover wine tours in the Loire Valley with a private chauffeur and luxury car. Explore Renaissance châteaux, Sancerre, Vouvray, Chinon and historic wine estates in comfort."
+      },
+      "Hero": {
+        "title": "Wine Tours in the Loire Valley with a Private Chauffeur and Luxury Car",
+        "paragraph": "From the Renaissance châteaux of Amboise and Chenonceau to the chalk cellars of Vouvray, the Loire Valley is France's longest wine region. With a <strong>private chauffeur</strong> at your service, you move between historical estates, family-owned wineries, and château towns at your own pace, with the <strong>comfort and peace of mind</strong> that only a private chauffeur service can provide.",
+        "before_cta": "Share your travel plans and let us arrange",
+        "cta": "your private chauffeur"
+      },
+      "About": {
+        "title1": "Wine tours in the Loire Valley along the Renaissance châteaux route",
+        "paragraph1": "The Loire Valley stretches over 800 kilometres, with central vineyards concentrated between Sancerre in the east and Muscadet near Nantes. Regional grape varieties define each appellation: Sauvignon Blanc in Sancerre and Pouilly-Fumé, Chenin Blanc in Vouvray, Saumur, and Anjou, producing crisp whites to refined sparkling cuvées. The <strong>UNESCO-listed châteaux</strong> of Chenonceau, Amboise, and Azay-le-Rideau line the wine routes, with historic cellars carved directly into the tuffeau limestone.<br></br><br></br>Gastronomy along the Loire pairs naturally with its wines in classic pairings: Sainte-Maure-de-Touraine goat cheese beside a Sancerre, rillettes de Tours with a Chinon red, and Loire salmon with a Vouvray sec, all anchored in local cuisine. Further north, <link>wine tours in Normandy</link> trade the vine for Camembert and Calvados, while <link2>wine tours in Provence</link2> answer with rosé, olive oil, and goat cheese from the Mediterranean south."
+      },
+      "Safety": {
+        "title1": "What our Private Chauffeur Service Includes",
+        "paragraph1": "Your dedicated chauffeur collects you from your hotel in Tours, Amboise, or any departure point. From château to cellar, estate to estate, every transfer is handled with <strong>comfort, discretion, and precision.</strong> You set the itinerary: a Sancerre vineyards visits morning, a Loire Valley wines lunch with food and wine pairings, a Chinon Châteaux visits in the afternoon, or tasting experiences at a family domaine in Vouvray.<br></br><br></br>Your chauffeur adapts to your pace, from private wine tours for collectors to culinary tours for couples and cycling tours for explorers, with encounters with local winegrowers along the route. Artisanal producers and pet-friendly wineries along the Loire wine routes are equally accessible, with your <strong>comfort and peace of mind</strong> ensured throughout.",
+        "title2": "Travel without limits with No Limit Chauffeur",
+        "paragraph2": "At No Limit Chauffeur, we offer more than just a ride: <strong>we craft refined Loire Valley wine experiences</strong> across the Renaissance heartland. Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence.</strong> Fluent in English and attentive to every request, they deliver a personalized service that honors the region's cultural heritage.<br></br><br></br>From Paris to Tours, Angers to Nantes, every journey reflects the same refinement and peace of mind as the prestigious estates you discover, with the same standard across every destination covered by our <link>wine tours in France.</link>",
+        "title3": "Your safety, handled by a security-trained chauffeur",
+        "paragraph3": "Our chauffeurs have completed specialized training in <strong>executive protection driving</strong>, with defensive and anticipatory techniques for every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete <strong>confidence and peace of mind</strong> across the Loire Valley's scenic landscapes."
+      },
+      "Complementary": {
+        "title1": "Why choose No Limit Chauffeur for your Provence wine tour",
+        "paragraph1": "Behind every journey through the Loire Valley lies a team that listens, anticipates, and adapts. Your Loire Valley wine tour is yours to shape: we <strong>tailor every detail</strong> to your preferences, from the châteaux you visit to the pace of each tasting. Our chauffeurs embody <strong>courtesy, discretion, and professionalism</strong>, ensuring you travel in comfort while they handle the road.<br></br><br></br>With multilingual service, security-trained professionals, and seamless coverage across France and Europe, your chauffeur adapts to every profile: couples on culinary tours, collectors exploring terroir exploration at historical estates, or groups interested in organic wines and biodynamic viticulture at family-run wineries across the Loire's sustainable practices.",
+        "alt1": "Icon representing a limo with a wine bottle",
+        "title2": "How to book your chauffeur for a Provence wine tour",
+        "paragraph2": "Every journey begins with a conversation. Share your preferred villages, travel dates, and any special requests through our form, and our team will respond promptly with a personalized proposal, including vehicle, chauffeur, and pricing tailored to your Loire Valley trip.<br></br><br></br>For immediate assistance, reach out via WhatsApp. We respond promptly with clear pricing, vehicle options, and a flexible itinerary designed around you.",
         "alt2": "Icon representing chauffeur booking",
         "cta": "Request your personalized quote"
       }
