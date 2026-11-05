@@ -58,6 +58,51 @@ export default async function sitemap() {
         url: `${SITE_URL}/${locale}/professionals/conciergeries`,
         lastModified: new Date(),
       },
+      {
+        url: `${SITE_URL}/${locale}/wine-tours/bordeaux`,
+        lastModified: new Date(),
+      },
+
+      {
+        url: `${SITE_URL}/${locale}/wine-tours/bordeaux`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/wine-tours/burgundy`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/wine-tours/champagne`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/wine-tours/provence`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/wine-tours/loire-valley`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/wine-tours/alsace`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/wine-tours/rhone-valley`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/wine-tours/beaujolais`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/wine-tours/languedoc`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/wine-tours/normandy`,
+        lastModified: new Date(),
+      },
     ];
   });
 
