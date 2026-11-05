@@ -7,7 +7,7 @@ export const getTraduction = (t) => ({
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
       link: (chunks) => (
-        <Link href={"/professionals/event-organisers"}>{chunks}</Link>
+        <Link href={"/professionals/event-organizers"}>{chunks}</Link>
       ),
     }),
     beforeCta: t("Hero.before_cta"),
