@@ -29,7 +29,7 @@ export default async function RhoneValleyPage() {
   return (
     <main>
       <Hero
-        background={"/vineyards/rhone-valley/hero-bg.jpg"}
+        background={"/vineyards/rhone-valley/hero-bg.png"}
         title={traduction.Hero.title}
         paragraph={traduction.Hero.paragraph}
         beforeCta={traduction.Hero.beforeCta}
