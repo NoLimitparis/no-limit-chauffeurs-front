@@ -1,0 +1,263 @@
+.explorer {
+  width: 100%;
+  background: #000;
+  color: #fff;
+  padding: 48px 30px 24px;
+}
+
+.inner {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.countries,
+.cities {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cities {
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.countryButton,
+.cityButton {
+  min-height: 44px;
+  border-radius: 30px;
+  background: transparent;
+  color: #fff;
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.3s ease-in-out;
+}
+
+.countryButton {
+  padding: 10px 26px;
+  font-size: 16px;
+  font-weight: 500;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.countryButton:hover {
+  border-color: #fff;
+}
+
+.active {
+  background: #fff;
+  color: #000;
+  border-color: #fff;
+}
+
+.cityButton {
+  padding: 8px 18px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #d9d9d9;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.cityButton:hover,
+.activeCity {
+  color: #ffc151;
+  border-color: #ffc151;
+}
+
+.cityHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 48px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+
+  h2 {
+    font-size: 40px;
+    font-weight: 400;
+  }
+
+  p {
+    font-size: 15px;
+    color: #bdbdbd;
+  }
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 26px 22px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: linear-gradient(160deg, rgba(56, 56, 56, 0.46), rgba(23, 23, 23, 0.66));
+
+  h3 {
+    font-size: 26px;
+    font-weight: 400;
+  }
+}
+
+.details {
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #bdbdbd;
+}
+
+.rule {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.label {
+  font-size: 13px;
+  color: #bdbdbd;
+}
+
+.transfer {
+  margin-top: 2px;
+  font-size: 34px;
+  font-weight: 700;
+  color: #ffc151;
+}
+
+.hourly {
+  margin-top: 2px;
+  font-size: 20px;
+  font-weight: 500;
+
+  span {
+    font-size: 13px;
+    font-weight: 300;
+    color: #bdbdbd;
+  }
+}
+
+.book {
+  margin-top: auto;
+  padding: 12px 16px;
+  border: 1px solid #fff;
+  border-radius: 40px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.book:hover {
+  background: #fff;
+  color: #000;
+}
+
+.unavailable {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #bdbdbd;
+}
+
+.season {
+  margin-top: 24px;
+  padding: 14px 20px;
+  border: 1px solid rgba(255, 193, 81, 0.5);
+  border-radius: 12px;
+  font-size: 15px;
+  color: #f2f2f2;
+
+  strong {
+    color: #ffc151;
+    font-weight: 500;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .explorer {
+    padding: 32px 0 16px;
+  }
+
+  .countries {
+    padding: 0 16px;
+    gap: 8px;
+  }
+
+  .countryButton {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .cities {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding: 0 16px 6px;
+    scroll-padding-inline: 16px;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+  }
+
+  .cities::-webkit-scrollbar {
+    display: none;
+  }
+
+  .cityButton {
+    flex: none;
+    scroll-snap-align: start;
+  }
+
+  .cityHeader,
+  .cards,
+  .season {
+    margin-left: 16px;
+    margin-right: 16px;
+  }
+
+  .cityHeader {
+    margin-top: 32px;
+
+    h2 {
+      font-size: 32px;
+    }
+
+    p {
+      font-size: 14px;
+    }
+  }
+
+  .cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .card {
+    padding: 22px 20px;
+  }
+
+  .book {
+    padding: 14px 16px;
+  }
+}
