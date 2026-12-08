@@ -12,6 +12,66 @@ export default async function sitemap() {
   const staticUrls = LOCALES.flatMap((locale) => {
     return [
       {
+        url: `${SITE_URL}/${locale}/airports/london-stansted`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/airports/sabadell`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/airports/orly`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/airports/malpensa`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/airports/luton`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/airports/london-city`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/airports/linate`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/airports/le-bourget`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/airports/heathrow`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/airports/gatwick`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/airports/fiumicino`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/airports/el-prat`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/airports/ciampino`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/airports/charles-de-gaulle`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/airports/bergamo`,
+        lastModified: new Date(),
+      },
+      {
         url: `${SITE_URL}/${locale}/dday/normandy-dday-tours`,
         lastModified: new Date(),
       },

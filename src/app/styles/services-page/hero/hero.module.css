@@ -41,3 +41,12 @@
     height: 100svh;
   }
 }
+
+.airport { height: 790px; }
+.airport .heroTitle { margin-bottom: 70px; max-width: calc(100% - 48px); backdrop-filter: blur(15.35px); }
+.airport .heroTitle h1 { font-size: 50px; line-height: 60px; }
+@media (max-width: 768px) {
+  .airport { height: 100svh; min-height: 500px; align-items: center; }
+  .airport .heroTitle { margin-bottom: 0; max-width: 100%; padding: 20px; }
+  .airport .heroTitle h1 { font-size: 30px; line-height: 36px; }
+}

@@ -1,0 +1,163 @@
+.airport {
+  width: 100%;
+  color: #232323;
+  background: #fff;
+  overflow: clip;
+}
+.airport a { color: inherit; }
+.airport p {
+  font-size: 16px;
+  line-height: 24px;
+  white-space: pre-line;
+}
+.airport p a { font-weight: 700; text-decoration: underline; }
+.airport h2 { line-height: 50px; }
+.intro, .navigation, .travel, .safety {
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  background-color: #000;
+}
+.intro {
+  min-height: 862px;
+  padding: 0 30px 150px;
+  background: linear-gradient(180deg,#000 6.44%,transparent 24.36%), url("/airports/intro-pattern.webp") center / cover no-repeat, #000;
+}
+.introRow {
+  width: min(1435px,100%);
+  display: flex;
+  align-items: stretch;
+  gap: 80px;
+}
+.photo {
+  position: relative;
+  width: 470px;
+  flex: 0 1 470px;
+  aspect-ratio: 470 / 408.447;
+  align-self: center;
+}
+.photo.portrait {
+  aspect-ratio: 470 / 712;
+}
+.photo .photoBorder {
+  inset: auto 0 0 auto !important;
+  width: 94.13% !important;
+  height: 93.44% !important;
+  object-fit: fill;
+}
+.photoCrop {
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 97.45%;
+  height: 97.06%;
+  overflow: hidden;
+  border-radius: 30px;
+}
+.photoCrop img { object-fit: cover; }
+.introCopy, .navigationCopy, .travelCopy {
+  border-radius: 30px;
+  background: rgba(45,45,45,.5);
+  backdrop-filter: blur(15.35px);
+}
+.introCopy {
+  flex: 1 1 888px;
+  min-width: 0;
+  padding: 47px 74px;
+  display: flex;
+  align-items: center;
+}
+.navigation {
+  min-height: 792px;
+  padding: 100px 20px;
+  background-size: cover;
+  background-position: center;
+}
+.navigationCopy { width: min(905px,100%); background: rgba(45,45,45,.7); padding: 55px 82.5px; }
+.travel {
+  min-height: 899px;
+  padding: 100px 30px;
+  background: linear-gradient(180deg,#000 6.44%,transparent 17.3%), url("/airports/travel-pattern.webp") center / cover no-repeat, #000;
+}
+.travelCopy { width: min(888px,100%); padding: 40px 74px; }
+.infinity { width: 172px; height: 69px; object-fit: contain; }
+.safety {
+  min-height: 851px;
+  background: url("/airports/safety-wave.svg") center top / 100% 100% no-repeat, #fff;
+  align-items: flex-start;
+  padding: 125px 30px 260px;
+}
+.safetyRow, .otherAirports {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  width: min(1285px,100%);
+}
+.safetyRow > :last-child, .otherAirports > :last-child {
+  flex: 1 1 715px;
+  min-width: 0;
+}
+.safetyRow h2 { font-size: 40px; line-height: 40px; }
+.complementary, .booking, .pricing {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 30px;
+}
+.complementary {
+  margin-top: 250px;
+  flex-direction: column;
+  gap: 30px;
+}
+.complementary > :first-child { width: min(100%,1601px); max-width: 1601px !important; }
+.complementary > :first-child > p { max-width: 715px; }
+.arguments {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,538px));
+  justify-content: center;
+  gap: 75px 107px;
+  width: min(1183px,100%);
+}
+.arguments > div { width: 100%; }
+.arguments h2 { font-size: 40px; line-height: 40px; }
+.pricing {
+  margin-top: 250px;
+  gap: 100px;
+  align-items: flex-start;
+}
+.pricing > div { flex: 1 1 715px; min-width: 0; }
+.booking { margin-top: 250px; }
+.otherAirports { margin: 250px auto; width: min(1285px,calc(100% - 60px)); }
+.otherAirports h2, .otherAirports p { color: #232323; }
+.otherAirports > :last-child > span { background: #232323; }
+@media (max-width: 1200px) and (min-width: 769px) {
+  .introRow, .safetyRow, .otherAirports, .pricing { gap: 40px; }
+  .introCopy, .travelCopy, .navigationCopy { padding: 45px 35px; }
+}
+@media (max-width: 768px) {
+  .airport h2 { line-height: 1.08; }
+  .intro, .travel, .navigation { min-height: auto; padding: 80px 20px; }
+  .introRow, .safetyRow, .otherAirports { flex-direction: column; align-items: stretch; gap: 35px; }
+  .photo { flex: auto; width: min(470px,100%); }
+  .photo.portrait { width: min(335px,100%); align-self: center; }
+  .introCopy, .travelCopy, .navigationCopy { padding: 38px 20px; flex: auto; }
+  .airport p { line-height: 22px; }
+  .safety {
+    min-height: auto;
+    padding: 80px 25px 190px;
+    background-size: auto 100%;
+  }
+  .safetyRow > :last-child, .otherAirports > :last-child { flex: auto; }
+  .safetyRow h2 { font-size: 25px !important; }
+  .complementary, .pricing, .booking { margin-top: 100px; padding-inline: 10px; }
+  .arguments { grid-template-columns: minmax(0,1fr); gap: 50px; }
+  .arguments h2 { font-size: 25px; line-height: 1.08; }
+  .pricing { flex-direction: column; gap: 80px; align-items: center; }
+  .pricing > div { flex: auto; }
+  .otherAirports { margin: 100px auto; width: calc(100% - 50px); }
+}
+.introCopy h2, .navigationCopy h2, .travelCopy h2, .otherAirports h2 {
+  font-style: italic;
+  font-weight: 600;
+}
