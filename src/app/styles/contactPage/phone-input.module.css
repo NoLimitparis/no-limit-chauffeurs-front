@@ -10,20 +10,21 @@
   display: flex;
   align-items: center;
   gap: 13px;
-  width: 290px;
+  width: 294px; /* lines up with the other fields: 290px + 2px borders */
   position: relative;
 
+  /* Same box as the form's other fields (input.module.css):
+     43px tall + 2px border = 47px, no focus effect. */
   > input {
     all: unset;
-    box-sizing: border-box;
     width: 100%;
     min-width: 0;
     height: 43px;
-    padding: 0 12px;
+    display: flex;
+    align-items: center;
     border: 2px solid #fff;
     background: #00000080;
     border-radius: 15px;
-    font-size: 18px;
   }
 
   > input::placeholder {
@@ -33,16 +34,10 @@
   > input[aria-invalid="true"] {
     border-color: #ff8a80;
   }
-
-  > input:focus-visible {
-    outline: 2px solid #ffc151;
-    outline-offset: 2px;
-  }
 }
 
 .dialCode {
   all: unset;
-  box-sizing: border-box;
   display: flex;
   flex: none;
   align-items: center;
@@ -56,11 +51,6 @@
   font-size: 18px;
   color: #fff;
   white-space: nowrap;
-}
-
-.dialCode:focus-visible {
-  outline: 2px solid #ffc151;
-  outline-offset: 2px;
 }
 
 .arrowOpen {
