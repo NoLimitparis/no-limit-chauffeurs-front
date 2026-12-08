@@ -7,19 +7,114 @@
   display: flex;
   align-items: center;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start;
+  padding: 130px 24px 140px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
   z-index: 150;
 }
 
 .menu {
   display: flex;
   flex-direction: column;
-  gap: 50px;
+  align-items: center;
+  gap: 34px;
+  width: 100%;
+  max-width: 420px;
 
   a {
     color: #fff;
-    font-size: 20px;
     text-decoration: none;
+  }
+}
+
+.topLink,
+.groupButton {
+  font-size: 20px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.groupButton {
+  all: unset;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 44px;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.groupButton[aria-expanded="true"] {
+  font-weight: bold;
+}
+
+.chevron {
+  transition: transform 0.3s ease-in-out;
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.subMenu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.subMenu[hidden] {
+  display: none;
+}
+
+.subMenuOpen {
+  margin-top: 14px;
+  padding: 12px 0;
+  border-top: 1px solid #ffffff33;
+  border-bottom: 1px solid #ffffff33;
+  animation: unfold 0.25s ease-out;
+}
+
+.subMenu li a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  font-size: 17px;
+  color: #ffffffd9;
+}
+
+@keyframes unfold {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chevron,
+  .subMenuOpen {
+    transition: none;
+    animation: none;
   }
 }
 

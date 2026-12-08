@@ -3,7 +3,7 @@
 import { useMenu } from "@/app/contexts/MobileMenuContext";
 import { useTranslations } from "next-intl";
 import styles from "@/app/styles/navbar/mobile-menu.module.css";
-import { useEffect } from "react";
+import { useEffect, useState, useId } from "react";
 import { Link } from "@/i18n/nvavigation";
 import { Montserrat } from "next/font/google";
 
@@ -13,9 +13,66 @@ const montserrat = Montserrat({
   preload: false,
 });
 
+function Chevron({ open }) {
+  return (
+    <svg
+      className={`${styles.chevron} ${open ? styles.chevronOpen : ""}`}
+      width="14"
+      height="9"
+      viewBox="0 0 14 9"
+      fill="none"
+      aria-hidden="true"
+    >
+      <path d="M1 1.5l6 6 6-6" stroke="#fff" strokeWidth="1.6" />
+    </svg>
+  );
+}
+
+function Dropdown({ id, label, items, openId, setOpenId, onNavigate }) {
+  const panelId = useId();
+  const isOpen = openId === id;
+
+  return (
+    <div className={styles.group}>
+      <button
+        type="button"
+        className={styles.groupButton}
+        aria-expanded={isOpen}
+        aria-controls={panelId}
+        onClick={() => setOpenId(isOpen ? null : id)}
+      >
+        {label}
+        <Chevron open={isOpen} />
+      </button>
+      <ul
+        id={panelId}
+        className={`${styles.subMenu} ${isOpen ? styles.subMenuOpen : ""}`}
+        hidden={!isOpen}
+      >
+        {items.map((item) => (
+          <li key={item.href}>
+            <Link href={item.href} onClick={onNavigate}>
+              {item.label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export default function MobileMenu() {
   const t = useTranslations("Home.Navbar");
   const { open, setOpen } = useMenu();
+  const [openId, setOpenId] = useState(null);
+  const [countries, setCountries] = useState([]);
+  const [wasOpen, setWasOpen] = useState(open);
+
+  // Fold every dropdown when the menu closes.
+  if (open !== wasOpen) {
+    setWasOpen(open);
+    if (!open) setOpenId(null);
+  }
 
   useEffect(() => {
     if (open) {
@@ -27,19 +84,82 @@ export default function MobileMenu() {
     }
   }, [open]);
 
+  // Same list of destinations as the desktop navbar.
+  useEffect(() => {
+    const fetchCountries = async () => {
+      try {
+        const res = await fetch(
+          `${process.env.NEXT_PUBLIC_API_URL}/api/countries`,
+        );
+        const data = await res.json();
+        setCountries(data.data ?? []);
+      } catch {
+        setCountries([]);
+      }
+    };
+
+    fetchCountries();
+  }, []);
+
+  const close = () => setOpen(false);
+
+  const services = [
+    { href: "/services/airport-transfer", label: t("Dropdown_services.item1") },
+    { href: "/services/hourly-chauffeur", label: t("Dropdown_services.item2") },
+    { href: "/services/private-chauffeur", label: t("Dropdown_services.item3") },
+    { href: "/services/luxury-vtc", label: t("Dropdown_services.item4") },
+    { href: "/services/wedding-chauffeur", label: t("Dropdown_services.item5") },
+  ];
+
+  const destinations = countries.map((country) => ({
+    href: `/${country.slug}`,
+    label: country.nom_pays,
+  }));
+
+  const professionals = [
+    { href: "/professionals/wedding-planners", label: t("Dropdown_professionals.item1") },
+    { href: "/professionals/event-organizers", label: t("Dropdown_professionals.item2") },
+    { href: "/professionals/travel-agencies", label: t("Dropdown_professionals.item3") },
+    { href: "/professionals/conciergeries", label: t("Dropdown_professionals.item4") },
+  ];
+
   return (
     <div
       className={styles.mobileMenu}
       style={!open ? { display: "none" } : { display: "flex" }}
     >
-      <div className={`${styles.menu} ${montserrat.className}`}>
-        <Link onClick={() => setOpen(false)} href={"/#services"}>
-          {t("menu_item1")}
-        </Link>
-        <Link onClick={() => setOpen(false)} href={"/pricing"}>
+      <nav
+        className={`${styles.menu} ${montserrat.className}`}
+        aria-label={t("mobile_menu_label")}
+      >
+        <Dropdown
+          id="services"
+          label={t("menu_item1")}
+          items={services}
+          openId={openId}
+          setOpenId={setOpenId}
+          onNavigate={close}
+        />
+        <Dropdown
+          id="destinations"
+          label={t("menu_item4")}
+          items={destinations}
+          openId={openId}
+          setOpenId={setOpenId}
+          onNavigate={close}
+        />
+        <Link className={styles.topLink} onClick={close} href={"/pricing"}>
           {t("menu_item3")}
         </Link>
-      </div>
+        <Dropdown
+          id="professionals"
+          label={t("menu_item2")}
+          items={professionals}
+          openId={openId}
+          setOpenId={setOpenId}
+          onNavigate={close}
+        />
+      </nav>
     </div>
   );
 }
