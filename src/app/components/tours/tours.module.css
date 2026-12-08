@@ -26,10 +26,10 @@
 .cardImage h3 { font-size: 40px; font-weight: 400; line-height: 1; padding: 20px; }
 .separator { display: block; width: 118px; height: 1px; background: #fff; flex-shrink: 0; }
 .card p { font-size: 16px; line-height: 24px; width: min(592px,100%); flex: 1; margin: 0; }
-.linkButton { width: fit-content; max-width: calc(100% - 10px); min-height: 46px; padding: 0; margin-bottom: 8px; border: 1px solid transparent; }
-.linkButton a { display: flex; align-items: center; justify-content: center; color: #000; border-radius: 40px; padding: 10px 24px; width: 100%; font-size: 16px; font-weight: 600; text-align: center; line-height: 24px; }
-.linkButton:hover { background: #232323; border-color: #fff; }
-.linkButton:hover a { color: #fff; }
+.overview .linkButton { background: #fff; width: fit-content; max-width: calc(100% - 10px); min-height: 46px; padding: 0; margin-bottom: 8px; border: 1px solid transparent; }
+.overview .linkButton > a { display: flex; align-items: center; justify-content: center; color: #000 !important; text-decoration: none; border-radius: 40px; padding: 10px 24px; width: 100%; font-size: 16px; font-weight: 600; text-align: center; line-height: 24px; }
+.overview .linkButton:hover { background: #232323; border-color: #fff; }
+.overview .linkButton:hover > a { color: #fff !important; }
 .linkButton a:focus-visible, .cardImage:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
 .service {
   padding: 150px 30px;
