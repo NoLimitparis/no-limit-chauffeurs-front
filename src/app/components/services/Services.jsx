@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import Image from "next/image";
 import ServiceCard from "./ServiceCard";
+import { getStartingPrices } from "@/app/lib/pricing/rates";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -19,6 +20,7 @@ const noto = Noto_Serif_Display({
 export default async function Services({ variant, finalData }) {
   const t = await getTranslations("Home.Services");
   const tCards = await getTranslations("Home.ServicesCards");
+  const prices = variant === "pricing" ? getStartingPrices() : {};
 
   return (
     <section
@@ -83,7 +85,7 @@ export default async function Services({ variant, finalData }) {
                       cityName: finalData.nom_ville,
                     })
                   : variant === "pricing"
-                    ? tCards("AirportTransfer.description_pricing")
+                    ? tCards("AirportTransfer.description_pricing", prices)
                     : tCards("AirportTransfer.description")
             }
             cta={tCards("AirportTransfer.button_cta")}
@@ -110,7 +112,7 @@ export default async function Services({ variant, finalData }) {
                       cityName: finalData.nom_ville,
                     })
                   : variant === "pricing"
-                    ? tCards("HourlyChauffeurService.description_pricing")
+                    ? tCards("HourlyChauffeurService.description_pricing", prices)
                     : tCards("HourlyChauffeurService.description")
             }
             cta={tCards("HourlyChauffeurService.button_cta")}
@@ -137,7 +139,7 @@ export default async function Services({ variant, finalData }) {
                       cityName: finalData.nom_ville,
                     })
                   : variant === "pricing"
-                    ? tCards("PrivateChauffeur.description_pricing")
+                    ? tCards("PrivateChauffeur.description_pricing", prices)
                     : tCards("PrivateChauffeur.description")
             }
             cta={tCards("PrivateChauffeur.button_cta")}
@@ -165,7 +167,7 @@ export default async function Services({ variant, finalData }) {
                       cityName: finalData.nom_ville,
                     })
                   : variant === "pricing"
-                    ? tCards("LuxuryVtcService.description_pricing")
+                    ? tCards("LuxuryVtcService.description_pricing", prices)
                     : tCards("LuxuryVtcService.description")
             }
             cta={tCards("LuxuryVtcService.button_cta")}
@@ -192,7 +194,7 @@ export default async function Services({ variant, finalData }) {
                       cityName: finalData.nom_ville,
                     })
                   : variant === "pricing"
-                    ? tCards("WeddingChauffeur.description_pricing")
+                    ? tCards("WeddingChauffeur.description_pricing", prices)
                     : tCards("WeddingChauffeur.description")
             }
             cta={tCards("WeddingChauffeur.button_cta")}

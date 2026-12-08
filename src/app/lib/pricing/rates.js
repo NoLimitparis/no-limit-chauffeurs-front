@@ -186,3 +186,30 @@ export const COUNTRIES = [
     ],
   },
 ];
+
+// Lowest starting prices across every city, used in the pricing texts
+// (e.g. "airport transfers from €135"). Change the grids above and
+// these values follow automatically.
+const lowest = (vehicleIds, column) => {
+  const indexes = vehicleIds.map((id) => VEHICLES.findIndex((v) => v.id === id));
+  const values = COUNTRIES.flatMap((country) =>
+    country.cities.flatMap((city) =>
+      indexes.map((i) => city.prices[i]).filter(Boolean).map((p) => p[column]),
+    ),
+  );
+  return Math.min(...values);
+};
+
+const ALL = VEHICLES.map((v) => v.id);
+
+export const formatEuro = (value) => `€${value.toLocaleString("en-GB")}`;
+
+export function getStartingPrices() {
+  return {
+    airportFrom: formatEuro(lowest(ALL, 0)),
+    hourlyFrom: formatEuro(lowest(ALL, 1)),
+    sClassFrom: formatEuro(lowest(["s-class"], 0)),
+    rangeRoverFrom: formatEuro(lowest(["range-rover"], 0)),
+    maybachFrom: formatEuro(lowest(["maybach"], 0)),
+  };
+}

@@ -5,7 +5,7 @@ import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/nvavigation";
 import { Noto_Serif_Display, Montserrat } from "next/font/google";
-import { COUNTRIES, VEHICLES } from "@/app/lib/pricing/rates";
+import { COUNTRIES, VEHICLES, formatEuro as euro } from "@/app/lib/pricing/rates";
 
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
@@ -18,8 +18,6 @@ const montserrat = Montserrat({
   weight: ["300", "400", "500"],
   preload: false,
 });
-
-const euro = (value) => `€${value.toLocaleString("en-GB")}`;
 
 export default function PricingExplorer() {
   const t = useTranslations("PricingPage");
