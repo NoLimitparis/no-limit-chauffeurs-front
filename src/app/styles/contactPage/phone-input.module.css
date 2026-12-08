@@ -3,6 +3,7 @@
   flex-direction: column;
   gap: 12px;
   font-size: 18px;
+  position: relative;
 }
 
 .inputsContainer {
@@ -10,24 +11,42 @@
   align-items: center;
   gap: 13px;
   width: 290px;
+  position: relative;
 
-  input {
+  > input {
     all: unset;
+    box-sizing: border-box;
     width: 100%;
+    min-width: 0;
     height: 43px;
-    display: flex;
-    align-items: center;
+    padding: 0 12px;
     border: 2px solid #fff;
     background: #00000080;
     border-radius: 15px;
+    font-size: 18px;
+  }
+
+  > input::placeholder {
+    color: #ffffff66;
+  }
+
+  > input[aria-invalid="true"] {
+    border-color: #ff8a80;
+  }
+
+  > input:focus-visible {
+    outline: 2px solid #ffc151;
+    outline-offset: 2px;
   }
 }
 
 .dialCode {
+  all: unset;
+  box-sizing: border-box;
   display: flex;
+  flex: none;
   align-items: center;
-  position: relative;
-  gap: 10px;
+  gap: 8px;
   height: 43px;
   padding: 0 12px;
   cursor: pointer;
@@ -35,17 +54,97 @@
   background: #00000080;
   border-radius: 15px;
   font-size: 18px;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.dialCode:focus-visible {
+  outline: 2px solid #ffc151;
+  outline-offset: 2px;
+}
+
+.arrowOpen {
+  transform: rotate(180deg);
 }
 
 .selectorMenu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 150;
+  width: 100%;
   display: flex;
   flex-direction: column;
-  position: absolute;
-  z-index: 150;
-  bottom: -300px;
-  max-height: 300px;
-  width: 100%;
-  overflow: scroll;
-  background: #fff;
+  background: #1b1b1b;
+  border: 1px solid #ffffff40;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px #00000080;
+}
+
+.search {
+  all: unset;
+  box-sizing: border-box;
+  margin: 8px;
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid #ffffff55;
+  border-radius: 10px;
+  font-size: 16px;
+  color: #fff;
+}
+
+.search::placeholder {
+  color: #ffffff80;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 6px;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.selectorItem {
+  all: unset;
+  box-sizing: border-box;
+  display: flex;
   align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  padding: 0 14px;
+  cursor: pointer;
+  color: #fff;
+  font-size: 15px;
+}
+
+.selectorItem:hover,
+.selectorItem:focus-visible,
+.selectorItemActive {
+  background: #ffffff1a;
+}
+
+.countryName {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.countryDial {
+  color: #ffffffa6;
+}
+
+.noResult {
+  padding: 12px 14px;
+  font-size: 15px;
+  color: #ffffffa6;
+}
+
+.error {
+  font-size: 14px;
+  color: #ff8a80;
 }

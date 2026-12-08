@@ -296,6 +296,10 @@
     "button_send": "Send",
     "button_loading": "Loading ...",
     "alt_icon_dropdown_phone": "Icon representing an arrow pointing in the bottom to open the dropdown menu",
+    "phone_select_country": "Country code: {country} {dial}. Change country",
+    "phone_search": "Search a country or code",
+    "phone_no_result": "No country found",
+    "phone_invalid": "Please check this phone number.",
 
     "Errors": {
       "required_date": "Date is required"

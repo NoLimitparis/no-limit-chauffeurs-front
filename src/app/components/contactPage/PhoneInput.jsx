@@ -2,10 +2,17 @@
 
 import { Montserrat } from "next/font/google";
 import styles from "@/app/styles/contactPage/phone-input.module.css";
-import { useState, useEffect } from "react";
-import { getCountries, getCountryCallingCode } from "libphonenumber-js";
+import { useState, useEffect, useMemo, useRef, useId } from "react";
+import {
+  AsYouType,
+  getCountries,
+  getCountryCallingCode,
+  getExampleNumber,
+  isValidPhoneNumber,
+} from "libphonenumber-js";
+import examples from "libphonenumber-js/mobile/examples";
 import Image from "next/image";
-import { useTranslations } from "next-intl";
+import { useTranslations, useLocale } from "next-intl";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -13,71 +20,274 @@ const montserrat = Montserrat({
   preload: false,
 });
 
+// Country used when several share a calling code and the number
+// is still too short to tell them apart (+1, +44, +7…).
+const MAIN_COUNTRY = {
+  1: "US",
+  7: "RU",
+  39: "IT",
+  44: "GB",
+  47: "NO",
+  61: "AU",
+  212: "MA",
+  262: "RE",
+  290: "SH",
+  358: "FI",
+  590: "GP",
+  599: "CW",
+};
+const FALLBACK_COUNTRY = "FR";
+
+const flagUrl = (country) =>
+  `https://flagcdn.com/w40/${country.toLowerCase()}.webp`;
+
+// Keeps what a person can type in a phone number: digits, "+", spaces, dashes, dots, brackets.
+const clean = (value) => value.replace(/[^\d+\s().-]/g, "");
+
 export default function PhoneInput({ label, phone, setPhone, dial, setDial }) {
-  const [open, setOpen] = useState(false);
   const t = useTranslations("ContactPage");
+  const locale = useLocale();
+  const inputId = useId();
+  const listId = useId();
 
-  const countries = getCountries();
+  const [country, setCountry] = useState(FALLBACK_COUNTRY);
+  const [value, setValue] = useState("");
+  const [open, setOpen] = useState(false);
+  const [search, setSearch] = useState("");
+  const [touched, setTouched] = useState(false);
 
-  const data = countries.map((country) => {
-    return {
-      country,
-      dial: "+" + getCountryCallingCode(country),
-      flag: `https://flagcdn.com/w40/${country.toLowerCase()}.webp`,
-    };
-  });
+  const containerRef = useRef(null);
+  const searchRef = useRef(null);
+  const lastSentPhone = useRef("");
 
-  const [selectedCountry, setSelectedCountry] = useState(
-    data.find((country) => country.country === "US"),
+  const countryNames = useMemo(() => {
+    try {
+      return new Intl.DisplayNames([locale], { type: "region" });
+    } catch {
+      return null;
+    }
+  }, [locale]);
+
+  const countries = useMemo(
+    () =>
+      getCountries()
+        .map((code) => ({
+          code,
+          dial: "+" + getCountryCallingCode(code),
+          name: countryNames?.of(code) ?? code,
+        }))
+        .sort((a, b) => a.name.localeCompare(b.name, locale)),
+    [countryNames, locale],
   );
 
+  const selected =
+    countries.find((c) => c.code === country) ??
+    countries.find((c) => c.code === FALLBACK_COUNTRY);
+
+  // First guess at the visitor's country from the browser's language (en-GB → GB).
   useEffect(() => {
-    setDial(selectedCountry.dial);
+    const region = navigator.language?.split("-")[1]?.toUpperCase();
+    const guess = getCountries().includes(region) ? region : FALLBACK_COUNTRY;
+    setCountry(guess);
+    setDial("+" + getCountryCallingCode(guess));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const handleSelectCountry = (country) => {
-    setSelectedCountry(country);
-    setDial(country.dial);
+  // The form clears the phone after sending: clear what is shown too.
+  useEffect(() => {
+    if (phone !== lastSentPhone.current) {
+      lastSentPhone.current = phone;
+      setValue(phone);
+      setTouched(false);
+    }
+  }, [phone]);
+
+  const send = (national, callingCode) => {
+    lastSentPhone.current = national;
+    setPhone(national);
+    setDial(callingCode);
   };
 
+  const handleChange = (e) => {
+    let raw = clean(e.target.value);
+    if (raw.startsWith("00")) raw = "+" + raw.slice(2);
+
+    if (raw.startsWith("+")) {
+      // International number: the calling code tells the country.
+      const typer = new AsYouType();
+      const formatted = typer.input(raw);
+      const callingCode = typer.getCallingCode();
+      if (callingCode) {
+        const national = typer.getNationalNumber() ?? "";
+        const main = MAIN_COUNTRY[callingCode];
+        // A number valid in the main country of its code goes there
+        // (a UK mobile is also valid in Guernsey, a Rome number in the Vatican).
+        // +1 is left to the library, which tells the US from Canada by area code.
+        const preferMain =
+          main && callingCode !== "1" && national && isValidPhoneNumber(national, main);
+        const detected =
+          (preferMain ? main : null) ??
+          typer.getCountry() ??
+          (getCountryCallingCode(country) === callingCode ? country : null) ??
+          MAIN_COUNTRY[callingCode] ??
+          getCountries().find((c) => getCountryCallingCode(c) === callingCode);
+        if (detected) setCountry(detected);
+        send(national, "+" + callingCode);
+      } else {
+        send("", dial);
+      }
+      setValue(raw.length < value.length ? raw : formatted);
+      return;
+    }
+
+    // National number: formatted for the chosen country.
+    const typer = new AsYouType(country);
+    const formatted = typer.input(raw);
+    send(typer.getNationalNumber() ?? raw.replace(/\D/g, ""), selected.dial);
+    setValue(raw.length < value.length ? raw : formatted);
+  };
+
+  const pickCountry = (code) => {
+    setCountry(code);
+    setOpen(false);
+    setSearch("");
+    const callingCode = "+" + getCountryCallingCode(code);
+    // Keep the digits already typed, without the old calling code.
+    const national = value.startsWith("+") ? phone : value;
+    const formatted = national ? new AsYouType(code).input(national) : "";
+    setValue(formatted);
+    send(national.replace(/\D/g, ""), callingCode);
+  };
+
+  // Close the list on a click outside or on Escape.
+  useEffect(() => {
+    if (!open) return;
+    const onClick = (e) => {
+      if (!containerRef.current?.contains(e.target)) setOpen(false);
+    };
+    const onKey = (e) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("mousedown", onClick);
+    document.addEventListener("keydown", onKey);
+    searchRef.current?.focus();
+    return () => {
+      document.removeEventListener("mousedown", onClick);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+
+  const query = search.trim().toLowerCase().replace(/^\+/, "");
+  const filtered = query
+    ? countries.filter(
+        (c) =>
+          c.name.toLowerCase().includes(query) ||
+          c.code.toLowerCase() === query ||
+          c.dial.slice(1).startsWith(query),
+      )
+    : countries;
+
+  const example = getExampleNumber(country, examples);
+  const placeholder = example ? example.formatNational() : "";
+
+  const fullNumber = phone ? `${dial}${phone}` : "";
+  const isInvalid =
+    touched && phone.length > 0 && !isValidPhoneNumber(fullNumber);
+
   return (
-    <div className={`${styles.inputPhoneContainer} ${montserrat.className}`}>
-      <span>{label && label}</span>
+    <div
+      ref={containerRef}
+      className={`${styles.inputPhoneContainer} ${montserrat.className}`}
+    >
+      <label htmlFor={inputId}>{label && label}</label>
       <div className={styles.inputsContainer}>
-        <div onClick={() => setOpen(!open)} className={styles.dialCode}>
-          <Image src={selectedCountry.flag} width={24} height={16} alt={""} />
-          <p>{dial}</p>
+        <button
+          type="button"
+          className={styles.dialCode}
+          aria-haspopup="listbox"
+          aria-expanded={open}
+          aria-controls={listId}
+          aria-label={t("phone_select_country", {
+            country: selected.name,
+            dial: selected.dial,
+          })}
+          onClick={() => setOpen(!open)}
+        >
+          <Image
+            src={flagUrl(selected.code)}
+            width={24}
+            height={16}
+            alt=""
+            unoptimized
+          />
+          <span>{selected.dial}</span>
           <Image
             src={"/contactPage/arrow_down_phone.svg"}
             width={11}
             height={9}
-            alt={t("alt_icon_dropdown_phone")}
+            alt=""
+            className={open ? styles.arrowOpen : ""}
           />
-          {open && (
-            <div className={styles.selectorMenu}>
-              {data.map((country, index) => {
-                return (
-                  <div key={index} className={styles.seletorItem}>
+        </button>
+        <input
+          id={inputId}
+          type="tel"
+          inputMode="tel"
+          autoComplete="tel"
+          required
+          placeholder={placeholder}
+          value={value}
+          onChange={handleChange}
+          onBlur={() => setTouched(true)}
+          aria-invalid={isInvalid}
+        />
+
+        {open && (
+          <div className={styles.selectorMenu}>
+            <input
+              ref={searchRef}
+              type="search"
+              className={styles.search}
+              placeholder={t("phone_search")}
+              value={search}
+              onChange={(e) => setSearch(e.target.value)}
+              aria-label={t("phone_search")}
+            />
+            <ul id={listId} role="listbox" className={styles.list}>
+              {filtered.map((c) => (
+                <li key={c.code} role="option" aria-selected={c.code === country}>
+                  <button
+                    type="button"
+                    className={`${styles.selectorItem} ${
+                      c.code === country ? styles.selectorItemActive : ""
+                    }`}
+                    onClick={() => pickCountry(c.code)}
+                  >
                     <Image
-                      onClick={() => handleSelectCountry(country)}
-                      src={`${country.flag}`}
+                      src={flagUrl(c.code)}
                       width={24}
                       height={16}
-                      alt={country.country}
+                      alt=""
+                      loading="lazy"
+                      unoptimized
                     />
-                  </div>
-                );
-              })}
-            </div>
-          )}
-        </div>
-        <input
-          type="text"
-          required
-          value={phone}
-          onChange={(e) => setPhone(e.target.value)}
-        />
+                    <span className={styles.countryName}>{c.name}</span>
+                    <span className={styles.countryDial}>{c.dial}</span>
+                  </button>
+                </li>
+              ))}
+              {filtered.length === 0 && (
+                <li className={styles.noResult}>{t("phone_no_result")}</li>
+              )}
+            </ul>
+          </div>
+        )}
       </div>
+      {isInvalid && (
+        <p className={styles.error} role="alert">
+          {t("phone_invalid")}
+        </p>
+      )}
     </div>
   );
 }
