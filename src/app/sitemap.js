@@ -1,5 +1,3 @@
-import { ddaySlugs, ddayPath } from "./lib/dday/tours";
-
 const SITE_URL = process.env.SITE_URL ?? "http://nolimitchauffeur.com";
 const STRAPI_URL =
   process.env.STRAPI_URL ?? "https://wise-treasure-6a6758646d.strapiapp.com";
@@ -11,10 +9,34 @@ export default async function sitemap() {
 
   const staticUrls = LOCALES.flatMap((locale) => {
     return [
-      ...ddaySlugs.map((slug) => ({
-        url: `${SITE_URL}/${locale}${ddayPath(slug)}`,
+      {
+        url: `${SITE_URL}/${locale}/dday/normandy-dday-tours`,
         lastModified: new Date(),
-      })),
+      },
+      {
+        url: `${SITE_URL}/${locale}/dday/utah-beach`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/dday/gold-beach`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/dday/american-cemetery-normandy`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/dday/normandy-tours-from-paris`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/dday/private-normandy-tours`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/dday/omaha-beach`,
+        lastModified: new Date(),
+      },
       {
         url: `${SITE_URL}/${locale}`,
         lastModified: new Date(),

@@ -1657,332 +1657,313 @@
     }
   },
   "Dday": {
-    "Common": {
-      "heroBeforeCta": "Share your travel plans and let us arrange",
-      "heroCta": "your private chauffeur",
-      "bookingCta": "Request your personalized quote"
-    },
-    "normandy-dday-tours": {
+    "NormandyDdayTours": {
       "metadata": {
+        "title": "Normandy D-Day Tours with a Private Chauffeur and Luxury Car",
         "description": "The shores of Normandy carry the weight of a story that reshaped the modern world. From the windswept cliffs of Pointe du Hoc to the solemn rows of the American Cemetery Normandy, every site holds the memory of soldiers who gave everything. Your private chauffeur brings you to these D-Day landing beaches with comfort, discretion, and reverence for the occasion: no rigid schedule, no crowded coach, and no compromise on your experience."
       },
       "Hero": {
         "title": "Normandy D-Day Tours with a Private Chauffeur and Luxury Car",
-        "paragraph": "The shores of Normandy carry the weight of a story that reshaped the modern world. From the windswept cliffs of Pointe du Hoc to the solemn rows of the American Cemetery Normandy, every site holds the memory of soldiers who gave everything. Your private chauffeur brings you to these D-Day landing beaches with <strong>comfort, discretion, and reverence for the occasion</strong>: no rigid schedule, no crowded coach, and no compromise on your experience."
+        "paragraph": "The shores of Normandy carry the weight of a story that reshaped the modern world. From the windswept cliffs of Pointe du Hoc to the solemn rows of the American Cemetery Normandy, every site holds the memory of soldiers who gave everything. Your private chauffeur brings you to these D-Day landing beaches with <strong>comfort, discretion, and reverence for the occasion</strong>: no rigid schedule, no crowded coach, and no compromise on your experience.",
+        "before_cta": "Share your travel plans and let us arrange",
+        "cta": "your private chauffeur"
       },
-      "Sections": {
-        "section1": {
-          "title": "The D-Day Landing Beaches and Key Historical Sites",
-          "paragraph": "The Overlord military operation of June 6, 1944, unfolded across five beaches stretching from Sword in the east to Utah in the west. Among the most significant historical sites Normandy preserves, Omaha Beach remains the most poignant, its bluffs still scarred by that morning's assault. Nearby, Pointe du Hoc stands as it was left: cratered, raw, and unforgettable.\n\nYour chauffeur drives you along the coast to discover the full scope of the landings. The <strong><utahBeach>utah beach tours</utahBeach></strong> route reveals the 4th Infantry Division's advance, while the <strong><goldBeach>gold beach tours</goldBeach></strong> sector tells the British story of that same dawn. Each beach holds its own D-Day battlefield highlights, a chapter best absorbed at your own pace, with the historical background each site deserves."
-        },
-        "section2": {
-          "title": "The American Cemetery and the Airborne Trail",
-          "paragraph": "The Normandy American Cemetery at Colleville-sur-Mer overlooks Omaha Beach, where 9,387 white crosses standing in silent tribute. Visitors planning an <americanCemetery>american cemetery normandy visit</americanCemetery> often continue to the Canadian battlefields at Juno Beach, honouring the American and Canadian sectors where both nations played decisive roles. For those drawn to the Band of Brothers tour route, your chauffeur takes you through Sainte-Mere-Eglise and the surrounding scenic tour locations of the 101st Airborne's advance."
-        },
-        "section3": {
-          "title": "Your Private Chauffeur for World War II Tours",
-          "paragraph": "Where shared group tours follow fixed schedules, a private chauffeur offers the freedom to linger where the history moves you most. There are no group dynamics to navigate, no waiting, and no rushing through sacred ground. Only the space to reflect, remember, and honour at every stop.\n\nVisitors searching for private guided tours of Normandy discover that pairing a private chauffeur with local historians at each site delivers something rarer: an experience shaped entirely by your curiosity. At key memorials, expert-guided experiences are led by bilingual tour guides and museum staff, while your chauffeur ensures seamless transfers between every stop."
-        },
-        "section4": {
-          "title": "Flexible Departures from Paris and Bayeux",
-          "paragraph": "Among the most enriching trips from Paris, a day across Normandy's D-Day sites ranks highest, with top-rated guides available at every major memorial. Your chauffeur collects you from your hotel and handles all transportation logistics. For Bayeux D-Day tours, half-day Normandy tours and full-day tours from Bayeux depart from the medieval town centre, all in luxury air-conditioned vehicles.\n\nNormandy's cultural heritage history extends beyond the coastline. Bayeux, the Memorial de Caen, and Mont Saint Michel are all within a day's reach; combine D-Day historical insights with visits to these historical landmarks, enriched by local anecdotes at each stop. Many travellers arrange <normandyFromParis>normandy tours from paris</normandyFromParis> for a full day, while <privateNormandy>private normandy tours</privateNormandy> from Bayeux or dedicated <omahaBeach>omaha beach tours</omahaBeach> offer a deeper focus on the sites that matter most to you."
-        },
-        "includes": {
-          "title": "What Your Private Chauffeur Service Includes",
-          "paragraph": "Your dedicated chauffeur collects you from your hotel, residence, or any departure point and accompanies you throughout the day. From the landing beaches to the memorials, every transfer is handled with <strong>comfort, discretion, and precision</strong>.\n\nYou set the pace: visit Omaha Beach at dawn, pause at Pointe du Hoc, linger over a Normandy lunch, or continue to the Canadian sectors in the afternoon. Your chauffeur adapts to your preferences, offering private tour options that no fixed itinerary can match. Every journey is shaped entirely around you, with your <strong>comfort and peace of mind</strong> ensured at every turn.",
-          "travel": {
-            "title": "Travel Without Limits with No Limit Chauffeur",
-            "paragraph": "At No Limit Chauffeur, we offer more than a transfer: <strong>we craft meaningful journeys through Normandy's most sacred sites</strong>. From a family pilgrimage honouring a grandparent's service to a reflective day tracing the historical context of D-Day, your experience is shaped entirely around you. We believe luxury lies in the details: in the way you are welcomed, driven, and cared for. Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence</strong>. Attentive to every request, they deliver a refined, personalized service that honours the solemnity and significance of Normandy's heritage.\n\nFrom Paris to Bayeux, from the beaches to the countryside, we ensure that every journey reflects the same refinement and <strong>peace of mind</strong> as the historic ground you discover."
-          }
-        },
-        "safety": {
-          "title": "Your Safety, Handled by a Security-Trained Chauffeur",
-          "paragraph": "Our chauffeurs have completed specialized training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence throughout Normandy's D-Day sites and beyond."
-        }
+      "LandingBeaches": {
+        "title": "The D-Day Landing Beaches and Key Historical Sites",
+        "paragraph": "The Overlord military operation of June 6, 1944, unfolded across five beaches stretching from Sword in the east to Utah in the west. Among the most significant historical sites Normandy preserves, Omaha Beach remains the most poignant, its bluffs still scarred by that morning's assault. Nearby, Pointe du Hoc stands as it was left: cratered, raw, and unforgettable.\n\nYour chauffeur drives you along the coast to discover the full scope of the landings. The <strong><utahBeach>utah beach tours</utahBeach></strong> route reveals the 4th Infantry Division's advance, while the <strong><goldBeach>gold beach tours</goldBeach></strong> sector tells the British story of that same dawn. Each beach holds its own D-Day battlefield highlights, a chapter best absorbed at your own pace, with the historical background each site deserves."
+      },
+      "AmericanCemeteryAndAirborneTrail": {
+        "title": "The American Cemetery and the Airborne Trail",
+        "paragraph": "The Normandy American Cemetery at Colleville-sur-Mer overlooks Omaha Beach, where 9,387 white crosses standing in silent tribute. Visitors planning an <americanCemetery>american cemetery normandy visit</americanCemetery> often continue to the Canadian battlefields at Juno Beach, honouring the American and Canadian sectors where both nations played decisive roles. For those drawn to the Band of Brothers tour route, your chauffeur takes you through Sainte-Mere-Eglise and the surrounding scenic tour locations of the 101st Airborne's advance."
+      },
+      "PrivateChauffeur": {
+        "title": "Your Private Chauffeur for World War II Tours",
+        "paragraph": "Where shared group tours follow fixed schedules, a private chauffeur offers the freedom to linger where the history moves you most. There are no group dynamics to navigate, no waiting, and no rushing through sacred ground. Only the space to reflect, remember, and honour at every stop.\n\nVisitors searching for private guided tours of Normandy discover that pairing a private chauffeur with local historians at each site delivers something rarer: an experience shaped entirely by your curiosity. At key memorials, expert-guided experiences are led by bilingual tour guides and museum staff, while your chauffeur ensures seamless transfers between every stop."
+      },
+      "FlexibleDepartures": {
+        "title": "Flexible Departures from Paris and Bayeux",
+        "paragraph": "Among the most enriching trips from Paris, a day across Normandy's D-Day sites ranks highest, with top-rated guides available at every major memorial. Your chauffeur collects you from your hotel and handles all transportation logistics. For Bayeux D-Day tours, half-day Normandy tours and full-day tours from Bayeux depart from the medieval town centre, all in luxury air-conditioned vehicles.\n\nNormandy's cultural heritage history extends beyond the coastline. Bayeux, the Memorial de Caen, and Mont Saint Michel are all within a day's reach; combine D-Day historical insights with visits to these historical landmarks, enriched by local anecdotes at each stop. Many travellers arrange <normandyFromParis>normandy tours from paris</normandyFromParis> for a full day, while <privateNormandy>private normandy tours</privateNormandy> from Bayeux or dedicated <omahaBeach>omaha beach tours</omahaBeach> offer a deeper focus on the sites that matter most to you."
+      },
+      "Includes": {
+        "title": "What Your Private Chauffeur Service Includes",
+        "paragraph": "Your dedicated chauffeur collects you from your hotel, residence, or any departure point and accompanies you throughout the day. From the landing beaches to the memorials, every transfer is handled with <strong>comfort, discretion, and precision</strong>.\n\nYou set the pace: visit Omaha Beach at dawn, pause at Pointe du Hoc, linger over a Normandy lunch, or continue to the Canadian sectors in the afternoon. Your chauffeur adapts to your preferences, offering private tour options that no fixed itinerary can match. Every journey is shaped entirely around you, with your <strong>comfort and peace of mind</strong> ensured at every turn."
+      },
+      "Travel": {
+        "title": "Travel Without Limits with No Limit Chauffeur",
+        "paragraph": "At No Limit Chauffeur, we offer more than a transfer: <strong>we craft meaningful journeys through Normandy's most sacred sites</strong>. From a family pilgrimage honouring a grandparent's service to a reflective day tracing the historical context of D-Day, your experience is shaped entirely around you. We believe luxury lies in the details: in the way you are welcomed, driven, and cared for. Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence</strong>. Attentive to every request, they deliver a refined, personalized service that honours the solemnity and significance of Normandy's heritage.\n\nFrom Paris to Bayeux, from the beaches to the countryside, we ensure that every journey reflects the same refinement and <strong>peace of mind</strong> as the historic ground you discover."
+      },
+      "Safety": {
+        "title": "Your Safety, Handled by a Security-Trained Chauffeur",
+        "paragraph": "Our chauffeurs have completed specialized training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence throughout Normandy's D-Day sites and beyond."
       },
       "Complementary": {
-        "why": {
-          "title": "Why Choose No Limit Chauffeur for Normandy D-Day Tours ?",
-          "paragraph": "Behind every journey through Normandy with <home>No Limit Chauffeur</home> lies a team that listens, anticipates, and adapts. Backed by exceptional tour reviews and ratings from travellers across the world, we <strong>tailor every detail</strong> to your preferences: from departure time to the order of your visits.\n\nOur chauffeurs embody <strong>courtesy, discretion, and professionalism</strong>, ensuring you travel in comfort while they handle the road. With multilingual service, security-trained professionals, and seamless coverage from Paris to Normandy and across Europe, your only concern is honouring the history before you."
-        },
-        "booking": {
-          "title": "How to Book Your Chauffeur for Normandy D-Day Tours ?",
-          "paragraph": "Every journey begins with a conversation. Share your preferred dates, departure point, and the sites you wish to visit, and our team will respond promptly with a <strong>personalized proposal</strong>, including vehicle, chauffeur, and tailored itineraries designed around your preferences.\n\nFor immediate assistance, reach out via WhatsApp. We respond promptly with clear pricing, vehicle options, and a flexible plan shaped around you."
-        }
+        "title1": "Why Choose No Limit Chauffeur for Normandy D-Day Tours ?",
+        "paragraph1": "Behind every journey through Normandy with <home>No Limit Chauffeur</home> lies a team that listens, anticipates, and adapts. Backed by exceptional tour reviews and ratings from travellers across the world, we <strong>tailor every detail</strong> to your preferences: from departure time to the order of your visits.\n\nOur chauffeurs embody <strong>courtesy, discretion, and professionalism</strong>, ensuring you travel in comfort while they handle the road. With multilingual service, security-trained professionals, and seamless coverage from Paris to Normandy and across Europe, your only concern is honouring the history before you.",
+        "title2": "How to Book Your Chauffeur for Normandy D-Day Tours ?",
+        "paragraph2": "Every journey begins with a conversation. Share your preferred dates, departure point, and the sites you wish to visit, and our team will respond promptly with a <strong>personalized proposal</strong>, including vehicle, chauffeur, and tailored itineraries designed around your preferences.\n\nFor immediate assistance, reach out via WhatsApp. We respond promptly with clear pricing, vehicle options, and a flexible plan shaped around you.",
+        "cta": "Request your personalized quote"
       }
     },
-    "utah-beach": {
+    "UtahBeach": {
       "metadata": {
+        "title": "Utah Beach Tours with a Private Chauffeur and Luxury Car",
         "description": "Utah Beach rewards those who take their time, and time is exactly what a private chauffeur provides. Utah Beach tours with No Limit Chauffeur start at your hotel door and follow your choices across the westernmost of the Normandy landing sites: your itinerary, your rhythm, your day."
       },
       "Hero": {
         "title": "Utah Beach Tours with a Private Chauffeur and Luxury Car",
-        "paragraph": "Utah Beach rewards those who take their time, and time is exactly what a private chauffeur provides. Utah Beach tours with No Limit Chauffeur start at your hotel door and follow your choices across the westernmost of the Normandy landing sites: <strong>your itinerary, your rhythm, your day</strong>."
+        "paragraph": "Utah Beach rewards those who take their time, and time is exactly what a private chauffeur provides. Utah Beach tours with No Limit Chauffeur start at your hotel door and follow your choices across the westernmost of the Normandy landing sites: <strong>your itinerary, your rhythm, your day</strong>.",
+        "before_cta": "Share your travel plans and let us arrange",
+        "cta": "your private chauffeur"
       },
-      "Sections": {
-        "section1": {
-          "title": "Your chauffeur across the beach and the airborne villages",
-          "paragraph": "Your chauffeur drives you between the historic sites at your pace: the landing beach of the 4th Infantry Division, the causeways at La Fière where the parachute drops of American soldiers came down, and the memorials and monuments along the dunes. At each stop the vehicle waits; the Normandy invasion asks for silence, not a schedule.\n\nTen minutes inland, Sainte-Mère-Église adds the Airborne Museum, one of the region's busiest tourist attractions, and the steeple of paratrooper John Steele. In June, when historical reenactments fill the villages, your chauffeur routes around the crowds. And for the full American chapter of D-Day history, dedicated omaha beach tours extend the same service to the far end of the sector."
-        },
-        "section2": {
-          "title": "Your visit to the Utah Beach Landing Museum",
-          "paragraph": "Most guests anchor the day at the Utah Beach Landing Museum, and the service is built for it. Your chauffeur drops you at the entrance, times the visit around the guided tours the museum runs daily, and waits as long as the WWII artifacts hold you: the original B-26 bomber, the artefacts and exhibitions, the veteran stories that carry the wartime experiences of 1944. Military equipment displays and interactive experiences keep younger visitors engaged, alongside educational programs for school groups.\n\nAllow a full morning here; with Sainte-Mère-Église and the batteries, Utah Beach fills a complete day, and your vehicle is never more than a few steps away."
-        },
-        "section3": {
-          "title": "Local tour formats and the chauffeur difference",
-          "paragraph": "Around the beach, the local offer runs from WWII jeep tours to bunker tours in Normandy's batteries at Crisbecq and Azeville, most on fixed departures with guided tour prices set per seat. With a chauffeur, <strong>all of it stays open to you</strong>: booked, skipped, or reordered as the mood takes you, without a single meeting point.\n\nThe practical gains show most with families and older travellers. Children rest in the vehicle between memorial sites, family-friendly activities fit around lunch, and the sightseeing runs as far as your curiosity: the historical battlefields inland, the local history of Sainte-Marie-du-Mont, or <goldBeach>gold beach tours</goldBeach> at Arromanches without a change of vehicle."
-        },
-        "includes": {
-          "title": "What Your Private Chauffeur Service Includes",
-          "paragraph": "Your dedicated chauffeur collects you from your hotel, residence, or any departure point and accompanies you throughout the day. From the landing beaches to the memorials, every transfer is handled with <strong>comfort, discretion, and precision</strong>.\n\nYou set the pace: visit Omaha Beach at dawn, pause at Pointe du Hoc, linger over a Normandy lunch, or continue to the Canadian sectors in the afternoon. Your chauffeur adapts to your preferences, offering private tour options that no fixed itinerary can match. Every journey is shaped entirely around you, with your <strong>comfort and peace of mind</strong> ensured at every turn.",
-          "travel": {
-            "title": "Travel Without Limits with No Limit Chauffeur",
-            "paragraph": "At No Limit Chauffeur, we offer more than a transfer: <strong>we craft meaningful journeys through Normandy's most sacred sites</strong>. From a family pilgrimage honouring a grandparent's service to a reflective day tracing the historical context of D-Day, your experience is shaped entirely around you. We believe luxury lies in the details: in the way you are welcomed, driven, and cared for. Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence</strong>. Attentive to every request, they deliver a refined, personalized service that honours the solemnity and significance of Normandy's heritage.\n\nFrom Paris to Bayeux, from the beaches to the countryside, we ensure that every journey reflects the same refinement and <strong>peace of mind</strong> as the historic ground you discover."
-          }
-        },
-        "safety": {
-          "title": "Your Safety, Handled by a Security-Trained Chauffeur",
-          "paragraph": "Our chauffeurs have completed specialized training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence throughout Normandy's D-Day sites and beyond."
-        }
+      "AirborneVillages": {
+        "title": "Your chauffeur across the beach and the airborne villages",
+        "paragraph": "Your chauffeur drives you between the historic sites at your pace: the landing beach of the 4th Infantry Division, the causeways at La Fière where the parachute drops of American soldiers came down, and the memorials and monuments along the dunes. At each stop the vehicle waits; the Normandy invasion asks for silence, not a schedule.\n\nTen minutes inland, Sainte-Mère-Église adds the Airborne Museum, one of the region's busiest tourist attractions, and the steeple of paratrooper John Steele. In June, when historical reenactments fill the villages, your chauffeur routes around the crowds. And for the full American chapter of D-Day history, dedicated omaha beach tours extend the same service to the far end of the sector."
+      },
+      "LandingMuseum": {
+        "title": "Your visit to the Utah Beach Landing Museum",
+        "paragraph": "Most guests anchor the day at the Utah Beach Landing Museum, and the service is built for it. Your chauffeur drops you at the entrance, times the visit around the guided tours the museum runs daily, and waits as long as the WWII artifacts hold you: the original B-26 bomber, the artefacts and exhibitions, the veteran stories that carry the wartime experiences of 1944. Military equipment displays and interactive experiences keep younger visitors engaged, alongside educational programs for school groups.\n\nAllow a full morning here; with Sainte-Mère-Église and the batteries, Utah Beach fills a complete day, and your vehicle is never more than a few steps away."
+      },
+      "LocalTourFormats": {
+        "title": "Local tour formats and the chauffeur difference",
+        "paragraph": "Around the beach, the local offer runs from WWII jeep tours to bunker tours in Normandy's batteries at Crisbecq and Azeville, most on fixed departures with guided tour prices set per seat. With a chauffeur, <strong>all of it stays open to you</strong>: booked, skipped, or reordered as the mood takes you, without a single meeting point.\n\nThe practical gains show most with families and older travellers. Children rest in the vehicle between memorial sites, family-friendly activities fit around lunch, and the sightseeing runs as far as your curiosity: the historical battlefields inland, the local history of Sainte-Marie-du-Mont, or <goldBeach>gold beach tours</goldBeach> at Arromanches without a change of vehicle."
+      },
+      "Includes": {
+        "title": "What Your Private Chauffeur Service Includes",
+        "paragraph": "Your dedicated chauffeur collects you from your hotel, residence, or any departure point and accompanies you throughout the day. From the landing beaches to the memorials, every transfer is handled with <strong>comfort, discretion, and precision</strong>.\n\nYou set the pace: visit Omaha Beach at dawn, pause at Pointe du Hoc, linger over a Normandy lunch, or continue to the Canadian sectors in the afternoon. Your chauffeur adapts to your preferences, offering private tour options that no fixed itinerary can match. Every journey is shaped entirely around you, with your <strong>comfort and peace of mind</strong> ensured at every turn."
+      },
+      "Travel": {
+        "title": "Travel Without Limits with No Limit Chauffeur",
+        "paragraph": "At No Limit Chauffeur, we offer more than a transfer: <strong>we craft meaningful journeys through Normandy's most sacred sites</strong>. From a family pilgrimage honouring a grandparent's service to a reflective day tracing the historical context of D-Day, your experience is shaped entirely around you. We believe luxury lies in the details: in the way you are welcomed, driven, and cared for. Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence</strong>. Attentive to every request, they deliver a refined, personalized service that honours the solemnity and significance of Normandy's heritage.\n\nFrom Paris to Bayeux, from the beaches to the countryside, we ensure that every journey reflects the same refinement and <strong>peace of mind</strong> as the historic ground you discover."
+      },
+      "Safety": {
+        "title": "Your Safety, Handled by a Security-Trained Chauffeur",
+        "paragraph": "Our chauffeurs have completed specialized training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence throughout Normandy's D-Day sites and beyond."
       },
       "Complementary": {
-        "why": {
-          "title": "Why choose No Limit Chauffeur for your Utah Beach tour ?",
-          "paragraph": "Behind every day at Utah Beach with No Limit Chauffeur lies a team that listens, anticipates, and adapts. Your Utah Beach experiences are yours to shape: we <strong>tailor every detail</strong> to your preferences, from the departure hour to the order of the sites.\n\nOur chauffeurs embody <strong>courtesy, discretion, and professionalism</strong>, ensuring you travel in comfort while they handle the road. With multilingual service, security-trained professionals, and seamless coverage across Normandy, your only concern is the history of D-Day itself."
-        },
-        "booking": {
-          "title": "How to book your chauffeur for your Utah Beach tour ?",
-          "paragraph": "Every journey begins with a conversation. Share your preferred date, departure point, and the memorial sites that matter most to you, and our team will respond promptly with a <strong>personalized proposal</strong>: vehicle, chauffeur, and transparent pricing tailored to your day.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you."
-        }
+        "title1": "Why choose No Limit Chauffeur for your Utah Beach tour ?",
+        "paragraph1": "Behind every day at Utah Beach with No Limit Chauffeur lies a team that listens, anticipates, and adapts. Your Utah Beach experiences are yours to shape: we <strong>tailor every detail</strong> to your preferences, from the departure hour to the order of the sites.\n\nOur chauffeurs embody <strong>courtesy, discretion, and professionalism</strong>, ensuring you travel in comfort while they handle the road. With multilingual service, security-trained professionals, and seamless coverage across Normandy, your only concern is the history of D-Day itself.",
+        "title2": "How to book your chauffeur for your Utah Beach tour ?",
+        "paragraph2": "Every journey begins with a conversation. Share your preferred date, departure point, and the memorial sites that matter most to you, and our team will respond promptly with a <strong>personalized proposal</strong>: vehicle, chauffeur, and transparent pricing tailored to your day.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you.",
+        "cta": "Request your personalized quote"
       }
     },
-    "gold-beach": {
+    "GoldBeach": {
       "metadata": {
+        "title": "Gold Beach Tours with a Private Chauffeur and Luxury Car",
         "description": "Among Normandy tours, the British sector keeps the quietest profile, yet few beach landing sites reward a visit so richly. Gold beach tours centre on Arromanches, where the remains of the Mulberry harbour still ride the tide, and on Bayeux, the first town liberated. For those planning British beaches tours beyond the American sector, a private chauffeur turns the day into what it should be: a route shaped entirely around your curiosity."
       },
       "Hero": {
         "title": "Gold Beach Tours with a Private Chauffeur and Luxury Car",
-        "paragraph": "Among Normandy tours, the British sector keeps the quietest profile, yet few beach landing sites reward a visit so richly. Gold beach tours centre on Arromanches, where the remains of the Mulberry harbour still ride the tide, and on Bayeux, the first town liberated. For those planning British beaches tours beyond the American sector, a private chauffeur turns the day into what it should be: <strong>a route shaped entirely around your curiosity.</strong>"
+        "paragraph": "Among Normandy tours, the British sector keeps the quietest profile, yet few beach landing sites reward a visit so richly. Gold beach tours centre on Arromanches, where the remains of the Mulberry harbour still ride the tide, and on Bayeux, the first town liberated. For those planning British beaches tours beyond the American sector, a private chauffeur turns the day into what it should be: <strong>a route shaped entirely around your curiosity.</strong>",
+        "before_cta": "Share your travel plans and let us arrange",
+        "cta": "your private chauffeur"
       },
-      "Sections": {
-        "section1": {
-          "title": "Your chauffeur across Arromanches and the British sector",
-          "paragraph": "Your chauffeur follows the scenic coastal routes from Ver-sur-Mer to Arromanches and waits at every stop: the Mulberry harbour on the tide, the bunkers and fortifications at Longues-sur-Mer with their original guns, the British Normandy Memorial above the beach. Few Normandy military tours pack more historical landmarks and military history into so few kilometres. On site, the historical narratives belong to the Normandy local guides; the driving, the timing, and the waiting belong to us.\n\nFrom Arromanches, your day extends wherever you choose: east to Bayeux and the Canadian Juno Beach Centre, past the memorial sites of the largest Commonwealth war cemetery in France, or west, where dedicated <omahaBeach>omaha beach tours</omahaBeach> add the American sector. American Cemetery visits close many D-Day excursions, and an <americanCemetery>american cemetery normandy</americanCemetery> visit at Colleville-sur-Mer ends the day in reflection, with the drive home already handled."
-        },
-        "includes": {
-          "title": "What Your Private Chauffeur Service Includes",
-          "paragraph": "Your dedicated chauffeur collects you from your hotel, residence, or any departure point and accompanies you throughout the day. From the landing beaches to the memorials, every transfer is handled with <strong>comfort, discretion, and precision</strong>.\n\nYou set the pace: visit Omaha Beach at dawn, pause at Pointe du Hoc, linger over a Normandy lunch, or continue to the Canadian sectors in the afternoon. Your chauffeur adapts to your preferences, offering private tour options that no fixed itinerary can match. Every journey is shaped entirely around you, with your <strong>comfort and peace of mind</strong> ensured at every turn.",
-          "travel": {
-            "title": "Travel Without Limits with No Limit Chauffeur",
-            "paragraph": "At No Limit Chauffeur, we offer more than a transfer: <strong>we craft meaningful journeys through Normandy's most sacred sites</strong>. From a family pilgrimage honouring a grandparent's service to a reflective day tracing the historical context of D-Day, your experience is shaped entirely around you. We believe luxury lies in the details: in the way you are welcomed, driven, and cared for. Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence</strong>. Attentive to every request, they deliver a refined, personalized service that honours the solemnity and significance of Normandy's heritage.\n\nFrom Paris to Bayeux, from the beaches to the countryside, we ensure that every journey reflects the same refinement and <strong>peace of mind</strong> as the historic ground you discover."
-          }
-        },
-        "safety": {
-          "title": "Your Safety, Handled by a Security-Trained Chauffeur",
-          "paragraph": "Our chauffeurs have completed specialized training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence throughout Normandy's D-Day sites and beyond."
-        }
+      "Arromanches": {
+        "title": "Your chauffeur across Arromanches and the British sector",
+        "paragraph": "Your chauffeur follows the scenic coastal routes from Ver-sur-Mer to Arromanches and waits at every stop: the Mulberry harbour on the tide, the bunkers and fortifications at Longues-sur-Mer with their original guns, the British Normandy Memorial above the beach. Few Normandy military tours pack more historical landmarks and military history into so few kilometres. On site, the historical narratives belong to the Normandy local guides; the driving, the timing, and the waiting belong to us.\n\nFrom Arromanches, your day extends wherever you choose: east to Bayeux and the Canadian Juno Beach Centre, past the memorial sites of the largest Commonwealth war cemetery in France, or west, where dedicated <omahaBeach>omaha beach tours</omahaBeach> add the American sector. American Cemetery visits close many D-Day excursions, and an <americanCemetery>american cemetery normandy</americanCemetery> visit at Colleville-sur-Mer ends the day in reflection, with the drive home already handled."
+      },
+      "Includes": {
+        "title": "What Your Private Chauffeur Service Includes",
+        "paragraph": "Your dedicated chauffeur collects you from your hotel, residence, or any departure point and accompanies you throughout the day. From the landing beaches to the memorials, every transfer is handled with <strong>comfort, discretion, and precision</strong>.\n\nYou set the pace: visit Omaha Beach at dawn, pause at Pointe du Hoc, linger over a Normandy lunch, or continue to the Canadian sectors in the afternoon. Your chauffeur adapts to your preferences, offering private tour options that no fixed itinerary can match. Every journey is shaped entirely around you, with your <strong>comfort and peace of mind</strong> ensured at every turn."
+      },
+      "Travel": {
+        "title": "Travel Without Limits with No Limit Chauffeur",
+        "paragraph": "At No Limit Chauffeur, we offer more than a transfer: <strong>we craft meaningful journeys through Normandy's most sacred sites</strong>. From a family pilgrimage honouring a grandparent's service to a reflective day tracing the historical context of D-Day, your experience is shaped entirely around you. We believe luxury lies in the details: in the way you are welcomed, driven, and cared for. Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence</strong>. Attentive to every request, they deliver a refined, personalized service that honours the solemnity and significance of Normandy's heritage.\n\nFrom Paris to Bayeux, from the beaches to the countryside, we ensure that every journey reflects the same refinement and <strong>peace of mind</strong> as the historic ground you discover."
+      },
+      "Safety": {
+        "title": "Your Safety, Handled by a Security-Trained Chauffeur",
+        "paragraph": "Our chauffeurs have completed specialized training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence throughout Normandy's D-Day sites and beyond."
       },
       "Complementary": {
-        "why": {
-          "title": "Why choose No Limit Chauffeur for your Gold Beach tour ?",
-          "paragraph": "Behind every day on the British beaches with No Limit Chauffeur lies a team that listens, anticipates, and adapts. Among WWII history tours, yours alone is written around you: <strong>we tailor every detail</strong>, and our chauffeurs bring <strong>courtesy, discretion, and professionalism</strong> to every kilometre of the Normandy beaches and memorials."
-        },
-        "booking": {
-          "title": "How to book your chauffeur for your Gold Beach tour ?",
-          "paragraph": "Every journey begins with a conversation. Share your date, departure point, and the beach excursions you have in mind, and our team will respond promptly with a <strong>personalized proposal</strong>: vehicle, chauffeur, and pricing tailored to your day.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you."
-        }
+        "title1": "Why choose No Limit Chauffeur for your Gold Beach tour ?",
+        "paragraph1": "Behind every day on the British beaches with No Limit Chauffeur lies a team that listens, anticipates, and adapts. Among WWII history tours, yours alone is written around you: <strong>we tailor every detail</strong>, and our chauffeurs bring <strong>courtesy, discretion, and professionalism</strong> to every kilometre of the Normandy beaches and memorials.",
+        "title2": "How to book your chauffeur for your Gold Beach tour ?",
+        "paragraph2": "Every journey begins with a conversation. Share your date, departure point, and the beach excursions you have in mind, and our team will respond promptly with a <strong>personalized proposal</strong>: vehicle, chauffeur, and pricing tailored to your day.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you.",
+        "cta": "Request your personalized quote"
       }
     },
-    "american-cemetery-normandy": {
+    "AmericanCemeteryNormandy": {
       "metadata": {
+        "title": "American Cemetery Normandy Visit with a Private Chauffeur and Luxury Car",
         "description": "High above Omaha Beach, 9,387 graves stand in silent formation on the sacred grounds of Colleville-sur-Mer. The Normandy American Cemetery honours the fallen service members of June 1944, and a day here deserves calm, dignity, and time. Your private chauffeur provides all three: door to door comfort, a schedule set by you, and complete discretion."
       },
       "Hero": {
         "title": "American Cemetery Normandy Visit with a Private Chauffeur and Luxury Car",
-        "paragraph": "High above Omaha Beach, 9,387 graves stand in silent formation on the sacred grounds of Colleville-sur-Mer. The Normandy American Cemetery honours the fallen service members of June 1944, and a day here deserves calm, dignity, and time. Your private chauffeur provides all three: <strong>door to door comfort, a schedule set by you, and complete discretion</strong>."
+        "paragraph": "High above Omaha Beach, 9,387 graves stand in silent formation on the sacred grounds of Colleville-sur-Mer. The Normandy American Cemetery honours the fallen service members of June 1944, and a day here deserves calm, dignity, and time. Your private chauffeur provides all three: <strong>door to door comfort, a schedule set by you, and complete discretion</strong>.",
+        "before_cta": "Share your travel plans and let us arrange",
+        "cta": "your private chauffeur"
       },
-      "Sections": {
-        "section1": {
-          "title": "Visiting hours, entry and access",
-          "paragraph": "An American Cemetery Normandy visit requires neither tickets nor reservations: entry is free, the site opens daily except Christmas Day and New Year's Day, and a pre-registration visit request concerns only large groups and official ceremonies. Your chauffeur checks the up to date visiting hours cemetery pages of the American Battle Monuments Commission before departure, so the gates never surprise you.\n\nYour vehicle drops you at the entrance at Colleville-sur-Mer, fifteen minutes from Bayeux and around three hours from Paris. Cemetery parking facilities sit beside the Visitor Centre, with bilingual information, a visitor information leaflet, and free guided tours led daily by site staff. The site supports accessible visits, with wheelchairs on request; everything you would rather not carry stays in the vehicle."
-        },
-        "section2": {
-          "title": "The memorial, the graves and the Wall of the Missing",
-          "paragraph": "Your walk begins at the memorial area, where the bronze statue of The Spirit of American Youth Rising from the Waves honours the American youth spirit of 1944, beside the memorial inscription and the reflecting pool stretching towards the chapel. Few commemorative sites of such historical significance offer such a peaceful environment, and no schedule hurries you through it.\n\nThis is <strong>the most visited American world war II cemetery in Europe</strong>: 10 grave plots holding army heroes and medals of honor recipients such as Brigadier General Theodore Roosevelt Jr., and the Wall of the Missing with its 1,557 names. If you come for one grave in particular, the grave locator at the Visitor Centre finds it, and your chauffeur waits however long that visit takes."
-        },
-        "section3": {
-          "title": "Cemetery etiquette and busy periods",
-          "paragraph": "Simple visiting procedures preserve the dignity of the site: keep voices low, remain on the paths between grave plots, and dress with respect. Cemetery etiquette matters most during the evening flag lowering ceremony.\nMemorial Day visits and the June anniversary draw the largest crowds; those who visit Normandy cemetery grounds early in the morning find the calmest hours."
-        },
-        "includes": {
-          "title": "What Your Private Chauffeur Service Includes",
-          "paragraph": "Your dedicated chauffeur collects you from your hotel, residence, or any departure point and accompanies you throughout the day. From the landing beaches to the memorials, every transfer is handled with <strong>comfort, discretion, and precision</strong>.\n\nYou set the pace: visit Omaha Beach at dawn, pause at Pointe du Hoc, linger over a Normandy lunch, or continue to the Canadian sectors in the afternoon. Your chauffeur adapts to your preferences, offering private tour options that no fixed itinerary can match. Every journey is shaped entirely around you, with your <strong>comfort and peace of mind</strong> ensured at every turn.",
-          "travel": {
-            "title": "Travel Without Limits with No Limit Chauffeur",
-            "paragraph": "At No Limit Chauffeur, we offer more than a transfer: <strong>we craft meaningful journeys through Normandy's most sacred sites</strong>. From a family pilgrimage honouring a grandparent's service to a reflective day tracing the historical context of D-Day, your experience is shaped entirely around you. We believe luxury lies in the details: in the way you are welcomed, driven, and cared for. Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence</strong>. Attentive to every request, they deliver a refined, personalized service that honours the solemnity and significance of Normandy's heritage.\n\nFrom Paris to Bayeux, from the beaches to the countryside, we ensure that every journey reflects the same refinement and <strong>peace of mind</strong> as the historic ground you discover."
-          }
-        },
-        "safety": {
-          "title": "Your Safety, Handled by a Security-Trained Chauffeur",
-          "paragraph": "Our chauffeurs have completed specialized training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence throughout Normandy's D-Day sites and beyond."
-        }
+      "VisitingHours": {
+        "title": "Visiting hours, entry and access",
+        "paragraph": "An American Cemetery Normandy visit requires neither tickets nor reservations: entry is free, the site opens daily except Christmas Day and New Year's Day, and a pre-registration visit request concerns only large groups and official ceremonies. Your chauffeur checks the up to date visiting hours cemetery pages of the American Battle Monuments Commission before departure, so the gates never surprise you.\n\nYour vehicle drops you at the entrance at Colleville-sur-Mer, fifteen minutes from Bayeux and around three hours from Paris. Cemetery parking facilities sit beside the Visitor Centre, with bilingual information, a visitor information leaflet, and free guided tours led daily by site staff. The site supports accessible visits, with wheelchairs on request; everything you would rather not carry stays in the vehicle."
+      },
+      "MemorialAndGraves": {
+        "title": "The memorial, the graves and the Wall of the Missing",
+        "paragraph": "Your walk begins at the memorial area, where the bronze statue of The Spirit of American Youth Rising from the Waves honours the American youth spirit of 1944, beside the memorial inscription and the reflecting pool stretching towards the chapel. Few commemorative sites of such historical significance offer such a peaceful environment, and no schedule hurries you through it.\n\nThis is <strong>the most visited American world war II cemetery in Europe</strong>: 10 grave plots holding army heroes and medals of honor recipients such as Brigadier General Theodore Roosevelt Jr., and the Wall of the Missing with its 1,557 names. If you come for one grave in particular, the grave locator at the Visitor Centre finds it, and your chauffeur waits however long that visit takes."
+      },
+      "CemeteryEtiquette": {
+        "title": "Cemetery etiquette and busy periods",
+        "paragraph": "Simple visiting procedures preserve the dignity of the site: keep voices low, remain on the paths between grave plots, and dress with respect. Cemetery etiquette matters most during the evening flag lowering ceremony.\nMemorial Day visits and the June anniversary draw the largest crowds; those who visit Normandy cemetery grounds early in the morning find the calmest hours."
+      },
+      "Includes": {
+        "title": "What Your Private Chauffeur Service Includes",
+        "paragraph": "Your dedicated chauffeur collects you from your hotel, residence, or any departure point and accompanies you throughout the day. From the landing beaches to the memorials, every transfer is handled with <strong>comfort, discretion, and precision</strong>.\n\nYou set the pace: visit Omaha Beach at dawn, pause at Pointe du Hoc, linger over a Normandy lunch, or continue to the Canadian sectors in the afternoon. Your chauffeur adapts to your preferences, offering private tour options that no fixed itinerary can match. Every journey is shaped entirely around you, with your <strong>comfort and peace of mind</strong> ensured at every turn."
+      },
+      "Travel": {
+        "title": "Travel Without Limits with No Limit Chauffeur",
+        "paragraph": "At No Limit Chauffeur, we offer more than a transfer: <strong>we craft meaningful journeys through Normandy's most sacred sites</strong>. From a family pilgrimage honouring a grandparent's service to a reflective day tracing the historical context of D-Day, your experience is shaped entirely around you. We believe luxury lies in the details: in the way you are welcomed, driven, and cared for. Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence</strong>. Attentive to every request, they deliver a refined, personalized service that honours the solemnity and significance of Normandy's heritage.\n\nFrom Paris to Bayeux, from the beaches to the countryside, we ensure that every journey reflects the same refinement and <strong>peace of mind</strong> as the historic ground you discover."
+      },
+      "Safety": {
+        "title": "Your Safety, Handled by a Security-Trained Chauffeur",
+        "paragraph": "Our chauffeurs have completed specialized training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence throughout Normandy's D-Day sites and beyond."
       },
       "Complementary": {
-        "why": {
-          "title": "Why choose No Limit Chauffeur for your American Cemetery visit ?",
-          "paragraph": "Behind every visit with <home>No Limit Chauffeur</home> lies a team that listens, anticipates, and adapts. Your day is yours to shape: we <strong>tailor every detail</strong> to your wishes.\n\nOur chauffeurs embody <strong>courtesy, discretion, and professionalism,</strong> ensuring you travel in comfort while they handle the road. With multilingual service, security-trained professionals, and seamless coverage from Paris to Normandy, your only concern is the moment itself.\n"
-        },
-        "booking": {
-          "title": "How to book your chauffeur for your American Cemetery visit",
-          "paragraph": "Every journey begins with a conversation. Share your preferred dates, departure point, and the sites you wish to include, and our team will respond promptly with a <strong>personalized proposal</strong>: vehicle, chauffeur, and pricing tailored to your day.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you."
-        }
+        "title1": "Why choose No Limit Chauffeur for your American Cemetery visit ?",
+        "paragraph1": "Behind every visit with <home>No Limit Chauffeur</home> lies a team that listens, anticipates, and adapts. Your day is yours to shape: we <strong>tailor every detail</strong> to your wishes.\n\nOur chauffeurs embody <strong>courtesy, discretion, and professionalism,</strong> ensuring you travel in comfort while they handle the road. With multilingual service, security-trained professionals, and seamless coverage from Paris to Normandy, your only concern is the moment itself.\n",
+        "title2": "How to book your chauffeur for your American Cemetery visit",
+        "paragraph2": "Every journey begins with a conversation. Share your preferred dates, departure point, and the sites you wish to include, and our team will respond promptly with a <strong>personalized proposal</strong>: vehicle, chauffeur, and pricing tailored to your day.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you.",
+        "cta": "Request your personalized quote"
       }
     },
-    "normandy-tours-from-paris": {
+    "NormandyToursFromParis": {
       "metadata": {
+        "title": "Normandy Tours from Paris with a Private Chauffeur",
         "description": "The D-Day coast lies three hours from your hotel door, yet most Normandy tours from Paris begin at a meeting point, on someone else's schedule. With a private chauffeur, the day starts at your door and follows your choices: Omaha Beach first, or the American Cemetery Colleville at opening, you decide where the day leads."
       },
       "Hero": {
         "title": "Normandy Tours from Paris with a Private Chauffeur",
-        "paragraph": "The D-Day coast lies three hours from your hotel door, yet most Normandy tours from Paris begin at a meeting point, on someone else's schedule. With a private chauffeur, the day starts at your door and follows your choices: Omaha Beach first, or the American Cemetery Colleville at opening, <strong>you decide where the day leads</strong>."
+        "paragraph": "The D-Day coast lies three hours from your hotel door, yet most Normandy tours from Paris begin at a meeting point, on someone else's schedule. With a private chauffeur, the day starts at your door and follows your choices: Omaha Beach first, or the American Cemetery Colleville at opening, <strong>you decide where the day leads</strong>.",
+        "before_cta": "Share your travel plans and let us arrange",
+        "cta": "your private chauffeur"
       },
-      "Sections": {
-        "section1": {
-          "title": "How a chauffeur driven day trip from Paris works",
-          "paragraph": "Your chauffeur collects you directly from your hotel, apartment, or any address in Paris, at the hour you choose. Most travellers planning Normandy day trips depart between 7 and 8 in the morning to reach the coast by mid morning; an earlier start buys quieter memorials, a later one a gentler pace. The drive takes around three hours each way, with <strong>transport from Paris handled entirely for you</strong>, without a station or a coach terminal along the way.\n\nOn the road, the French countryside views unfold from a Mercedes rather than a motorway coach: the Seine valley, the hedgerows of the bocage, the first glimpse of the Channel. A full Normandy day excursion typically runs twelve to thirteen hours door to door, and your return is timed to your evening, whether that means dinner in Normandy or a reservation back in Paris."
-        },
-        "section2": {
-          "title": "The D-Day sites you reach in one day",
-          "paragraph": "The Normandy Invasion sites stretch across eighty kilometres of coastline, and a private vehicle is the only way to choose freely among them. The classic D-Day beaches tour concentrates on the American sector; your chauffeur can just as easily carry you east towards the British and Canadian beaches, or west with dedicated <utahBeach>utah beach tours </utahBeach>reaching Sainte-Mère-Église, ground most day formats never touch.\n\n<strong>You are never tied to a fixed loop: </strong>the sites below are a common starting point, and your chauffeur changes the order whenever you wish."
-        },
-        "section3": {
-          "title": "Omaha Beach, Pointe du Hoc and the American Cemetery",
-          "paragraph": "Your chauffeur usually starts with the American sector. An Omaha Beach visit sets the scale of June 6, 1944; twenty minutes west, the Pointe du Hoc cliffs show what the Rangers climbed, the German bunkers still cratered. Above the beach, the American Cemetery Colleville holds 9,387 graves, the most visited of the lasting memorials of Operation Overlord, and <strong>the vehicle waits at each stop for as long as you need</strong>."
-        },
-        "section4": {
-          "title": "Arromanches, Juno Beach and the Caen Memorial",
-          "paragraph": "In the afternoon, your chauffeur heads east. The remains of the Arromanches harbors still rest offshore, Juno Beach tells the Canadian story, and the Caen Memorial gives the fullest account of the D-Day historical significance for those who prefer one museum done well. The route adjusts as the day unfolds, so the D-Day landing sites you care most about get the time they deserve."
-        },
-        "section5": {
-          "title": "Bayeux, cider country and a proper Normandy lunch",
-          "paragraph": "Lunch is your chauffeur's easiest detour. Medieval Bayeux, home of the Bayeux Tapestry, lies fifteen minutes from the coast, and the French gastronomy of the region, oysters, Camembert, apple tart, rewards a longer sitting. For Normandy food experiences beyond the memorials, the drive back through the Pays d'Auge allows a Normandy cider tasting at a family orchard, another side of the cultural heritage Normandy preserves."
-        },
-        "section6": {
-          "title": "Private day or group formats: what actually differs?",
-          "paragraph": "Travellers comparing guided Normandy tours meet three formats: large coaches running historical battlefield tours at scale, the small group tours Normandy operators cap at eight to fifteen guests, and fully private days. The first two fix the itinerary, the departure time, and the pace months in advance. A private chauffeur inverts the logic: <strong>the day is built around you</strong> and changes whenever you wish.\n\n\nThe difference matters most for those the schedules serve worst. Where guided tours for families march to the slowest common pace, your children set their own; where WWII history tours allot twenty minutes to a site a veteran's grandson could spend two hours at, your chauffeur simply waits. And for a fully bespoke route, <privateNormandy>private normandy tours</privateNormandy> extend this freedom across several days, shaped around the names and places that matter to you.\n"
-        },
-        "includes": {
-          "title": "What Your Private Chauffeur Service Includes",
-          "paragraph": "Your dedicated chauffeur collects you from your hotel, residence, or any departure point in Paris and accompanies you throughout the day. From the périphérique to the D-Day coast and back, every transfer is handled with <strong>comfort, discretion, and precision</strong>.\n\nYou set the itinerary: begin with an Omaha Beach visit at opening time, linger at the memorials, pause for a long Bayeux lunch, or trade a museum for an hour on the sand. At each site, local historians and museum staff provide the expertise, and your chauffeur handles every transfer between them, with your <strong>comfort and peace of mind</strong> ensured at every turn.",
-          "travel": {
-            "title": "Travel Without Limits with No Limit Chauffeur",
-            "paragraph": "At No Limit Chauffeur, <strong>we craft military history tours into personal journeys</strong>. Some guests come for a first sight of the beaches; others arrive with a WWII military history exploration in mind, planned around a family name on a headstone. Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence</strong>, attentive to every request and respectful of the history you have come to meet.\n\nFrom the capital to the coast, the same care carries all our <normandyDday>normandy d day tours</normandyDday>, so every journey reflects the refinement and <strong>peace of mind</strong> the occasion deserves."
-          }
-        },
-        "safety": {
-          "title": "Your Safety, Handled by a Security-Trained Chauffeur",
-          "paragraph": "Our chauffeurs have completed specialized training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence on every road between Paris and the Normandy coast."
-        }
+      "ChauffeurDayTrip": {
+        "title": "How a chauffeur driven day trip from Paris works",
+        "paragraph": "Your chauffeur collects you directly from your hotel, apartment, or any address in Paris, at the hour you choose. Most travellers planning Normandy day trips depart between 7 and 8 in the morning to reach the coast by mid morning; an earlier start buys quieter memorials, a later one a gentler pace. The drive takes around three hours each way, with <strong>transport from Paris handled entirely for you</strong>, without a station or a coach terminal along the way.\n\nOn the road, the French countryside views unfold from a Mercedes rather than a motorway coach: the Seine valley, the hedgerows of the bocage, the first glimpse of the Channel. A full Normandy day excursion typically runs twelve to thirteen hours door to door, and your return is timed to your evening, whether that means dinner in Normandy or a reservation back in Paris."
+      },
+      "DdaySites": {
+        "title": "The D-Day sites you reach in one day",
+        "paragraph": "The Normandy Invasion sites stretch across eighty kilometres of coastline, and a private vehicle is the only way to choose freely among them. The classic D-Day beaches tour concentrates on the American sector; your chauffeur can just as easily carry you east towards the British and Canadian beaches, or west with dedicated <utahBeach>utah beach tours </utahBeach>reaching Sainte-Mère-Église, ground most day formats never touch.\n\n<strong>You are never tied to a fixed loop: </strong>the sites below are a common starting point, and your chauffeur changes the order whenever you wish."
+      },
+      "OmahaAndPointeDuHoc": {
+        "title": "Omaha Beach, Pointe du Hoc and the American Cemetery",
+        "paragraph": "Your chauffeur usually starts with the American sector. An Omaha Beach visit sets the scale of June 6, 1944; twenty minutes west, the Pointe du Hoc cliffs show what the Rangers climbed, the German bunkers still cratered. Above the beach, the American Cemetery Colleville holds 9,387 graves, the most visited of the lasting memorials of Operation Overlord, and <strong>the vehicle waits at each stop for as long as you need</strong>."
+      },
+      "ArromanchesAndJunoBeach": {
+        "title": "Arromanches, Juno Beach and the Caen Memorial",
+        "paragraph": "In the afternoon, your chauffeur heads east. The remains of the Arromanches harbors still rest offshore, Juno Beach tells the Canadian story, and the Caen Memorial gives the fullest account of the D-Day historical significance for those who prefer one museum done well. The route adjusts as the day unfolds, so the D-Day landing sites you care most about get the time they deserve."
+      },
+      "BayeuxAndCiderCountry": {
+        "title": "Bayeux, cider country and a proper Normandy lunch",
+        "paragraph": "Lunch is your chauffeur's easiest detour. Medieval Bayeux, home of the Bayeux Tapestry, lies fifteen minutes from the coast, and the French gastronomy of the region, oysters, Camembert, apple tart, rewards a longer sitting. For Normandy food experiences beyond the memorials, the drive back through the Pays d'Auge allows a Normandy cider tasting at a family orchard, another side of the cultural heritage Normandy preserves."
+      },
+      "PrivateOrGroupTours": {
+        "title": "Private day or group formats: what actually differs?",
+        "paragraph": "Travellers comparing guided Normandy tours meet three formats: large coaches running historical battlefield tours at scale, the small group tours Normandy operators cap at eight to fifteen guests, and fully private days. The first two fix the itinerary, the departure time, and the pace months in advance. A private chauffeur inverts the logic: <strong>the day is built around you</strong> and changes whenever you wish.\n\n\nThe difference matters most for those the schedules serve worst. Where guided tours for families march to the slowest common pace, your children set their own; where WWII history tours allot twenty minutes to a site a veteran's grandson could spend two hours at, your chauffeur simply waits. And for a fully bespoke route, <privateNormandy>private normandy tours</privateNormandy> extend this freedom across several days, shaped around the names and places that matter to you.\n"
+      },
+      "Includes": {
+        "title": "What Your Private Chauffeur Service Includes",
+        "paragraph": "Your dedicated chauffeur collects you from your hotel, residence, or any departure point in Paris and accompanies you throughout the day. From the périphérique to the D-Day coast and back, every transfer is handled with <strong>comfort, discretion, and precision</strong>.\n\nYou set the itinerary: begin with an Omaha Beach visit at opening time, linger at the memorials, pause for a long Bayeux lunch, or trade a museum for an hour on the sand. At each site, local historians and museum staff provide the expertise, and your chauffeur handles every transfer between them, with your <strong>comfort and peace of mind</strong> ensured at every turn."
+      },
+      "Travel": {
+        "title": "Travel Without Limits with No Limit Chauffeur",
+        "paragraph": "At No Limit Chauffeur, <strong>we craft military history tours into personal journeys</strong>. Some guests come for a first sight of the beaches; others arrive with a WWII military history exploration in mind, planned around a family name on a headstone. Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence</strong>, attentive to every request and respectful of the history you have come to meet.\n\nFrom the capital to the coast, the same care carries all our <normandyDday>normandy d day tours</normandyDday>, so every journey reflects the refinement and <strong>peace of mind</strong> the occasion deserves."
+      },
+      "Safety": {
+        "title": "Your Safety, Handled by a Security-Trained Chauffeur",
+        "paragraph": "Our chauffeurs have completed specialized training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence on every road between Paris and the Normandy coast."
       },
       "Complementary": {
-        "why": {
-          "title": "Why choose No Limit Chauffeur for your Normandy tour from Paris ?",
-          "paragraph": "Behind every day trip with <home>No Limit Chauffeur</home> lies a team that listens, anticipates, and adapts. Your Normandy beaches WWII experience is yours to shape: we tailor every detail to your preferences, down to the order of the beaches.\n\nOur chauffeurs embody <strong>courtesy, discretion, and professionalism</strong>, ensuring you travel in comfort while they handle the road. They speak several languages and are trained in security driving, so your only concern is the history in front of you."
-        },
-        "booking": {
-          "title": "How to book your chauffeur for a Normandy day trip ?",
-          "paragraph": "Every journey begins with a conversation. Share your preferred date, pickup address, and the historical sites Normandy holds that matter most to you, and our team will respond promptly with a <strong>personalized proposal</strong>: vehicle, chauffeur, and transparent pricing tailored to your day, with no hidden fees.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you. For customizable private tours, a short call often settles the whole plan."
-        }
+        "title1": "Why choose No Limit Chauffeur for your Normandy tour from Paris ?",
+        "paragraph1": "Behind every day trip with <home>No Limit Chauffeur</home> lies a team that listens, anticipates, and adapts. Your Normandy beaches WWII experience is yours to shape: we tailor every detail to your preferences, down to the order of the beaches.\n\nOur chauffeurs embody <strong>courtesy, discretion, and professionalism</strong>, ensuring you travel in comfort while they handle the road. They speak several languages and are trained in security driving, so your only concern is the history in front of you.",
+        "title2": "How to book your chauffeur for a Normandy day trip ?",
+        "paragraph2": "Every journey begins with a conversation. Share your preferred date, pickup address, and the historical sites Normandy holds that matter most to you, and our team will respond promptly with a <strong>personalized proposal</strong>: vehicle, chauffeur, and transparent pricing tailored to your day, with no hidden fees.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you. For customizable private tours, a short call often settles the whole plan.",
+        "cta": "Request your personalized quote"
       }
     },
-    "private-normandy-tours": {
+    "PrivateNormandyTours": {
       "metadata": {
+        "title": "Private Normandy Tours with a Private Chauffeur and Luxury Car",
         "description": "Some come for a name on a headstone, others for the Normandy D-Day beaches or for Mont Saint Michel. Private tours Normandy travellers remember share one trait: nobody else's itinerary was involved. With a dedicated chauffeur and a luxury vehicle, your day starts from a blank page."
       },
       "Hero": {
         "title": "Private Normandy Tours with a Private Chauffeur and Luxury Car",
-        "paragraph": "Some come for a name on a headstone, others for the Normandy D-Day beaches or for Mont Saint Michel. Private tours Normandy travellers remember share one trait: nobody else's itinerary was involved. With a dedicated chauffeur and a luxury vehicle, <strong>your day starts from a blank page</strong>."
+        "paragraph": "Some come for a name on a headstone, others for the Normandy D-Day beaches or for Mont Saint Michel. Private tours Normandy travellers remember share one trait: nobody else's itinerary was involved. With a dedicated chauffeur and a luxury vehicle, <strong>your day starts from a blank page</strong>.",
+        "before_cta": "Share your travel plans and let us arrange",
+        "cta": "your private chauffeur"
       },
-      "Sections": {
-        "section1": {
-          "title": "An itinerary written from a blank page",
-          "paragraph": "Your chauffeur drives whatever custom Normandy excursions you have in mind: the landing beaches at dawn, the D-Day memorials at Colleville-sur-Mer, the Normandy countryside of the Pays d'Auge with its Normandy vineyards of cider and Calvados, or Mont Saint Michel. The scenic landscapes in between become part of the day rather than a blur behind a coach window.\n\nOff-the-beaten-path requests are where a private day earns its keep. The quieter western sector rewards dedicated <utahBeach>utah beach tours</utahBeach> around Sainte-Mère-Église, while the British story unfolds on <goldBeach>gold beach tours</goldBeach> at Arromanches: two chapters most fixed itineraries skip entirely."
-        },
-        "section2": {
-          "title": "What makes a private day different from a group tour ?",
-          "paragraph": "Where shared group tours and the shuttle service Normandy visitors often settle for run on fixed seats and fixed clocks, a private day inverts every constraint. Historic sites private tours usually rush through get the hour they deserve; lunch becomes one of the local cuisine experiences the region does best; and the personal stories that brought you here set the order of the day. This is the hassle-free travel Normandy deserves, <strong>with no meeting point and no waiting.</strong>\n\nExpertise stays where it belongs. At the memorials and museums, expert local guides and the guided tours Normandy institutions provide carry the historical narratives and local insights, while your chauffeur handles every kilometre between them. Cruise passengers arrange shore excursions Normandy ports rarely serve well, collected at Le Havre or Cherbourg and returned before boarding; others build Normandy landmarks tours into day trips from Paris."
-        },
-        "includes": {
-          "title": "What Your Private Chauffeur Service Includes",
-          "paragraph": "Your dedicated chauffeur collects you from your hotel, port, or any departure point and accompanies you throughout. In luxury vehicles suited to couples, families, and small groups, every transfer is handled with <strong>comfort, discretion, and precision</strong>. That is what personalized Normandy travel means in practice.\n\nYou set the itinerary and change it as the day unfolds. A useful tourist tip: start westward and follow the light east, ending at the coast for the quietest hour. Your chauffeur adapts throughout, with your <strong>comfort and peace of mind</strong> ensured at every turn.",
-          "travel": {
-            "title": "Travel Without Limits with No Limit Chauffeur",
-            "paragraph": "At No Limit Chauffeur, <strong>we craft the luxury private tours Normandy deserves</strong>, family pilgrimages and cultural heritage tours steeped in Normandy history alike. Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence</strong>, attentive to every request.\n\nThe same care runs through all our <normandyDday>normandy d day tours</normandyDday>, so every journey reflects the refinement and peace of mind the occasion deserves."
-          }
-        },
-        "safety": {
-          "title": "Your Safety, Handled by a Security-Trained Chauffeur",
-          "paragraph": "Our chauffeurs have completed specialized training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. This expertise guarantees a seamless travel experience, smooth, discreet, and reassuring, on every road in Normandy."
-        }
+      "BespokeItinerary": {
+        "title": "An itinerary written from a blank page",
+        "paragraph": "Your chauffeur drives whatever custom Normandy excursions you have in mind: the landing beaches at dawn, the D-Day memorials at Colleville-sur-Mer, the Normandy countryside of the Pays d'Auge with its Normandy vineyards of cider and Calvados, or Mont Saint Michel. The scenic landscapes in between become part of the day rather than a blur behind a coach window.\n\nOff-the-beaten-path requests are where a private day earns its keep. The quieter western sector rewards dedicated <utahBeach>utah beach tours</utahBeach> around Sainte-Mère-Église, while the British story unfolds on <goldBeach>gold beach tours</goldBeach> at Arromanches: two chapters most fixed itineraries skip entirely."
+      },
+      "PrivateOrGroupTours": {
+        "title": "What makes a private day different from a group tour ?",
+        "paragraph": "Where shared group tours and the shuttle service Normandy visitors often settle for run on fixed seats and fixed clocks, a private day inverts every constraint. Historic sites private tours usually rush through get the hour they deserve; lunch becomes one of the local cuisine experiences the region does best; and the personal stories that brought you here set the order of the day. This is the hassle-free travel Normandy deserves, <strong>with no meeting point and no waiting.</strong>\n\nExpertise stays where it belongs. At the memorials and museums, expert local guides and the guided tours Normandy institutions provide carry the historical narratives and local insights, while your chauffeur handles every kilometre between them. Cruise passengers arrange shore excursions Normandy ports rarely serve well, collected at Le Havre or Cherbourg and returned before boarding; others build Normandy landmarks tours into day trips from Paris."
+      },
+      "Includes": {
+        "title": "What Your Private Chauffeur Service Includes",
+        "paragraph": "Your dedicated chauffeur collects you from your hotel, port, or any departure point and accompanies you throughout. In luxury vehicles suited to couples, families, and small groups, every transfer is handled with <strong>comfort, discretion, and precision</strong>. That is what personalized Normandy travel means in practice.\n\nYou set the itinerary and change it as the day unfolds. A useful tourist tip: start westward and follow the light east, ending at the coast for the quietest hour. Your chauffeur adapts throughout, with your <strong>comfort and peace of mind</strong> ensured at every turn."
+      },
+      "Travel": {
+        "title": "Travel Without Limits with No Limit Chauffeur",
+        "paragraph": "At No Limit Chauffeur, <strong>we craft the luxury private tours Normandy deserves</strong>, family pilgrimages and cultural heritage tours steeped in Normandy history alike. Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence</strong>, attentive to every request.\n\nThe same care runs through all our <normandyDday>normandy d day tours</normandyDday>, so every journey reflects the refinement and peace of mind the occasion deserves."
+      },
+      "Safety": {
+        "title": "Your Safety, Handled by a Security-Trained Chauffeur",
+        "paragraph": "Our chauffeurs have completed specialized training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. This expertise guarantees a seamless travel experience, smooth, discreet, and reassuring, on every road in Normandy."
       },
       "Complementary": {
-        "why": {
-          "title": "Why choose No Limit Chauffeur for your private Normandy tour ?",
-          "paragraph": "Behind every private day with <home>No Limit Chauffeur</home> lies a team that listens, anticipates, and adapts. Your Normandy travel itineraries are yours to shape: we tailor every detail, down to the very last stop.\n\nOur chauffeurs embody courtesy, discretion, and professionalism, ensuring you travel in comfort while they handle the road. They speak several languages and are trained in security driving, so your only concern is the day itself."
-        },
-        "booking": {
-          "title": "How to book your chauffeur for your private Normandy tour",
-          "paragraph": "Every journey begins with a conversation. Share your dates, your departure point, and the places that matter to you, and our team will respond promptly with a <strong>personalized proposal</strong>: vehicle, chauffeur, and transparent pricing tailored to your itinerary.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you."
-        }
+        "title1": "Why choose No Limit Chauffeur for your private Normandy tour ?",
+        "paragraph1": "Behind every private day with <home>No Limit Chauffeur</home> lies a team that listens, anticipates, and adapts. Your Normandy travel itineraries are yours to shape: we tailor every detail, down to the very last stop.\n\nOur chauffeurs embody courtesy, discretion, and professionalism, ensuring you travel in comfort while they handle the road. They speak several languages and are trained in security driving, so your only concern is the day itself.",
+        "title2": "How to book your chauffeur for your private Normandy tour",
+        "paragraph2": "Every journey begins with a conversation. Share your dates, your departure point, and the places that matter to you, and our team will respond promptly with a <strong>personalized proposal</strong>: vehicle, chauffeur, and transparent pricing tailored to your itinerary.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you.",
+        "cta": "Request your personalized quote"
       }
     },
-    "omaha-beach": {
+    "OmahaBeach": {
       "metadata": {
+        "title": "Omaha Beach Tours with a Private Chauffeur and Luxury Car",
         "description": "Omaha Beach is not a place to see on someone else's clock. With a private chauffeur, your Omaha Beach visit starts at your hotel door, follows the sites you choose, and pauses wherever you need it to. Omaha Beach tours with No Limit Chauffeur give you what this shore asks for: time, and the quiet to use it."
       },
       "Hero": {
         "title": "Omaha Beach Tours with a Private Chauffeur and Luxury Car",
-        "paragraph": "Omaha Beach is not a place to see on someone else's clock. With a private chauffeur, your Omaha Beach visit starts at your hotel door, follows the sites you choose, and pauses wherever you need it to. Omaha Beach tours with No Limit Chauffeur give you what this shore asks for: <strong>time, and the quiet to use it.</strong>"
+        "paragraph": "Omaha Beach is not a place to see on someone else's clock. With a private chauffeur, your Omaha Beach visit starts at your hotel door, follows the sites you choose, and pauses wherever you need it to. Omaha Beach tours with No Limit Chauffeur give you what this shore asks for: <strong>time, and the quiet to use it.</strong>",
+        "before_cta": "Share your travel plans and let us arrange",
+        "cta": "your private chauffeur"
       },
-      "Sections": {
-        "section1": {
-          "title": "Your chauffeur along Omaha Beach and its bluffs",
-          "paragraph": "Your chauffeur drives you along the eight kilometres of sand where the Normandy landings met their fiercest resistance on June 6, 1944. You stop at the Les Braves monument in Saint-Laurent-sur-Mer, climb to the German strongpoint WN62 for blockhaus visits above the beach, and see the Vierville draw the assault troops had to force. At each of these historical landmarks, <strong>the vehicle waits as long as you need.</strong>\n\nTwenty minutes west, Pointe du Hoc completes the morning: the cliffs the US Rangers climbed, the ground still cratered by the bombardment. Your chauffeur parks at the visitor centre and you walk the site at your own pace. Few places hold so much World War II history, or so much sacrifice and courage, within such a short drive."
-        },
-        "section2": {
-          "title": "Your visit to the American cemetery and the Overlord Museum",
-          "paragraph": "Above the eastern end of the beach, the cemetery at Colleville-sur-Mer holds 9,387 graves, the most visited of the military cemeteries in Normandy. Your chauffeur times your arrival around the opening hours or the flag-lowering ceremony in the late afternoon, the most moving moment of D-Day remembrance on this coast. Many guests make the <americanCemetery>american cemetery normandy visit</americanCemetery> the quiet centre of their day.\n\nA few minutes from the cemetery gates, the Overlord Museum is the richest of the Normandy museums for military history, with tanks, vehicles, and reconstructed scenes from the campaign. Your vehicle stays parked outside, so an hour here never costs you the rest of the day, and <strong>the drive to lunch in Port-en-Bessin is already handled</strong>."
-        },
-        "section3": {
-          "title": "How long does an Omaha Beach visit take?",
-          "paragraph": "Allow at least half a day: around four hours covers the beach, WN62, and the cemetery. A full day adds Pointe du Hoc, the Overlord Museum, and an unhurried lunch, the rhythm most families and history enthusiasts choose. Your chauffeur collects you in Bayeux, 25 minutes away, or in Caen, <strong>under an hour from the sand</strong>.\n\nFrom the capital, <normandyFromParis>normandy tours from paris</normandyFromParis> make a long but comfortable day: about three hours each way, the morning on the beach and the afternoon at the cemetery. If you prefer to stay a night in Bayeux, your chauffeur returns for you the next morning."
-        },
-        "section4": {
-          "title": "Private chauffeur or small group tours at Omaha?",
-          "paragraph": "Most operators sell small group tours and sightseeing tours on fixed departures: a shared minibus, a set route, a price per seat. With a private chauffeur, the vehicle carries only your party, up to seven people in the V Class, and <strong>pricing is quoted per vehicle, not per seat</strong>. You choose the start time, the order of the sites, and how long you stay at each.\n\nYour chauffeur speaks English and leaves the history to the specialists. The museums run their own guided tours Omaha visitors can join, and independent bilingual guides from Bayeux can meet you on the beach if you want historical anecdotes on site. Educational tours for school groups and other tourist activities Normandy offers fit into your day the same way, <strong>without changing your vehicle or your plans</strong>."
-        },
-        "includes": {
-          "title": "What Your Private Chauffeur Service Includes",
-          "paragraph": "Your dedicated chauffeur collects you from your hotel in Bayeux, Caen, Paris, or any departure point and stays with you throughout the day. From the memorial sites Normandy holds most dear to a long lunch inland, every transfer is handled with <strong>comfort, discretion, and precision.</strong>\n\nYou set the itinerary: the empty sand at dawn, the cemetery at opening, the museum after lunch, or a detour to the other D-Day sites along the coast. You shape your own Normandy history experiences, with your <strong>comfort and peace</strong> of mind ensured at every turn.",
-          "travel": {
-            "title": "Travel Without Limits with No Limit Chauffeur",
-            "paragraph": "At No Limit Chauffeur, <strong>we craft days of remembrance for those who come to experience D-Day in Normandy</strong>. Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence</strong>, attentive to every request and respectful of the Normandy heritage this shore carries.\n\nFrom Paris to the Calvados coast, the same care runs through all our <normandyDday>normandy d day tours</normandyDday>, so every journey reflects the <strong>peace of mind</strong> the occasion deserves."
-          }
-        },
-        "safety": {
-          "title": "Your Safety, Handled by a Security-Trained Chauffeur",
-          "paragraph": "Our chauffeurs have completed specialized training in <strong>executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence on every road between the beach, the bluffs, and Bayeux."
-        }
+      "BeachAndBluffs": {
+        "title": "Your chauffeur along Omaha Beach and its bluffs",
+        "paragraph": "Your chauffeur drives you along the eight kilometres of sand where the Normandy landings met their fiercest resistance on June 6, 1944. You stop at the Les Braves monument in Saint-Laurent-sur-Mer, climb to the German strongpoint WN62 for blockhaus visits above the beach, and see the Vierville draw the assault troops had to force. At each of these historical landmarks, <strong>the vehicle waits as long as you need.</strong>\n\nTwenty minutes west, Pointe du Hoc completes the morning: the cliffs the US Rangers climbed, the ground still cratered by the bombardment. Your chauffeur parks at the visitor centre and you walk the site at your own pace. Few places hold so much World War II history, or so much sacrifice and courage, within such a short drive."
+      },
+      "CemeteryAndMuseum": {
+        "title": "Your visit to the American cemetery and the Overlord Museum",
+        "paragraph": "Above the eastern end of the beach, the cemetery at Colleville-sur-Mer holds 9,387 graves, the most visited of the military cemeteries in Normandy. Your chauffeur times your arrival around the opening hours or the flag-lowering ceremony in the late afternoon, the most moving moment of D-Day remembrance on this coast. Many guests make the <americanCemetery>american cemetery normandy visit</americanCemetery> the quiet centre of their day.\n\nA few minutes from the cemetery gates, the Overlord Museum is the richest of the Normandy museums for military history, with tanks, vehicles, and reconstructed scenes from the campaign. Your vehicle stays parked outside, so an hour here never costs you the rest of the day, and <strong>the drive to lunch in Port-en-Bessin is already handled</strong>."
+      },
+      "VisitDuration": {
+        "title": "How long does an Omaha Beach visit take?",
+        "paragraph": "Allow at least half a day: around four hours covers the beach, WN62, and the cemetery. A full day adds Pointe du Hoc, the Overlord Museum, and an unhurried lunch, the rhythm most families and history enthusiasts choose. Your chauffeur collects you in Bayeux, 25 minutes away, or in Caen, <strong>under an hour from the sand</strong>.\n\nFrom the capital, <normandyFromParis>normandy tours from paris</normandyFromParis> make a long but comfortable day: about three hours each way, the morning on the beach and the afternoon at the cemetery. If you prefer to stay a night in Bayeux, your chauffeur returns for you the next morning."
+      },
+      "PrivateOrSmallGroupTours": {
+        "title": "Private chauffeur or small group tours at Omaha?",
+        "paragraph": "Most operators sell small group tours and sightseeing tours on fixed departures: a shared minibus, a set route, a price per seat. With a private chauffeur, the vehicle carries only your party, up to seven people in the V Class, and <strong>pricing is quoted per vehicle, not per seat</strong>. You choose the start time, the order of the sites, and how long you stay at each.\n\nYour chauffeur speaks English and leaves the history to the specialists. The museums run their own guided tours Omaha visitors can join, and independent bilingual guides from Bayeux can meet you on the beach if you want historical anecdotes on site. Educational tours for school groups and other tourist activities Normandy offers fit into your day the same way, <strong>without changing your vehicle or your plans</strong>."
+      },
+      "Includes": {
+        "title": "What Your Private Chauffeur Service Includes",
+        "paragraph": "Your dedicated chauffeur collects you from your hotel in Bayeux, Caen, Paris, or any departure point and stays with you throughout the day. From the memorial sites Normandy holds most dear to a long lunch inland, every transfer is handled with <strong>comfort, discretion, and precision.</strong>\n\nYou set the itinerary: the empty sand at dawn, the cemetery at opening, the museum after lunch, or a detour to the other D-Day sites along the coast. You shape your own Normandy history experiences, with your <strong>comfort and peace</strong> of mind ensured at every turn."
+      },
+      "Travel": {
+        "title": "Travel Without Limits with No Limit Chauffeur",
+        "paragraph": "At No Limit Chauffeur, <strong>we craft days of remembrance for those who come to experience D-Day in Normandy</strong>. Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence</strong>, attentive to every request and respectful of the Normandy heritage this shore carries.\n\nFrom Paris to the Calvados coast, the same care runs through all our <normandyDday>normandy d day tours</normandyDday>, so every journey reflects the <strong>peace of mind</strong> the occasion deserves."
+      },
+      "Safety": {
+        "title": "Your Safety, Handled by a Security-Trained Chauffeur",
+        "paragraph": "Our chauffeurs have completed specialized training in <strong>executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence on every road between the beach, the bluffs, and Bayeux."
       },
       "Complementary": {
-        "why": {
-          "title": "Why choose No Limit Chauffeur for your Omaha Beach tour?",
-          "paragraph": "Behind every day at Omaha with <home>No Limit Chauffeur</home> lies a team that listens, anticipates, and adapts. Among the historical tours Normandy offers, your Omaha Beach experience is the one shaped around you: we <strong>tailor every detail</strong>, from the departure hour to the order of the sites.\n\nOur chauffeurs embody <strong>courtesy, discretion, and professionalism</strong>, ensuring you travel in comfort while they handle the road. They speak English, they are trained in security driving, and they know every road behind the beach, so your attention stays on the beach itself."
-        },
-        "booking": {
-          "title": "How to book your chauffeur for your Omaha Beach tour ?",
-          "paragraph": "Every journey begins with a conversation. Share your preferred date, departure point, and the sites that matter most to you, and our team will respond promptly with a <strong>personalized proposal</strong>: vehicle, chauffeur, and transparent pricing tailored to your day.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you."
-        }
+        "title1": "Why choose No Limit Chauffeur for your Omaha Beach tour?",
+        "paragraph1": "Behind every day at Omaha with <home>No Limit Chauffeur</home> lies a team that listens, anticipates, and adapts. Among the historical tours Normandy offers, your Omaha Beach experience is the one shaped around you: we <strong>tailor every detail</strong>, from the departure hour to the order of the sites.\n\nOur chauffeurs embody <strong>courtesy, discretion, and professionalism</strong>, ensuring you travel in comfort while they handle the road. They speak English, they are trained in security driving, and they know every road behind the beach, so your attention stays on the beach itself.",
+        "title2": "How to book your chauffeur for your Omaha Beach tour ?",
+        "paragraph2": "Every journey begins with a conversation. Share your preferred date, departure point, and the sites that matter most to you, and our team will respond promptly with a <strong>personalized proposal</strong>: vehicle, chauffeur, and transparent pricing tailored to your day.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you.",
+        "cta": "Request your personalized quote"
       }
     }
   }
