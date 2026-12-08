@@ -105,7 +105,7 @@
   background: #000;
   align-items: flex-end;
   overflow: hidden;
-  padding: 144px 20px 0;
+  padding: 144px 20px 12px;
 }
 .dday .heroTitle {
   position: relative;
@@ -122,7 +122,7 @@
 .dday .cta { align-items: center; max-width: 100%; }
 .dday .cta > p { font-size: 18px; font-style: italic; line-height: 26px; }
 .dday .button { width: min(314px, 100%); padding: 0; height: 46px; }
-.dday .button a { display: flex; align-items: center; justify-content: center; width: 100%; font-weight: 600; border-radius: 40px; }
+.dday .button a { display: flex; align-items: center; justify-content: center; width: 100%; color: #000; font-weight: 600; border-radius: 40px; }
 .dday .button:hover { background: #232323; outline: 1px solid white; }
 .dday .button:hover a { color: white; }
 @media (max-width: 768px) {

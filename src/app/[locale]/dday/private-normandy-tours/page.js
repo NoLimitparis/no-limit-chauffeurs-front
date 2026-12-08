@@ -1,3 +1,6 @@
+import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { ddayTourJsonLd } from "@/app/lib/structured-data/pages/dday";
+import { url } from "@/app/lib/structured-data/site";
 import Hero from "@/app/components/b2b-pages/hero/Hero";
 import Complementary from "@/app/components/b2b-pages/complementary/Complementary";
 import Fleet from "@/app/components/fleet/Fleet";
@@ -15,7 +18,6 @@ export const revalidate = 3600;
 export const generateMetadata = async () => {
   const t = await getTranslations("Dday.PrivateNormandyTours");
   const locale = await getLocale();
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://nolimitchauffeur.com";
   const title = t("metadata.title");
   const description = t("metadata.description");
 
@@ -23,12 +25,12 @@ export const generateMetadata = async () => {
     title,
     description,
     alternates: {
-      canonical: `${baseUrl}/${locale}/dday/private-normandy-tours`,
+      canonical: url(`/${locale}/dday/private-normandy-tours`),
     },
     openGraph: {
       title,
       description,
-      images: [`${baseUrl}/dday/3b22a.png`],
+      images: [url("/dday/3b22a.png")],
     },
   };
 };
@@ -36,96 +38,100 @@ export const generateMetadata = async () => {
 export default async function PrivateNormandyToursPage() {
   const t = await getTranslations("Dday.PrivateNormandyTours");
   const traduction = getTraduction(t);
+  const jsonLd = await ddayTourJsonLd("private-normandy-tours");
 
   return (
-    <main className={styles.tour}>
-      <Hero
-        variant="dday"
-        title={traduction.Hero.title}
-        paragraph={traduction.Hero.paragraph}
-        beforeCta={traduction.Hero.beforeCta}
-        cta={traduction.Hero.cta}
-        backgroundContent={
-          <DdayBackground
-            hero
-            desktop="/dday/3b22a.png"
-            mobile={{
-              file: "/dday/3b22a.png",
-              style: { width: "385.45%", height: "84.67%", left: "-128.67%" },
-            }}
-          />
-        }
-      />
+    <>
+      <JsonLd data={jsonLd} />
+      <main className={styles.tour}>
+        <Hero
+          variant="dday"
+          title={traduction.Hero.title}
+          paragraph={traduction.Hero.paragraph}
+          beforeCta={traduction.Hero.beforeCta}
+          cta={traduction.Hero.cta}
+          backgroundContent={
+            <DdayBackground
+              hero
+              desktop="/dday/3b22a.png"
+              mobile={{
+                file: "/dday/3b22a.png",
+                style: { width: "385.45%", height: "84.67%", left: "-128.67%" },
+              }}
+            />
+          }
+        />
 
-      <GlassSection
-        title={traduction.BespokeItinerary.title}
-        paragraph={traduction.BespokeItinerary.paragraph}
-        desktop="/dday/519bc.png"
-        mobile={[
-          {
-            file: "/dday/fc846.png",
-            style: { width: "100%", height: "100%", left: 0, top: 0, objectFit: "cover" },
-          },
-          {
-            file: "/dday/519bc.png",
-            style: { width: "100%", height: "100%", left: 0, top: 0, objectFit: "cover" },
-          },
-        ]}
-        fade
-      />
+        <GlassSection
+          title={traduction.BespokeItinerary.title}
+          paragraph={traduction.BespokeItinerary.paragraph}
+          desktop="/dday/519bc.png"
+          mobile={[
+            {
+              file: "/dday/fc846.png",
+              style: { width: "100%", height: "100%", left: 0, top: 0, objectFit: "cover" },
+            },
+            {
+              file: "/dday/519bc.png",
+              style: { width: "100%", height: "100%", left: 0, top: 0, objectFit: "cover" },
+            },
+          ]}
+          fade
+        />
 
-      <SplitSection
-        title={traduction.PrivateOrGroupTours.title}
-        paragraph={traduction.PrivateOrGroupTours.paragraph}
-        desktop="/dday/a67f7.png"
-        border="/dday/40c0b.svg"
-      />
+        <SplitSection
+          title={traduction.PrivateOrGroupTours.title}
+          paragraph={traduction.PrivateOrGroupTours.paragraph}
+          desktop="/dday/a67f7.png"
+          border="/dday/40c0b.svg"
+        />
 
-      <Includes
-        title={traduction.Includes.title}
-        paragraph={traduction.Includes.paragraph}
-        travelTitle={traduction.Travel.title}
-        travelParagraph={traduction.Travel.paragraph}
-        desktop={{
-          file: "/dday/300e9.png",
-          style: { width: "125.29%", height: "110.31%", left: "-1.95%", top: "-66.32%", transform: "scaleX(-1) scaleY(-1)" },
-        }}
-        infinity="/dday/44898.svg"
-        travelTitleWidth={null}
-      />
+        <Includes
+          title={traduction.Includes.title}
+          paragraph={traduction.Includes.paragraph}
+          travelTitle={traduction.Travel.title}
+          travelParagraph={traduction.Travel.paragraph}
+          desktop={{
+            file: "/dday/300e9.png",
+            style: { width: "125.29%", height: "110.31%", left: "-1.95%", top: "-66.32%", transform: "scaleX(-1) scaleY(-1)" },
+          }}
+          infinity="/dday/44898.svg"
+          travelTitleWidth={null}
+        />
 
-      <Safety
-        title={traduction.Safety.title}
-        paragraph={traduction.Safety.paragraph}
-        desktop={{
-          file: "/dday/e5d54.png",
-          style: { width: "159.06%", height: "102.56%", left: "-18.3%", top: "-0.05%" },
-        }}
-        border="/dday/71d8c.svg"
-        wave="/dday/865be.svg"
-        mobileWave="/dday/488c3.svg"
-        titleWidth={null}
-      />
+        <Safety
+          title={traduction.Safety.title}
+          paragraph={traduction.Safety.paragraph}
+          desktop={{
+            file: "/dday/e5d54.png",
+            style: { width: "159.06%", height: "102.56%", left: "-18.3%", top: "-0.05%" },
+          }}
+          border="/dday/71d8c.svg"
+          wave="/dday/865be.svg"
+          mobileWave="/dday/488c3.svg"
+          titleWidth={null}
+        />
 
-      <Fleet variant="dday" />
+        <Fleet variant="dday" />
 
-      <Complementary
-        variant="dday"
-        title1={traduction.Complementary.title1}
-        paragraph1={traduction.Complementary.paragraph1}
-        image1="/dday/78a6b.png"
-        width1={215}
-        height1={150}
-        alt1=""
-        title2={traduction.Complementary.title2}
-        paragraph2={traduction.Complementary.paragraph2}
-        image2="/dday/71112.png"
-        width2={169}
-        height2={150}
-        alt2=""
-        button={traduction.Complementary.cta}
-        link="/contact"
-      />
-    </main>
+        <Complementary
+          variant="dday"
+          title1={traduction.Complementary.title1}
+          paragraph1={traduction.Complementary.paragraph1}
+          image1="/dday/78a6b.png"
+          width1={215}
+          height1={150}
+          alt1=""
+          title2={traduction.Complementary.title2}
+          paragraph2={traduction.Complementary.paragraph2}
+          image2="/dday/71112.png"
+          width2={169}
+          height2={150}
+          alt2=""
+          button={traduction.Complementary.cta}
+          link="/contact"
+        />
+      </main>
+    </>
   );
 }
