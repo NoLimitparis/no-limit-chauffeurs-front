@@ -134,3 +134,9 @@
   .dday .separator { width: 50px; }
   .dday .separator:last-of-type { width: 118px; }
 }
+
+/* Full-viewport hero (tours overview): one screen high on every device. */
+.heroContainer.fullHeight { height: auto; min-height: 100svh; }
+@media (max-width: 768px) {
+  .heroContainer.fullHeight { height: auto; min-height: 100svh; }
+}

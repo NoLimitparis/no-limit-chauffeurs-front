@@ -5,7 +5,7 @@ import Hero from "@/app/components/b2b-pages/hero/Hero";
 import DdayParagraph from "@/app/components/dday-pages/DdayParagraph";
 import Fleet from "@/app/components/fleet/Fleet";
 import Complementary from "@/app/components/b2b-pages/complementary/Complementary";
-import TourCard, { TourLink } from "@/app/components/tours/TourCard";
+import TourCard from "@/app/components/tours/TourCard";
 import styles from "@/app/components/tours/tours.module.css";
 import { getTraduction } from "@/app/lib/tours/copywriting-tours";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -34,14 +34,10 @@ export default async function ToursPage() {
     <>
       <JsonLd data={jsonLd} />
       <main className={styles.overview}>
-        <Hero variant="dday" {...traduction.Hero}
+        <Hero variant="dday" fullHeight {...traduction.Hero}
           backgroundContent={<div className={styles.heroArt} aria-hidden="true" />} />
 
         <div className={styles.directory}>
-          <nav className={styles.categoryNavigation} aria-label={traduction.Hero.title}>
-            <TourLink href="#wine-tours" anchor>{traduction.Navigation.wine}</TourLink>
-            <TourLink href="#dday-tours" anchor>{traduction.Navigation.dday}</TourLink>
-          </nav>
           <section id="wine-tours" className={styles.category}>
             <DdayParagraph title={traduction.Wine.title} paragraph={traduction.Wine.paragraph}
               className={styles.categoryTitle} titleWidth={1040} />

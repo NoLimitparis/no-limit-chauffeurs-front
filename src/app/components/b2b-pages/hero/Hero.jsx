@@ -15,7 +15,7 @@ const montserrat = Montserrat({
   preload: false,
 });
 
-export default function Hero({ background, title, paragraph, cta, beforeCta, variant, backgroundContent }) {
+export default function Hero({ background, title, paragraph, cta, beforeCta, variant, backgroundContent, fullHeight }) {
   const isDday = variant === "dday";
   return (
     <section
@@ -29,7 +29,7 @@ export default function Hero({ background, title, paragraph, cta, beforeCta, var
         backgroundPosition: "center",
         backgroundRepeat: "no-repeat",
       }}
-      className={`${styles.heroContainer} ${isDday ? styles.dday : ""}`}
+      className={`${styles.heroContainer} ${isDday ? styles.dday : ""} ${fullHeight ? styles.fullHeight : ""}`}
     >
       {backgroundContent}
       <div className={`${styles.heroTitle} ${montserrat.className}`}>

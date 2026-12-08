@@ -16,7 +16,6 @@ export const getTraduction = (t) => {
   }));
   return {
     Hero: { ...block("Hero"), beforeCta: t("Hero.beforeCta"), cta: t("Hero.cta") },
-    Navigation: { wine: t("Navigation.wine"), dday: t("Navigation.dday") },
     Wine: { ...block("Wine"), cards: cards("WineCards", "Wine", wineTours) },
     Dday: { ...block("Dday"), cards: cards("DdayCards", "Dday", ddayTours) },
     Includes: block("Includes"),
