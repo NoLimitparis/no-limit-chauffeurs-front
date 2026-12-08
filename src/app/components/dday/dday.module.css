@@ -1,0 +1,95 @@
+.tour { width: 100%; background: #fff; color: #232323; overflow: clip; }
+.tour a { color: inherit; }
+.background, .desktopArt, .mobileArt { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.background { background: #000; }
+.mobileArt { display: none; }
+.layer { position: absolute; max-width: none; width: 100%; height: 100%; top: 0; left: 0; }
+.heroGradient, .fade { position: absolute; inset: 0; }
+.heroGradient { background: linear-gradient(0deg,#000 18.745%,transparent 62.472%); }
+.fade { background: linear-gradient(180deg,#000 6.439%,transparent 24.356%); }
+.glass, .split, .includes, .centerSection, .safety {
+  position: relative; width: 100%; background: #000; color: #fff;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+}
+.glass { min-height: 792px; padding: 100px 20px; }
+.glassLeft { align-items: flex-start; padding-inline: max(30px,5.208vw); }
+.glassCard {
+  position: relative; width: min(905px,100%); background: rgba(45,45,45,.5);
+  backdrop-filter: blur(15.35px); border-radius: 30px; padding: 47px 74px;
+}
+.dark .glassCard { background: rgba(45,45,45,.7); }
+.glassLeft .glassCard { width: min(860px,100%); padding-inline: 60px; }
+.copy { width: 100%; text-align: center; gap: 30px; color: #fff; }
+.copy h2 { width: 100%; max-width: 794px; font-size: 45px; line-height: 50px; }
+.copy p { width: 100%; font-size: 16px; line-height: 24px; white-space: pre-line; }
+.copy.left { align-items: flex-start; text-align: left; }
+.split { min-height: 792px; padding: 100px 30px; }
+.splitInner { position: relative; display: flex; align-items: center; justify-content: center; gap: 92px; width: min(100%, 1310px); }
+.reverse { flex-direction: row-reverse; }
+.splitCopy { flex: 1 1 740px; min-width: 0; max-width: 740px; }
+.splitCopy h2 { line-height: 1; }
+.splitCopy.left { align-items: flex-start; text-align: left; }
+.photo { width: min(470px, 42%); flex: 0 1 470px; aspect-ratio: 470/408.45; position: relative; }
+.photoBorder { position: absolute; left: 5.86%; top: 6.56%; width: 94.14%; height: 93.44%; }
+.photoBorder img { width: 100%; height: 100%; object-fit: fill; }
+.photoCrop { position: absolute; left: 0; top: 0; width: 97.45%; height: 97.06%; border-radius: 30px; overflow: hidden; }
+.map { width: min(734px, 47%); flex-basis: 734px; aspect-ratio: 734/403; }
+.map .photoCrop { width: 100%; height: 100%; border-radius: 0; }
+.splitInner:has(.map) { width: min(100%,1566px); }
+.compact { min-height: auto; padding-block: 100px; }
+.centerSection { padding: 150px 30px; min-height: 792px; }
+.centerSection.compact { min-height: auto; padding: 150px 30px; }
+.centerSection .copy { max-width: 740px; }
+.iconSection .copy { gap: 30px; }
+.landmarkIcon { width: 180px; height: 203px; margin-bottom: 20px; position: relative; }
+.landmarkIcon img { object-fit: contain; width: 100%; height: 100%; }
+.includes { padding: 100px 20px; gap: 150px; overflow: hidden; }
+.includes .glassCard { padding: 40px 74px; }
+.includesCard .copy { gap: 40px; }
+.infographic { display: flex; align-items: center; flex-direction: column; gap: 40px; width: 100%; }
+.infographic > div { position: relative; width: min(578px,100%); aspect-ratio: 578/327; }
+.infographic img { width: 100%; height: 100%; object-fit: contain; }
+.rule { display: block; width: 118px; height: 1px; background: white; }
+.infinity { position: relative; width: 192px; height: 89px; }
+.infinity img { width: 89px; height: 192px; position: absolute; inset: auto; top: 50%; left: 50%; transform: translate(-50%,-50%) rotate(90deg) scaleY(-1); object-fit: contain; }
+.safety { background: white; color: white; min-height: 851px; padding: 125px 30px 200px; justify-content: flex-start; }
+.safety .background { background: white; }
+.wave { width: 100%; height: 100%; object-fit: fill; }
+.safety .splitInner { width: min(100%,1330px); gap: 100px; }
+.safety .splitCopy h2 { max-width: 592px; }
+@media (max-width: 1000px) and (min-width: 769px) {
+  .splitInner { gap: 45px; }
+  .safety .splitInner { gap: 45px; }
+  .glassCard { padding-inline: 40px; }
+}
+@media (max-width: 768px) {
+  .desktopArt { display: none; }
+  .mobileArt { display: block; }
+  .heroGradient { background: linear-gradient(0deg,#000 40.497%,transparent 78.301%); }
+  .glass { min-height: unset; padding: 100px 10px; }
+  .glassCard, .glassLeft .glassCard { width: 100%; padding: 47px 10px; }
+  .copy h2 { font-size: var(--mobile-heading, 30px) !important; line-height: 1.08; letter-spacing: .3px; }
+  .copy p { font-size: 16px; line-height: 22px; }
+  .copy > span { width: 50px; }
+  .split, .centerSection, .centerSection.compact { min-height: unset; padding: 100px 30px; }
+  .centerSection.compact { padding-bottom: 50px; }
+  .splitInner, .reverse, .safety .splitInner { flex-direction: column; gap: 30px; align-items: stretch; }
+  .splitCopy { flex: auto; max-width: none; }
+  .splitCopy h2 { line-height: 32px; }
+  .photo, .map { width: 100%; flex: auto; }
+  .photoBorder { left: 5.86%; top: 6.56%; }
+  .photoCrop { border-radius: 30px; }
+  .includes { padding: 100px 10px; gap: 100px; }
+  .includes .glassCard { padding: 40px 20px; }
+  .includesCard .copy { gap: 30px; }
+  .infographic { gap: 30px; }
+  .rule { width: 50px; }
+  .infinity { width: 150px; height: 74px; }
+  .infinity img { width: 74px; height: 150px; }
+  .safety { min-height: unset; padding: 100px 30px 190px; }
+  .safety .splitCopy h2 { font-size: 25px !important; line-height: 27px; }
+  .landmarkIcon { width: 151px; height: 170px; }
+  .separatePhoto { padding: 100px 10px; gap: 30px; }
+  .separatePhoto .background { position: relative; width: 100%; height: 263px; border-radius: 30px; }
+  .separatePhoto .glassCard { padding: 47px 20px; }
+}

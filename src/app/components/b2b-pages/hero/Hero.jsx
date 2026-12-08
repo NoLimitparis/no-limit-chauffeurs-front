@@ -15,10 +15,11 @@ const montserrat = Montserrat({
   preload: false,
 });
 
-export default function Hero({ background, title, paragraph, cta, beforeCta }) {
+export default function Hero({ background, title, paragraph, cta, beforeCta, variant, backgroundContent }) {
+  const isDday = variant === "dday";
   return (
     <section
-      style={{
+      style={backgroundContent ? undefined : {
         background: `linear-gradient(
       0deg,
       #000000 25.15%,
@@ -28,8 +29,9 @@ export default function Hero({ background, title, paragraph, cta, beforeCta }) {
         backgroundPosition: "center",
         backgroundRepeat: "no-repeat",
       }}
-      className={styles.heroContainer}
+      className={`${styles.heroContainer} ${isDday ? styles.dday : ""}`}
     >
+      {backgroundContent}
       <div className={`${styles.heroTitle} ${montserrat.className}`}>
         <div className={styles.title}>
           <h1 className={noto.className}>{title}</h1>

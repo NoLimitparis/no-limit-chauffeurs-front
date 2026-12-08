@@ -1,3 +1,5 @@
+import { ddaySlugs, ddayPath } from "./lib/dday/tours";
+
 const SITE_URL = process.env.SITE_URL ?? "http://nolimitchauffeur.com";
 const STRAPI_URL =
   process.env.STRAPI_URL ?? "https://wise-treasure-6a6758646d.strapiapp.com";
@@ -9,6 +11,10 @@ export default async function sitemap() {
 
   const staticUrls = LOCALES.flatMap((locale) => {
     return [
+      ...ddaySlugs.map((slug) => ({
+        url: `${SITE_URL}/${locale}${ddayPath(slug)}`,
+        lastModified: new Date(),
+      })),
       {
         url: `${SITE_URL}/${locale}`,
         lastModified: new Date(),

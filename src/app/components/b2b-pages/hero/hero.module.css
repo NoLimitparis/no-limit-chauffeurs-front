@@ -97,3 +97,40 @@
     }
   }
 }
+
+/* Explicit D-Day art direction; other B2B and vineyard heroes are unchanged. */
+.dday {
+  min-height: 1080px;
+  height: auto;
+  background: #000;
+  align-items: flex-end;
+  overflow: hidden;
+  padding: 144px 20px 0;
+}
+.dday .heroTitle {
+  position: relative;
+  bottom: auto;
+  max-width: 100%;
+  padding: 0;
+}
+.dday .title {
+  max-width: 100%;
+  backdrop-filter: blur(15.35px);
+}
+.dday .heroTitle h1 { font-size: 50px; line-height: 60px; }
+.dday .paragraph { font-size: 18px; line-height: 26px; }
+.dday .cta { align-items: center; max-width: 100%; }
+.dday .cta > p { font-size: 18px; font-style: italic; line-height: 26px; }
+.dday .button { width: min(314px, 100%); padding: 0; height: 46px; }
+.dday .button a { display: flex; align-items: center; justify-content: center; width: 100%; font-weight: 600; border-radius: 40px; }
+.dday .button:hover { background: #232323; outline: 1px solid white; }
+.dday .button:hover a { color: white; }
+@media (max-width: 768px) {
+  .dday { min-height: 1024px; padding: 130px 20px 100px; }
+  .dday .heroTitle { width: 346px; max-width: 100%; }
+  .dday .title { padding: 20px 10px; }
+  .dday .heroTitle h1 { font-size: 30px; line-height: 32px; }
+  .dday .paragraph, .dday .cta > p { font-size: 16px; line-height: 22px; }
+  .dday .separator { width: 50px; }
+  .dday .separator:last-of-type { width: 118px; }
+}

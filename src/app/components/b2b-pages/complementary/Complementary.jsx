@@ -16,10 +16,12 @@ export default function Complementary({
   alt2,
   button,
   link,
+  variant,
 }) {
   return (
-    <section className={styles.complementaryContainer}>
+    <section className={`${styles.complementaryContainer} ${variant === "dday" ? styles.dday : ""}`}>
       <ComplementaryCard
+        variant={variant}
         maxWidth={"715px"}
         title={title1}
         paragraph={paragraph1}
@@ -29,6 +31,7 @@ export default function Complementary({
         alt={alt1}
       />
       <ComplementaryCard
+        variant={variant}
         maxWidth={"715px"}
         title={title2}
         paragraph={paragraph2}

@@ -28,10 +28,11 @@ export default function ComplementaryCard({
   maxWidth,
   button,
   link,
+  variant,
 }) {
   return (
     <div
-      className={styles.complementaryContainer}
+      className={`${styles.complementaryContainer} ${variant === "dday" ? styles.dday : ""}`}
       style={{
         marginTop: marginTop && marginTop,
         marginBottom: marginBottom && marginBottom,
@@ -42,7 +43,11 @@ export default function ComplementaryCard({
       <h2 className={noto.className}>{title && title}</h2>
       <span className={styles.separator} />
       <p className={montserrat.className}>{paragraph && paragraph}</p>
-      {button && (
+      {button && variant === "dday" && link ? (
+        <Link className={`${styles.cta} ${styles.ddayCta} ${montserrat.className}`} href={link}>
+          <span className={styles.overlay} />{button}
+        </Link>
+      ) : button && (
         <button className={styles.cta}>
           <div className={styles.overlay} />
           {link && (

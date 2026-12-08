@@ -6,3 +6,10 @@
   gap: 142px;
   flex-wrap: wrap;
 }
+
+.dday { padding: 250px 30px; gap: 142px; align-items: flex-start; }
+.dday > div { flex: 1 1 400px; }
+@media (max-width: 768px) {
+  .dday { flex-direction: column; align-items: center; padding: 0 30px 150px; gap: 100px; }
+  .dday > div { flex: 0 1 auto; }
+}
