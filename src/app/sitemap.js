@@ -1,4 +1,6 @@
-const SITE_URL = process.env.SITE_URL ?? "http://nolimitchauffeur.com";
+import { SITE_URL as canonicalSiteUrl } from "./lib/structured-data/site";
+
+const SITE_URL = (process.env.SITE_URL ?? canonicalSiteUrl).replace(/\/$/, "");
 const STRAPI_URL =
   process.env.STRAPI_URL ?? "https://wise-treasure-6a6758646d.strapiapp.com";
 
