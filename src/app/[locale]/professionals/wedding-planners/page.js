@@ -1,3 +1,5 @@
+import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { professionalJsonLd } from "@/app/lib/structured-data/pages/professionals";
 import AboutUsPro from "@/app/components/b2b-pages/about-us-pro/AboutUsPro";
 import About from "@/app/components/b2b-pages/about/About";
 import Complementary from "@/app/components/b2b-pages/complementary/Complementary";
@@ -28,74 +30,78 @@ export const generateMetadata = async () => {
 export default async function page() {
   const t = await getTranslations("B2B.Wedding");
   const traduction = getTraduction(t);
+  const jsonLd = await professionalJsonLd("wedding-planners");
 
   return (
-    <main>
-      <Hero
-        background={"/pages-b2b/wedding-chauffeur/hero-bg.png"}
-        title={traduction.Hero.title}
-        paragraph={traduction.Hero.paragraph}
-        beforeCta={traduction.Hero.beforeCta}
-        cta={traduction.Hero.cta}
-      />
-      <About
-        background={"/pages-b2b/wedding-chauffeur/about-bg.png"}
-        mainTitle={traduction.About.title1}
-        mainParagraph={traduction.About.paragraph1}
-        title2={traduction.About.title2}
-        paragraph2={traduction.About.paragraph2}
-        title3={traduction.About.title3}
-        paragraph3={traduction.About.paragraph3}
-      />
-      <Services
-        title1={traduction.Services.title1}
-        paragraph1={traduction.Services.paragraph1}
-        title2={traduction.Services.title2}
-        paragraph2={traduction.Services.paragraph2}
-        titleHow={traduction.Services.titleHow}
-        howTitle1={traduction.Services.howTitle1}
-        howParagraph1={traduction.Services.howParagraph1}
-        howTitle2={traduction.Services.howTitle2}
-        howParagraph2={traduction.Services.howParagraph2}
-        howTitle3={traduction.Services.howTitle3}
-        howParagraph3={traduction.Services.howParagraph3}
-      />
-      <AboutUsPro
-        title={traduction.AboutUs.title}
-        paragraph={traduction.AboutUs.paragraph}
-      />
-      <SafetyPro
-        title={traduction.Safety.title}
-        paragraph={traduction.Safety.paragraph}
-      />
-      <Fleet />
-      <Complementary
-        title1={traduction.Complementary.title1}
-        paragraph1={traduction.Complementary.paragraph1}
-        image1={"/pages-b2b/wedding-chauffeur/icon-wedding.svg"}
-        width1={164}
-        height1={150}
-        alt1={traduction.Complementary.alt1}
-        title2={traduction.Complementary.title2}
-        paragraph2={traduction.Complementary.paragraph2}
-        alt2={traduction.Complementary.alt2}
-        image2={"/pages-b2b/wedding-chauffeur/icon-limousine.svg"}
-        width2={213}
-        height2={150}
-        link={"/contact"}
-        button={traduction.Complementary.cta}
-      />
-      <Faq
-        title={traduction.Faq.title}
-        question1={traduction.Faq.Question1.question}
-        response1={traduction.Faq.Question1.response}
-        question2={traduction.Faq.Question2.question}
-        response2={traduction.Faq.Question2.response}
-        question3={traduction.Faq.Question3.question}
-        response3={traduction.Faq.Question3.response}
-        question4={traduction.Faq.Question4.question}
-        response4={traduction.Faq.Question4.response}
-      />
-    </main>
+    <>
+      <JsonLd data={jsonLd} />
+      <main>
+        <Hero
+          background={"/pages-b2b/wedding-chauffeur/hero-bg.png"}
+          title={traduction.Hero.title}
+          paragraph={traduction.Hero.paragraph}
+          beforeCta={traduction.Hero.beforeCta}
+          cta={traduction.Hero.cta}
+        />
+        <About
+          background={"/pages-b2b/wedding-chauffeur/about-bg.png"}
+          mainTitle={traduction.About.title1}
+          mainParagraph={traduction.About.paragraph1}
+          title2={traduction.About.title2}
+          paragraph2={traduction.About.paragraph2}
+          title3={traduction.About.title3}
+          paragraph3={traduction.About.paragraph3}
+        />
+        <Services
+          title1={traduction.Services.title1}
+          paragraph1={traduction.Services.paragraph1}
+          title2={traduction.Services.title2}
+          paragraph2={traduction.Services.paragraph2}
+          titleHow={traduction.Services.titleHow}
+          howTitle1={traduction.Services.howTitle1}
+          howParagraph1={traduction.Services.howParagraph1}
+          howTitle2={traduction.Services.howTitle2}
+          howParagraph2={traduction.Services.howParagraph2}
+          howTitle3={traduction.Services.howTitle3}
+          howParagraph3={traduction.Services.howParagraph3}
+        />
+        <AboutUsPro
+          title={traduction.AboutUs.title}
+          paragraph={traduction.AboutUs.paragraph}
+        />
+        <SafetyPro
+          title={traduction.Safety.title}
+          paragraph={traduction.Safety.paragraph}
+        />
+        <Fleet />
+        <Complementary
+          title1={traduction.Complementary.title1}
+          paragraph1={traduction.Complementary.paragraph1}
+          image1={"/pages-b2b/wedding-chauffeur/icon-wedding.svg"}
+          width1={164}
+          height1={150}
+          alt1={traduction.Complementary.alt1}
+          title2={traduction.Complementary.title2}
+          paragraph2={traduction.Complementary.paragraph2}
+          alt2={traduction.Complementary.alt2}
+          image2={"/pages-b2b/wedding-chauffeur/icon-limousine.svg"}
+          width2={213}
+          height2={150}
+          link={"/contact"}
+          button={traduction.Complementary.cta}
+        />
+        <Faq
+          title={traduction.Faq.title}
+          question1={traduction.Faq.Question1.question}
+          response1={traduction.Faq.Question1.response}
+          question2={traduction.Faq.Question2.question}
+          response2={traduction.Faq.Question2.response}
+          question3={traduction.Faq.Question3.question}
+          response3={traduction.Faq.Question3.response}
+          question4={traduction.Faq.Question4.question}
+          response4={traduction.Faq.Question4.response}
+        />
+      </main>
+    </>
   );
 }

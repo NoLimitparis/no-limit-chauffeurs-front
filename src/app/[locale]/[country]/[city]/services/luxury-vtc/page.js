@@ -1,3 +1,6 @@
+import { notFound } from "next/navigation";
+import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { cityServiceJsonLd } from "@/app/lib/structured-data/pages/services";
 import Fleet from "@/app/components/fleet/Fleet";
 import About from "@/app/components/services-page/About";
 import Hero from "@/app/components/services-page/Hero";
@@ -9,9 +12,6 @@ import styles from "@/app/styles/services-page/luxury-vtc.module.css";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
 import Argument from "@/app/components/services-page/Argument";
 import { Noto_Serif_Display } from "next/font/google";
-import { generateBreadCrumbServiceCity } from "@/app/lib/schemas/services-pages/serviceBreadCrumbCity";
-import JsonLd from "@/app/components/JsonLd/JsonLd";
-import { LimousineService } from "@/app/lib/services-list-breadcrumb/servicesList";
 
 export const revalidate = 3600;
 
@@ -70,15 +70,11 @@ export default async function LuxuryVtcCityPage({ params }) {
   }
 
   const elements = getElements(city, t);
-
-  const breadCrumb = await generateBreadCrumbServiceCity(
-    city,
-    LimousineService,
-  );
+  const jsonLd = await cityServiceJsonLd("luxury-vtc", city);
 
   return (
     <>
-      <JsonLd data={breadCrumb} />
+      <JsonLd data={jsonLd} />
       <main>
         <Hero
           title={elements.Hero.title}

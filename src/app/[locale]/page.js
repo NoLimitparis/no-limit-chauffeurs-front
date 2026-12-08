@@ -10,8 +10,7 @@ import Fleet from "../components/fleet/Fleet";
 import Arguments from "../components/arguments/Arguments";
 import Contact from "../components/contact/Contact";
 import JsonLd from "../components/JsonLd/JsonLd";
-import { breadCrumbHome } from "../lib/schemas/breadCrumbHome";
-import { generateHomeSchema } from "../lib/schemas/homeSchema";
+import { homeJsonLd } from "../lib/structured-data/pages/home";
 import ProfessionnalsServicesContainer from "../components/professionnals/ProfessionnalsServicesContainer";
 
 export const revalidate = 3600;
@@ -30,12 +29,11 @@ export async function generateMetadata() {
 }
 
 export default async function Home() {
-  const schemaData = await generateHomeSchema();
+  const jsonLd = await homeJsonLd();
 
   return (
     <>
-      <JsonLd data={schemaData} />
-      <JsonLd data={breadCrumbHome} />
+      <JsonLd data={jsonLd} />
       <main>
         <Hero />
         <Services />

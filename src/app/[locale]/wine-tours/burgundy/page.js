@@ -1,3 +1,5 @@
+import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { wineTourJsonLd } from "@/app/lib/structured-data/pages/wine-tours";
 import About from "@/app/components/vineyards-pages/about/About";
 import Complementary from "@/app/components/b2b-pages/complementary/Complementary";
 import Hero from "@/app/components/b2b-pages/hero/Hero";
@@ -25,54 +27,58 @@ export const generateMetadata = async () => {
 export default async function BurgundyPage() {
   const t = await getTranslations("Vineyards.Burgundy");
   const traduction = getTraduction(t);
+  const jsonLd = await wineTourJsonLd("burgundy");
 
   return (
-    <main>
-      <Hero
-        background={"/vineyards/burgundy/hero-bg.png"}
-        title={traduction.Hero.title}
-        paragraph={traduction.Hero.paragraph}
-        beforeCta={traduction.Hero.beforeCta}
-        cta={traduction.Hero.cta}
-      />
+    <>
+      <JsonLd data={jsonLd} />
+      <main>
+        <Hero
+          background={"/vineyards/burgundy/hero-bg.png"}
+          title={traduction.Hero.title}
+          paragraph={traduction.Hero.paragraph}
+          beforeCta={traduction.Hero.beforeCta}
+          cta={traduction.Hero.cta}
+        />
 
-      <About
-        background={"/vineyards/burgundy/about-bg.png"}
-        mainTitle={traduction.About.title1}
-        mainParagraph={traduction.About.paragraph1}
-        title2={traduction.About.title2}
-        paragraph2={traduction.About.paragraph2}
-        title3={traduction.About.title3}
-        paragraph3={traduction.About.paragraph3}
-      />
+        <About
+          background={"/vineyards/burgundy/about-bg.png"}
+          mainTitle={traduction.About.title1}
+          mainParagraph={traduction.About.paragraph1}
+          title2={traduction.About.title2}
+          paragraph2={traduction.About.paragraph2}
+          title3={traduction.About.title3}
+          paragraph3={traduction.About.paragraph3}
+        />
 
-      <SafetyVineyards
-        firstTitle={traduction.Safety.firstTitle}
-        firstParagraph={traduction.Safety.firstParagraph}
-        secondTitle={traduction.Safety.secondTitle}
-        secondParagraph={traduction.Safety.secondParagraph}
-        thirdTitle={traduction.Safety.thirdTitle}
-        thirdParagraph={traduction.Safety.thirdParagraph}
-      />
+        <SafetyVineyards
+          firstTitle={traduction.Safety.firstTitle}
+          firstParagraph={traduction.Safety.firstParagraph}
+          secondTitle={traduction.Safety.secondTitle}
+          secondParagraph={traduction.Safety.secondParagraph}
+          thirdTitle={traduction.Safety.thirdTitle}
+          thirdParagraph={traduction.Safety.thirdParagraph}
+        />
 
-      <Fleet />
+        <Fleet />
 
-      <Complementary
-        title1={traduction.Complementary.title1}
-        paragraph1={traduction.Complementary.paragraph1}
-        image1={"/vineyards/icon-wine-limo.svg"}
-        width1={301}
-        height1={150}
-        alt1={traduction.Complementary.alt1}
-        title2={traduction.Complementary.title2}
-        paragraph2={traduction.Complementary.paragraph2}
-        image2={"/vineyards/booking-icon.svg"}
-        width2={213}
-        height2={150}
-        alt2={traduction.Complementary.alt2}
-        link={"/contact"}
-        button={traduction.Complementary.cta}
-      />
-    </main>
+        <Complementary
+          title1={traduction.Complementary.title1}
+          paragraph1={traduction.Complementary.paragraph1}
+          image1={"/vineyards/icon-wine-limo.svg"}
+          width1={301}
+          height1={150}
+          alt1={traduction.Complementary.alt1}
+          title2={traduction.Complementary.title2}
+          paragraph2={traduction.Complementary.paragraph2}
+          image2={"/vineyards/booking-icon.svg"}
+          width2={213}
+          height2={150}
+          alt2={traduction.Complementary.alt2}
+          link={"/contact"}
+          button={traduction.Complementary.cta}
+        />
+      </main>
+    </>
   );
 }

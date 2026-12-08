@@ -1,3 +1,5 @@
+import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { serviceJsonLd } from "@/app/lib/structured-data/pages/services";
 import Fleet from "@/app/components/fleet/Fleet";
 import About from "@/app/components/services-page/About";
 import Hero from "@/app/components/services-page/Hero";
@@ -9,11 +11,6 @@ import styles from "@/app/styles/services-page/luxury-vtc.module.css";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
 import Argument from "@/app/components/services-page/Argument";
 import { Noto_Serif_Display } from "next/font/google";
-import { generateBreadCrumbService } from "@/app/lib/schemas/services-pages/serviceBreadCrumb";
-import { LimousineService } from "@/app/lib/services-list-breadcrumb/servicesList";
-import JsonLd from "@/app/components/JsonLd/JsonLd";
-import { HourlyChauffeurSchema } from "@/app/lib/schemas/services-pages/hourly-chauffeur/HourlyChauffeurSchema";
-import { LimousineFaqSchema } from "@/app/lib/schemas/services-pages/luxury-vtc/LimousineFaqSchema";
 
 export const revalidate = 3600;
 
@@ -40,15 +37,11 @@ const noto = Noto_Serif_Display({
 export default async function LuxuryVtcPage() {
   const t = await getTranslations("Services.LuxuryVtc");
   const elements = getElements(t);
-
-  const BreadcrumbService = await generateBreadCrumbService(LimousineService);
-  const dataJsonLd = await HourlyChauffeurSchema();
+  const jsonLd = await serviceJsonLd("luxury-vtc");
 
   return (
     <>
-      <JsonLd data={dataJsonLd} />
-      <JsonLd data={BreadcrumbService} />
-      <JsonLd data={LimousineFaqSchema} />
+      <JsonLd data={jsonLd} />
       <main>
         <Hero
           title={elements.Hero.title}

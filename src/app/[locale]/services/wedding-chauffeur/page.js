@@ -1,3 +1,5 @@
+import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { serviceJsonLd } from "@/app/lib/structured-data/pages/services";
 import Fleet from "@/app/components/fleet/Fleet";
 import About from "@/app/components/services-page/About";
 import Argument from "@/app/components/services-page/Argument";
@@ -9,10 +11,6 @@ import { getElements } from "@/app/lib/wedding-chauffeur/copywriting-wedding-cha
 import { getLocale, getTranslations } from "next-intl/server";
 import styles from "@/app/styles/services-page/wedding-chauffeur.module.css";
 import { Noto_Serif_Display } from "next/font/google";
-import { WeddingChauffeur } from "@/app/lib/services-list-breadcrumb/servicesList";
-import JsonLd from "@/app/components/JsonLd/JsonLd";
-import { generateBreadCrumbService } from "@/app/lib/schemas/services-pages/serviceBreadCrumb";
-import { WeddingChauffeurSchema } from "@/app/lib/schemas/services-pages/wedding-chauffeur/WeddingChauffeur";
 
 export const revalidate = 3600;
 
@@ -40,14 +38,11 @@ export default async function WeddingChauffeurPage() {
   const t = await getTranslations("Services.Wedding-chauffeur");
 
   const elements = getElements(t);
-
-  const BreadcrumbService = await generateBreadCrumbService(WeddingChauffeur);
-  const dataJsonLd = await WeddingChauffeurSchema();
+  const jsonLd = await serviceJsonLd("wedding-chauffeur");
 
   return (
     <>
-      <JsonLd data={dataJsonLd} />
-      <JsonLd data={BreadcrumbService} />
+      <JsonLd data={jsonLd} />
       <main>
         <Hero
           title={elements.Hero.title}

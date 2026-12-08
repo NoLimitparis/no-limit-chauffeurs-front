@@ -1,3 +1,6 @@
+import { notFound } from "next/navigation";
+import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { cityServiceJsonLd } from "@/app/lib/structured-data/pages/services";
 import Fleet from "@/app/components/fleet/Fleet";
 import About from "@/app/components/services-page/About";
 import Hero from "@/app/components/services-page/Hero";
@@ -9,9 +12,6 @@ import styles from "@/app/styles/services-page/hourly-chauffeur.module.css";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
 import { Noto_Serif_Display } from "next/font/google";
 import Argument from "@/app/components/services-page/Argument";
-import { generateBreadCrumbServiceCity } from "@/app/lib/schemas/services-pages/serviceBreadCrumbCity";
-import { HourlyChauffeur } from "@/app/lib/services-list-breadcrumb/servicesList";
-import JsonLd from "@/app/components/JsonLd/JsonLd";
 
 export const revalidate = 3600;
 
@@ -69,12 +69,11 @@ export default async function HourlyChauffeurCityPage({ params }) {
   }
 
   const elements = getElements(t, city);
-
-  const breadCrumb = await generateBreadCrumbServiceCity(city, HourlyChauffeur);
+  const jsonLd = await cityServiceJsonLd("hourly-chauffeur", city);
 
   return (
     <>
-      <JsonLd data={breadCrumb} />
+      <JsonLd data={jsonLd} />
       <main>
         <Hero
           title={elements.Hero.title}

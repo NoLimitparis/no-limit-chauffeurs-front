@@ -1,3 +1,5 @@
+import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { serviceJsonLd } from "@/app/lib/structured-data/pages/services";
 import Fleet from "@/app/components/fleet/Fleet";
 import About from "@/app/components/services-page/About";
 import Hero from "@/app/components/services-page/Hero";
@@ -9,11 +11,6 @@ import styles from "@/app/styles/services-page/hourly-chauffeur.module.css";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
 import { Noto_Serif_Display } from "next/font/google";
 import Argument from "@/app/components/services-page/Argument";
-import { generateBreadCrumbService } from "@/app/lib/schemas/services-pages/serviceBreadCrumb";
-import { HourlyChauffeur } from "@/app/lib/services-list-breadcrumb/servicesList";
-import JsonLd from "@/app/components/JsonLd/JsonLd";
-import { HourlyChauffeurSchema } from "@/app/lib/schemas/services-pages/hourly-chauffeur/HourlyChauffeurSchema";
-import { HourlyChauffeurFaqSchema } from "@/app/lib/schemas/services-pages/hourly-chauffeur/HourlyChauffeurFaqSchema";
 
 export const revalidate = 3600;
 
@@ -40,15 +37,11 @@ const noto = Noto_Serif_Display({
 export default async function HourlyChauffeurPage() {
   const t = await getTranslations("Services.Hourly_Chauffeur");
   const elements = getElements(t);
-
-  const BreadcrumbService = await generateBreadCrumbService(HourlyChauffeur);
-  const dataJsonLd = await HourlyChauffeurSchema();
+  const jsonLd = await serviceJsonLd("hourly-chauffeur");
 
   return (
     <>
-      <JsonLd data={dataJsonLd} />
-      <JsonLd data={BreadcrumbService} />
-      <JsonLd data={HourlyChauffeurFaqSchema} />
+      <JsonLd data={jsonLd} />
       <main>
         <Hero
           title={elements.Hero.title}

@@ -1,3 +1,5 @@
+import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { pricingJsonLd } from "@/app/lib/structured-data/pages/pricing";
 import { getLocale, getTranslations } from "next-intl/server";
 import PricingHero from "@/app/components/pricing/PricingHero";
 import PricingExplorer from "@/app/components/pricing/PricingExplorer";
@@ -19,13 +21,18 @@ export async function generateMetadata() {
   };
 }
 
-export default function PricingPage() {
+export default async function PricingPage() {
+  const jsonLd = await pricingJsonLd();
+
   return (
-    <main>
-      <PricingHero />
-      <PricingExplorer />
-      <Services variant="pricing" />
-      <PricingQuote />
-    </main>
+    <>
+      <JsonLd data={jsonLd} />
+      <main>
+        <PricingHero />
+        <PricingExplorer />
+        <Services variant="pricing" />
+        <PricingQuote />
+      </main>
+    </>
   );
 }

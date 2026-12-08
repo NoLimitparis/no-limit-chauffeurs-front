@@ -1,3 +1,5 @@
+import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { cityServiceJsonLd } from "@/app/lib/structured-data/pages/services";
 import Fleet from "@/app/components/fleet/Fleet";
 import About from "@/app/components/services-page/About";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
@@ -10,9 +12,6 @@ import { notFound } from "next/navigation";
 import styles from "@/app/styles/services-page/airport-transfer.module.css";
 import { getElements } from "@/app/lib/airport-transfer/copywriting-airport-transfer-city";
 import Argument from "@/app/components/services-page/Argument";
-import { generateBreadCrumbServiceCity } from "@/app/lib/schemas/services-pages/serviceBreadCrumbCity";
-import { AirportTransfer } from "@/app/lib/services-list-breadcrumb/servicesList";
-import JsonLd from "@/app/components/JsonLd/JsonLd";
 
 export const revalidate = 3600;
 
@@ -64,12 +63,11 @@ export default async function AirportTransferCityPage({ params }) {
   }
 
   const elements = getElements(t, city);
-
-  const breadCrumb = await generateBreadCrumbServiceCity(city, AirportTransfer);
+  const jsonLd = await cityServiceJsonLd("airport-transfer", city);
 
   return (
     <>
-      <JsonLd data={breadCrumb} />
+      <JsonLd data={jsonLd} />
       <main>
         <Hero
           title={elements.Hero.title}

@@ -1,3 +1,6 @@
+import { notFound } from "next/navigation";
+import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { cityServiceJsonLd } from "@/app/lib/structured-data/pages/services";
 import Fleet from "@/app/components/fleet/Fleet";
 import About from "@/app/components/services-page/About";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
@@ -7,9 +10,6 @@ import { getElements } from "@/app/lib/private-chauffeur/copywriting-private-cha
 import { getLocale, getTranslations } from "next-intl/server";
 import styles from "@/app/styles/services-page/private-chauffeur.module.css";
 import SafetyService from "@/app/components/services-page/SafetyService";
-import { generateBreadCrumbServiceCity } from "@/app/lib/schemas/services-pages/serviceBreadCrumbCity";
-import { PrivateChauffeur } from "@/app/lib/services-list-breadcrumb/servicesList";
-import JsonLd from "@/app/components/JsonLd/JsonLd";
 
 export const revalidate = 3600;
 
@@ -62,15 +62,11 @@ export default async function PrivateChauffeurServiceCityPage({ params }) {
   }
 
   const elements = getElements(t, city, locale);
-
-  const breadCrumb = await generateBreadCrumbServiceCity(
-    city,
-    PrivateChauffeur,
-  );
+  const jsonLd = await cityServiceJsonLd("private-chauffeur", city);
 
   return (
     <>
-      <JsonLd data={breadCrumb} />
+      <JsonLd data={jsonLd} />
       <main>
         <Hero
           title={elements.Hero.title}

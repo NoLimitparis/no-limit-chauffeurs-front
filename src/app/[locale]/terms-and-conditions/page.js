@@ -1,3 +1,5 @@
+import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { termsJsonLd } from "@/app/lib/structured-data/pages/legal";
 import CookiePolicy from "@/app/components/terms-and-conditions/CookiePolicy";
 import HeroTerms from "@/app/components/terms-and-conditions/HeroTerms";
 import LegalNotice from "@/app/components/terms-and-conditions/LegalNotice";
@@ -20,14 +22,19 @@ export const generateMetadata = async () => {
     },
   };
 };
-export default function TermsAndConditionsPage() {
+export default async function TermsAndConditionsPage() {
+  const jsonLd = await termsJsonLd();
+
   return (
-    <main>
-      <HeroTerms />
-      <section className={styles.TermsAndCondtionsContainer}>
-        <CookiePolicy />
-        <LegalNotice />
-      </section>
-    </main>
+    <>
+      <JsonLd data={jsonLd} />
+      <main>
+        <HeroTerms />
+        <section className={styles.TermsAndCondtionsContainer}>
+          <CookiePolicy />
+          <LegalNotice />
+        </section>
+      </main>
+    </>
   );
 }

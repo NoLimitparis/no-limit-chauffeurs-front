@@ -1,3 +1,5 @@
+import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { countryJsonLd } from "@/app/lib/structured-data/pages/places";
 import { notFound } from "next/navigation";
 import { getLocale } from "next-intl/server";
 import HeroCountry from "@/app/components/hero/HeroCountry";
@@ -9,8 +11,6 @@ import Fleet from "@/app/components/fleet/Fleet";
 import Arguments from "@/app/components/arguments/Arguments";
 import Contact from "@/app/components/contact/Contact";
 import CityCountryCards from "@/app/components/safety/CityCountryCards";
-import { generateBreadCrumbCountry } from "@/app/lib/schemas/country/breadCrumbCountry";
-import JsonLd from "@/app/components/JsonLd/JsonLd";
 
 export const revalidate = 3600;
 
@@ -26,7 +26,7 @@ export const generateMetadata = async ({ params }) => {
 
   return {
     title: finalData.meta_title,
-    description: finalData.meta_descprtion,
+    description: finalData.meta_description,
 
     alternates: {
       canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/${country}`,
@@ -50,12 +50,11 @@ export default async function CountryPage({ params }) {
   if (!finalData) {
     notFound();
   }
-
-  const breadCrumbCountry = await generateBreadCrumbCountry(finalData);
+  const jsonLd = countryJsonLd(finalData);
 
   return (
     <>
-      <JsonLd data={breadCrumbCountry} />
+      <JsonLd data={jsonLd} />
       <main>
         <HeroCountry variant={"country"} finalData={finalData} />
         <Services variant={"country"} finalData={finalData} />

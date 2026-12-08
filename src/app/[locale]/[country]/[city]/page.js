@@ -1,15 +1,15 @@
+import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { cityJsonLd } from "@/app/lib/structured-data/pages/places";
 import AboutUs from "@/app/components/about/AboutUs";
 import Arguments from "@/app/components/arguments/Arguments";
 import Contact from "@/app/components/contact/Contact";
 import Fleet from "@/app/components/fleet/Fleet";
 import HeroCity from "@/app/components/hero/HeroCity";
-import JsonLd from "@/app/components/JsonLd/JsonLd";
 import ProfessionnalsServicesContainer from "@/app/components/professionnals/ProfessionnalsServicesContainer";
 import CityCards from "@/app/components/safety/CityCards";
 import Safety from "@/app/components/safety/Safety";
 import Services from "@/app/components/services/Services";
 import Why from "@/app/components/why/Why";
-import { generateBreadCrumbCity } from "@/app/lib/schemas/city/breadCrumbCity";
 import { getLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 
@@ -51,12 +51,11 @@ export default async function CityPage({ params }) {
   if (!finalData) {
     notFound();
   }
-
-  const breadCrumbCity = generateBreadCrumbCity(finalData);
+  const jsonLd = cityJsonLd(finalData);
 
   return (
     <>
-      <JsonLd data={breadCrumbCity} />
+      <JsonLd data={jsonLd} />
       <main>
         <HeroCity finalData={finalData} />
         <Services variant={"city"} finalData={finalData} />

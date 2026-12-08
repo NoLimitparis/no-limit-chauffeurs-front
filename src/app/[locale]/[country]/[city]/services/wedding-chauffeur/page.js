@@ -1,3 +1,6 @@
+import { notFound } from "next/navigation";
+import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { cityServiceJsonLd } from "@/app/lib/structured-data/pages/services";
 import Fleet from "@/app/components/fleet/Fleet";
 import About from "@/app/components/services-page/About";
 import Argument from "@/app/components/services-page/Argument";
@@ -9,9 +12,6 @@ import { getElements } from "@/app/lib/wedding-chauffeur/copywriting-wedding-cha
 import { getLocale, getTranslations } from "next-intl/server";
 import styles from "@/app/styles/services-page/wedding-chauffeur.module.css";
 import { Noto_Serif_Display } from "next/font/google";
-import { generateBreadCrumbServiceCity } from "@/app/lib/schemas/services-pages/serviceBreadCrumbCity";
-import { WeddingChauffeur } from "@/app/lib/services-list-breadcrumb/servicesList";
-import JsonLd from "@/app/components/JsonLd/JsonLd";
 
 export const revalidate = 3600;
 
@@ -67,15 +67,11 @@ export default async function WeddingChauffeurCityPage({ params }) {
   }
 
   const elements = getElements(t, city);
-
-  const breadCrumb = await generateBreadCrumbServiceCity(
-    city,
-    WeddingChauffeur,
-  );
+  const jsonLd = await cityServiceJsonLd("wedding-chauffeur", city);
 
   return (
     <>
-      <JsonLd data={breadCrumb} />
+      <JsonLd data={jsonLd} />
       <main>
         <Hero
           title={elements.Hero.title}

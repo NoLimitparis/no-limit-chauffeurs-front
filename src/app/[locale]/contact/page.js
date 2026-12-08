@@ -1,3 +1,5 @@
+import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { contactJsonLd } from "@/app/lib/structured-data/pages/contact";
 import HeroContact from "@/app/components/hero/HeroContact";
 import { getLocale } from "next-intl/server";
 import { FormPopUpProvider } from "@/app/contexts/FormPopUpContext";
@@ -18,12 +20,17 @@ export const generateMetadata = async () => {
 };
 
 export default function contactPage() {
+  const jsonLd = contactJsonLd();
+
   return (
-    <FormPopUpProvider>
-      <main>
-        <PopUp />
-        <HeroContact />
-      </main>
-    </FormPopUpProvider>
+    <>
+      <JsonLd data={jsonLd} />
+      <FormPopUpProvider>
+        <main>
+          <PopUp />
+          <HeroContact />
+        </main>
+      </FormPopUpProvider>
+    </>
   );
 }

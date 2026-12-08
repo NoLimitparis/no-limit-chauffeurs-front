@@ -1,3 +1,5 @@
+import JsonLd from "@/app/components/JsonLd/JsonLd";
+import { serviceJsonLd } from "@/app/lib/structured-data/pages/services";
 import Fleet from "@/app/components/fleet/Fleet";
 import About from "@/app/components/services-page/About";
 import Hero from "@/app/components/services-page/Hero";
@@ -8,10 +10,6 @@ import styles from "@/app/styles/services-page/airport-transfer.module.css";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
 import Argument from "@/app/components/services-page/Argument";
 import { getElements } from "@/app/lib/airport-transfer/copywriting-airport-transfer";
-import JsonLd from "@/app/components/JsonLd/JsonLd";
-import { generateBreadCrumbService } from "@/app/lib/schemas/services-pages/serviceBreadCrumb";
-import { AirportTransfer } from "@/app/lib/services-list-breadcrumb/servicesList";
-import { GenerateAiportTransferSchema } from "@/app/lib/schemas/services-pages/airport-transfer/AirportTransferSchema";
 
 export const revalidate = 3600;
 
@@ -32,13 +30,11 @@ export async function generateMetadata() {
 export default async function AirportTransferPage() {
   const t = await getTranslations("Services.Airport-transfer");
   const elements = getElements(t);
-  const BreadcrumbService = await generateBreadCrumbService(AirportTransfer);
-  const dataJsonld = await GenerateAiportTransferSchema();
+  const jsonLd = await serviceJsonLd("airport-transfer");
 
   return (
     <>
-      <JsonLd data={dataJsonld} />
-      <JsonLd data={BreadcrumbService} />
+      <JsonLd data={jsonLd} />
       <main>
         <Hero
           title={elements.Hero.title}
