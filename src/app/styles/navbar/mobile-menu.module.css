@@ -58,6 +58,15 @@
   cursor: pointer;
 }
 
+/* footer-sub-menu.module.css sets a global button:hover (black fill, white
+   border) that sticks after a tap on phones: keep the title plain text. */
+.groupButton:hover,
+.groupButton:focus,
+.groupButton:active {
+  background: transparent;
+  border: none;
+}
+
 .groupButton[aria-expanded="true"] {
   font-weight: bold;
 }
