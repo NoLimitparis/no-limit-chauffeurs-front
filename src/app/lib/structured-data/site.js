@@ -27,7 +27,7 @@ export const BUSINESS = {
   priceRange: "€€€",
   currenciesAccepted: "EUR",
   languages: ["English", "French", "Spanish", "Italian", "Arabic"],
-  sameAs: ["https://www.instagram.com/nolimitchauffeur2025/"],
+  sameAs: ["https://www.instagram.com/nolimitchauffeur/"],
   offices: [
     {
       id: "paris",
