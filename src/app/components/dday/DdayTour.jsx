@@ -5,7 +5,7 @@ import Paragraph from "@/app/components/b2b-pages/reusable/paragraph/Paragraph";
 import Fleet from "@/app/components/fleet/Fleet";
 import Complementary from "@/app/components/b2b-pages/complementary/Complementary";
 import dimensions from "@/app/lib/dday/asset-dimensions.json";
-import RichCopy from "./RichCopy";
+import { localizeDdayTour } from "./RichCopy";
 import styles from "./dday.module.css";
 
 const italic = Noto_Serif_Display({
@@ -45,7 +45,7 @@ function CopyBlock({ block, beforeTitle, afterSeparator, className = "" }) {
   return (
     <Paragraph
       title={block.title}
-      paragraph={<RichCopy copy={block.copy} />}
+      paragraph={block.copy}
       titleClassName={block.italic ? italic.className : ""}
       className={`${styles.copy} ${block.align === "left" ? styles.left : ""} ${className}`}
       fontSize={`${block.size === 40 ? 40 : 45}px`}
@@ -127,21 +127,22 @@ function TourSection({ block }) {
   </section>;
 }
 
-export default function DdayTour({ tour }) {
+export default function DdayTour({ tour: layout, t, common }) {
+  const tour = localizeDdayTour(layout, t);
   const [why, booking] = tour.complementary;
   return (
     <main className={styles.tour}>
-      <Hero variant="dday" title={tour.hero.title} paragraph={<RichCopy copy={tour.hero.copy} />}
-        beforeCta="Share your travel plans and let us arrange" cta="your private chauffeur"
+      <Hero variant="dday" title={tour.hero.title} paragraph={tour.hero.copy}
+        beforeCta={common("heroBeforeCta")} cta={common("heroCta")}
         backgroundContent={<Background block={tour.hero} hero />} />
       {tour.sections.map((block) => <TourSection key={block.title} block={block} />)}
       <Fleet variant="dday" />
       <Complementary variant="dday"
-        title1={why.title} paragraph1={<RichCopy copy={why.copy} />}
+        title1={why.title} paragraph1={why.copy}
         image1={why.image} width1={215} height1={150} alt1=""
-        title2={booking.title} paragraph2={<RichCopy copy={booking.copy} />}
+        title2={booking.title} paragraph2={booking.copy}
         image2={booking.image} width2={169} height2={150} alt2=""
-        button="Request your personalized quote" link="/contact" />
+        button={common("bookingCta")} link="/contact" />
     </main>
   );
 }
