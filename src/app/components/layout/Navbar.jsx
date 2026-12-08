@@ -46,7 +46,7 @@ export default function Navbar() {
       <div className={styles.logoMenuContainer}>
         <Link href={"/"}>
           <Image
-            src={"/logo.svg"}
+            src={"/logo-conciergerie.svg"}
             width={120}
             height={53}
             alt="No Limit Chauffeurs logo"
