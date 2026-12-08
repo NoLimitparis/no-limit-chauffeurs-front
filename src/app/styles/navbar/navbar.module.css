@@ -74,6 +74,16 @@
   position: relative;
 }
 
+.pricingMenu {
+  a {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    color: #fff;
+    text-decoration: none;
+  }
+}
+
 .destinationsMenu:hover .dropdownDestinations {
   display: flex;
 }
@@ -158,6 +168,16 @@
       width: auto;
       gap: 20px;
     }
+  }
+}
+
+@media screen and (max-width: 1320px) {
+  .logoMenuContainer {
+    gap: 40px;
+  }
+
+  .contactContainer {
+    gap: 24px;
   }
 }
 

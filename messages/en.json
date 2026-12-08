@@ -14,7 +14,7 @@
     "Navbar": {
       "menu_item1": "Our services",
       "menu_item2": "For Professionals",
-      "menu_item3": "Prices",
+      "menu_item3": "Pricing",
       "menu_item4": "Our destinations",
       "contact_button": "Contact us",
 
@@ -301,6 +301,34 @@
     }
   },
 
+  "PricingPage": {
+    "metatitle": "Chauffeur Service Pricing in Europe | No Limit Chauffeur",
+    "metadescription": "Starting prices for airport transfers and hourly chauffeur service in Paris, the French Riviera, the Alps, Switzerland, Spain and Italy. VAT included.",
+    "title": "Our pricing",
+    "subtitle": "clear rates across Europe",
+    "intro": "Starting prices per vehicle, VAT included. Choose your destination to see airport transfer and hourly chauffeur rates.",
+    "country_label": "Country",
+    "city_label": "City",
+    "reference_transfer": "Reference transfer: {route}",
+    "vat_included": "{rate} VAT included",
+    "airport_from": "Airport transfer from",
+    "hourly_from": "Hourly service from",
+    "minimum": "min. {hours} h",
+    "per_hour": "/hour",
+    "book": "Book this vehicle",
+    "not_available": "Not available in this city. Contact us for a tailored solution.",
+    "high_season": "High season:",
+    "service1_title": "Airport transfer",
+    "service1_text": "Meet and greet with a name sign, parking included.",
+    "service2_title": "Hourly chauffeur service",
+    "service2_text": "Charged by the hour: 2-hour minimum for the E-Class, 4 hours for the V-Class and S-Class, 6 hours for the Range Rover and Maybach.",
+    "service3_title": "Long distance",
+    "service3_text": "Paris to Courchevel, Milan to Portofino, events: tailored quote.",
+    "quote_title": "A tailored journey?",
+    "quote_text": "Long distance, events or special requests: we will reply with a personalized quote.",
+    "quote_button": "Request your personalized quote",
+    "notes": "Starting prices per vehicle, local VAT included. For hourly service, driver's meals and parking are extra. High season: +20% depending on the destination. Major events on quote. Payment in CHF available on request in Switzerland."
+  },
   "PricesPage": {
     "title": "Prices",
     "subtitle": "For any other requests, please contact us via WhatsApp or our contact form.",
