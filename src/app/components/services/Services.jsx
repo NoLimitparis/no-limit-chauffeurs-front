@@ -25,7 +25,7 @@ export default async function Services({ variant, finalData }) {
       className={styles.services}
       id="services"
       style={
-        variant === "country" || variant === "city"
+        variant === "country" || variant === "city" || variant === "pricing"
           ? { background: "#000" }
           : {
               background: "url('/services/background-services.avif')",
@@ -45,7 +45,9 @@ export default async function Services({ variant, finalData }) {
                       cityName: finalData.nom_ville,
                       citySlogan: finalData.slogan_ville,
                     })
-                  : t("title")}
+                  : variant === "pricing"
+                    ? t("title_pricing")
+                    : t("title")}
             </i>
           </h2>
           <Image
@@ -59,7 +61,9 @@ export default async function Services({ variant, finalData }) {
               ? t("subtitle_country", { country: finalData.nom_pays })
               : variant === "city"
                 ? t("subtitle_city", { cityName: finalData.nom_ville })
-                : t("subtitle")}
+                : variant === "pricing"
+                  ? t("subtitle_pricing")
+                  : t("subtitle")}
           </p>
         </div>
         <div className={styles.servicesCardsContainer}>
@@ -78,7 +82,9 @@ export default async function Services({ variant, finalData }) {
                   ? tCards("AirportTransfer.description_city", {
                       cityName: finalData.nom_ville,
                     })
-                  : tCards("AirportTransfer.description")
+                  : variant === "pricing"
+                    ? tCards("AirportTransfer.description_pricing")
+                    : tCards("AirportTransfer.description")
             }
             cta={tCards("AirportTransfer.button_cta")}
             link={
@@ -103,7 +109,9 @@ export default async function Services({ variant, finalData }) {
                   ? tCards("HourlyChauffeurService.description_city", {
                       cityName: finalData.nom_ville,
                     })
-                  : tCards("HourlyChauffeurService.description")
+                  : variant === "pricing"
+                    ? tCards("HourlyChauffeurService.description_pricing")
+                    : tCards("HourlyChauffeurService.description")
             }
             cta={tCards("HourlyChauffeurService.button_cta")}
             link={
@@ -128,7 +136,9 @@ export default async function Services({ variant, finalData }) {
                   ? tCards("PrivateChauffeur.description_city", {
                       cityName: finalData.nom_ville,
                     })
-                  : tCards("PrivateChauffeur.description")
+                  : variant === "pricing"
+                    ? tCards("PrivateChauffeur.description_pricing")
+                    : tCards("PrivateChauffeur.description")
             }
             cta={tCards("PrivateChauffeur.button_cta")}
             link={
@@ -154,7 +164,9 @@ export default async function Services({ variant, finalData }) {
                   ? tCards("LuxuryVtcService.description_city", {
                       cityName: finalData.nom_ville,
                     })
-                  : tCards("LuxuryVtcService.description")
+                  : variant === "pricing"
+                    ? tCards("LuxuryVtcService.description_pricing")
+                    : tCards("LuxuryVtcService.description")
             }
             cta={tCards("LuxuryVtcService.button_cta")}
             link={
@@ -179,7 +191,9 @@ export default async function Services({ variant, finalData }) {
                   ? tCards("WeddingChauffeur.description_city", {
                       cityName: finalData.nom_ville,
                     })
-                  : tCards("WeddingChauffeur.description")
+                  : variant === "pricing"
+                    ? tCards("WeddingChauffeur.description_pricing")
+                    : tCards("WeddingChauffeur.description")
             }
             cta={tCards("WeddingChauffeur.button_cta")}
             link={

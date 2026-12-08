@@ -41,6 +41,8 @@
 
     "Services": {
       "title": "Our services",
+      "title_pricing": "Our chauffeur services and rates",
+      "subtitle_pricing": "Every price on this page is a starting rate per vehicle, VAT included, for a professional chauffeur and a luxury car. Compare airport transfer prices and hourly chauffeur rates in Paris, the French Riviera, the Alps, Switzerland, Spain and Italy, then explore each service to find the right one for your journey.",
       "subtitle": "At No Limit Chauffeur, every journey is crafted around your comfort, discretion and time. Each service reflects our commitment to excellence, combining luxury vehicles, professional chauffeurs and personalized attention at every stage of your trip.",
       "title_city": "Welcome to {cityName}, {citySlogan}",
       "subtitle_city": "At No Limit Chauffeur, every journey in {cityName} is tailored to your comfort, discretion, and time. Whether you’re arriving for business, leisure, or a special event, our services combine luxury vehicles, professional chauffeurs, and personalized attention to make every transfer seamless and stress-free.",
@@ -53,6 +55,7 @@
 
       "AirportTransfer": {
         "title": "Airport transfer",
+        "description_pricing": "Fixed airport transfer prices from €135, VAT included, with meet and greet, a name sign and parking included. From Paris CDG and Orly to Nice, Geneva, Milan Malpensa or Madrid-Barajas, you know the full price of your private airport transfer before you book.",
         "description": "Enjoy seamless airport transfers with professional chauffeurs ensuring punctuality, comfort and personalized assistance from arrival to destination.",
         "description_country": "Enjoy seamless airport transfers in {country}, with professional chauffeurs ensuring punctuality, comfort and personalized assistance from arrival to destination.",
         "description_city": "Enjoy smooth airport transfers in {cityName}, with professional chauffeurs ensuring comfort, punctuality and personalized assistance from arrival to destination.",
@@ -63,6 +66,7 @@
 
       "HourlyChauffeurService": {
         "title": "Hourly chauffeur service",
+        "description_pricing": "Book a chauffeur by the hour from €90, VAT included. Hourly rates depend on the city and the vehicle, with a 2-hour minimum for the E-Class, 4 hours for the V-Class and S-Class, and 6 hours for the Range Rover and Maybach. Ideal for meetings, shopping or a day of visits.",
         "description": "Keep a dedicated chauffeur at your disposal, ready to accompany you anywhere with flexibility, discretion and exceptional service.",
         "description_country": "Travel smoothly between {countryAdjective} cities, combining elegance, privacy and comfort for a refined journey tailored to your schedule.",
         "description_city": "Move freely around {cityName} with our hourly chauffeur service. A dedicated driver stays at your disposal for meetings, shopping or events.",
@@ -73,6 +77,7 @@
 
       "PrivateChauffeur": {
         "title": "Private chauffeur",
+        "description_pricing": "Hire a private chauffeur for business trips, daily rides or private events at the same clear rates: airport transfers from €135 and hourly service from €90, VAT included. For long-distance journeys, such as Paris to Courchevel, we send you a tailored quote.",
         "description": "Experience the comfort of a personal driver available for your everyday journeys, business trips, or private events, always with complete peace of mind.",
         "description_country": "Experience the comfort of a personal {countryAdjective} driver, ideal for business trips, private events or daily journeys with complete peace of mind.",
         "description_city": "Discover {cityName} in comfort with our private chauffeur service. Ideal for business trips, daily rides or private occasions.",
@@ -83,6 +88,7 @@
 
       "LuxuryVtcService": {
         "title": "Limousine service",
+        "description_pricing": "Ride in a Mercedes S-Class, a Range Rover or a Mercedes-Maybach with a professional chauffeur. Prices start from €190 for an S-Class transfer, €355 for a Range Rover and €420 for a Maybach, VAT included, depending on the destination.",
         "description": "Enjoy the freedom of on-demand rides, enhanced by the excellence of luxury vehicles and professional chauffeurs.",
         "description_country": "Enjoy the freedom of on-demand rides across {country}, enhanced by the excellence of {countryAdjective} luxury vehicles and professional chauffeurs.",
         "description_city": "Enjoy on-demand rides across {cityName} with our limousine service, offering premium vehicles and professional chauffeurs.",
@@ -93,6 +99,7 @@
 
       "WeddingChauffeur": {
         "title": "Wedding chauffeur",
+        "description_pricing": "Plan your wedding transport with a clear budget, based on our hourly chauffeur rates from €90 per hour, VAT included, in Mercedes S-Class, V-Class or Maybach. Tell us about your day and we will send you a personalized wedding chauffeur quote.",
         "description": "Make your special day unforgettable with a professional chauffeur ensuring elegant, timely and stress-free transportation for you and your guests.",
         "description_country": "Make your {countryAdjective} wedding unforgettable with a professional chauffeur ensuring elegant arrivals, perfect timing and serene travel for your big day.",
         "description_city": "Make your wedding in {cityName} unforgettable. Our wedding chauffeur service ensures elegance, perfect timing and peace of mind.",
@@ -318,12 +325,6 @@
     "book": "Book this vehicle",
     "not_available": "Not available in this city. Contact us for a tailored solution.",
     "high_season": "High season:",
-    "service1_title": "Airport transfer",
-    "service1_text": "Meet and greet with a name sign, parking included.",
-    "service2_title": "Hourly chauffeur service",
-    "service2_text": "Charged by the hour: 2-hour minimum for the E-Class, 4 hours for the V-Class and S-Class, 6 hours for the Range Rover and Maybach.",
-    "service3_title": "Long distance",
-    "service3_text": "Paris to Courchevel, Milan to Portofino, events: tailored quote.",
     "quote_title": "A tailored journey?",
     "quote_text": "Long distance, events or special requests: we will reply with a personalized quote.",
     "quote_button": "Request your personalized quote",

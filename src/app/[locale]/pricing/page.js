@@ -1,7 +1,7 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import PricingHero from "@/app/components/pricing/PricingHero";
 import PricingExplorer from "@/app/components/pricing/PricingExplorer";
-import PricingServices from "@/app/components/pricing/PricingServices";
+import Services from "@/app/components/services/Services";
 import PricingQuote from "@/app/components/pricing/PricingQuote";
 
 export const revalidate = 3600;
@@ -24,7 +24,7 @@ export default function PricingPage() {
     <main>
       <PricingHero />
       <PricingExplorer />
-      <PricingServices />
+      <Services variant="pricing" />
       <PricingQuote />
     </main>
   );
