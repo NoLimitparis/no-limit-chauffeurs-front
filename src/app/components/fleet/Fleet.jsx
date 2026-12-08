@@ -15,18 +15,18 @@ const montserrat = Montserrat({
   preload: false,
 });
 
-export default async function Fleet() {
+export default async function Fleet({ variant } = {}) {
   const t = await getTranslations("Home.Fleet");
 
   return (
-    <section className={styles.fleetContainer}>
+    <section className={`${styles.fleetContainer} ${variant === "dday" ? styles.dday : ""}`}>
       <div className={styles.title}>
         <h2 className={noto.className}>
           <i>{t("title")}</i>
         </h2>
         <span className={styles.separator}></span>
       </div>
-      <VehiclesCardsContainer />
+      <VehiclesCardsContainer variant={variant} />
     </section>
   );
 }

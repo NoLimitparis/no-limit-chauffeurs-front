@@ -20,20 +20,27 @@ export default function Paragraph({
   maxWidthParagraph,
   fontSize,
   fontStyle,
+  className = "",
+  beforeTitle,
+  afterSeparator,
+  titleClassName = "",
+  style,
 }) {
   return (
-    <div className={`${styles.paragraph} ${montserrat.className}`}>
+    <div className={`${styles.paragraph} ${montserrat.className} ${className}`} style={style}>
+      {beforeTitle}
       <h2
         style={{
           maxWidth: maxWidthTitle,
           fontSize: fontSize,
           fontStyle: fontStyle,
         }}
-        className={noto.className}
+        className={`${noto.className} ${titleClassName}`}
       >
         {title}
       </h2>
       <span className={styles.separator} />
+      {afterSeparator}
       <p style={{ maxWidth: maxWidthParagraph }}>{paragraph}</p>
     </div>
   );

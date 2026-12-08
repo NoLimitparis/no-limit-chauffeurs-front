@@ -5,3 +5,6 @@
   justify-content: center;
   gap: 75px 70px;
 }
+
+.dday { max-width: 1238px; width: 100%; }
+@media (max-width: 768px) { .dday { gap: 100px; } }
