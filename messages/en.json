@@ -2905,5 +2905,124 @@
         "paragraph": "Milan is served by <strong>3 airports:</strong> Malpensa and Linate.\nDepending on your flight, you may need a transfer from one of these airports:\n<airportMalpensa>Milan Malpensa Airport (MXP)</airportMalpensa>\n<airportLinate>Milan Linate Airport (LIN)</airportLinate>\n\nWe provide the same premium transfer service from all Milan airports, ensuring consistent quality wherever you land.\nFor a complete overview of all airport services in Milan, visit our <AirportTransfer>Milan Airport Transfer</AirportTransfer> page."
       }
     }
+  },
+  "ToursOverview": {
+    "metadata": {
+      "title": "Wine Tours & D-Day Tours in France with a Private Chauffeur",
+      "description": "Explore France’s wine regions and Normandy’s D-Day landing beaches with a private chauffeur. Discover our tailor-made wine and historical tours."
+    },
+    "Hero": {
+      "title": "Wine Tours & D-Day Tours in France",
+      "paragraph": "From the grand châteaux of Bordeaux to the historic landing beaches of Normandy, discover France with a <strong>private chauffeur at your service.</strong> Explore legendary vineyards, historical wine cellars, and family-owned estates, or visit the beaches, memorials and museums of Normandy at your own pace. No fixed group itineraries, no rigid schedules: your journey is shaped entirely around you. Every region tells a different story, and every transfer is handled with the same refinement, comfort and discretion.",
+      "beforeCta": "Share your travel plans and let us arrange",
+      "cta": "your private chauffeur"
+    },
+    "Navigation": {
+      "wine": "Wine tours",
+      "dday": "D-Day tours"
+    },
+    "Wine": {
+      "title": "Explore France's Most Celebrated Wine Regions",
+      "paragraph": "With ten celebrated wine regions, France offers an unrivalled diversity of terroirs, grape varieties, and <strong>wine production history</strong>, the ideal setting for <strong>oenological tours</strong>. Along the <strong>Route des Vins de France</strong>, each region reveals a unique expression of the land, the climate, and centuries of savoir-faire.",
+      "button": "Explore {destination} wine tours"
+    },
+    "Dday": {
+      "title": "Explore Normandy’s D-Day Landing Sites",
+      "paragraph": "From the landing beaches to the memorials and museums of Normandy, discover the places that tell the story of D-Day. Enjoy a <strong>private chauffeur service</strong> that leaves you the freedom to explore each site at your own pace.",
+      "button": "Explore {destination}"
+    },
+    "Includes": {
+      "title": "What Your Private Chauffeur Service Includes",
+      "paragraph": "Your dedicated chauffeur collects you from your hotel, villa, or any departure point and accompanies you throughout the day. From vineyard to vineyard or memorial to museum, every transfer is handled with <strong>comfort, discretion, and precision.</strong>\n\nYou set the itinerary: visit celebrated Grand Cru domaines, seek exclusive vineyard access, or explore the D-Day landing beaches and historical sites of Normandy. Your chauffeur adapts to your pace and preferences throughout.\n\nThere is no fixed program and no group schedule. Every private tour is shaped entirely around you, with your comfort and peace of mind ensured at every turn."
+    },
+    "Travel": {
+      "title": "Travel Without Limits with No Limit Chauffeur",
+      "paragraph": "At <link>No Limit Chauffeur</link>, we offer more than just a ride: we craft immersive experiences across France.\n\nWe believe luxury lies in the details: in the way you are welcomed, driven between destinations, and cared for throughout your journey. Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence.</strong> Fluent in English and attentive to every request, they deliver a refined, personalized service.\n\nFrom Paris to Bordeaux, Burgundy to Champagne, and the historic shores of Normandy, we ensure that every trip reflects the same refinement and peace of mind."
+    },
+    "Safety": {
+      "title": "Your Safety, Handled by a Security-Trained Chauffeur",
+      "paragraph": "Our chauffeurs have completed specialized training in <strong>executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation.\n\nTrained to manage stress and adapt to unexpected conditions, they <strong>combine security awareness with the calm</strong> precision of a professional chauffeur.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind throughout your journey in France."
+    },
+    "Why": {
+      "title": "Why Choose No Limit Chauffeur for Your Tour in France",
+      "paragraph": "Behind every luxury journey with No Limit Chauffeur lies a team that listens, anticipates, and adapts. <strong>Your private tour is yours to shape:</strong> we tailor every detail to your preferences, from the destinations you visit to the pace of your day.\n\nOur chauffeurs embody courtesy, discretion, and professionalism, ensuring you travel in comfort while they handle the road. With multilingual service, security-trained professionals, and seamless coverage across France and Europe, you can focus on the places you discover."
+    },
+    "Booking": {
+      "title": "How to Book Your Chauffeur for a Tour in France",
+      "paragraph": "Every journey begins with a conversation. Share your preferred destinations, travel dates, and any special requests through <link>our form</link>, and our team will respond promptly with a personalized proposal, including vehicle, chauffeur, and pricing tailored to your journey.\n\nFor immediate assistance, reach out via WhatsApp. We respond promptly with clear pricing, vehicle options, and a flexible itinerary designed around you.",
+      "cta": "Request your personalized quote"
+    },
+    "WineCards": {
+      "bordeaux": {
+        "title": "Bordeaux",
+        "paragraph": "From <strong>château vineyard visits</strong> in Saint-Emilion to the legendary estates of Médoc and Pauillac, Bordeaux is where winemaking becomes an art form. Explore <strong>Grand Cru wineries</strong>, taste exceptional Cabernet Sauvignon and Merlot blends, and let your chauffeur navigate the routes between prestigious châteaux. Discover <link>wine tours in Bordeaux</link> for a journey through the world's most celebrated wine destination."
+      },
+      "burgundy": {
+        "title": "Burgundy",
+        "paragraph": "The rolling hillsides of Burgundy hold some of France's most revered vineyards. From the Côte de Nuits to the Côte de Beaune, each village and climat tells a story of Pinot Noir and Chardonnay at their purest. Visit historic domaines offering <strong>wine education and tastings</strong>, follow the <strong>wine routes in Burgundy</strong> near Romanée-Conti and Clos de Vougeot, and <strong>sample vintage wines</strong> shaped by centuries of savoir-faire. Explore <link>wine tours in Burgundy</link> for an intimate journey through this storied terroir."
+      },
+      "champagne": {
+        "title": "Champagne",
+        "paragraph": "Beneath the elegant streets of Reims and Épernay lies an extraordinary underground world: kilometres of chalk cellars where millions of bottles age in silence. Visit the great Maisons for <strong>wine tasting workshops</strong>, enjoy <strong>Champagne tasting</strong> of cuvées crafted over generations, and raise a glass where champagne was born. Your private chauffeur ensures every visit unfolds at your rhythm. Discover <link>luxury wine tours in Champagne</link> for an effervescent exploration of this legendary region."
+      },
+      "provence": {
+        "title": "Provence",
+        "paragraph": "Sun-drenched vineyards, lavender-scented air, and the soft hues of the Mediterranean define wine in Provence. From Bandol's bold reds to the refined rosés of Côtes de Provence, every tasting carries the warmth of the south. Enjoy <strong>wine and food pairing</strong> with Provençal cuisine, wander through hillside estates, and let your chauffeur drive you along scenic countryside routes. Explore <link>wine tours in Provence</link> for a <strong>scenic, gourmet</strong> journey through the south of France."
+      },
+      "loire-valley": {
+        "title": "Loire Valley",
+        "paragraph": "Where Renaissance châteaux meet vine-covered hillsides, the Loire Valley offers a rare blend of history, architecture, and exceptional wine. Taste the crisp elegance of Sancerre and Vouvray, explore family-owned domaines among the <strong>Loire Valley vineyards</strong>, and pair Loire wines with the region's celebrated chèvre and rillettes. Your chauffeur ensures a seamless journey between castles and vineyards alike. Discover <link>wine tours in the Loire</link><link> Valley</link> for a refined exploration of France's garden."
+      },
+      "alsace": {
+        "title": "Alsace",
+        "paragraph": "Along the Route des Vins d'Alsace, half-timbered villages and steep vineyard slopes create one of France's most picturesque wine landscapes. Taste aromatic Riesling, Gewürztraminer, and Pinot Gris from <strong>artisan wine makers</strong> in intimate winstubs and family cellars. From Colmar's colourful streets to the hilltop estates of Ribeauvillé and Riquewihr, every stop reveals a new facet of Alsatian character. Explore <link>wine tours in Alsace</link> for a journey through this enchanting region."
+      },
+      "rhone-valley": {
+        "title": "Rhône Valley",
+        "paragraph": "From the steep, sun-baked terraces of the northern Rhône to the sprawling vineyards of Châteauneuf-du-Pape in the south, this region produces some of France's most powerful and elegant wines. Taste Syrah from Hermitage and Côte-Rôtie, explore ancient cellars, and savour the valley's rich <strong>cultural heritage and wine</strong>. Your chauffeur navigates the winding roads while you focus on every glass. Discover <link>wine tours in Rhône</link> for a journey through this remarkable terroir."
+      },
+      "beaujolais": {
+        "title": "Beaujolais",
+        "paragraph": "Beyond the famous Nouveau, Beaujolais reveals rolling hills and ten distinct crus, each with its own personality. From the granite soils of Morgon and Fleurie to the elevated vineyards of Brouilly, Gamay grapes express a freshness and depth that surprises even seasoned wine lovers. Visit artisan producers, taste vibrant wines at their source, and enjoy a region embracing <strong>sustainable wine tourism</strong>. Explore <link>wine tours in Beaujolais</link> to discover one of France's best-kept wine secrets."
+      },
+      "languedoc": {
+        "title": "Languedoc",
+        "paragraph": "France's largest wine region stretches along the Mediterranean coast, where ancient vines thrive under generous sunshine. From the rugged hillsides of Minervois and Corbières to the coastal vineyards near Narbonne and Montpellier, Languedoc offers bold, expressive wines rooted in centuries of tradition. Visit independent vignerons, taste full-bodied reds and crisp whites, and enjoy a region where authenticity meets Mediterranean charm. Explore <link>wine tours in Languedoc</link> for a journey off the beaten path."
+      },
+      "normandy": {
+        "title": "Normandy",
+        "paragraph": "Normandy brings a different expression of French terroir: the orchard rather than the vine. In the rolling Pays d'Auge, centuries-old apple trees produce cider and Calvados of remarkable complexity. Visit artisan producers, taste aged Calvados in oak-beamed cellars, and pair cider with Normandy's legendary Camembert. Your chauffeur drives you through peaceful countryside lanes to the heart of cider country. Explore <link>wine tours in Normandy</link> for a refined journey through France's orchard heritage."
+      }
+    },
+    "DdayCards": {
+      "normandy-dday-tours": {
+        "title": "Normandy D-Day Tours",
+        "paragraph": "Discover the history of the Normandy landings with a dedicated private chauffeur. Visit the landing beaches, memorials and museums at your own pace, with time to reflect on their significance."
+      },
+      "normandy-tours-from-paris": {
+        "title": "Normandy Tours from Paris",
+        "paragraph": "Depart from Paris in a private luxury vehicle for a journey to Normandy. Your chauffeur handles the road and the logistics, leaving you free to explore the coast, historic sites and countryside."
+      },
+      "private-normandy-tours": {
+        "title": "Private Normandy Tours",
+        "paragraph": "Create a personalized journey through Normandy, with the freedom to choose your stops, pace and itinerary. Travel with discretion and comfort between the region’s historic landmarks."
+      },
+      "omaha-beach": {
+        "title": "Omaha Beach",
+        "paragraph": "Explore Omaha Beach, its coastal landscape and the nearby memorial sites. Take the time to discover the history of the landings and reflect in a place of remembrance."
+      },
+      "utah-beach": {
+        "title": "Utah Beach",
+        "paragraph": "Visit Utah Beach and discover the landscape and stories of the Normandy landings. Your private chauffeur allows you to explore the beach and its surrounding historic sites without a fixed schedule."
+      },
+      "gold-beach": {
+        "title": "Gold Beach",
+        "paragraph": "Discover Gold Beach and the Normandy coastline, with time to visit historic landmarks and memorials at your own pace. Enjoy seamless private transfers between each stop."
+      },
+      "american-cemetery-normandy": {
+        "title": "Normandy American Cemetery",
+        "paragraph": "Visit the Normandy American Cemetery and memorial at Colleville-sur-Mer, a place of remembrance overlooking the coast. Travel in comfort and take the time to reflect with quiet and discretion."
+      }
+    }
   }
 }
