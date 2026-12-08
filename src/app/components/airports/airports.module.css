@@ -81,7 +81,8 @@
   background: linear-gradient(180deg,#000 6.44%,transparent 17.3%), url("/airports/travel-pattern.webp") center / cover no-repeat, #000;
 }
 .travelCopy { width: min(888px,100%); padding: 40px 74px; }
-.infinity { width: 172px; height: 69px; object-fit: contain; }
+/* Figma layer blur radius 10px (CSS Gaussian standard deviation 5px). */
+.infinity { width: 172px; height: 69px; object-fit: contain; filter: blur(5px); }
 .safety {
   min-height: 851px;
   background: url("/airports/safety-wave.svg") center top / 100% 100% no-repeat, #fff;
