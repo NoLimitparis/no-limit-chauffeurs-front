@@ -42,11 +42,15 @@
   border: 1px solid rgba(255, 255, 255, 0.5);
 }
 
+/* Explicit states: footer-sub-menu.module.css sets a global button:hover */
 .countryButton:hover {
+  background: transparent;
+  color: #fff;
   border-color: #fff;
 }
 
-.active {
+.countryButton.active,
+.countryButton.active:hover {
   background: #fff;
   color: #000;
   border-color: #fff;
@@ -61,7 +65,9 @@
 }
 
 .cityButton:hover,
-.activeCity {
+.cityButton.activeCity,
+.cityButton.activeCity:hover {
+  background: transparent;
   color: #ffc151;
   border-color: #ffc151;
 }
