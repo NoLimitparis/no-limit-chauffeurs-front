@@ -1,6 +1,7 @@
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { toursOverviewJsonLd } from "@/app/lib/structured-data/pages/tours";
 import { url } from "@/app/lib/structured-data/site";
+import { FRANCE_TOURS_PATH } from "@/app/lib/tours/navigation";
 import Hero from "@/app/components/b2b-pages/hero/Hero";
 import DdayParagraph from "@/app/components/dday-pages/DdayParagraph";
 import Fleet from "@/app/components/fleet/Fleet";
@@ -20,7 +21,7 @@ export async function generateMetadata() {
   return {
     title,
     description,
-    alternates: { canonical: url(`/${locale}/tours`) },
+    alternates: { canonical: url(`/${locale}${FRANCE_TOURS_PATH}`) },
     openGraph: { title, description, images: [url("/tours/hero.webp")] },
   };
 }

@@ -9,6 +9,21 @@ const nextConfig = {
     remotePatterns: [new URL("https://flagcdn.com/**")],
   },
 
+  async redirects() {
+    return [
+      {
+        source: "/:locale/tours",
+        destination: "/:locale/tours-in-france",
+        permanent: true,
+      },
+      {
+        source: "/tours",
+        destination: "/tours-in-france",
+        permanent: true,
+      },
+    ];
+  },
+
   async headers() {
     return [
       {

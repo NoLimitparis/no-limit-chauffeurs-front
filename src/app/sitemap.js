@@ -1,4 +1,5 @@
 import { SITE_URL as canonicalSiteUrl } from "./lib/structured-data/site";
+import { FRANCE_TOURS_PATH } from "./lib/tours/navigation";
 
 const SITE_URL = (process.env.SITE_URL ?? canonicalSiteUrl).replace(/\/$/, "");
 const STRAPI_URL =
@@ -12,7 +13,7 @@ export default async function sitemap() {
   const staticUrls = LOCALES.flatMap((locale) => {
     return [
       {
-        url: `${SITE_URL}/${locale}/tours`,
+        url: `${SITE_URL}/${locale}${FRANCE_TOURS_PATH}`,
         lastModified: new Date(),
       },
       {

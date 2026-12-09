@@ -6,6 +6,7 @@ import styles from "@/app/styles/navbar/mobile-menu.module.css";
 import { useEffect, useState, useId } from "react";
 import { Link } from "@/i18n/nvavigation";
 import { Montserrat } from "next/font/google";
+import { privateTours } from "@/app/lib/tours/navigation";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -116,6 +117,8 @@ export default function MobileMenu() {
     label: country.nom_pays,
   }));
 
+  const tours = privateTours.map(({ href, labelKey }) => ({ href, label: t(labelKey) }));
+
   const professionals = [
     { href: "/professionals/wedding-planners", label: t("Dropdown_professionals.item1") },
     { href: "/professionals/event-organizers", label: t("Dropdown_professionals.item2") },
@@ -148,9 +151,14 @@ export default function MobileMenu() {
           setOpenId={setOpenId}
           onNavigate={close}
         />
-        <Link className={styles.topLink} onClick={close} href={"/tours"}>
-          {t("menu_item3")}
-        </Link>
+        <Dropdown
+          id="tours"
+          label={t("menu_item3")}
+          items={tours}
+          openId={openId}
+          setOpenId={setOpenId}
+          onNavigate={close}
+        />
         <Dropdown
           id="professionals"
           label={t("menu_item2")}

@@ -75,13 +75,30 @@
 }
 
 .toursMenu {
-  a {
-    display: flex;
-    align-items: center;
-    height: 100%;
-    color: #fff;
-    text-decoration: none;
-  }
+  position: relative;
+}
+
+.toursMenuOpen .dropdownServices {
+  display: flex;
+}
+
+.toursTrigger {
+  all: unset;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  cursor: pointer;
+}
+
+.toursTrigger:hover,
+.toursTrigger:active {
+  background: transparent;
+  border: none;
+}
+
+.toursTrigger:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -2px;
 }
 
 .destinationsMenu:hover .dropdownDestinations {

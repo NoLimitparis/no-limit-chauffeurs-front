@@ -1,11 +1,12 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { graph, webPageNode, breadcrumbNode, url } from "../builders";
 import { wineTours, ddayTours } from "@/app/lib/tours/destinations";
+import { FRANCE_TOURS_PATH } from "@/app/lib/tours/navigation";
 
 export async function toursOverviewJsonLd() {
   const locale = await getLocale();
   const t = await getTranslations("ToursOverview");
-  const path = `/${locale}/tours`;
+  const path = `/${locale}${FRANCE_TOURS_PATH}`;
   const listId = `${url(path)}#tours`;
   const entries = [
     ...wineTours.map((tour) => ({ ...tour, namespace: "WineCards" })),
