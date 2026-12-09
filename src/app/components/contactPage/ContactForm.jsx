@@ -190,7 +190,6 @@ export default function ContactForm({ vehicles }) {
                 onChange={(e) => setAccepted(e.target.checked)}
                 required
                 disabled={loading}
-                aria-describedby="cgv-notice"
               />
               <span>{t("cgv.accept")}</span>
             </label>
@@ -202,7 +201,6 @@ export default function ContactForm({ vehicles }) {
                 {t("cgv.download")}
               </a>
             </div>
-            <p id="cgv-notice" className={styles.cgvNotice}>{t("cgv.notice")}</p>
           </div>
           <div className={styles.buttonContainer}>
             <button

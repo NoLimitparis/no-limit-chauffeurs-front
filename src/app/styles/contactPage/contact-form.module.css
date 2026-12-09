@@ -134,11 +134,10 @@
   text-decoration: none;
 }
 .cgvDownload:hover { background: #fff; color: #111; }
-.cgvNotice { font-size: 13px; margin-left: 32px; color: #eee; }
 .buttonSubmit:disabled {
   opacity: .48;
   cursor: not-allowed;
 }
 @media (max-width: 480px) {
-  .cgvLinks, .cgvNotice { margin-left: 0; }
+  .cgvLinks { margin-left: 0; }
 }
