@@ -310,6 +310,14 @@
     "label_arrival_location": "Arrival location*",
     "label_train_flight_number": "Train or flight number*",
     "label_passengers": "Number of passengers*",
+    "label_service_type": "Service type*",
+    "service_placeholder": "Select a service",
+    "service_options": {
+      "airport_transfer": "Airport transfer",
+      "hourly_chauffeur": "Hourly chauffeur service",
+      "private_chauffeur": "Private chauffeur",
+      "wedding_chauffeur": "Wedding chauffeur"
+    },
     "label_vehicle_type": "Vehicle type*",
     "vehicle_placeholder": "Select a vehicle",
     "vehicle_unavailable": "Vehicles are temporarily unavailable. Please reload the page to try again.",
@@ -332,6 +340,7 @@
     "Errors": {
       "required_date": "Date is required",
       "required_cgv": "You must accept the terms of sale before submitting.",
+      "required_service": "Please select a service.",
       "required_vehicle": "Please select a vehicle from the fleet.",
       "submit_failed": "We could not submit your request. Please check your information and try again. If the terms have changed, reload the page and accept the current version."
     },
