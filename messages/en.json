@@ -52,6 +52,12 @@
       "subtitle": "designed around people"
     },
 
+    "Partners": {
+      "title": "Our partners",
+      "pause": "Pause partner logo scrolling",
+      "play": "Resume partner logo scrolling"
+    },
+
     "Services": {
       "title": "Our services",
       "title_pricing": "Our chauffeur services and rates",
