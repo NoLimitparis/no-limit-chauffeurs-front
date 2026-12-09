@@ -1,6 +1,5 @@
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { termsJsonLd } from "@/app/lib/structured-data/pages/legal";
-import CookiePolicy from "@/app/components/terms-and-conditions/CookiePolicy";
 import HeroTerms from "@/app/components/terms-and-conditions/HeroTerms";
 import LegalNotice from "@/app/components/terms-and-conditions/LegalNotice";
 import styles from "@/app/styles/terms-and-conditions/terms-and-conditions.module.css";
@@ -31,8 +30,7 @@ export default async function TermsAndConditionsPage() {
       <main>
         <HeroTerms />
         <section className={styles.TermsAndCondtionsContainer}>
-          <CookiePolicy />
-          <LegalNotice />
+          <LegalNotice variant="terms" />
         </section>
       </main>
     </>

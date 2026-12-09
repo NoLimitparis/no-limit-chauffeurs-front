@@ -74,7 +74,7 @@
 
       "AirportTransfer": {
         "title": "Airport transfer",
-        "description_pricing": "Fixed airport transfer prices from {airportFrom}, VAT included, with meet and greet, a name sign and parking included. From Paris CDG and Orly to Nice, Geneva, Milan Malpensa or Madrid-Barajas, you know the full price of your private airport transfer before you book.",
+        "description_pricing": "Fixed airport transfer prices from {airportFrom}, VAT included, depending on the destination, with meet and greet, a name sign and parking included. From Paris CDG and Orly to Nice, Geneva, Milan Malpensa or Madrid-Barajas, you know the full price of your private airport transfer before you book.",
         "description": "Enjoy seamless airport transfers with professional chauffeurs ensuring punctuality, comfort and personalized assistance from arrival to destination.",
         "description_country": "Enjoy seamless airport transfers in {country}, with professional chauffeurs ensuring punctuality, comfort and personalized assistance from arrival to destination.",
         "description_city": "Enjoy smooth airport transfers in {cityName}, with professional chauffeurs ensuring comfort, punctuality and personalized assistance from arrival to destination.",
@@ -85,7 +85,7 @@
 
       "HourlyChauffeurService": {
         "title": "Hourly chauffeur service",
-        "description_pricing": "Book a chauffeur by the hour from {hourlyFrom}, VAT included. Hourly rates depend on the city and the vehicle, with a 2-hour minimum for the E-Class, 4 hours for the V-Class and S-Class, and 6 hours for the Range Rover and Maybach. Ideal for meetings, shopping or a day of visits.",
+        "description_pricing": "Book a chauffeur by the hour from {hourlyFrom}, VAT included, depending on the destination. Outside London, the minimum is 2 hours for the E-Class, 4 hours for the V-Class and S-Class, and 6 hours for the Range Rover and Maybach. In London the minimum is 4 hours for the E-Class, V-Class and S-Class, and 5 hours for the Range Rover and Maybach. Ideal for meetings, shopping or a day of visits.",
         "description": "Keep a dedicated chauffeur at your disposal, ready to accompany you anywhere with flexibility, discretion and exceptional service.",
         "description_country": "Travel smoothly between {countryAdjective} cities, combining elegance, privacy and comfort for a refined journey tailored to your schedule.",
         "description_city": "Move freely around {cityName} with our hourly chauffeur service. A dedicated driver stays at your disposal for meetings, shopping or events.",
@@ -96,7 +96,7 @@
 
       "PrivateChauffeur": {
         "title": "Private chauffeur",
-        "description_pricing": "Hire a private chauffeur for business trips, daily rides or private events at the same clear rates: airport transfers from {airportFrom} and hourly service from {hourlyFrom}, VAT included. For long-distance journeys, such as Paris to Courchevel, we send you a tailored quote.",
+        "description_pricing": "Hire a private chauffeur for business trips, daily rides or private events at the same clear rates: airport transfers from {airportFrom} and hourly service from {hourlyFrom}, VAT included, depending on the destination. For long-distance journeys, such as Paris to Courchevel, we send you a tailored quote.",
         "description": "Experience the comfort of a personal driver available for your everyday journeys, business trips, or private events, always with complete peace of mind.",
         "description_country": "Experience the comfort of a personal {countryAdjective} driver, ideal for business trips, private events or daily journeys with complete peace of mind.",
         "description_city": "Discover {cityName} in comfort with our private chauffeur service. Ideal for business trips, daily rides or private occasions.",
@@ -118,7 +118,7 @@
 
       "WeddingChauffeur": {
         "title": "Wedding chauffeur",
-        "description_pricing": "Plan your wedding transport with a clear budget, based on our hourly chauffeur rates from {hourlyFrom} per hour, VAT included, in Mercedes S-Class, V-Class or Maybach. Tell us about your day and we will send you a personalized wedding chauffeur quote.",
+        "description_pricing": "Plan your wedding transport with a clear budget, based on our hourly chauffeur rates from {hourlyFrom} per hour, VAT included, depending on the destination, in Mercedes S-Class, V-Class or Maybach. Tell us about your day and we will send you a personalized wedding chauffeur quote.",
         "description": "Make your special day unforgettable with a professional chauffeur ensuring elegant, timely and stress-free transportation for you and your guests.",
         "description_country": "Make your {countryAdjective} wedding unforgettable with a professional chauffeur ensuring elegant arrivals, perfect timing and serene travel for your big day.",
         "description_city": "Make your wedding in {cityName} unforgettable. Our wedding chauffeur service ensures elegance, perfect timing and peace of mind.",
@@ -249,10 +249,11 @@
         },
         "terms": {
           "title": "Terms and conditions <br></br> & Privacy policy",
-          "link1": "Termes and conditions of use",
+          "link1": "Terms and conditions of use",
           "link2": "Personal Data Protection Policy",
           "link3": "Sitemap",
-          "link4": "General Terms and Conditions of Sale"
+          "link4": "General Terms and Conditions of Sale",
+          "link5": "Legal notice"
         },
 
         "contact": {
@@ -354,7 +355,7 @@
 
   "PricingPage": {
     "metatitle": "Chauffeur Service Pricing in Europe | No Limit Chauffeur",
-    "metadescription": "Starting prices for airport transfers and hourly chauffeur service in Paris, the French Riviera, the Alps, Switzerland, Spain and Italy. VAT included.",
+    "metadescription": "Starting prices for airport transfers and hourly chauffeur service in Paris, the French Riviera, the Alps, Switzerland, Spain, Italy and the United Kingdom. VAT included.",
     "title": "Our pricing",
     "subtitle": "clear rates across Europe",
     "intro": "Starting prices per vehicle, VAT included. Choose your destination to see airport transfer and hourly chauffeur rates.",
@@ -369,6 +370,18 @@
     "book": "Contact us",
     "not_available": "Not available in this city. Contact us for a tailored solution.",
     "high_season": "High season:",
+    "events_on_request": "Events on request:",
+    "sprinter_on_request": "Mercedes Sprinter — on request.",
+    "london_notes": "Prices from, UK VAT (20%) included. Minimum booking in London: 4 hours (E-Class, V-Class, S-Class), 5 hours (Range Rover, Maybach). Gatwick, Stansted and Luton on request. Congestion Charge included. Payment in GBP available on request. Major events (Wimbledon, Royal Ascot, London Fashion Week) on request.",
+    "mileage": {
+      "title": "Mileage",
+      "vehicle": "Vehicle",
+      "included": "Included mileage",
+      "extra": "Extra kilometre (VAT incl.)",
+      "per_hour": "{km} km per booked hour",
+      "notes": "Example: a 4-hour booking includes 80 km. Mileage is read from the odometer at the start and end of the service. Overtime: 15-minute grace period, then billed per commenced 30 minutes."
+    },
+    "waiting_notes": "Airport transfers include meet and greet with a name sign, parking, flight tracking and 60 minutes of waiting time after actual landing. Additional waiting: €60/hour (E-Class, V-Class) or €90/hour (S-Class, Range Rover, Maybach), per commenced 15 minutes. A 20% surcharge applies at night (10 p.m.–6 a.m.), on Sundays and public holidays; it does not stack with the high-season surcharge.",
     "quote_title": "A tailored journey?",
     "quote_text": "Long distance, events or special requests: we will reply with a personalized quote.",
     "quote_button": "Request your personalized quote",
@@ -827,6 +840,20 @@
     }
   },
 
+  "LegalNoticePage": {
+    "title": "Legal notice",
+    "metadata": {
+      "title": "Legal notice | No Limit Chauffeur",
+      "description": "Publisher, registration, publication director, contact and hosting details for No Limit Chauffeur."
+    }
+  },
+  "PrivacyPolicy": {
+    "title": "Privacy policy",
+    "metadata": {
+      "title": "Privacy policy | No Limit Chauffeur",
+      "description": "Read the No Limit Chauffeur personal data protection and cookie policies."
+    }
+  },
   "SalesTerms": {
     "metadata": {
       "title": "General Terms and Conditions of Sale | No Limit Chauffeur",
@@ -837,12 +864,12 @@
   },
   "TermsAndConditions": {
     "metadata": {
-      "title": "No Limit Chauffeur - Terms and conditions",
-      "description": "Read our Terms and Conditions to understand the rules, guidelines, and legal agreements governing the use of our website and services."
+      "title": "Terms and conditions of use | No Limit Chauffeur",
+      "description": "Read the terms governing the use of the No Limit Chauffeur website."
     },
 
     "Hero": {
-      "title": "Cookie & Privacy policy"
+      "title": "Terms and conditions of use"
     },
     "CookiePolicy": {
       "title": "Cookie Policy",
@@ -911,28 +938,36 @@
 
     "LegalNotice": {
       "title": "Legal Notice",
+      "headings": {
+        "legal": "Website publisher and hosting",
+        "terms": "Website terms of use",
+        "privacy": "Personal data protection policy"
+      },
 
       "Publisher": {
         "title": "Website Publisher",
         "li1": "This website is published by:",
-        "li2": "NO LIMIT PARIS",
-        "li3": "Legal form: SASU",
+        "li2": "No Limit Paris SAS (trading as No Limit Chauffeur)",
+        "li3": "Legal form: SAS",
         "li4": "Share capital: €15,000.00",
         "li5": "Registered office: 5 rue Guy de Maupassant, 75016 Paris, France",
         "li6": "SIREN: 848 231 726",
         "li7": "SIRET: 848 231 726 00029",
         "li8": "VAT Number: FR03848231726",
-        "li9": "RCS Paris: 848 231 726 NAF",
+        "li9": "RCS Paris: 848 231 726",
         "li10": "Code: 49.32Z (Passenger transport by taxis)",
         "li11": "Email: contact@nls.cab Phone: +33 6 68 36 54 18",
         "li12": "This website is published by:",
-        "li13": "Publication Director: Yann Ruchpaul, President",
+        "li13": "Publication Director: Mr Yann Ruchpaul, President",
+        "vtc": "VTC register number: EVTC075240533",
         "li14": "This website was developed by: <strong>Arthur Verhofstadt</strong>, Mirage Média Agency"
       },
 
       "Hosting": {
         "title": "Hosting Provider",
-        "paragraph": "OVH SAS 2 rue Kellermann 59100 Roubaix, France Phone: +33 9 72 10 10 07 Website: www.ovh.com"
+        "paragraph": "Website frontend: OVH SAS, 2 rue Kellermann, 59100 Roubaix, France. Phone: +33 9 72 10 10 07. Website: www.ovh.com.",
+        "backend": "Backend (Strapi Cloud): Strapi, Inc., 548 Market St, PMB 60577, San Francisco, CA 94104, United States.",
+        "backend_contact": "Contact Strapi Cloud"
       },
 
       "WebsitePurpose": {
@@ -953,6 +988,7 @@
         "li2": "Process and manage reservations",
         "li3": "Provide chauffeur services",
         "li4": "Conduct marketing analysis (Google Analytics)",
+        "li5": "Record acceptance of the terms of sale (date and time, applicable version and document hash, IP address) with each booking request",
         "end": "<br></br><br></br>This information will never be used for purposes other than those specified above."
       },
 
@@ -963,7 +999,7 @@
 
       "Compliance": {
         "title": "GDPR Compliance",
-        "paragraph": "In accordance with the General Data Protection Regulation (GDPR), you have the right to access, rectify, object to, delete, and transfer your personal data. To exercise your rights, please contact: contact@nls.cab<br></br><br></br>No data is transferred or sold to third parties."
+        "paragraph": "In accordance with the General Data Protection Regulation (GDPR), you have the right to access, rectify, object to, delete, and transfer your personal data. To exercise your rights, please contact: contact@nls.cab"
       },
       "Cookies": {
         "title": "Cookies",

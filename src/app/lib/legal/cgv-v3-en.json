@@ -1,8 +1,9 @@
 {
   "title": "General Terms and Conditions of Sale",
   "version": "V3",
+  "revision": "r1",
   "effectiveDate": "2026-12-09",
-  "versionLabel": "Version 3 · effective 9 December 2026",
+  "versionLabel": "Version 3 (revised) · effective 9 December 2026",
   "sections": [
     {
       "title": "1. Identification of the service provider",
@@ -43,11 +44,12 @@
         "5.1. Prices. Prices are stated in euros, inclusive of all taxes. Unless otherwise specified, they include the vehicle, chauffeur, fuel, tolls and insurance. The supplements provided for in Articles 6 and 7 are invoiced at the end of the service.",
         "5.2. Surcharges. A 20% surcharge applies to night services (10 p.m. to 6 a.m.), Sundays and public holidays, and a 20% surcharge applies during peak season if specified in the quote. These surcharges are not cumulative: the maximum surcharge for any one service is 20%.",
         "5.3. Payment schedule.",
-        {"list":["Transfer: full payment when booking.","Chauffeur hire: a 50% deposit when booking, with the balance due no later than 48 hours before the service. If the booking is made less than 7 days in advance, the full amount is due when booking.","Supplements (waiting, overtime, mileage): on an adjustment invoice, payable within 8 days."]},
+        {"list":["Transfer: full payment when booking.","Chauffeur hire: a 50% deposit when booking, with the balance due no later than 48 hours before the service. If the booking is made less than 7 days in advance, the full amount is due when booking.","Supplements (waiting time, overtime, mileage, additional costs under Article 5.7): on an adjustment invoice, payable within 8 days."]},
         "Amounts paid at the time of booking constitute a deposit (acompte): they are deducted from the cancellation fees in Article 9, not added to them.",
         "5.4. Payment methods. Bank transfer, bank card (secure payment link or on-board terminal), or cash within the statutory limits: €1,000 for a Client fiscally domiciled in France, and €15,000 for an individual fiscally domiciled abroad. No fees are charged according to payment method.",
         "5.5. Late payment. For business Clients, any amount unpaid on the due date incurs interest at the European Central Bank rate plus 10 percentage points, together with a fixed recovery fee of €40 (Articles L. 441-10 and D. 441-5 of the French Commercial Code). For consumer Clients, interest at the statutory rate accrues after formal notice.",
-        "5.6. Bank card as security. No Limit Chauffeur may ask the Client to register a bank card as security at the time of booking, particularly for chauffeur hire or a Client residing outside France. The card is registered by a secure payment provider; neither No Limit Chauffeur nor the chauffeur retains the card number. It is used solely to pay supplements provided for in these Terms (waiting, overtime, mileage, cleaning and damage supported by evidence). The Client receives an itemised breakdown before the amounts are debited, in accordance with Article 6.8. If the Client does not wish to provide security, No Limit Chauffeur may instead ask the Client to pay an advance against supplements; any unused balance is refunded."
+        "5.6. Bank card as security. No Limit Chauffeur may ask the Client to register a bank card as security at the time of booking, particularly for chauffeur hire or a Client residing outside France. The card is registered by a secure payment provider; neither No Limit Chauffeur nor the chauffeur retains the card number. It is used solely to pay supplements provided for in these Terms (waiting, overtime, mileage, cleaning and damage supported by evidence). The Client receives an itemised breakdown before the amounts are debited, in accordance with Article 6.8. If the Client does not wish to provide security, No Limit Chauffeur may instead ask the Client to pay an advance against supplements; any unused balance is refunded.",
+        "5.7. Additional costs. Costs incurred during the service at the Client's request or on the Client's behalf are added to the price: parking during chauffeur hire or at stops requested by the Client, admission fees to a site or event, ferries or shuttles, tolls and local taxes not included in the quote, and any purchase or cash advance requested by the Client (museum or show tickets, everyday purchases, etc.). No Limit Chauffeur and its chauffeurs may decline to advance any costs. These costs are charged at actual cost, without mark-up, on presentation of proof (ticket or receipt), together with the details of supplements (Article 6.8). Parking required for the meet-and-greet service on a transfer remains included (Article 6.6)."
       ]
     },
     {

@@ -125,6 +125,14 @@ export default async function sitemap() {
         lastModified: new Date(),
       },
       {
+        url: `${SITE_URL}/${locale}/privacy-policy`,
+        lastModified: new Date(),
+      },
+      {
+        url: `${SITE_URL}/${locale}/legal-notice`,
+        lastModified: new Date(),
+      },
+      {
         url: `${SITE_URL}/${locale}/services/wedding-chauffeur`,
         lastModified: new Date(),
       },

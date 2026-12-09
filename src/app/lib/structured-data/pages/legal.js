@@ -38,3 +38,22 @@ export async function salesTermsJsonLd() {
     breadcrumbNode(path, [{ name: "General Terms and Conditions of Sale", path }]),
   );
 }
+
+
+export async function legalNoticeJsonLd() {
+  const t = await getTranslations("LegalNoticePage");
+  const path = "/en/legal-notice";
+  return graph(
+    webPageNode({ path, name: t("metadata.title"), description: t("metadata.description") }),
+    breadcrumbNode(path, [{ name: t("title"), path }]),
+  );
+}
+
+export async function privacyJsonLd() {
+  const t = await getTranslations("PrivacyPolicy");
+  const path = "/en/privacy-policy";
+  return graph(
+    webPageNode({ path, name: t("metadata.title"), description: t("metadata.description") }),
+    breadcrumbNode(path, [{ name: t("title"), path }]),
+  );
+}

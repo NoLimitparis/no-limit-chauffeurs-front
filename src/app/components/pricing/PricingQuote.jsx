@@ -27,6 +27,7 @@ export default async function PricingQuote() {
         {t("quote_button")}
       </Link>
       <p className={styles.notes}>{t("notes")}</p>
+      <p className={styles.notes}>{t("waiting_notes")}</p>
     </section>
   );
 }

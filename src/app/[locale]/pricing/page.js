@@ -2,6 +2,7 @@ import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { pricingJsonLd } from "@/app/lib/structured-data/pages/pricing";
 import { getLocale, getTranslations } from "next-intl/server";
 import PricingHero from "@/app/components/pricing/PricingHero";
+import PricingMileage from "@/app/components/pricing/PricingMileage";
 import PricingExplorer from "@/app/components/pricing/PricingExplorer";
 import Services from "@/app/components/services/Services";
 import PricingQuote from "@/app/components/pricing/PricingQuote";
@@ -30,6 +31,7 @@ export default async function PricingPage() {
       <main>
         <PricingHero />
         <PricingExplorer />
+        <PricingMileage />
         <Services variant="pricing" />
         <PricingQuote />
       </main>

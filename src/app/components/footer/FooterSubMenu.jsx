@@ -58,8 +58,9 @@ export default async function FooterSubMenu() {
           </h2>
           <div className={`${styles.links} ${montserrat.className}`}>
             <Link href={"/terms-and-conditions"}>{t("terms.link1")}</Link>
-            <Link href={"/terms-and-conditions"}>{t("terms.link2")}</Link>
+            <Link href="/privacy-policy">{t("terms.link2")}</Link>
             <Link href="/general-terms-and-conditions-of-sale">{t("terms.link4")}</Link>
+            <Link href="/legal-notice">{t("terms.link5")}</Link>
             <Link href={"/sitemap"}>{t("terms.link3")}</Link>
           </div>
         </div>
