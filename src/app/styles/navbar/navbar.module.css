@@ -93,6 +93,12 @@
   border-radius: 0 0 25px 0;
 }
 
+/* Round only the outer edges of the currently visible flyout chain. */
+.servicesPanel:has(> .servicesBranch > .servicesFlyout:not([hidden])),
+.servicesFlyout:has(> .servicesBranch > .servicesFlyout:not([hidden])) {
+  border-bottom-right-radius: 0;
+}
+
 .servicesBranch {
   width: 100%;
 }
