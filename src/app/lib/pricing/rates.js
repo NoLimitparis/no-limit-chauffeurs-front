@@ -1,5 +1,5 @@
 // Starting prices shown on /[locale]/pricing, VAT included, in euros.
-// Source: "Tarifs pour le site — No Limit Chauffeur" (8 December 2026).
+// Source: "Grille tarifaire No Limit Chauffeur" (9 December 2026).
 // Each city lists [airport transfer, hourly rate] per vehicle, in VEHICLES order.
 // null = vehicle not offered in that city.
 
@@ -48,24 +48,26 @@ export const COUNTRIES = [
       {
         name: "Paris",
         route: "CDG / Orly / Le Bourget",
-        prices: [[200, 105], [220, 125], [275, 145], [495, 245], [605, 310]],
+        prices: [[200, 105], [220, 125], [275, 145], [495, 200], [605, 310]],
       },
       {
         name: "Monaco",
         route: "Nice airport",
         prices: [[180, 110], [200, 130], [255, 155], [420, 245], [495, 310]],
-        season: `${SUMMER} Grand Prix and Yacht Show on quote.`,
+        season: SUMMER,
+        events: "Formula 1 Grand Prix and Monaco Yacht Show.",
       },
       {
         name: "Cannes",
         route: "Nice airport",
-        prices: [[165, 110], [190, 130], [245, 155], [400, 245], [475, 310]],
-        season: `${SUMMER} Film Festival and trade fairs on quote.`,
+        prices: [[165, 110], [190, 130], [245, 155], [400, 200], [475, 310]],
+        season: SUMMER,
+        events: "Cannes Film Festival, MIPIM, MIPCOM and Cannes Lions.",
       },
       {
         name: "Saint-Tropez",
         route: "Toulon-Hyères airport",
-        prices: [[235, 110], [265, 130], [330, 155], [465, 245], [575, 310]],
+        prices: [[235, 110], [265, 130], [330, 155], [465, 200], [575, 310]],
         season: SUMMER,
       },
       {
@@ -124,6 +126,7 @@ export const COUNTRIES = [
         name: "Barcelona",
         route: "El Prat airport",
         prices: [[155, 95], [180, 105], [220, 165], [420, 190], [605, 355]],
+        events: "Mobile World Congress and Formula 1.",
       },
       {
         name: "Marbella",
@@ -148,6 +151,7 @@ export const COUNTRIES = [
         name: "Milan",
         route: "Malpensa",
         prices: [[210, 100], [235, 110], [310, 165], [495, 200], [660, 355]],
+        events: "Fashion Week and Design Week.",
       },
       {
         name: "Rome",
@@ -185,7 +189,34 @@ export const COUNTRIES = [
       },
     ],
   },
+  {
+    id: "united-kingdom",
+    name: "United Kingdom",
+    vat: "20%",
+    cities: [
+      {
+        name: "London",
+        route: "Heathrow / London City ↔ central London",
+        prices: [[240, 100], [295, 125], [295, 135], [490, 190], [535, 235]],
+        minimumHours: {
+          "e-class": 4,
+          "v-class": 4,
+          "s-class": 4,
+          "range-rover": 5,
+          "maybach": 5,
+        },
+      },
+    ],
+  },
 ];
+
+// Per-vehicle minimum booking durations may vary by city.
+export const minimumHours = (city, vehicle) =>
+  city.minimumHours?.[vehicle.id] ?? vehicle.minHours;
+
+// Extra kilometres, VAT included, across all destinations.
+export const EXTRA_KILOMETRE_RATES = [2.50, 3.00, 3.50, 5.00, 6.00];
+export const INCLUDED_KM_PER_HOUR = 20;
 
 // Lowest starting prices across every city, used in the pricing texts
 // (e.g. "airport transfers from €135"). Change the grids above and

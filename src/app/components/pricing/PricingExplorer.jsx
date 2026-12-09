@@ -5,7 +5,7 @@ import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/nvavigation";
 import { Noto_Serif_Display, Montserrat } from "next/font/google";
-import { COUNTRIES, VEHICLES, formatEuro as euro } from "@/app/lib/pricing/rates";
+import { COUNTRIES, VEHICLES, formatEuro as euro, minimumHours } from "@/app/lib/pricing/rates";
 
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
@@ -95,7 +95,7 @@ export default function PricingExplorer() {
                       <p className={styles.hourly}>
                         {euro(price[1])}
                         {t("per_hour")}{" "}
-                        <span>{t("minimum", { hours: vehicle.minHours })}</span>
+                        <span>{t("minimum", { hours: minimumHours(city, vehicle) })}</span>
                       </p>
                     </div>
                     <Link href={"/contact"} className={styles.book}>
@@ -109,6 +109,19 @@ export default function PricingExplorer() {
             );
           })}
         </div>
+
+        <p className={styles.quoteOnly}>
+          {t("sprinter_on_request")}{" "}
+          <Link href="/contact">{t("book")}</Link>
+        </p>
+
+        {country.id === "united-kingdom" && (
+          <p className={styles.countryNote}>{t("london_notes")}</p>
+        )}
+
+        {city.events && (
+          <p className={styles.countryNote}><strong>{t("events_on_request")}</strong> {city.events}</p>
+        )}
 
         {city.season && (
           <p className={styles.season}>

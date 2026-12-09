@@ -2,7 +2,7 @@
 // into one @graph (see the page files); blocks point at each other by @id.
 
 import { SITE_URL, url, IDS, BUSINESS, SERVICES } from "./site";
-import { COUNTRIES, VEHICLES } from "@/app/lib/pricing/rates";
+import { COUNTRIES, VEHICLES, minimumHours } from "@/app/lib/pricing/rates";
 
 const LANGUAGE = "en";
 
@@ -265,7 +265,7 @@ export const cityOffers = (
           unitText: "hour",
           eligibleQuantity: {
             "@type": "QuantitativeValue",
-            minValue: vehicle.minHours,
+            minValue: minimumHours(city, vehicle),
             unitCode: "HUR",
           },
         },
