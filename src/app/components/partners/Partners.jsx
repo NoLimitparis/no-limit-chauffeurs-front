@@ -10,6 +10,9 @@ const partners = [
   { src: "/partners/four-seasons-paris.svg", name: "Four Seasons Hotel George V, Paris", width: 220, height: 102 },
   { src: "/partners/bgn.webp", name: "BGN", width: 1418, height: 610 },
   { src: "/partners/geos-group.webp", name: "GEOS Groupe ADIT", width: 190, height: 88 },
+  { src: "/partners/nexus-exclusive-solutions.webp", name: "Nexus Exclusive Solutions", width: 1928, height: 281 },
+  { src: "/partners/monaco-circuit.svg", name: "Circuit de Monaco", width: 184282, height: 60000 },
+  { src: "/partners/monaco-yacht-show.webp", name: "Monaco Yacht Show", width: 378, height: 199 },
 ];
 
 function PartnerGroup({ clone = false }) {

@@ -44,7 +44,7 @@
 .track {
   display: flex;
   width: max-content;
-  animation: scroll 42s linear infinite;
+  animation: scroll 74s linear infinite;
 }
 
 .track[data-paused="true"] {
