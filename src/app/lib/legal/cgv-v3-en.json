@@ -1,9 +1,9 @@
 {
   "title": "General Terms and Conditions of Sale",
   "version": "V3",
-  "revision": "r1",
+  "revision": "r2",
   "effectiveDate": "2026-12-09",
-  "versionLabel": "Version 3 (revised) · effective 9 December 2026",
+  "versionLabel": "Version 3 (final edition) · effective 9 December 2026",
   "sections": [
     {
       "title": "1. Identification of the service provider",
@@ -75,7 +75,7 @@
         "7.2. Overtime. Chauffeur hire ends at the end time shown on the order confirmation. The Client benefits from a complimentary 15-minute grace period. Beyond this, overtime is billed for each commenced 30-minute period at a price depending on the vehicle category and city: each period costs half the hourly rate shown in the rate card (for example, in Paris, €52.50 for E-Class and €155 for Maybach); the grace period then no longer applies. As soon as the scheduled end time is exceeded, the chauffeur informs the Client via the WhatsApp group; overtime is substantiated in accordance with Article 6.8.",
         {"headers":["Scheduled end","Actual end","Additional time charged"],"rows":[["19:00","19:15","None (grace period)"],["19:00","19:20","30 minutes"],["19:00","19:45","1 hour"],["19:00","20:10","1 hour 30 minutes"]]},
         "An extension of more than one hour is possible only if the chauffeur is available and driving-time limits permit it. If the service ends earlier than scheduled, the agreed price remains payable in full.",
-        "7.3. Mileage. Each booked hour includes 20 kilometres, regardless of the vehicle category. Beyond that allowance, each additional kilometre is charged at the rate for the chosen category. The additional-kilometre price is stated in the rate card published on nolimitchauffeur.com and is included in the quote or order confirmation. The applicable rate card is the one in force on the booking date. Mileage is recorded on the odometer at the start and end of the service and communicated to the Client via the WhatsApp group.",
+        "7.3. Mileage. Each booked hour includes 20 kilometres, regardless of the vehicle category. Beyond that allowance, each additional kilometre is charged at the rate for the chosen category. The additional-kilometre price is stated in Annex 1 to these Terms and in the rate card published on nolimitchauffeur.com, and is included in the quote or order confirmation. The applicable rate card is the one in force on the booking date. Mileage is recorded on the odometer at the start and end of the service and communicated to the Client via the WhatsApp group.",
         "7.4. Chauffeur. For chauffeur hire exceeding 6 hours, the chauffeur has a 45-minute meal break. In accordance with regulations, a chauffeur’s working day does not exceed 10 hours. For a longer service, No Limit Chauffeur arranges relief by a second chauffeur, charged in accordance with the quote.",
         "7.5. Outside Île-de-France. For services outside Île-de-France or lasting several days, the quote specifies the chauffeur’s meal, accommodation and empty return journey expenses."
       ]
@@ -142,6 +142,299 @@
       "title": "16. Applicable law and disputes",
       "blocks": [
         "These Terms are governed by French law. The parties first seek an amicable solution. Failing this, disputes between businesses fall within the jurisdiction of the Paris Economic Activities Court (Tribunal des activités économiques de Paris). Consumer Clients may bring proceedings before the court of their place of residence or any other court with jurisdiction under the law."
+      ]
+    },
+    {
+      "title": "Annex 1. Included mileage and additional kilometres",
+      "blocks": [
+        "Applicable to chauffeur hire (Article 7.3). Each booked hour includes 20 kilometres, regardless of vehicle category.",
+        {
+          "headers": [
+            "Category",
+            "Minimum (all cities)",
+            "Minimum in London",
+            "Included mileage",
+            "Extra kilometre (VAT incl.)"
+          ],
+          "rows": [
+            [
+              "E-Class",
+              "2 h",
+              "4 h",
+              "20 km per hour",
+              "€2.50"
+            ],
+            [
+              "V-Class",
+              "4 h",
+              "4 h",
+              "20 km per hour",
+              "€3.00"
+            ],
+            [
+              "S-Class",
+              "4 h",
+              "4 h",
+              "20 km per hour",
+              "€3.50"
+            ],
+            [
+              "Range Rover",
+              "6 h",
+              "5 h",
+              "20 km per hour",
+              "€5.00"
+            ],
+            [
+              "Maybach",
+              "6 h",
+              "5 h",
+              "20 km per hour",
+              "€6.00"
+            ]
+          ]
+        },
+        "Examples.",
+        {
+          "list": [
+            "E-Class, 2 hours: 40 km included. 55 km travelled, i.e. 15 extra km × €2.50 = €37.50.",
+            "S-Class, 4 hours: 80 km included. 95 km travelled, i.e. 15 extra km × €3.50 = €52.50.",
+            "Maybach, 6 hours: 120 km included. 110 km travelled: no extra charge."
+          ]
+        },
+        "How mileage is calculated.",
+        {
+          "list": [
+            "The odometer is read at the beginning and end of the service; both readings are sent to the Client in the WhatsApp group.",
+            "Included kilometres are cumulative over the full booked duration: 4 hours provide 80 km, which the Client may use as they wish.",
+            "Unused kilometres are not refunded.",
+            "Airport and railway station transfers are fixed-price: mileage charges apply only to chauffeur hire.",
+            "Long-distance journeys and days outside the city: on request, with a suitable mileage allowance."
+          ]
+        },
+        "Rates effective on 9 December 2026. If rates change, the applicable rate card is the one in force on the booking date (Article 7.3)."
+      ]
+    },
+    {
+      "title": "Annex 2. Supplements",
+      "blocks": [
+        "All amounts include VAT. They are added to the price of the service under Articles 5, 6 and 7 and are supported by evidence in accordance with Article 6.8.",
+        "1. Waiting beyond the included waiting time (Article 6.3)",
+        {
+          "headers": [
+            "Category",
+            "Rate",
+            "Billing"
+          ],
+          "rows": [
+            [
+              "E-Class, V-Class",
+              "€60 per hour",
+              "Per commenced 15 minutes (€15)"
+            ],
+            [
+              "S-Class, Range Rover, Maybach",
+              "€90 per hour",
+              "Per commenced 15 minutes (€22.50)"
+            ]
+          ]
+        },
+        "2. Chauffeur hire overtime (Article 7.2)",
+        "15-minute grace period free of charge, then billing per commenced 30 minutes. Price of each 30-minute period by city and vehicle:",
+        {
+          "headers": [
+            "City",
+            "E-Class",
+            "V-Class",
+            "S-Class",
+            "Range Rover",
+            "Maybach"
+          ],
+          "rows": [
+            [
+              "Paris",
+              "€52.50",
+              "€62.50",
+              "€72.50",
+              "€100.00",
+              "€155.00"
+            ],
+            [
+              "Monaco",
+              "€55.00",
+              "€65.00",
+              "€77.50",
+              "€122.50",
+              "€155.00"
+            ],
+            [
+              "Cannes",
+              "€55.00",
+              "€65.00",
+              "€77.50",
+              "€100.00",
+              "€155.00"
+            ],
+            [
+              "Saint-Tropez",
+              "€55.00",
+              "€65.00",
+              "€77.50",
+              "€100.00",
+              "€155.00"
+            ],
+            [
+              "Bordeaux",
+              "€45.00",
+              "€50.00",
+              "€62.50",
+              "€100.00",
+              "—"
+            ],
+            [
+              "Courchevel",
+              "—",
+              "€67.50",
+              "€82.50",
+              "€122.50",
+              "—"
+            ],
+            [
+              "Megève",
+              "—",
+              "€67.50",
+              "€82.50",
+              "€122.50",
+              "—"
+            ],
+            [
+              "Geneva",
+              "€72.50",
+              "€85.00",
+              "€107.50",
+              "€145.00",
+              "€190.00"
+            ],
+            [
+              "Zurich",
+              "€72.50",
+              "€85.00",
+              "€107.50",
+              "€145.00",
+              "€190.00"
+            ],
+            [
+              "Gstaad",
+              "—",
+              "€85.00",
+              "€107.50",
+              "€145.00",
+              "—"
+            ],
+            [
+              "Madrid",
+              "€47.50",
+              "€52.50",
+              "€82.50",
+              "€95.00",
+              "€177.50"
+            ],
+            [
+              "Barcelona",
+              "€47.50",
+              "€52.50",
+              "€82.50",
+              "€95.00",
+              "€177.50"
+            ],
+            [
+              "Marbella",
+              "€50.00",
+              "€62.50",
+              "€82.50",
+              "€95.00",
+              "€122.50"
+            ],
+            [
+              "Ibiza",
+              "€55.00",
+              "€72.50",
+              "€82.50",
+              "€110.00",
+              "—"
+            ],
+            [
+              "Milan",
+              "€50.00",
+              "€55.00",
+              "€82.50",
+              "€100.00",
+              "€177.50"
+            ],
+            [
+              "Rome",
+              "€50.00",
+              "€55.00",
+              "€82.50",
+              "€100.00",
+              "€177.50"
+            ],
+            [
+              "Florence",
+              "€50.00",
+              "€55.00",
+              "€82.50",
+              "€100.00",
+              "€177.50"
+            ],
+            [
+              "Lake Como",
+              "€50.00",
+              "€62.50",
+              "€82.50",
+              "€105.00",
+              "€177.50"
+            ],
+            [
+              "Portofino",
+              "€52.50",
+              "€65.00",
+              "€82.50",
+              "€122.50",
+              "€177.50"
+            ],
+            [
+              "Sardinia – Costa Smeralda",
+              "€55.00",
+              "€72.50",
+              "€82.50",
+              "€122.50",
+              "€177.50"
+            ],
+            [
+              "La Maddalena",
+              "€55.00",
+              "€72.50",
+              "€82.50",
+              "€122.50",
+              "—"
+            ],
+            [
+              "London",
+              "€50.00",
+              "€62.50",
+              "€67.50",
+              "€95.00",
+              "€117.50"
+            ]
+          ]
+        },
+        "3. Mileage (Article 7.3): 20 km included per booked hour; beyond that, €2.50 (E-Class), €3.00 (V-Class), €3.50 (S-Class), €5.00 (Range Rover) or €6.00 (Maybach) per kilometre. See Annex 1 for details.",
+        "4. Surcharges (Article 5.2): +20% at night (10 p.m.–6 a.m.), on Sundays, public holidays and during high season. Surcharges are not cumulative: maximum +20%.",
+        "5. Additional costs (Article 5.7): parking during chauffeur hire, tolls and local taxes not included in the quote, admission fees to sites or events, ferries or shuttles, purchases and advances requested by the Client: charged at actual cost, without mark-up, on presentation of supporting evidence.",
+        "6. Cleaning and damage (Article 11): at the amount invoiced by the specialist company, without mark-up, on presentation of its invoice; services lost while the vehicle is out of service, supported by evidence.",
+        "7. Chauffeur outside Île-de-France, for several days or beyond 10 hours (Articles 7.4 and 7.5): meals, accommodation, empty return journey or second chauffeur, as specified in the quote.",
+        "Rates effective on 9 December 2026. If rates change, the applicable rates are those in force on the booking date."
       ]
     }
   ]

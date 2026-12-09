@@ -29,11 +29,11 @@ function TermsBlock({ block }) {
   if (block.list) return <ul>{block.list.map((item) => <li key={item}>{item}</li>)}</ul>;
   return (
     <div className={styles.tableWrapper}>
-      <table>
+      <table className={block.headers.length >= 5 ? styles.wideTable : undefined}>
         <thead><tr>{block.headers.map((value) => <th key={value} scope="col">{value}</th>)}</tr></thead>
         <tbody>
           {block.rows.map((row) => (
-            <tr key={row[0]}>{row.map((value, i) => <td key={i}>{value}</td>)}</tr>
+            <tr key={row.join("|")}>{row.map((value, i) => <td key={i}>{value}</td>)}</tr>
           ))}
         </tbody>
       </table>
@@ -52,7 +52,10 @@ export default async function SalesTermsPage() {
         <article className={`${styles.article} ${montserrat.className}`} lang="en">
           <div className={styles.intro}>
             <p>{terms.versionLabel} · {t("translation")}</p>
-            <a className={styles.download} href={`/legal/${cgv.filename}`} download>{t("download")}</a>
+            <div className={styles.downloads}>
+              <a className={styles.download} href={`/legal/${cgv.filename}`} download>{t("download")}</a>
+              <a className={styles.download} href={`/legal/${cgv.originalFilename}`} download>{t("download_original")}</a>
+            </div>
           </div>
           {terms.sections.map((section) => (
             <section key={section.title} className={styles.section}>
@@ -60,7 +63,10 @@ export default async function SalesTermsPage() {
               {section.blocks.map((block, i) => <TermsBlock key={i} block={block} />)}
             </section>
           ))}
-          <a className={styles.download} href={`/legal/${cgv.filename}`} download>{t("download")}</a>
+          <div className={styles.downloads}>
+            <a className={styles.download} href={`/legal/${cgv.filename}`} download>{t("download")}</a>
+            <a className={styles.download} href={`/legal/${cgv.originalFilename}`} download>{t("download_original")}</a>
+          </div>
         </article>
       </main>
     </>

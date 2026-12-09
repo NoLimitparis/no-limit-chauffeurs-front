@@ -336,7 +336,8 @@
     "cgv": {
       "accept": "I have read and accept the General Terms and Conditions of Sale.",
       "view": "Read the terms of sale",
-      "download": "Download PDF"
+      "download": "Download PDF (English)",
+      "download_original": "Download original PDF (French)"
     },
     "Errors": {
       "required_date": "Date is required",
@@ -857,9 +858,10 @@
   "SalesTerms": {
     "metadata": {
       "title": "General Terms and Conditions of Sale | No Limit Chauffeur",
-      "description": "Read No Limit Chauffeur’s General Terms and Conditions of Sale, Version 3, effective 9 December 2026."
+      "description": "Read No Limit Chauffeur’s final Version 3 General Terms and Conditions of Sale, effective 9 December 2026, including both annexes."
     },
-    "download": "Download PDF",
+    "download": "Download PDF (English)",
+    "download_original": "Download original PDF (French)",
     "translation": "English translation"
   },
   "TermsAndConditions": {

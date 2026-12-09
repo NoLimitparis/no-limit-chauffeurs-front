@@ -224,6 +224,9 @@ export default function ContactForm({ vehicles }) {
               <a className={styles.cgvDownload} href={`/legal/${cgv.filename}`} download>
                 {t("cgv.download")}
               </a>
+              <a className={styles.cgvDownload} href={`/legal/${cgv.originalFilename}`} download lang="en">
+                {t("cgv.download_original")}
+              </a>
             </div>
           </div>
           <div className={styles.buttonContainer}>
