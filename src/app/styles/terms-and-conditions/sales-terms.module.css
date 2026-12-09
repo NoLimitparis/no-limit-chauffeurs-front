@@ -48,3 +48,12 @@
   .section h2 { font-size: 25px; }
   .tableWrapper td, .tableWrapper th { padding: 8px; font-size: 12px; }
 }
+
+.downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.tableWrapper .wideTable {
+  min-width: 620px;
+}
