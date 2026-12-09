@@ -27,6 +27,10 @@
         "item5": "Wedding chauffeur"
       },
 
+      "Dropdown_tours": {
+        "france": "Private tours in France"
+      },
+
       "Dropdown_professionals": {
         "item1": "Wedding planners",
         "item2": "Event organizers",
@@ -328,7 +332,7 @@
     "hourly_from": "Hourly service from",
     "minimum": "min. {hours} h",
     "per_hour": "/hour",
-    "book": "Book this vehicle",
+    "book": "Contact us",
     "not_available": "Not available in this city. Contact us for a tailored solution.",
     "high_season": "High season:",
     "quote_title": "A tailored journey?",

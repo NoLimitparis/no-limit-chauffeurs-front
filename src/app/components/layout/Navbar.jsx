@@ -7,6 +7,7 @@ import { Link } from "@/i18n/nvavigation";
 import { useTranslations } from "next-intl";
 import { useMenu } from "@/app/contexts/MobileMenuContext";
 import { useEffect, useState } from "react";
+import { privateTours } from "@/app/lib/tours/navigation";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -24,6 +25,7 @@ export default function Navbar() {
   const t = useTranslations("Home.Navbar");
   const { open, setOpen } = useMenu();
   const [countries, setCountries] = useState([]);
+  const [toursOpen, setToursOpen] = useState(false);
 
   useEffect(() => {
     const fetchCountries = async () => {
@@ -95,8 +97,40 @@ export default function Navbar() {
               })}
             </div>
           </li>
-          <li className={styles.toursMenu}>
-            <Link href={"/tours"}>{t("menu_item3")}</Link>
+          <li
+            className={`${styles.toursMenu} ${toursOpen ? styles.toursMenuOpen : ""}`}
+            onPointerEnter={(event) => {
+              if (event.pointerType === "mouse") setToursOpen(true);
+            }}
+            onPointerLeave={(event) => {
+              if (event.pointerType === "mouse") setToursOpen(false);
+            }}
+            onBlur={(event) => {
+              if (!event.currentTarget.contains(event.relatedTarget)) setToursOpen(false);
+            }}
+            onKeyDown={(event) => {
+              if (event.key === "Escape" && toursOpen) {
+                setToursOpen(false);
+                event.currentTarget.querySelector("button")?.focus();
+              }
+            }}
+          >
+            <button
+              type="button"
+              className={styles.toursTrigger}
+              aria-expanded={toursOpen}
+              aria-controls="desktop-tours-menu"
+              onClick={(event) => setToursOpen((open) => event.detail === 0 ? !open : true)}
+            >
+              {t("menu_item3")}
+            </button>
+            <div id="desktop-tours-menu" className={styles.dropdownServices} hidden={!toursOpen}>
+              {privateTours.map(({ href, labelKey }) => (
+                <p key={href}>
+                  <Link href={href} onClick={() => setToursOpen(false)}>{t(labelKey)}</Link>
+                </p>
+              ))}
+            </div>
           </li>
           <li className={styles.servicesMenu}>
             {t("menu_item2")}
