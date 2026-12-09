@@ -1,0 +1,50 @@
+.article {
+  width: min(100% - 100px, 1000px);
+  margin: 85px auto 120px;
+  color: #222;
+  font-size: 16px;
+  line-height: 1.75;
+}
+.intro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 30px;
+}
+.download {
+  display: inline-flex;
+  border: 1px solid #222;
+  border-radius: 40px;
+  padding: 9px 24px;
+  text-decoration: none;
+  color: #222;
+  width: fit-content;
+}
+.download:hover { background: #222; color: #fff; }
+.download:focus-visible { outline: 2px solid #222; outline-offset: 3px; }
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border-top: 1px solid #222;
+  padding: 30px 0;
+}
+.section h2 { font-size: 32px; line-height: 1.25; }
+.section ul { padding-left: 24px; }
+.tableWrapper { overflow-x: auto; }
+.tableWrapper table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.tableWrapper td, .tableWrapper th {
+  border-bottom: 1px solid #ccc;
+  text-align: left;
+  padding: 12px;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.tableWrapper th { background: #efefef; }
+@media (max-width: 768px) {
+  .article { width: calc(100% - 40px); margin: 45px auto 80px; font-size: 15px; }
+  .section h2 { font-size: 25px; }
+  .tableWrapper td, .tableWrapper th { padding: 8px; font-size: 12px; }
+}
