@@ -8,6 +8,7 @@ import { useTranslations } from "next-intl";
 import { useMenu } from "@/app/contexts/MobileMenuContext";
 import { useEffect, useState } from "react";
 import { privateTours } from "@/app/lib/tours/navigation";
+import DesktopServicesMenu from "./DesktopServicesMenu";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -55,36 +56,7 @@ export default function Navbar() {
           />
         </Link>
         <ul className={montserrat.className}>
-          <li className={styles.servicesMenu}>
-            {t("menu_item1")}
-            <div className={styles.dropdownServices}>
-              <p>
-                <Link href={"/services/airport-transfer"}>
-                  {t("Dropdown_services.item1")}
-                </Link>
-              </p>
-              <p>
-                <Link href={"/services/hourly-chauffeur"}>
-                  {t("Dropdown_services.item2")}
-                </Link>
-              </p>
-              <p>
-                <Link href={"/services/private-chauffeur"}>
-                  {t("Dropdown_services.item3")}
-                </Link>
-              </p>
-              <p>
-                <Link href={"/services/luxury-vtc"}>
-                  {t("Dropdown_services.item4")}
-                </Link>
-              </p>
-              <p>
-                <Link href={"/services/wedding-chauffeur"}>
-                  {t("Dropdown_services.item5")}
-                </Link>
-              </p>
-            </div>
-          </li>
+          <DesktopServicesMenu />
           <li className={styles.destinationsMenu}>
             {t("menu_item4")}
             <div className={styles.dropdownDestinations}>

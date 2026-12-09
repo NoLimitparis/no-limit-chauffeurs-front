@@ -70,6 +70,66 @@
   }
 }
 
+.servicesNavigation {
+  position: relative;
+}
+
+.servicesPanel,
+.servicesFlyout {
+  display: flex;
+}
+
+.servicesPanel[hidden],
+.servicesFlyout[hidden] {
+  display: none;
+}
+
+.servicesFlyout {
+  left: 100%;
+  top: 0;
+  /* Keep the entire adjacent column reachable, even for countries with few airports. */
+  min-height: 100%;
+  justify-content: flex-start;
+  border-radius: 0 0 25px 0;
+}
+
+.servicesBranch {
+  width: 100%;
+}
+
+.servicesBranchButton {
+  all: unset;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+  font-size: 20px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.servicesBranchButton:hover,
+.servicesBranchButton:active {
+  background: transparent;
+  border: none;
+}
+
+.servicesBranchButton:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+
+.servicesBranchButton[aria-expanded="true"] {
+  font-weight: 600;
+}
+
+.servicesPanel a:focus-visible,
+.servicesFlyout a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+
 .destinationsMenu {
   position: relative;
 }
