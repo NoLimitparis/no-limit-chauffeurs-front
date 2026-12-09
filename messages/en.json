@@ -326,9 +326,8 @@
 
     "cgv": {
       "accept": "I have read and accept the General Terms and Conditions of Sale.",
-      "view": "Read the terms of sale (opens in a new tab)",
-      "download": "Download PDF",
-      "notice": "Version 3 · effective 9 December 2026. We record your acceptance time, the applicable version and your IP address as evidence of acceptance."
+      "view": "Read the terms of sale",
+      "download": "Download PDF"
     },
     "Errors": {
       "required_date": "Date is required",
