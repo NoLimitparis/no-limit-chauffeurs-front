@@ -1,0 +1,17 @@
+export const AIRPORTS = {
+  "london-stansted": { namespace: "Airports.LondonStansted", name: "London Stansted Airport", city: "London", country: "United Kingdom", code: "STN" },
+  "sabadell": { namespace: "Airports.Sabadell", name: "Sabadell Airport", city: "Barcelona", country: "Spain", code: "QSA" },
+  "orly": { namespace: "Airports.Orly", name: "Paris-Orly Airport", city: "Paris", country: "France", code: "ORY" },
+  "malpensa": { namespace: "Airports.Malpensa", name: "Milan Malpensa Airport", city: "Milan", country: "Italy", code: "MXP" },
+  "luton": { namespace: "Airports.Luton", name: "London Luton Airport", city: "London", country: "United Kingdom", code: "LTN" },
+  "london-city": { namespace: "Airports.LondonCity", name: "London City Airport", city: "London", country: "United Kingdom", code: "LCY" },
+  "linate": { namespace: "Airports.Linate", name: "Milan Linate Airport", city: "Milan", country: "Italy", code: "LIN" },
+  "le-bourget": { namespace: "Airports.LeBourget", name: "Paris-Le Bourget Airport", city: "Paris", country: "France", code: "LBG" },
+  "heathrow": { namespace: "Airports.Heathrow", name: "London Heathrow Airport", city: "London", country: "United Kingdom", code: "LHR" },
+  "gatwick": { namespace: "Airports.Gatwick", name: "London Gatwick Airport", city: "London", country: "United Kingdom", code: "LGW" },
+  "fiumicino": { namespace: "Airports.Fiumicino", name: "Rome Fiumicino Airport", city: "Rome", country: "Italy", code: "FCO" },
+  "el-prat": { namespace: "Airports.ElPrat", name: "Barcelona-El Prat Airport", city: "Barcelona", country: "Spain", code: "BCN" },
+  "ciampino": { namespace: "Airports.Ciampino", name: "Rome Ciampino Airport", city: "Rome", country: "Italy", code: "CIA" },
+  "charles-de-gaulle": { namespace: "Airports.CharlesDeGaulle", name: "Paris-Charles de Gaulle Airport", city: "Paris", country: "France", code: "CDG" },
+  "bergamo": { namespace: "Airports.Bergamo", name: "Bergamo Orio al Serio Airport", city: "Milan", country: "Italy", code: "BGY" },
+};

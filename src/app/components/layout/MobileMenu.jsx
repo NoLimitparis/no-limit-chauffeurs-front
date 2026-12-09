@@ -7,6 +7,7 @@ import { useEffect, useState, useId } from "react";
 import { Link } from "@/i18n/nvavigation";
 import { Montserrat } from "next/font/google";
 import { privateTours } from "@/app/lib/tours/navigation";
+import { getServicesNavigation } from "@/app/lib/airports/navigation";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -29,15 +30,21 @@ function Chevron({ open }) {
   );
 }
 
-function Dropdown({ id, label, items, openId, setOpenId, onNavigate }) {
+function Dropdown({ id, label, items, openId, setOpenId, onNavigate, nested = false }) {
   const panelId = useId();
   const isOpen = openId === id;
+  const [openChildId, setOpenChildId] = useState(null);
+  const [wasExpanded, setWasExpanded] = useState(isOpen);
+  if (wasExpanded !== isOpen) {
+    setWasExpanded(isOpen);
+    if (!isOpen) setOpenChildId(null);
+  }
 
   return (
     <div className={styles.group}>
       <button
         type="button"
-        className={styles.groupButton}
+        className={`${styles.groupButton} ${nested ? styles.nestedButton : ""}`}
         aria-expanded={isOpen}
         aria-controls={panelId}
         onClick={() => setOpenId(isOpen ? null : id)}
@@ -51,10 +58,20 @@ function Dropdown({ id, label, items, openId, setOpenId, onNavigate }) {
         hidden={!isOpen}
       >
         {items.map((item) => (
-          <li key={item.href}>
-            <Link href={item.href} onClick={onNavigate}>
-              {item.label}
-            </Link>
+          <li key={item.id ?? item.href} className={item.items ? styles.nestedItem : undefined}>
+            {item.items ? (
+              <Dropdown
+                id={item.id}
+                label={item.label}
+                items={item.items}
+                openId={openChildId}
+                setOpenId={setOpenChildId}
+                onNavigate={onNavigate}
+                nested
+              />
+            ) : (
+              <Link href={item.href} onClick={onNavigate}>{item.label}</Link>
+            )}
           </li>
         ))}
       </ul>
@@ -64,6 +81,7 @@ function Dropdown({ id, label, items, openId, setOpenId, onNavigate }) {
 
 export default function MobileMenu() {
   const t = useTranslations("Home.Navbar");
+  const airportT = useTranslations("Airports");
   const { open, setOpen } = useMenu();
   const [openId, setOpenId] = useState(null);
   const [countries, setCountries] = useState([]);
@@ -104,13 +122,7 @@ export default function MobileMenu() {
 
   const close = () => setOpen(false);
 
-  const services = [
-    { href: "/services/airport-transfer", label: t("Dropdown_services.item1") },
-    { href: "/services/hourly-chauffeur", label: t("Dropdown_services.item2") },
-    { href: "/services/private-chauffeur", label: t("Dropdown_services.item3") },
-    { href: "/services/luxury-vtc", label: t("Dropdown_services.item4") },
-    { href: "/services/wedding-chauffeur", label: t("Dropdown_services.item5") },
-  ];
+  const services = getServicesNavigation(t, airportT);
 
   const destinations = countries.map((country) => ({
     href: `/${country.slug}`,

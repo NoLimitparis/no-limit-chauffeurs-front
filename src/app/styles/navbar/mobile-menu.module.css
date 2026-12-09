@@ -115,6 +115,24 @@
   color: #ffffffd9;
 }
 
+.nestedItem {
+  width: 100%;
+}
+
+.nestedButton {
+  font-size: 17px;
+  color: #ffffffd9;
+}
+
+.nestedItem .subMenuOpen {
+  margin-top: 0;
+  padding: 6px 12px;
+}
+
+.nestedItem .subMenu li a {
+  text-align: center;
+}
+
 @keyframes unfold {
   from {
     opacity: 0;
