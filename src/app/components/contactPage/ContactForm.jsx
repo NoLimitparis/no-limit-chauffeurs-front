@@ -9,6 +9,7 @@ import { useState } from "react";
 import { usePopUp } from "@/app/contexts/FormPopUpContext";
 import PhoneInput from "./PhoneInput";
 import VehicleSelect from "./VehicleSelect";
+import BookingSelect from "./BookingSelect";
 import { startOfDay, format } from "date-fns";
 import { Link } from "@/i18n/nvavigation";
 import cgv from "@/app/lib/legal/cgv-version.json";
@@ -28,6 +29,12 @@ const montserrat = Montserrat({
 export default function ContactForm({ vehicles }) {
   const t = useTranslations("ContactPage");
   const { setIsOpenPopUp } = usePopUp();
+  const serviceOptions = [
+    { value: "Airport transfer", label: t("service_options.airport_transfer") },
+    { value: "Hourly chauffeur service", label: t("service_options.hourly_chauffeur") },
+    { value: "Private chauffeur", label: t("service_options.private_chauffeur") },
+    { value: "Wedding chauffeur", label: t("service_options.wedding_chauffeur") },
+  ];
 
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
@@ -37,7 +44,9 @@ export default function ContactForm({ vehicles }) {
   const [arrivalLocation, setArrivalLocation] = useState("");
   const [trainNumber, setTrainNumber] = useState("");
   const [numberOfPassengers, setNumberOfPassengers] = useState(1);
+  const [serviceType, setServiceType] = useState("");
   const [vehicleType, setVehicleType] = useState("");
+  const validService = serviceOptions.some((option) => option.value === serviceType);
   const [details, setDetails] = useState("");
   const [accepted, setAccepted] = useState(false);
   const [loading, setLoading] = useState(false);
@@ -49,6 +58,10 @@ export default function ContactForm({ vehicles }) {
     setError(null);
     if (!accepted) {
       setError(t("Errors.required_cgv"));
+      return;
+    }
+    if (!validService) {
+      setError(t("Errors.required_service"));
       return;
     }
     if (!vehicles.includes(vehicleType)) {
@@ -74,6 +87,7 @@ export default function ContactForm({ vehicles }) {
           lieu_arrivee: arrivalLocation,
           numero_train_vol: trainNumber,
           nombre_passagers: Number(numberOfPassengers),
+          type_service: serviceType,
           modele_vehicule: vehicleType,
           details,
           cgvAccepted: accepted,
@@ -100,6 +114,7 @@ export default function ContactForm({ vehicles }) {
         setArrivalLocation("");
         setTrainNumber("");
         setNumberOfPassengers(1);
+        setServiceType("");
         setVehicleType("");
         setDetails("");
         setAccepted(false);
@@ -169,6 +184,15 @@ export default function ContactForm({ vehicles }) {
             label={t("label_passengers")}
             required
           />
+          <BookingSelect
+            id="booking-service"
+            label={t("label_service_type")}
+            placeholder={t("service_placeholder")}
+            options={serviceOptions}
+            value={serviceType}
+            onChange={(e) => setServiceType(e.target.value)}
+            disabled={loading}
+          />
           <VehicleSelect
             vehicles={vehicles}
             value={vehicleType}
@@ -205,7 +229,7 @@ export default function ContactForm({ vehicles }) {
           <div className={styles.buttonContainer}>
             <button
               type="submit"
-              disabled={!accepted || !vehicles.includes(vehicleType) || loading}
+              disabled={!accepted || !validService || !vehicles.includes(vehicleType) || loading}
               className={`${styles.buttonSubmit} ${montserrat.className}`}
             >
               <div className={styles.overlay}></div>
