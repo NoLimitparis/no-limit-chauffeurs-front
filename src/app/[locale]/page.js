@@ -1,5 +1,6 @@
 import Hero from "../components/hero/Hero";
 import { getTranslations } from "next-intl/server";
+import Partners from "../components/partners/Partners";
 import Services from "../components/services/Services";
 import { getLocale } from "next-intl/server";
 import AboutUs from "../components/about/AboutUs";
@@ -36,6 +37,7 @@ export default async function Home() {
       <JsonLd data={jsonLd} />
       <main>
         <Hero />
+        <Partners />
         <Services />
         <AboutUs />
         <Safety />
