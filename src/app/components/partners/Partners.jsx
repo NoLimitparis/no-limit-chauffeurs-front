@@ -2,15 +2,8 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
-import { Noto_Serif_Display } from "next/font/google";
 import Image from "next/image";
 import styles from "@/app/styles/partners/partners.module.css";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["400"],
-  preload: false,
-});
 
 const partners = [
   { src: "/partners/dorchester-collection.svg", name: "Dorchester Collection", width: 16000, height: 1734 },
@@ -52,33 +45,27 @@ export default function Partners() {
   const [paused, setPaused] = useState(false);
 
   return (
-    <section className={styles.partners} aria-labelledby="partners-title">
-      <div className={styles.heading}>
-        <h2 id="partners-title" className={noto.className}>
-          <i>{t("title")}</i>
-        </h2>
-        <span className={styles.separator} aria-hidden="true" />
-        <button
-          type="button"
-          className={styles.pauseButton}
-          onClick={() => setPaused((value) => !value)}
-          aria-label={t(paused ? "play" : "pause")}
-        >
-          <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
-            {paused ? (
-              <path d="M3 1.5 10 6 3 10.5Z" />
-            ) : (
-              <path d="M2.5 1.5h2v9h-2zm5 0h2v9h-2z" />
-            )}
-          </svg>
-        </button>
-      </div>
+    <section className={styles.partners} aria-label={t("title")}>
       <div className={styles.marquee}>
         <div className={styles.track} data-paused={paused}>
           <PartnerGroup />
           <PartnerGroup clone />
         </div>
       </div>
+      <button
+        type="button"
+        className={styles.pauseButton}
+        onClick={() => setPaused((value) => !value)}
+        aria-label={t(paused ? "play" : "pause")}
+      >
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
+          {paused ? (
+            <path d="M3 1.5 10 6 3 10.5Z" />
+          ) : (
+            <path d="M2.5 1.5h2v9h-2zm5 0h2v9h-2z" />
+          )}
+        </svg>
+      </button>
     </section>
   );
 }
