@@ -15,3 +15,41 @@
     border-radius: 15px;
   }
 }
+
+.vehicleSelect {
+  appearance: none;
+  box-sizing: border-box;
+  width: 294px;
+  max-width: 100%;
+  height: 47px;
+  padding: 0 34px 0 12px;
+  border: 2px solid #fff;
+  border-radius: 15px;
+  background: #00000080 url("/contactPage/arrow_down_phone.svg") no-repeat right 14px center;
+  font: inherit;
+  font-size: 15px;
+  color: #fff;
+  color-scheme: dark;
+  cursor: pointer;
+}
+
+.vehicleSelect option {
+  background: #222;
+  color: #fff;
+}
+
+.vehicleSelect:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.vehicleSelect:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.vehicleUnavailable {
+  max-width: 294px;
+  font-size: 13px;
+  line-height: 1.5;
+}

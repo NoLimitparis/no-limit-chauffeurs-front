@@ -8,6 +8,7 @@ import DateInput from "./DateInput";
 import { useState } from "react";
 import { usePopUp } from "@/app/contexts/FormPopUpContext";
 import PhoneInput from "./PhoneInput";
+import VehicleSelect from "./VehicleSelect";
 import { startOfDay, format } from "date-fns";
 import { Link } from "@/i18n/nvavigation";
 import cgv from "@/app/lib/legal/cgv-version.json";
@@ -24,7 +25,7 @@ const montserrat = Montserrat({
   preload: false,
 });
 
-export default function ContactForm() {
+export default function ContactForm({ vehicles }) {
   const t = useTranslations("ContactPage");
   const { setIsOpenPopUp } = usePopUp();
 
@@ -48,6 +49,10 @@ export default function ContactForm() {
     setError(null);
     if (!accepted) {
       setError(t("Errors.required_cgv"));
+      return;
+    }
+    if (!vehicles.includes(vehicleType)) {
+      setError(t("Errors.required_vehicle"));
       return;
     }
     setLoading(true);
@@ -164,12 +169,11 @@ export default function ContactForm() {
             label={t("label_passengers")}
             required
           />
-          <Input
+          <VehicleSelect
+            vehicles={vehicles}
             value={vehicleType}
             onChange={(e) => setVehicleType(e.target.value)}
-            type={"text"}
-            label={t("label_vehicle_type")}
-            required
+            disabled={loading}
           />
           <div className={`${styles.textArea} ${montserrat.className}`}>
             <span>{t("label_additional_details")}</span>
@@ -203,7 +207,7 @@ export default function ContactForm() {
           <div className={styles.buttonContainer}>
             <button
               type="submit"
-              disabled={!accepted || loading}
+              disabled={!accepted || !vehicles.includes(vehicleType) || loading}
               className={`${styles.buttonSubmit} ${montserrat.className}`}
             >
               <div className={styles.overlay}></div>
