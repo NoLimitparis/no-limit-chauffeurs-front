@@ -22,7 +22,7 @@ export default async function MobileButton() {
         </div>
         <Link href={"https://wa.link/capvtd"} target="_blank">
           <Image
-            src={"/navbar/whatsapp.svg"}
+            src={"/navbar/whatsapp-green.svg"}
             width={45}
             height={45}
             alt="WhatsApp logo"
