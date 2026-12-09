@@ -89,3 +89,56 @@
     padding: 20px 25px;
   }
 }
+
+.cgvConsent {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.cgvLabel {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+}
+.cgvLabel input {
+  flex: 0 0 auto;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  accent-color: #fff;
+  cursor: pointer;
+}
+.cgvLabel input:focus-visible, .cgvLinks a:focus-visible, .buttonSubmit:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+.cgvLinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  margin-left: 32px;
+}
+.cgvLinks a { color: #fff; text-underline-offset: 3px; }
+.cgvDownload {
+  display: inline-block;
+  padding: 7px 16px;
+  border: 1px solid #fff;
+  border-radius: 40px;
+  text-decoration: none;
+}
+.cgvDownload:hover { background: #fff; color: #111; }
+.cgvNotice { font-size: 13px; margin-left: 32px; color: #eee; }
+.buttonSubmit:disabled {
+  opacity: .48;
+  cursor: not-allowed;
+}
+@media (max-width: 480px) {
+  .cgvLinks, .cgvNotice { margin-left: 0; }
+}

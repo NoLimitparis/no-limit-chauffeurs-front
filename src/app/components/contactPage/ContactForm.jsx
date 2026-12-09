@@ -9,6 +9,8 @@ import { useState } from "react";
 import { usePopUp } from "@/app/contexts/FormPopUpContext";
 import PhoneInput from "./PhoneInput";
 import { startOfDay, format } from "date-fns";
+import { Link } from "@/i18n/nvavigation";
+import cgv from "@/app/lib/legal/cgv-version.json";
 
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
@@ -24,7 +26,7 @@ const montserrat = Montserrat({
 
 export default function ContactForm() {
   const t = useTranslations("ContactPage");
-  const { setIsOpenPopUp, isOpenPopUp } = usePopUp();
+  const { setIsOpenPopUp } = usePopUp();
 
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
@@ -36,11 +38,18 @@ export default function ContactForm() {
   const [numberOfPassengers, setNumberOfPassengers] = useState(1);
   const [vehicleType, setVehicleType] = useState("");
   const [details, setDetails] = useState("");
+  const [accepted, setAccepted] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    if (loading) return;
+    setError(null);
+    if (!accepted) {
+      setError(t("Errors.required_cgv"));
+      return;
+    }
     setLoading(true);
 
     const strapiUrl =
@@ -62,6 +71,9 @@ export default function ContactForm() {
           nombre_passagers: Number(numberOfPassengers),
           modele_vehicule: vehicleType,
           details,
+          cgvAccepted: accepted,
+          cgvVersion: cgv.version,
+          cgvSha256: cgv.sha256,
         };
 
         const res = await fetch(`${strapiUrl}/api/messages`, {
@@ -85,12 +97,13 @@ export default function ContactForm() {
         setNumberOfPassengers(1);
         setVehicleType("");
         setDetails("");
+        setAccepted(false);
+        setIsOpenPopUp(true);
       } catch (error) {
         console.error("Submit error:", error);
+        setError(t("Errors.submit_failed"));
       } finally {
         setLoading(false);
-        setIsOpenPopUp(true);
-        error && setError(null);
       }
     }
   };
@@ -125,7 +138,7 @@ export default function ContactForm() {
           />
           <DateInput
             selected={selectedDate}
-            onChange={(date) => setSelectedDate(startOfDay(date))}
+            onChange={(date) => setSelectedDate(date ? startOfDay(date) : null)}
             label={t("label_departure_date")}
           />
           <Input
@@ -165,15 +178,39 @@ export default function ContactForm() {
               onChange={(e) => setDetails(e.target.value)}
             />
           </div>
+          <div className={`${styles.cgvConsent} ${montserrat.className}`}>
+            <label className={styles.cgvLabel}>
+              <input
+                type="checkbox"
+                checked={accepted}
+                onChange={(e) => setAccepted(e.target.checked)}
+                required
+                disabled={loading}
+                aria-describedby="cgv-notice"
+              />
+              <span>{t("cgv.accept")}</span>
+            </label>
+            <div className={styles.cgvLinks}>
+              <Link href="/general-terms-and-conditions-of-sale" target="_blank" rel="noopener noreferrer">
+                {t("cgv.view")}
+              </Link>
+              <a className={styles.cgvDownload} href={`/legal/${cgv.filename}`} download>
+                {t("cgv.download")}
+              </a>
+            </div>
+            <p id="cgv-notice" className={styles.cgvNotice}>{t("cgv.notice")}</p>
+          </div>
           <div className={styles.buttonContainer}>
             <button
+              type="submit"
+              disabled={!accepted || loading}
               className={`${styles.buttonSubmit} ${montserrat.className}`}
             >
               <div className={styles.overlay}></div>
               {loading ? t("button_loading") : t("button_send")}
             </button>
           </div>
-          {error && <p className={montserrat.className}>{error}</p>}
+          {error && <p role="alert" className={montserrat.className}>{error}</p>}
         </form>
       </div>
     </div>

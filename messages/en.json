@@ -251,7 +251,8 @@
           "title": "Terms and conditions <br></br> & Privacy policy",
           "link1": "Termes and conditions of use",
           "link2": "Personal Data Protection Policy",
-          "link3": "Sitemap"
+          "link3": "Sitemap",
+          "link4": "General Terms and Conditions of Sale"
         },
 
         "contact": {
@@ -321,8 +322,16 @@
     "phone_no_result": "No country found",
     "phone_invalid": "Please check this phone number.",
 
+    "cgv": {
+      "accept": "I have read and accept the General Terms and Conditions of Sale.",
+      "view": "Read the terms of sale (opens in a new tab)",
+      "download": "Download PDF",
+      "notice": "Version 3 · effective 9 December 2026. We record your acceptance time, the applicable version and your IP address as evidence of acceptance."
+    },
     "Errors": {
-      "required_date": "Date is required"
+      "required_date": "Date is required",
+      "required_cgv": "You must accept the terms of sale before submitting.",
+      "submit_failed": "We could not submit your request. Please check your information and try again. If the terms have changed, reload the page and accept the current version."
     },
 
     "PopUp": {
@@ -807,6 +816,14 @@
     }
   },
 
+  "SalesTerms": {
+    "metadata": {
+      "title": "General Terms and Conditions of Sale | No Limit Chauffeur",
+      "description": "Read No Limit Chauffeur’s General Terms and Conditions of Sale, Version 3, effective 9 December 2026."
+    },
+    "download": "Download PDF",
+    "translation": "English translation"
+  },
   "TermsAndConditions": {
     "metadata": {
       "title": "No Limit Chauffeur - Terms and conditions",

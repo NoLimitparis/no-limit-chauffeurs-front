@@ -28,3 +28,13 @@ export function sitemapPageJsonLd() {
     breadcrumbNode(path, [{ name: "Sitemap", path }]),
   );
 }
+
+
+export async function salesTermsJsonLd() {
+  const t = await getTranslations("SalesTerms.metadata");
+  const path = "/en/general-terms-and-conditions-of-sale";
+  return graph(
+    webPageNode({ path, name: t("title"), description: t("description") }),
+    breadcrumbNode(path, [{ name: "General Terms and Conditions of Sale", path }]),
+  );
+}

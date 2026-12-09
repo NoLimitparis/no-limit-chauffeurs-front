@@ -117,6 +117,10 @@ export default async function sitemap() {
         lastModified: new Date(),
       },
       {
+        url: `${SITE_URL}/${locale}/general-terms-and-conditions-of-sale`,
+        lastModified: new Date("2026-12-09"),
+      },
+      {
         url: `${SITE_URL}/${locale}/terms-and-conditions`,
         lastModified: new Date(),
       },

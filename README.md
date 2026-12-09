@@ -34,3 +34,13 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## General Terms and Conditions of Sale
+
+The full English translation is in `src/app/lib/legal/cgv-v3-en.json`.
+The versioned PDF in `public/legal/` is also stored in the Strapi repository;
+its SHA-256 and version in both `cgv-version.json` manifests must match.
+The form sends explicit consent and this exact version/hash. Strapi owns
+the acceptance timestamp and IP. Deploy the matching backend and frontend
+in the same release window. Keep old PDF files for auditability and never
+overwrite a versioned PDF when revising the terms.

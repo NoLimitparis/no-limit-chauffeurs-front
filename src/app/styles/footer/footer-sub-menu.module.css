@@ -78,7 +78,7 @@
   }
 }
 
-button:hover {
+.contact button:hover {
   background: #000;
   border: 1px solid #fff;
 

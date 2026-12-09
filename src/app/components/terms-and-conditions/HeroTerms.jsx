@@ -15,13 +15,13 @@ const montserrat = Montserrat({
   preload: false,
 });
 
-export default async function HeroTerms() {
+export default async function HeroTerms({ title }) {
   const t = await getTranslations("TermsAndConditions.Hero");
 
   return (
     <div className={styles.hero}>
       <div className={styles.title}>
-        <h1 className={noto.className}>{t("title")}</h1>
+        <h1 className={noto.className}>{title ?? t("title")}</h1>
       </div>
     </div>
   );
