@@ -95,8 +95,8 @@ export default function Navbar() {
               })}
             </div>
           </li>
-          <li className={styles.pricingMenu}>
-            <Link href={"/pricing"}>{t("menu_item3")}</Link>
+          <li className={styles.toursMenu}>
+            <Link href={"/tours"}>{t("menu_item3")}</Link>
           </li>
           <li className={styles.servicesMenu}>
             {t("menu_item2")}

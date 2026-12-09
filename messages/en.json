@@ -14,7 +14,7 @@
     "Navbar": {
       "menu_item1": "Our services",
       "menu_item2": "For Professionals",
-      "menu_item3": "Pricing",
+      "menu_item3": "Our private tours",
       "menu_item4": "Our destinations",
       "contact_button": "Contact us",
       "mobile_menu_label": "Main menu",
@@ -147,6 +147,7 @@
 
     "Fleet": {
       "title": "Our fleet of luxury cars",
+      "pricing_button": "Discover our prices",
       "alt_icon_places": "Icon representing a passenger",
       "alt_icon_bagages": "Icon representing a piece of luggage"
     },

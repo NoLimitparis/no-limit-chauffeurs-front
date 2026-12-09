@@ -1,7 +1,7 @@
 import styles from "@/app/styles/contact/contact.module.css";
 import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import { getTranslations } from "next-intl/server";
-import { Link } from "@/i18n/nvavigation";
+import CtaButton from "@/app/components/layout/CtaButton";
 
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
@@ -54,10 +54,7 @@ export default async function Contact({ variant, finalData }) {
         </h2>
         <div className={styles.separator}></div>
         <p className={montserrat.className}>{paragraph}</p>
-        <div className={`${styles.ctaButton} ${montserrat.className}`}>
-          <div className={styles.overlayButton}></div>
-          <Link href={"/contact"}>{t("button_cta")}</Link>
-        </div>
+        <CtaButton href="/contact">{t("button_cta")}</CtaButton>
       </div>
     </section>
   );

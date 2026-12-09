@@ -148,7 +148,7 @@ export default function MobileMenu() {
           setOpenId={setOpenId}
           onNavigate={close}
         />
-        <Link className={styles.topLink} onClick={close} href={"/pricing"}>
+        <Link className={styles.topLink} onClick={close} href={"/tours"}>
           {t("menu_item3")}
         </Link>
         <Dropdown
