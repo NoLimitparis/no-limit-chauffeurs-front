@@ -1,0 +1,41 @@
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: calc(100% - 10px);
+  background: #000;
+  color: #fff;
+  padding: 12px 18.5px;
+  position: relative;
+  border-radius: 40px;
+  border: 1px solid #fff;
+  font-weight: 600;
+  font-size: 18px;
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.ctaButton:hover {
+  background: #fff;
+  color: #000;
+  border-color: #000;
+}
+
+.ctaButton:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 4px;
+}
+
+.overlayButton {
+  position: absolute;
+  z-index: 100;
+  width: 95%;
+  height: 50%;
+  border-right: 1px solid #000;
+  border-bottom: 1px solid #000;
+  border-bottom-right-radius: 34px;
+  right: -5px;
+  top: calc(50% + 5px);
+  pointer-events: none;
+}

@@ -74,7 +74,7 @@
   position: relative;
 }
 
-.pricingMenu {
+.toursMenu {
   a {
     display: flex;
     align-items: center;
@@ -162,7 +162,7 @@
   display: none;
 }
 
-@media screen and (max-width: 1420px) {
+@media screen and (max-width: 1600px) {
   .logoMenuContainer {
     ul {
       width: auto;
