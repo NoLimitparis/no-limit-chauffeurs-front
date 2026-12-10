@@ -13,19 +13,13 @@ const partners = [
   { src: "/partners/nexus-exclusive-solutions.webp", name: "Nexus Exclusive Solutions", width: 1928, height: 281 },
   { src: "/partners/monaco-circuit.svg", name: "Circuit de Monaco", width: 184282, height: 60000 },
   { src: "/partners/monaco-yacht-show.webp", name: "Monaco Yacht Show", width: 378, height: 199 },
-  { src: "/partners/virtuoso-member.webp", name: "Virtuoso Member", width: 163, height: 74 },
-  { src: "/partners/santa-barbara-travel-bureau.webp", name: "Santa Barbara Travel Bureau", width: 312, height: 87 },
-  { src: "/partners/national-limousine-association.webp", name: "National Limousine Association", width: 291, height: 82 },
-  { src: "/partners/paris-air-show.webp", name: "Paris Air Show – Paris Le Bourget", width: 253, height: 120, scale: 1.3 },
-  { src: "/partners/f1-gran-premio-ditalia-monza.webp", name: "Formula 1 Gran Premio d'Italia – Monza", width: 763, height: 201, scale: 1.45 },
-  { src: "/partners/f1-gran-premio-espana-madrid.webp", name: "Formula 1 Gran Premio de España – Madrid", width: 673, height: 177, scale: 1.45 },
 ];
 
 function PartnerGroup({ clone = false }) {
   // Repeat the sequence inside each segment to keep wider screens filled.
   return (
     <ul className={`${styles.group} ${clone ? styles.clone : ""}`} aria-hidden={clone || undefined}>
-      {[...partners, ...partners].map(({ src, name, width, height, scale }, index) => {
+      {[...partners, ...partners].map(({ src, name, width, height }, index) => {
         const duplicate = index >= partners.length;
         return (
           <li
@@ -41,8 +35,6 @@ function PartnerGroup({ clone = false }) {
               loading="eager"
               unoptimized
               className={styles.logo}
-              // Thin, wide logos (event badges) are shown a little taller to stay readable.
-              style={scale ? { height: `calc(var(--logo-height) * ${scale})` } : undefined}
             />
           </li>
         );

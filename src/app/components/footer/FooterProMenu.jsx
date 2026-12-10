@@ -37,11 +37,6 @@ export default async function FooterProMenu() {
           {t("li_conciergeries")}
         </Link>
       </li>
-      <li>
-        <Link href={"/services/armored-vehicles"}>
-          {t("li_embassies")}
-        </Link>
-      </li>
     </ul>
   );
 }

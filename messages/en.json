@@ -24,8 +24,7 @@
         "item2": "Hourly chauffeur service",
         "item3": "Private chauffeur",
         "item4": "Limousine service",
-        "item5": "Wedding chauffeur",
-        "item6": "Armored vehicles"
+        "item5": "Wedding chauffeur"
       },
 
       "Dropdown_airports": {
@@ -44,13 +43,12 @@
         "item1": "Wedding planners",
         "item2": "Event organizers",
         "item3": "Travel agencies",
-        "item4": "Conciergeries",
-        "item5": "Embassies & security teams"
+        "item4": "Conciergeries"
       }
     },
 
     "Hero": {
-      "title": "Luxury Chauffeur Service in Paris",
+      "title": "Luxury transportation",
       "subtitle": "designed around people"
     },
 
@@ -127,16 +125,6 @@
         "alt": "Wedding chauffeur icon with wedding rings and a heart",
         "button_cta": "Wedding chauffeur service",
         "button_cta_city": "Wedding chauffeur service in {cityName}"
-      },
-
-      "ArmoredVehicles": {
-        "title": "Armored vehicles",
-        "description_pricing": "Certified armored cars from B6 to VR10 protection, with a chauffeur trained in executive protection driving. Daily rates from 3 947 € VAT included for 12 hours of disposal, 200 km included.",
-        "description": "Certified armored cars from B6 to VR10 protection, driven by chauffeurs trained in executive protection, for heads of state, executives and high-profile families.",
-        "description_country": "Travel in {country} in a certified armored car, from B6 to VR10 protection, driven by a chauffeur trained in executive protection.",
-        "description_city": "Travel in {cityName} in a certified armored car, from B6 to VR10 protection, driven by a chauffeur trained in executive protection.",
-        "alt": "Armored vehicle icon with a shield and a sedan",
-        "button_cta": "Armored vehicles"
       }
     },
 
@@ -221,11 +209,7 @@
       "title_conciergeries": "Conciergeries",
       "description_conciergeries": "Trust our team to deliver discreet, flexible chauffeur services that extend the standards of your concierge experience and meet the expectations of your most demanding clients.",
       "description_conciergeries_city": "Trust our team to provide discreet, flexible chauffeur services that elevate your concierge offering and meet the expectations of your most demanding guests in {cityName}.",
-      "button_text_conciergeries": "for conciergeries",
-      "title_embassies": "Embassies & security teams",
-      "description_embassies": "Armored vehicles from B6 to VR10 with chauffeurs trained in executive protection, for embassies, diplomatic delegations and close-protection teams, in complete confidentiality.",
-      "description_embassies_city": "Armored vehicles from B6 to VR10 with chauffeurs trained in executive protection, for embassies, delegations and close-protection teams in {cityName}.",
-      "button_text_embassies": "for embassies"
+      "button_text_conciergeries": "for conciergeries"
     },
 
     "Contact": {
@@ -246,15 +230,13 @@
         "li_private_chauffeur": "Private chauffeur",
         "li_luxury_vtc": "Limousine service",
         "li_wedding_chauffeur": "Wedding chauffeur",
-        "li_armored_vehicles": "Armored vehicles",
         "title_destinations": "Our destinations",
 
         "title_pro": "For professionals",
         "li_wedding_planners": "Wedding planners",
         "li_event_organizers": "Event organizers",
         "li_travel_agencies": "Travel agencies",
-        "li_conciergeries": "Conciergeries",
-        "li_embassies": "Embassies & security teams"
+        "li_conciergeries": "Conciergeries"
       },
 
       "subMenu": {
@@ -373,12 +355,6 @@
   },
 
   "PricingPage": {
-    "Downloads": {
-      "label": "Prefer to keep our rates at hand?",
-      "full_title": "Download the full rate card",
-      "alps_title": "Alps winter rate card",
-      "format": "PDF · in French · VAT included"
-    },
     "metatitle": "Chauffeur Service Pricing in Europe | No Limit Chauffeur",
     "metadescription": "Starting prices for airport transfers and hourly chauffeur service in Paris, the French Riviera, the Alps, Switzerland, Spain, Italy and the United Kingdom. VAT included.",
     "title": "Our pricing",
@@ -423,13 +399,6 @@
   },
 
   "Services": {
-    "Armored_Vehicles": {
-      "metadata": {
-        "metatitle": "Armored Car with Chauffeur in Paris & Europe – B6 to VR10",
-        "metadescription": "Armored cars with security-trained chauffeurs for embassies, delegations and executives in Paris and across Europe: 6 certified vehicles from B6 to VR10. Quote 24/7.",
-        "breadcrumb": "Armored vehicles"
-      }
-    },
     "Airport-transfer": {
       "metadata": {
         "metatitle": "Airport Transfer – Luxury Car & Private Driver",
