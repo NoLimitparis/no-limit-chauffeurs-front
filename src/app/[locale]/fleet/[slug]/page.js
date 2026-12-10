@@ -41,10 +41,6 @@ const WHATSAPP = "https://wa.link/capvtd";
 // Keep "S-Class", "E-Class"… on one line (non-breaking hyphen).
 const keepTogether = (name) => name.replace(/-Class/g, "\u2011Class");
 
-export function generateStaticParams() {
-  return VEHICLE_PAGES.map(({ slug }) => ({ slug }));
-}
-
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const page = getVehiclePage(slug);
