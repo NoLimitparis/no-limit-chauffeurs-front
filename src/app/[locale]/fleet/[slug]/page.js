@@ -85,7 +85,7 @@ export default async function VehiclePage({ params }) {
   const minHours = rateVehicle ? minimumHours({}, rateVehicle) : null;
   const photos = [
     { src: data.image, alt: `${page.name} with chauffeur, No Limit Chauffeur` },
-    ...page.gallery.map((src, i) => ({ src, alt: `${page.name}, photo ${i + 2}` })),
+    ...page.gallery,
   ];
   const others = VEHICLE_PAGES.filter((v) => v.slug !== slug);
 

@@ -1,7 +1,8 @@
 // Vehicle detail pages (/fleet/{slug}): one page per vehicle of the fleet.
 // Photo, seats, luggage and short description come from Strapi (/api/vehicles),
 // with the values below as a fallback. Prices come from the rate card (pricing/rates.js).
-// To add interior photos: put them in /public/fleet/{slug}/ and list them in `gallery`.
+// To add interior photos: put them in /public/fleet/{slug}/ and list them in `gallery` ({ src, alt }).
+// Current interior photos: Unsplash (free licence, commercial use allowed).
 import { COUNTRIES } from "@/app/lib/pricing/rates";
 
 const API_URL = (process.env.NEXT_PUBLIC_API_URL || "https://wise-treasure-6a6758646d.strapiapp.com").replace(/\/$/, "");
@@ -20,7 +21,11 @@ export const VEHICLE_PAGES = [
     idealFor: ["Business meetings and roadshows", "Airport and station transfers", "Evenings, dinners and events", "VIP guests and executives"],
     fallback: { seats: 3, luggage: 2, image: `${MEDIA}/mercedes_class_s_737aad6f29.avif` },
     equipment: ["Generous rear legroom", "Quiet, insulated cabin", "Climate control", "Luggage space for your stay", "Professional chauffeur"],
-    gallery: [],
+    gallery: [
+      { src: "/fleet/mercedes-s-class/interieur-ambiance.webp", alt: "Mercedes-Benz S-Class cabin with ambient lighting" },
+      { src: "/fleet/mercedes-s-class/portiere.webp", alt: "Mercedes-Benz S-Class door panel with Burmester speaker" },
+      { src: "/fleet/mercedes-s-class/tableau-de-bord.webp", alt: "Mercedes-Benz S-Class dashboard" },
+    ],
   },
   {
     slug: "mercedes-maybach",
@@ -34,7 +39,9 @@ export const VEHICLE_PAGES = [
     idealFor: ["VIP and celebrity transport", "Weddings and gala evenings", "Official visits and delegations", "Palace hotel guests"],
     fallback: { seats: 3, luggage: 2, image: `${MEDIA}/mercedes_maybach_d0c4f85bd8.avif` },
     equipment: ["Extended rear cabin with exceptional legroom", "Exceptionally quiet, refined interior", "Climate control", "Discreet, elegant arrival", "Professional chauffeur"],
-    gallery: [],
+    gallery: [
+      { src: "/fleet/mercedes-maybach/logo.webp", alt: "Maybach emblem" },
+    ],
   },
   {
     slug: "mercedes-e-class",
@@ -76,7 +83,10 @@ export const VEHICLE_PAGES = [
     idealFor: ["Long-distance journeys", "Ski resorts in the Alps", "Arrivals that make a statement", "Clients who prefer an SUV"],
     fallback: { seats: 3, luggage: 4, image: `${MEDIA}/range_rover_c61aba04af.avif` },
     equipment: ["Four-wheel drive", "High, commanding seating position", "Spacious boot", "Winter-ready for the Alps: snow tyres and chains on board", "Climate control", "Professional chauffeur"],
-    gallery: [],
+    gallery: [
+      { src: "/fleet/range-rover/interieur.webp", alt: "Range Rover interior with light leather seats" },
+      { src: "/fleet/range-rover/autobiography.webp", alt: "Range Rover Autobiography illuminated door sill" },
+    ],
   },
   {
     slug: "mercedes-sprinter",
