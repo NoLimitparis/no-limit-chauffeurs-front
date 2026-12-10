@@ -8,6 +8,7 @@ import {
   ARMORED_FLEET,
   ARMORED_PERIODS,
   formatEuro,
+  withVat,
 } from "@/app/lib/armored-vehicles/fleet";
 import styles from "@/app/styles/services-page/armored-vehicles.module.css";
 
@@ -46,18 +47,18 @@ export default function ArmoredFleet() {
                 <small>{car.detail}</small>
               </h3>
               <div className={styles.rates}>
-                <div className={styles.lab}>Daily rate · 12 hours disposal</div>
+                <div className={styles.lab}>Daily rate · 12 hours disposal · VAT incl.</div>
                 {car.rates.map((rate, i) => (
                   <div key={ARMORED_PERIODS[i]} className={styles.rate}>
                     <span>{ARMORED_PERIODS[i]}</span>
-                    <span className={styles.price}>{formatEuro(rate)}</span>
+                    <span className={styles.price}>{formatEuro(withVat(rate))}</span>
                   </div>
                 ))}
               </div>
               <div className={styles.extra}>
-                <div>Extra hour<b>{formatEuro(car.extraHour)}</b></div>
+                <div>Extra hour<b>{formatEuro(withVat(car.extraHour))}</b></div>
                 <div>Included<b>200 km/day</b></div>
-                <div>Extra km<b>{formatEuro(car.extraKm)}</b></div>
+                <div>Extra km<b>{formatEuro(withVat(car.extraKm, 2))}</b></div>
               </div>
               <Link href="/contact" className={styles.cardBtn}>
                 Book this vehicle

@@ -1,6 +1,8 @@
 // Armored fleet shown on /services/armored-vehicles (from the "Armored – Price list" brochure).
-// Rates are daily rates in euros for 12 hours of disposal, chauffeur included, 200 km per day included.
+// Rates are copied from the brochure EXCLUDING VAT (HT), in euros: daily rates for 12 hours of
+// disposal, chauffeur included, 200 km per day included.
 // rates: [1 to 3 days, 7 days, 30 days]; extraHour and extraKm in euros.
+// The page shows prices INCLUDING VAT (TTC): use withVat() before displaying.
 export const ARMORED_PERIODS = ["1 to 3 days", "7 days", "30 days"];
 
 export const ARMORED_FILTERS = [
@@ -20,6 +22,14 @@ export const ARMORED_FLEET = [
   { name: "Mercedes-Benz S 680 Guard", detail: "2025", level: "VR10", filter: "vr9", image: "s680-guard-2025", rates: [9889, 64900, 209000], extraHour: 242, extraKm: 5.5 },
 ];
 
-// "3 289 €", "1,65 €" — French number format, as in the brochure.
+export const VAT_RATE = 0.2;
+
+// HT -> TTC. Daily and hourly rates rounded to the euro, per-km rates to the cent.
+export const withVat = (ht, decimals = 0) => {
+  const factor = 10 ** decimals;
+  return Math.round(ht * (1 + VAT_RATE) * factor) / factor;
+};
+
+// "3 947 €", "1,65 €" — French number format, as in the brochure.
 export const formatEuro = (value) =>
   `${value.toLocaleString("fr-FR", { minimumFractionDigits: Number.isInteger(value) ? 0 : 2 }).replace(/ | /g, " ")} €`;

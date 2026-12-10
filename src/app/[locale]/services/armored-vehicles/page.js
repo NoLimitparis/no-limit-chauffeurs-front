@@ -4,7 +4,7 @@ import { Montserrat, Noto_Serif_Display } from "next/font/google";
 import { Link } from "@/i18n/nvavigation";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import ArmoredFleet from "@/app/components/armored-vehicles/ArmoredFleet";
-import { ARMORED_FLEET } from "@/app/lib/armored-vehicles/fleet";
+import { ARMORED_FLEET, withVat } from "@/app/lib/armored-vehicles/fleet";
 import styles from "@/app/styles/services-page/armored-vehicles.module.css";
 
 export const revalidate = 3600;
@@ -40,7 +40,7 @@ export async function generateMetadata() {
 async function armoredJsonLd(locale, t) {
   const base = process.env.NEXT_PUBLIC_BASE_URL ?? "https://nolimitchauffeur.com";
   const pageUrl = `${base}/${locale}${PATH}`;
-  const prices = ARMORED_FLEET.map((car) => car.rates[0]);
+  const prices = ARMORED_FLEET.map((car) => withVat(car.rates[0]));
 
   return {
     "@context": "https://schema.org",
@@ -61,6 +61,11 @@ async function armoredJsonLd(locale, t) {
           highPrice: Math.max(...prices),
           offerCount: ARMORED_FLEET.length,
           unitText: "day",
+          priceSpecification: {
+            "@type": "PriceSpecification",
+            priceCurrency: "EUR",
+            valueAddedTaxIncluded: true,
+          },
         },
       },
       {
@@ -127,8 +132,8 @@ export default async function ArmoredVehiclesPage() {
             <div className={styles.head}>
               <h2 className={noto.className}>Our armored fleet</h2>
               <p>
-                Daily rate based on 12 hours of disposal, chauffeur included. Choose the
-                protection level your security team requires.
+                Daily rate based on 12 hours of disposal, chauffeur included, VAT included.
+                Choose the protection level your security team requires.
               </p>
             </div>
             <ArmoredFleet />
@@ -192,7 +197,7 @@ export default async function ArmoredVehiclesPage() {
             <a href="https://wa.link/capvtd">WhatsApp</a>
           </p>
           <p className={styles.notes}>
-            Prices in euros. Daily rates for 12 hours of disposal with 200 km per day included.
+            Prices in euros, VAT included (20%). Daily rates for 12 hours of disposal with 200 km per day included.
             Extra hours, extra kilometres, chauffeur accommodation and catering are charged in
             addition. Vehicles subject to availability.
           </p>
