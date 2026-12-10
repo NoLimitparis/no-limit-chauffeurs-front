@@ -6,6 +6,7 @@ import PricingMileage from "@/app/components/pricing/PricingMileage";
 import PricingExplorer from "@/app/components/pricing/PricingExplorer";
 import Services from "@/app/components/services/Services";
 import PricingQuote from "@/app/components/pricing/PricingQuote";
+import { getPricingCityBackgrounds } from "@/app/lib/pricing/city-backgrounds";
 
 export const revalidate = 3600;
 
@@ -23,14 +24,18 @@ export async function generateMetadata() {
 }
 
 export default async function PricingPage() {
-  const jsonLd = await pricingJsonLd();
+  const locale = await getLocale();
+  const [jsonLd, backgrounds] = await Promise.all([
+    pricingJsonLd(),
+    getPricingCityBackgrounds(locale),
+  ]);
 
   return (
     <>
       <JsonLd data={jsonLd} />
       <main>
         <PricingHero />
-        <PricingExplorer />
+        <PricingExplorer backgrounds={backgrounds} />
         <PricingMileage />
         <Services variant="pricing" />
         <PricingQuote />

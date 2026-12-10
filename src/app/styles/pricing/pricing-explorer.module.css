@@ -6,8 +6,60 @@
 }
 
 .inner {
+  position: relative;
   max-width: 1280px;
   margin: 0 auto;
+}
+
+/* Photo of the selected city (same as its city page), behind the prices */
+.withPhoto {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.photo {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-position: center;
+  background-size: cover;
+  animation: photoIn 0.6s ease-in-out;
+}
+
+/* Darkens the photo so prices stay readable, then fades into the black of the next section */
+.photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.55) 0%,
+    rgba(0, 0, 0, 0.7) 45%,
+    rgba(0, 0, 0, 0.88) 80%,
+    #000 100%
+  );
+}
+
+.withPhoto .card {
+  background: linear-gradient(160deg, rgba(40, 40, 40, 0.72), rgba(10, 10, 10, 0.82));
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+@keyframes photoIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo {
+    animation: none;
+  }
 }
 
 .countries,

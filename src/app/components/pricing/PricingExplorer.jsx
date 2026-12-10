@@ -19,7 +19,7 @@ const montserrat = Montserrat({
   preload: false,
 });
 
-export default function PricingExplorer() {
+export default function PricingExplorer({ backgrounds = {} }) {
   const t = useTranslations("PricingPage");
   const [countryId, setCountryId] = useState(COUNTRIES[0].id);
   const [cityName, setCityName] = useState(COUNTRIES[0].cities[0].name);
@@ -33,8 +33,20 @@ export default function PricingExplorer() {
     setCityName(c.cities[0].name);
   };
 
+  const background = backgrounds[city.name];
+
   return (
-    <section className={`${styles.explorer} ${montserrat.className}`}>
+    <section
+      className={`${styles.explorer} ${background ? styles.withPhoto : ""} ${montserrat.className}`}
+    >
+      {background && (
+        <div
+          key={background}
+          className={styles.photo}
+          style={{ backgroundImage: `url(${background})` }}
+          aria-hidden="true"
+        />
+      )}
       <div className={styles.inner}>
         <div className={styles.countries} role="group" aria-label={t("country_label")}>
           {COUNTRIES.map((c) => (
