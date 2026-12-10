@@ -13,6 +13,8 @@ const partners = [
   { src: "/partners/nexus-exclusive-solutions.webp", name: "Nexus Exclusive Solutions", width: 1928, height: 281 },
   { src: "/partners/monaco-circuit.svg", name: "Circuit de Monaco", width: 184282, height: 60000 },
   { src: "/partners/monaco-yacht-show.webp", name: "Monaco Yacht Show", width: 378, height: 199 },
+  { src: "/partners/virtuoso-member.webp", name: "Virtuoso Member", width: 163, height: 74 },
+  { src: "/partners/santa-barbara-travel-bureau.webp", name: "Santa Barbara Travel Bureau", width: 312, height: 87 },
 ];
 
 function PartnerGroup({ clone = false }) {
