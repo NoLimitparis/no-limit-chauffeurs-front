@@ -95,10 +95,10 @@ export default async function ArmoredVehiclesPage() {
               <p className={styles.sub}>with a security-trained chauffeur</p>
               <Image className={styles.sep} src="/separator.svg" width={118} height={1} alt="" />
               <p className={styles.intro}>
-                For heads of state, executives, high-profile families and their security teams,
-                No Limit Chauffeur provides certified armored cars in Paris and across Europe.
-                Each vehicle comes with a chauffeur trained in executive protection driving, for
-                days, weeks or a full month.
+                For embassies, diplomatic delegations, heads of state, executives and their
+                security teams, No Limit Chauffeur provides certified armored cars in Paris and
+                across Europe. Each vehicle comes with a chauffeur trained in executive protection
+                driving, for days, weeks or a full month.
               </p>
               <div className={styles.ctas}>
                 <Link className={styles.btn} href="/contact">
@@ -157,6 +157,45 @@ export default async function ArmoredVehiclesPage() {
             <div>
               <h3>Paris, Europe and beyond</h3>
               <p>Missions across France and Europe through our network. Ask us for any destination.</p>
+            </div>
+          </div>
+        </section>
+
+        <section className={styles.embassies} id="embassies">
+          <div className={styles.in}>
+            <div className={styles.head}>
+              <h2 className={noto.className}>For embassies and security teams</h2>
+              <Image className={styles.sepCenter} src="/separator.svg" width={118} height={1} alt="" />
+              <p>
+                Official visits, delegations, summits or long stays: we work with embassies,
+                diplomatic missions and close-protection companies who need armored transport
+                they can rely on.
+              </p>
+            </div>
+            <ul className={styles.embassyList}>
+              <li>
+                <b>Official visits and delegations</b>
+                One vehicle or a full convoy, in Paris and across Europe, for a day or several
+                weeks.
+              </li>
+              <li>
+                <b>Strict confidentiality</b>
+                Itineraries, passenger names and schedules stay between your team and ours.
+              </li>
+              <li>
+                <b>Working with your protocol</b>
+                Our chauffeurs follow your security officers&apos; instructions and plan routes
+                with them.
+              </li>
+              <li>
+                <b>Weekly and monthly rates</b>
+                Long-term rates for missions and residences, with a single point of contact.
+              </li>
+            </ul>
+            <div className={styles.embassyCta}>
+              <Link className={styles.btn} href="/contact">
+                Contact our team for embassies
+              </Link>
             </div>
           </div>
         </section>

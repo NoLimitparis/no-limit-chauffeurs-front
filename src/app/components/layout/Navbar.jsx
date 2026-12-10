@@ -127,6 +127,11 @@ export default function Navbar() {
                   {t("Dropdown_professionals.item4")}
                 </Link>
               </p>
+              <p>
+                <Link href={"/services/armored-vehicles"}>
+                  {t("Dropdown_professionals.item5")}
+                </Link>
+              </p>
             </div>
           </li>
         </ul>

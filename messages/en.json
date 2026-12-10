@@ -44,7 +44,8 @@
         "item1": "Wedding planners",
         "item2": "Event organizers",
         "item3": "Travel agencies",
-        "item4": "Conciergeries"
+        "item4": "Conciergeries",
+        "item5": "Embassies & security teams"
       }
     },
 
@@ -220,7 +221,11 @@
       "title_conciergeries": "Conciergeries",
       "description_conciergeries": "Trust our team to deliver discreet, flexible chauffeur services that extend the standards of your concierge experience and meet the expectations of your most demanding clients.",
       "description_conciergeries_city": "Trust our team to provide discreet, flexible chauffeur services that elevate your concierge offering and meet the expectations of your most demanding guests in {cityName}.",
-      "button_text_conciergeries": "for conciergeries"
+      "button_text_conciergeries": "for conciergeries",
+      "title_embassies": "Embassies & security teams",
+      "description_embassies": "Armored vehicles from B6 to VR10 with chauffeurs trained in executive protection, for embassies, diplomatic delegations and close-protection teams, in complete confidentiality.",
+      "description_embassies_city": "Armored vehicles from B6 to VR10 with chauffeurs trained in executive protection, for embassies, delegations and close-protection teams in {cityName}.",
+      "button_text_embassies": "for embassies"
     },
 
     "Contact": {
@@ -248,7 +253,8 @@
         "li_wedding_planners": "Wedding planners",
         "li_event_organizers": "Event organizers",
         "li_travel_agencies": "Travel agencies",
-        "li_conciergeries": "Conciergeries"
+        "li_conciergeries": "Conciergeries",
+        "li_embassies": "Embassies & security teams"
       },
 
       "subMenu": {
@@ -414,7 +420,7 @@
     "Armored_Vehicles": {
       "metadata": {
         "metatitle": "Armored Car with Chauffeur in Paris & Europe – B6 to VR10",
-        "metadescription": "Rent an armored car with a security-trained chauffeur in Paris and across Europe: 6 certified vehicles from B6 to VR10, daily, weekly or monthly rates. Request a quote 24/7.",
+        "metadescription": "Armored cars with security-trained chauffeurs for embassies, delegations and executives in Paris and across Europe: 6 certified vehicles from B6 to VR10. Quote 24/7.",
         "breadcrumb": "Armored vehicles"
       }
     },
