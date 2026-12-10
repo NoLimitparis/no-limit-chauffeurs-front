@@ -34,5 +34,6 @@ export function getServicesNavigation(t, airportT) {
     { href: "/services/private-chauffeur", label: t("Dropdown_services.item3") },
     { href: "/services/luxury-vtc", label: t("Dropdown_services.item4") },
     { href: "/services/wedding-chauffeur", label: t("Dropdown_services.item5") },
+    { href: "/services/armored-vehicles", label: t("Dropdown_services.item6") },
   ];
 }

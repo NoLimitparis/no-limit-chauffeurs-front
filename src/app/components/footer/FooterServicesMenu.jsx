@@ -40,6 +40,11 @@ export default async function FooterServicesMenu() {
           {t("li_wedding_chauffeur")}
         </Link>
       </li>
+      <li>
+        <Link href={"/services/armored-vehicles"}>
+          {t("li_armored_vehicles")}
+        </Link>
+      </li>
     </ul>
   );
 }

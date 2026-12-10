@@ -154,6 +154,10 @@ export default async function sitemap() {
         lastModified: new Date(),
       },
       {
+        url: `${SITE_URL}/${locale}/services/armored-vehicles`,
+        lastModified: new Date(),
+      },
+      {
         url: `${SITE_URL}/${locale}/professionals/wedding-planners`,
         lastModified: new Date(),
       },

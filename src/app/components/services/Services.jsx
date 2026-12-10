@@ -204,6 +204,29 @@ export default async function Services({ variant, finalData }) {
                 : "/services/wedding-chauffeur"
             }
           />
+
+          <ServiceCard
+            icon={"/services/armored-vehicles.svg"}
+            width={130}
+            height={95}
+            alt={tCards("ArmoredVehicles.alt")}
+            title={tCards("ArmoredVehicles.title")}
+            description={
+              variant === "country"
+                ? tCards("ArmoredVehicles.description_country", {
+                    country: finalData.nom_pays,
+                  })
+                : variant === "city"
+                  ? tCards("ArmoredVehicles.description_city", {
+                      cityName: finalData.nom_ville,
+                    })
+                  : variant === "pricing"
+                    ? tCards("ArmoredVehicles.description_pricing")
+                    : tCards("ArmoredVehicles.description")
+            }
+            cta={tCards("ArmoredVehicles.button_cta")}
+            link={"/services/armored-vehicles"}
+          />
         </div>
       </div>
     </section>

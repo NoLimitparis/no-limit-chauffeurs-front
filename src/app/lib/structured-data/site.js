@@ -54,7 +54,7 @@ export const BUSINESS = {
   ],
 };
 
-// The five services, with their page paths.
+// The six services, with their page paths.
 export const SERVICES = {
   "airport-transfer": {
     name: "Airport Transfer",
@@ -75,5 +75,9 @@ export const SERVICES = {
   "wedding-chauffeur": {
     name: "Wedding Chauffeur",
     serviceType: "Wedding car with chauffeur",
+  },
+  "armored-vehicles": {
+    name: "Armored Vehicles with Chauffeur",
+    serviceType: "Armored car with security-trained chauffeur",
   },
 };

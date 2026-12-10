@@ -24,7 +24,8 @@
         "item2": "Hourly chauffeur service",
         "item3": "Private chauffeur",
         "item4": "Limousine service",
-        "item5": "Wedding chauffeur"
+        "item5": "Wedding chauffeur",
+        "item6": "Armored vehicles"
       },
 
       "Dropdown_airports": {
@@ -125,6 +126,16 @@
         "alt": "Wedding chauffeur icon with wedding rings and a heart",
         "button_cta": "Wedding chauffeur service",
         "button_cta_city": "Wedding chauffeur service in {cityName}"
+      },
+
+      "ArmoredVehicles": {
+        "title": "Armored vehicles",
+        "description_pricing": "Certified armored cars from B6 to VR10 protection, with a chauffeur trained in executive protection driving. Daily rates from 3 289 € for 12 hours of disposal, 200 km included.",
+        "description": "Certified armored cars from B6 to VR10 protection, driven by chauffeurs trained in executive protection, for heads of state, executives and high-profile families.",
+        "description_country": "Travel in {country} in a certified armored car, from B6 to VR10 protection, driven by a chauffeur trained in executive protection.",
+        "description_city": "Travel in {cityName} in a certified armored car, from B6 to VR10 protection, driven by a chauffeur trained in executive protection.",
+        "alt": "Armored vehicle icon with a shield and a sedan",
+        "button_cta": "Armored vehicles"
       }
     },
 
@@ -230,6 +241,7 @@
         "li_private_chauffeur": "Private chauffeur",
         "li_luxury_vtc": "Limousine service",
         "li_wedding_chauffeur": "Wedding chauffeur",
+        "li_armored_vehicles": "Armored vehicles",
         "title_destinations": "Our destinations",
 
         "title_pro": "For professionals",
@@ -399,6 +411,13 @@
   },
 
   "Services": {
+    "Armored_Vehicles": {
+      "metadata": {
+        "metatitle": "Armored Car with Chauffeur in Paris & Europe – B6 to VR10",
+        "metadescription": "Rent an armored car with a security-trained chauffeur in Paris and across Europe: 6 certified vehicles from B6 to VR10, daily, weekly or monthly rates. Request a quote 24/7.",
+        "breadcrumb": "Armored vehicles"
+      }
+    },
     "Airport-transfer": {
       "metadata": {
         "metatitle": "Airport Transfer – Luxury Car & Private Driver",
