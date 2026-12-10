@@ -171,6 +171,13 @@ export default async function VehiclePage({ params }) {
                   <li key={item}>{item}</li>
                 ))}
               </ul>
+              <h3 className={styles.onBoard}>On board</h3>
+              <ul>
+                {page.equipment.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+              <p className={styles.mayVary}>Equipment may vary from one vehicle to another. Tell us about any specific need when you book.</p>
             </div>
           </div>
         </section>
@@ -211,7 +218,6 @@ export default async function VehiclePage({ params }) {
             </div>
             <p className={styles.glanceNote}>
               Prices for Paris. Other cities and countries on our <Link href="/pricing">pricing page</Link>.
-              Equipment may vary from one vehicle to another: ask us for any specific need.
             </p>
             <PricingDownloads variant="quote" />
           </div>

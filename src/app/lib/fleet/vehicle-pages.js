@@ -19,6 +19,7 @@ export const VEHICLE_PAGES = [
       "The S-Class is the car our clients choose when every detail counts: a calm, spacious rear cabin to work, call or simply rest between two appointments, and the discreet presence of a professional chauffeur.",
     idealFor: ["Business meetings and roadshows", "Airport and station transfers", "Evenings, dinners and events", "VIP guests and executives"],
     fallback: { seats: 3, luggage: 2, image: `${MEDIA}/mercedes_class_s_737aad6f29.avif` },
+    equipment: ["Generous rear legroom", "Quiet, insulated cabin", "Climate control", "Luggage space for your stay", "Professional chauffeur"],
     gallery: [],
   },
   {
@@ -32,6 +33,7 @@ export const VEHICLE_PAGES = [
       "For the most demanding guests, the Maybach brings a level of refinement and silence that turns every journey into a private lounge. A natural choice for heads of delegation, celebrities and very special occasions.",
     idealFor: ["VIP and celebrity transport", "Weddings and gala evenings", "Official visits and delegations", "Palace hotel guests"],
     fallback: { seats: 3, luggage: 2, image: `${MEDIA}/mercedes_maybach_d0c4f85bd8.avif` },
+    equipment: ["Extended rear cabin with exceptional legroom", "Exceptionally quiet, refined interior", "Climate control", "Discreet, elegant arrival", "Professional chauffeur"],
     gallery: [],
   },
   {
@@ -45,6 +47,7 @@ export const VEHICLE_PAGES = [
       "The E-Class combines comfort and efficiency for city transfers and business trips. A refined choice for travellers who want a premium chauffeur service at the right price.",
     idealFor: ["Airport and station transfers", "Business trips in the city", "Hotel to meeting transfers", "Solo travellers and couples"],
     fallback: { seats: 3, luggage: 2, image: `${MEDIA}/mercedes_class_e_623d9a4449.avif` },
+    equipment: ["Comfortable rear seats", "Quiet, smooth ride", "Climate control", "Agile in city traffic", "Professional chauffeur"],
     gallery: [],
   },
   {
@@ -58,6 +61,7 @@ export const VEHICLE_PAGES = [
       "Spacious and versatile, the V-Class welcomes up to seven passengers and their luggage. Families, teams and small delegations travel together, in comfort, with room to relax.",
     idealFor: ["Families with luggage", "Small groups and teams", "Airport transfers with several suitcases", "Day trips and private tours"],
     fallback: { seats: 7, luggage: 7, image: `${MEDIA}/mercedes_class_v_dfdd5478d2.avif` },
+    equipment: ["Seven comfortable seats", "Large luggage space", "Wide sliding doors", "Climate control", "Professional chauffeur"],
     gallery: [],
   },
   {
@@ -71,6 +75,7 @@ export const VEHICLE_PAGES = [
       "Powerful and prestigious, the Range Rover is ideal for long-distance journeys and for making a statement on arrival. In winter, it is our vehicle of choice for the Alps.",
     idealFor: ["Long-distance journeys", "Ski resorts in the Alps", "Arrivals that make a statement", "Clients who prefer an SUV"],
     fallback: { seats: 3, luggage: 4, image: `${MEDIA}/range_rover_c61aba04af.avif` },
+    equipment: ["Four-wheel drive", "High, commanding seating position", "Spacious boot", "Winter-ready for the Alps: snow tyres and chains on board", "Climate control", "Professional chauffeur"],
     gallery: [],
   },
   {
@@ -84,6 +89,7 @@ export const VEHICLE_PAGES = [
       "Up to 19 passengers travel together with their luggage. The Sprinter is designed for corporate delegations, events and group transfers, with the same standard of service as our sedans.",
     idealFor: ["Corporate delegations", "Events and conferences", "Group airport transfers", "Weddings: transport for guests"],
     fallback: { seats: 19, luggage: 12, image: `${MEDIA}/Whats_App_Image_2026_03_24_at_14_35_34_f4c555afd2.avif` },
+    equipment: ["Up to 19 seats: the whole group travels together", "Space for up to 12 suitcases", "Climate control", "Professional chauffeur"],
     gallery: [],
   },
 ];

@@ -248,6 +248,17 @@
   }
 }
 
+.onBoard {
+  margin-top: 26px !important;
+}
+
+.mayVary {
+  margin: 16px 0 0 !important;
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+  color: var(--mute) !important;
+}
+
 /* At a glance */
 .glance {
   padding: 20px max(5vw, 20px) 80px;
