@@ -20,7 +20,7 @@ export const BUSINESS = {
   name: "No Limit Chauffeur",
   alternateName: "No Limit Chauffeurs",
   description:
-    "Luxury private chauffeur service across Europe: airport transfers, hourly chauffeur service, private chauffeur, limousine service and wedding chauffeur with professional drivers and premium vehicles.",
+    "Luxury private chauffeur service across Europe: airport transfers, hourly chauffeur service, private chauffeur, limousine service, wedding chauffeur and armored vehicles with professional drivers and premium vehicles.",
   telephone: "+33668365418",
   email: "contact@nls.cab",
   logo: "/logo.svg",
