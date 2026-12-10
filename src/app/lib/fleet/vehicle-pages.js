@@ -2,7 +2,7 @@
 // Photo, seats, luggage and short description come from Strapi (/api/vehicles),
 // with the values below as a fallback. Prices come from the rate card (pricing/rates.js).
 // To add interior photos: put them in /public/fleet/{slug}/ and list them in `gallery` ({ src, alt }).
-// Current interior photos: Unsplash (free licence, commercial use allowed).
+// Current interior photos: Unsplash and Pexels (free licences, commercial use allowed).
 import { COUNTRIES } from "@/app/lib/pricing/rates";
 
 const API_URL = (process.env.NEXT_PUBLIC_API_URL || "https://wise-treasure-6a6758646d.strapiapp.com").replace(/\/$/, "");
@@ -55,7 +55,10 @@ export const VEHICLE_PAGES = [
     idealFor: ["Airport and station transfers", "Business trips in the city", "Hotel to meeting transfers", "Solo travellers and couples"],
     fallback: { seats: 3, luggage: 2, image: `${MEDIA}/mercedes_class_e_623d9a4449.avif` },
     equipment: ["Comfortable rear seats", "Quiet, smooth ride", "Climate control", "Agile in city traffic", "Professional chauffeur"],
-    gallery: [],
+    gallery: [
+      { src: "/fleet/mercedes-e-class/tableau-de-bord.webp", alt: "Mercedes-Benz E-Class dashboard and screens" },
+      { src: "/fleet/mercedes-e-class/poste-de-conduite.webp", alt: "Mercedes-Benz E-Class driver area" },
+    ],
   },
   {
     slug: "mercedes-v-class",
@@ -100,7 +103,10 @@ export const VEHICLE_PAGES = [
     idealFor: ["Corporate delegations", "Events and conferences", "Group airport transfers", "Weddings: transport for guests"],
     fallback: { seats: 19, luggage: 12, image: `${MEDIA}/Whats_App_Image_2026_03_24_at_14_35_34_f4c555afd2.avif` },
     equipment: ["Up to 19 seats: the whole group travels together", "Space for up to 12 suitcases", "Climate control", "Professional chauffeur"],
-    gallery: [],
+    gallery: [
+      { src: "/fleet/mercedes-sprinter/sieges.webp", alt: "Mercedes-Benz Sprinter black leather passenger seats" },
+      { src: "/fleet/mercedes-sprinter/porte-coulissante.webp", alt: "Mercedes-Benz Sprinter with sliding door open" },
+    ],
   },
 ];
 
