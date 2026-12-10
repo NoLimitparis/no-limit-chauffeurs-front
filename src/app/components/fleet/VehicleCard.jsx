@@ -2,6 +2,8 @@ import styles from "@/app/styles/fleet/vehicle-card.module.css";
 import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
+import { Link } from "@/i18n/nvavigation";
+import { slugForVehicle } from "@/app/lib/fleet/vehicle-pages";
 
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
@@ -17,9 +19,18 @@ const montserrat = Montserrat({
 
 export default async function VehicleCard({ vehicle }) {
   const t = await getTranslations("Home.Fleet");
+  const slug = slugForVehicle(vehicle);
+  const Wrapper = slug ? Link : "div";
+  const wrapperProps = slug
+    ? {
+        href: `/fleet/${slug}`,
+        className: `${styles.cardContainer} ${styles.cardLink}`,
+        "aria-label": `Discover the ${[vehicle.marque_vehicule, vehicle.modele_vehicule].filter(Boolean).join(" ")}`,
+      }
+    : { className: styles.cardContainer };
 
   return (
-    <div className={styles.cardContainer}>
+    <Wrapper {...wrapperProps}>
       <div className={styles.title}>
         <h3 className={noto.className}>{vehicle.marque_vehicule}</h3>
         <h4 className={noto.className}>{vehicle.modele_vehicule}</h4>
@@ -63,6 +74,7 @@ export default async function VehicleCard({ vehicle }) {
           </div>
         </div>
       </div>
-    </div>
+      {slug && <p className={`${styles.discover} ${montserrat.className}`}>Discover →</p>}
+    </Wrapper>
   );
 }

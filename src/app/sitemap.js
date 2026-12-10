@@ -1,3 +1,4 @@
+import { VEHICLE_PAGES } from "@/app/lib/fleet/vehicle-pages";
 import { SITE_URL as canonicalSiteUrl } from "./lib/structured-data/site";
 import { FRANCE_TOURS_PATH } from "./lib/tours/navigation";
 
@@ -157,6 +158,10 @@ export default async function sitemap() {
         url: `${SITE_URL}/${locale}/services/armored-vehicles`,
         lastModified: new Date(),
       },
+      ...VEHICLE_PAGES.map(({ slug }) => ({
+        url: `${SITE_URL}/${locale}/fleet/${slug}`,
+        lastModified: new Date(),
+      })),
       {
         url: `${SITE_URL}/${locale}/professionals/wedding-planners`,
         lastModified: new Date(),
