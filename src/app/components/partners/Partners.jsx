@@ -15,6 +15,7 @@ const partners = [
   { src: "/partners/monaco-yacht-show.webp", name: "Monaco Yacht Show", width: 378, height: 199 },
   { src: "/partners/virtuoso-member.webp", name: "Virtuoso Member", width: 163, height: 74 },
   { src: "/partners/santa-barbara-travel-bureau.webp", name: "Santa Barbara Travel Bureau", width: 312, height: 87 },
+  { src: "/partners/national-limousine-association.webp", name: "National Limousine Association", width: 291, height: 82 },
 ];
 
 function PartnerGroup({ clone = false }) {
