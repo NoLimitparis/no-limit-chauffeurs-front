@@ -373,6 +373,12 @@
   },
 
   "PricingPage": {
+    "Downloads": {
+      "label": "Prefer to keep our rates at hand?",
+      "full_title": "Download the full rate card",
+      "alps_title": "Alps winter rate card",
+      "format": "PDF · in French · VAT included"
+    },
     "metatitle": "Chauffeur Service Pricing in Europe | No Limit Chauffeur",
     "metadescription": "Starting prices for airport transfers and hourly chauffeur service in Paris, the French Riviera, the Alps, Switzerland, Spain, Italy and the United Kingdom. VAT included.",
     "title": "Our pricing",
