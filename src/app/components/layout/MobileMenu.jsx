@@ -136,7 +136,6 @@ export default function MobileMenu() {
     { href: "/professionals/event-organizers", label: t("Dropdown_professionals.item2") },
     { href: "/professionals/travel-agencies", label: t("Dropdown_professionals.item3") },
     { href: "/professionals/conciergeries", label: t("Dropdown_professionals.item4") },
-    { href: "/services/armored-vehicles", label: t("Dropdown_professionals.item5") },
   ];
 
   return (

@@ -28,7 +28,6 @@ export default async function ProfessionnalsServicesContainer({
   let paragraphEvent;
   let paragraphTravel;
   let paragraphConciergeries;
-  let paragraphEmbassies;
 
   if (variant === "city") {
     paragraphWedding = tCards.rich("description_wedding_planners_city", {
@@ -61,14 +60,6 @@ export default async function ProfessionnalsServicesContainer({
     });
   } else {
     paragraphConciergeries = tCards("description_conciergeries");
-  }
-
-  if (variant === "city") {
-    paragraphEmbassies = tCards("description_embassies_city", {
-      cityName: finalData.nom_ville,
-    });
-  } else {
-    paragraphEmbassies = tCards("description_embassies");
   }
 
   return (
@@ -115,14 +106,6 @@ export default async function ProfessionnalsServicesContainer({
           label={tCards("label_button")}
           textButton={tCards("button_text_conciergeries")}
           link={`/professionals/conciergeries`}
-        />
-        <ProfessionnalServiceCard
-          background={"/professionnals/embassies-security-teams.jpg"}
-          title={tCards("title_embassies")}
-          paragraph={paragraphEmbassies}
-          label={tCards("label_button")}
-          textButton={tCards("button_text_embassies")}
-          link={`/services/armored-vehicles`}
         />
       </div>
     </section>

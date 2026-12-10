@@ -25,18 +25,12 @@ export default async function FooterSubMenu() {
         <div className={styles.social}>
           <h2 className={noto.className}>{t("social.title")}</h2>
           <div className={styles.iconsSocial}>
-            <a
-              href="https://www.instagram.com/nolimitchauffeur/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Image
-                src={"/footer/social/insta.svg"}
-                width={36}
-                height={36}
-                alt={t("social.alt_insta")}
-              />
-            </a>
+            <Image
+              src={"/footer/social/insta.svg"}
+              width={36}
+              height={36}
+              alt={t("social.alt_insta")}
+            />
             <Image
               src={"/footer/social/fb.svg"}
               width={19}
@@ -56,16 +50,7 @@ export default async function FooterSubMenu() {
               alt={t("social.alt_ytb")}
             />
           </div>
-          <p className={montserrat.className}>
-            <a
-              href="https://www.instagram.com/nolimitchauffeur/"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{ color: "inherit", textDecoration: "none" }}
-            >
-              @nolimitchauffeur
-            </a>
-          </p>
+          <p className={montserrat.className}>@nolimitlocation</p>
         </div>
         <div className={styles.terms}>
           <h2 className={noto.className}>
