@@ -12,6 +12,7 @@ import SplitSection from "@/app/components/dday-pages/SplitSection";
 import styles from "@/app/components/dday-pages/dday.module.css";
 import { getTraduction } from "@/app/lib/dday/utah-beach/copywriting-utah-beach";
 import { getLocale, getTranslations } from "next-intl/server";
+import TourPricing from "@/app/components/tours/TourPricing";
 
 export const revalidate = 3600;
 
@@ -139,6 +140,9 @@ export default async function UtahBeachPage() {
           wave="/dday/865be.svg"
           mobileWave="/dday/0d553.svg"
         />
+
+        <TourPricing slug="utah-beach" />
+
 
         <Fleet variant="dday" />
 

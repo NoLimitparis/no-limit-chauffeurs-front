@@ -7,6 +7,7 @@ import SafetyVineyards from "@/app/components/vineyards-pages/safety/SafetyViney
 import Fleet from "@/app/components/fleet/Fleet";
 import { getTraduction } from "@/app/lib/vineyards/loire-valley/copywriting-loire-valley";
 import { getLocale, getTranslations } from "next-intl/server";
+import TourPricing from "@/app/components/tours/TourPricing";
 
 export const revalidate = 3600;
 
@@ -55,6 +56,9 @@ export default async function LoireValleyPage() {
           thirdTitle={traduction.Safety.thirdTitle}
           thirdParagraph={traduction.Safety.thirdParagraph}
         />
+
+        <TourPricing slug="loire-valley" />
+
 
         <Fleet />
 

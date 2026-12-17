@@ -10,6 +10,7 @@ import TourCard from "@/app/components/tours/TourCard";
 import styles from "@/app/components/tours/tours.module.css";
 import { getTraduction } from "@/app/lib/tours/copywriting-tours";
 import { getLocale, getTranslations } from "next-intl/server";
+import TourPricing from "@/app/components/tours/TourPricing";
 
 export const revalidate = 3600;
 
@@ -54,6 +55,8 @@ export default async function ToursPage() {
             </div>
           </section>
         </div>
+
+        <TourPricing />
 
         <section className={styles.service}>
           <div className={styles.glass}>

@@ -7,6 +7,7 @@ import SafetyVineyards from "@/app/components/vineyards-pages/safety/SafetyViney
 import Fleet from "@/app/components/fleet/Fleet";
 import { getTraduction } from "@/app/lib/vineyards/champagne/copywriting-champagne";
 import { getLocale, getTranslations } from "next-intl/server";
+import TourPricing from "@/app/components/tours/TourPricing";
 
 export const revalidate = 3600;
 
@@ -61,6 +62,9 @@ export default async function ChampagnePage() {
           thirdTitle={traduction.Safety.thirdTitle}
           thirdParagraph={traduction.Safety.thirdParagraph}
         />
+
+        <TourPricing slug="champagne" />
+
 
         <Fleet />
 

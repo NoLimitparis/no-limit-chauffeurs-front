@@ -1,0 +1,61 @@
+import styles from "./tour-pricing.module.css";
+import { Noto_Serif_Display, Montserrat } from "next/font/google";
+import { tourPrices, TOURS_RATES_PDF } from "@/app/lib/pricing/tours";
+import { EXTRA_KILOMETRE_RATES, formatEuro } from "@/app/lib/pricing/rates";
+
+const noto = Noto_Serif_Display({ subsets: ["latin"], weight: ["400", "700"], preload: false });
+const montserrat = Montserrat({ subsets: ["latin"], weight: ["300", "400", "500"], preload: false });
+
+// Price block for one tour page (slug), or the downloads only (no slug) on the tours overview.
+export default function TourPricing({ slug }) {
+  const tour = slug ? tourPrices(slug) : null;
+
+  return (
+    <section className={`${styles.pricing} ${montserrat.className}`} aria-labelledby="tour-pricing-title">
+      <h2 id="tour-pricing-title" className={noto.className}>
+        {tour ? "Tour prices" : "Private tour rates"}
+      </h2>
+
+      {tour && (
+        <>
+          <p className={styles.lead}>
+            From <strong>{formatEuro(tour.prices[0].price)}</strong> per vehicle, VAT included ·
+            departure {tour.departure} · about {tour.hours} hours and {tour.km} km
+          </p>
+          <div className={styles.grid}>
+            {tour.prices.map(({ vehicle, price }) => (
+              <div key={vehicle.id} className={styles.card}>
+                <span>{vehicle.name}</span>
+                <strong>{formatEuro(price)}</strong>
+              </div>
+            ))}
+          </div>
+          <p className={styles.notes}>
+            Prices are per vehicle, not per person. They include your private chauffeur for the day and{" "}
+            {tour.included} km ({tour.hours} hours × 20 km included per hour)
+            {tour.extraKm > 0 ? `, plus the ${tour.extraKm} extra km of the itinerary shown` : ""}. If the day runs longer or further, extra time is charged at the hourly rate and
+            extra kilometres at {EXTRA_KILOMETRE_RATES.map((r) => `€${r.toFixed(2)}`).join(" / ")} per km
+            (E-Class / V-Class / S-Class / Range Rover / Maybach). Tolls, parking, the chauffeur&apos;s meal,
+            entries and tastings are not included.
+          </p>
+        </>
+      )}
+
+      {!tour && (
+        <p className={styles.lead}>
+          Starting prices for every D-Day and wine tour, per vehicle and VAT included. Each hour of the tour
+          includes 20 km; extra kilometres are charged per km.
+        </p>
+      )}
+
+      <div className={styles.downloads}>
+        <a className={styles.download} href={TOURS_RATES_PDF.en} download>
+          Download all tour rates (PDF, English)
+        </a>
+        <a className={styles.download} href={TOURS_RATES_PDF.fr} download>
+          Download all tour rates (PDF, French)
+        </a>
+      </div>
+    </section>
+  );
+}

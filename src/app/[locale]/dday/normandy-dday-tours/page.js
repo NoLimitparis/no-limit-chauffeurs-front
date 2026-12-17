@@ -12,6 +12,7 @@ import SplitSection from "@/app/components/dday-pages/SplitSection";
 import styles from "@/app/components/dday-pages/dday.module.css";
 import { getTraduction } from "@/app/lib/dday/normandy-dday-tours/copywriting-normandy-dday-tours";
 import { getLocale, getTranslations } from "next-intl/server";
+import TourPricing from "@/app/components/tours/TourPricing";
 
 export const revalidate = 3600;
 
@@ -142,6 +143,9 @@ export default async function NormandyDdayToursPage() {
           wave="/dday/4b0e2.svg"
           mobileWave="/dday/0d553.svg"
         />
+
+        <TourPricing slug="normandy-dday-tours" />
+
 
         <Fleet variant="dday" />
 
