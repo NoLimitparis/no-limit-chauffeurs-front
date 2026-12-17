@@ -19,7 +19,6 @@ const partners = [
   { src: "/partners/aussie-specialist.webp", name: "Aussie Specialist – Tourism Australia", width: 660, height: 660 },
   { src: "/partners/national-limousine-association.webp", name: "National Limousine Association", width: 296, height: 90 },
   { src: "/partners/paris-air-show.webp", name: "Paris Air Show – Le Bourget", width: 270, height: 148 },
-  { src: "/partners/gran-premio-espana-madrid-2026.webp", name: "Formula 1 Gran Premio de España – Madrid 2026", width: 666, height: 182 },
 ];
 
 function PartnerGroup({ clone = false }) {
