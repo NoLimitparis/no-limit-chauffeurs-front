@@ -1,3 +1,4 @@
+import { getVehiclePages } from "@/app/lib/fleet/vehicle-pages";
 import { SITE_URL as canonicalSiteUrl } from "./lib/structured-data/site";
 import { FRANCE_TOURS_PATH } from "./lib/tours/navigation";
 
@@ -236,6 +237,12 @@ export default async function sitemap() {
     });
   });
 
+  // Vehicle pages (/fleet/{slug}), from Strapi
+  const vehicles = await getVehiclePages("en");
+  const vehiclePages = LOCALES.flatMap((locale) =>
+    vehicles.map(({ slug }) => ({ url: `${SITE_URL}/${locale}/fleet/${slug}`, lastModified: new Date() })),
+  );
+
   //Pages villes
 
   const citiesRes = await fetch(`${STRAPI_URL}/api/cities?populate=*`, {
@@ -286,6 +293,7 @@ export default async function sitemap() {
     ...staticUrls,
     ...countriesPages,
     ...citiesPage,
+    ...vehiclePages,
     ...cityServicesPages,
   ];
 }
