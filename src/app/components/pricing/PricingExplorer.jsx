@@ -1,11 +1,11 @@
 "use client";
 
 import styles from "@/app/styles/pricing/pricing-explorer.module.css";
-import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/nvavigation";
 import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import { COUNTRIES, VEHICLES, formatEuro as euro, minimumHours } from "@/app/lib/pricing/rates";
+import { usePricingCity } from "@/app/contexts/PricingCityContext";
 
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
@@ -21,17 +21,8 @@ const montserrat = Montserrat({
 
 export default function PricingExplorer() {
   const t = useTranslations("PricingPage");
-  const [countryId, setCountryId] = useState(COUNTRIES[0].id);
-  const [cityName, setCityName] = useState(COUNTRIES[0].cities[0].name);
-
-  const country = COUNTRIES.find((c) => c.id === countryId) ?? COUNTRIES[0];
-  const city =
-    country.cities.find((c) => c.name === cityName) ?? country.cities[0];
-
-  const pickCountry = (c) => {
-    setCountryId(c.id);
-    setCityName(c.cities[0].name);
-  };
+  // The selected city is shared with the hero, which shows its photo.
+  const { country, city, pickCountry, pickCity } = usePricingCity();
 
   return (
     <section className={`${styles.explorer} ${montserrat.className}`}>
@@ -57,7 +48,7 @@ export default function PricingExplorer() {
               type="button"
               aria-pressed={c.name === city.name}
               className={`${styles.cityButton} ${c.name === city.name ? styles.activeCity : ""}`}
-              onClick={() => setCityName(c.name)}
+              onClick={() => pickCity(c.name)}
             >
               {c.name}
             </button>

@@ -2,6 +2,7 @@ import styles from "@/app/styles/pricing/pricing-hero.module.css";
 import { getTranslations } from "next-intl/server";
 import { Noto_Serif_Display, Montserrat } from "next/font/google";
 import Image from "next/image";
+import PricingHeroBackdrop from "./PricingHeroBackdrop";
 
 const noto = Noto_Serif_Display({
   subsets: ["latin"],
@@ -21,6 +22,7 @@ export default async function PricingHero() {
 
   return (
     <section className={styles.hero}>
+      <PricingHeroBackdrop />
       <h1 className={noto.className}>{t("title")}</h1>
       <p className={`${styles.subtitle} ${montserrat.className}`}>
         {t("subtitle")}
