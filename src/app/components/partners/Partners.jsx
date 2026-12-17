@@ -14,7 +14,6 @@ const partners = [
   { src: "/partners/monaco-circuit.svg", name: "Circuit de Monaco", width: 184282, height: 60000 },
   { src: "/partners/monaco-yacht-show.webp", name: "Monaco Yacht Show", width: 378, height: 199 },
   { src: "/partners/four-seasons-preferred-partner.webp", name: "Four Seasons Preferred Partner", width: 163, height: 79 },
-  { src: "/partners/virtuoso-member.webp", name: "Virtuoso Member", width: 171, height: 80 },
   { src: "/partners/santa-barbara-travel-bureau.webp", name: "Santa Barbara Travel Bureau", width: 316, height: 87 },
   { src: "/partners/aussie-specialist.webp", name: "Aussie Specialist – Tourism Australia", width: 660, height: 660 },
   { src: "/partners/national-limousine-association.webp", name: "National Limousine Association", width: 296, height: 90 },
