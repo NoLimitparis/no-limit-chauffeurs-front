@@ -1,20 +1,7 @@
 import styles from "./complementary-card.module.css";
 import Image from "next/image";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
+import { montserrat400_700 as montserrat, notoSerifDisplay600Italic as noto } from "@/app/fonts";
 import { Link } from "@/i18n/nvavigation";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["600"],
-  style: ["italic"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  preload: false,
-});
 
 export default function ComplementaryCard({
   image,

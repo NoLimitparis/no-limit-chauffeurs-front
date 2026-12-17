@@ -1,18 +1,6 @@
 import styles from "@/app/styles/professionnals/professionnal-service-card.module.css";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
+import { montserrat400_700 as montserrat, notoSerifDisplay400 as noto } from "@/app/fonts";
 import Link from "next/link";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["400"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  preload: false,
-});
 
 export default async function ProfessionnalServiceCard({
   background,

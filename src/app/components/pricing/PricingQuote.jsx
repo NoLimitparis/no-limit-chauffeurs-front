@@ -1,20 +1,7 @@
 import styles from "@/app/styles/pricing/pricing-quote.module.css";
 import { getTranslations } from "next-intl/server";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
+import { notoSerifDisplay700Italic as noto, montserrat300_500 as montserrat } from "@/app/fonts";
 import { Link } from "@/i18n/nvavigation";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["700"],
-  style: ["italic"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["300", "500"],
-  preload: false,
-});
 
 export default async function PricingQuote() {
   const t = await getTranslations("PricingPage");

@@ -10,15 +10,9 @@ import SubHero from "@/app/components/services-page/SubHero";
 import { getElements } from "@/app/lib/wedding-chauffeur/copywriting-wedding-chauffeur";
 import { getLocale, getTranslations } from "next-intl/server";
 import styles from "@/app/styles/services-page/wedding-chauffeur.module.css";
-import { Noto_Serif_Display } from "next/font/google";
+import { notoSerifDisplay600ItalicPreload as noto } from "@/app/fonts/heading";
 
 export const revalidate = 3600;
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["600"],
-  style: ["italic"],
-});
 
 export const generateMetadata = async () => {
   const t = await getTranslations("Services.Wedding-chauffeur.metadata");

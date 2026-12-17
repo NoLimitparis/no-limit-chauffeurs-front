@@ -1,19 +1,7 @@
 import styles from "@/app/styles/prices/vehicle-price-card.module.css";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
+import { montserrat400_700 as montserrat, notoSerifDisplay700 as noto } from "@/app/fonts";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["700"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  preload: false,
-});
 
 export default async function VehiclePriceCard({ vehicle }) {
   const t = await getTranslations("PricesPage");

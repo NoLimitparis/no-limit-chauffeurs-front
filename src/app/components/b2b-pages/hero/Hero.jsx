@@ -1,19 +1,6 @@
 import { Link } from "@/i18n/nvavigation";
 import styles from "./hero.module.css";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["700"],
-  style: ["italic"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
-  preload: false,
-});
+import { notoSerifDisplay700Italic as noto, montserrat400_600_700 as montserrat } from "@/app/fonts";
 
 export default function Hero({ background, title, paragraph, cta, beforeCta, variant, backgroundContent, fullHeight }) {
   const isDday = variant === "dday";

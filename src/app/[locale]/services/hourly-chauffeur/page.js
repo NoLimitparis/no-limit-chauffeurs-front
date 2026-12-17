@@ -9,7 +9,7 @@ import { getElements } from "@/app/lib/hourly-chauffeur/copywriting-hourly-chauf
 import { getLocale, getTranslations } from "next-intl/server";
 import styles from "@/app/styles/services-page/hourly-chauffeur.module.css";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
-import { Noto_Serif_Display } from "next/font/google";
+import { notoSerifDisplay600ItalicPreload as noto } from "@/app/fonts/heading";
 import Argument from "@/app/components/services-page/Argument";
 
 export const revalidate = 3600;
@@ -27,12 +27,6 @@ export async function generateMetadata() {
     },
   };
 }
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["600"],
-  style: ["italic"],
-});
 
 export default async function HourlyChauffeurPage() {
   const t = await getTranslations("Services.Hourly_Chauffeur");

@@ -1,26 +1,7 @@
 import styles from "@/app/styles/hero/hero-city.module.css";
 import { Link } from "@/i18n/nvavigation";
 import { getTranslations } from "next-intl/server";
-import { Noto_Serif_Display, Montserrat, Roboto } from "next/font/google";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["600"],
-  style: ["italic"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400"],
-  preload: false,
-});
-
-const roboto = Roboto({
-  subsets: ["latin"],
-  weight: ["300"],
-  preload: false,
-});
+import { notoSerifDisplay600Italic as noto, montserrat400 as montserrat, roboto300 as roboto } from "@/app/fonts";
 
 export default async function HeroCountry({ finalData }) {
   const t = await getTranslations("City.HeroCity");

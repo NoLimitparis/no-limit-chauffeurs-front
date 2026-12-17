@@ -1,21 +1,9 @@
 import styles from "@/app/styles/services/services.module.css";
 import { getTranslations } from "next-intl/server";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
+import { montserrat400_700 as montserrat, notoSerifDisplay400_700 as noto } from "@/app/fonts";
 import Image from "next/image";
 import ServiceCard from "./ServiceCard";
 import { getStartingPrices } from "@/app/lib/pricing/rates";
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  preload: false,
-});
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  preload: false,
-});
 
 export default async function Services({ variant, finalData }) {
   const t = await getTranslations("Home.Services");

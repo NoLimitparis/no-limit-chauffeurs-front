@@ -1,7 +1,7 @@
 import { notFound, permanentRedirect } from "next/navigation";
 import Image from "next/image";
 import { getLocale } from "next-intl/server";
-import { Montserrat, Noto_Serif_Display } from "next/font/google";
+import { montserrat300_400_500 as montserrat, notoSerifDisplay700Italic as noto } from "@/app/fonts";
 import { Link } from "@/i18n/nvavigation";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import VehicleGallery from "@/app/components/fleet/VehicleGallery";
@@ -16,9 +16,6 @@ import styles from "@/app/styles/fleet/vehicle-page.module.css";
 
 // Content comes from Strapi (vehicle model) and is refreshed every hour.
 export const revalidate = 3600;
-
-const noto = Noto_Serif_Display({ subsets: ["latin"], weight: ["700"], style: ["italic"], preload: false });
-const montserrat = Montserrat({ subsets: ["latin"], weight: ["300", "400", "500"], preload: false });
 
 const WHATSAPP = "https://wa.link/capvtd";
 

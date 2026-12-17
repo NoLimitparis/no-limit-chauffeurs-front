@@ -1,20 +1,8 @@
 import styles from "@/app/styles/footer/footer-sub-menu.module.css";
 import { Link } from "@/i18n/nvavigation";
 import { getTranslations } from "next-intl/server";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
+import { notoSerifDisplay700 as noto, montserrat300_400_600 as montserrat } from "@/app/fonts";
 import Image from "next/image";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["700"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["300", "400", "600"],
-  preload: false,
-});
 
 export default async function FooterSubMenu() {
   const t = await getTranslations("Home.Footer.subMenu");

@@ -1,19 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import styles from "@/app/styles/safety/safety.module.css";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
+import { montserrat400_700 as montserrat, notoSerifDisplay600 as noto } from "@/app/fonts";
 import { Link } from "@/i18n/nvavigation";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["600"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  preload: false,
-});
 
 export default async function Safety({ variant, finalData }) {
   const t = await getTranslations("Home.Safety");

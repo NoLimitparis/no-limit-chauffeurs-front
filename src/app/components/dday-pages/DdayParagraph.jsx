@@ -1,13 +1,6 @@
-import { Noto_Serif_Display } from "next/font/google";
+import { notoSerifDisplay600_700Italic as italicFont } from "@/app/fonts";
 import Paragraph from "@/app/components/b2b-pages/reusable/paragraph/Paragraph";
 import styles from "./dday.module.css";
-
-const italicFont = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["600", "700"],
-  style: ["italic"],
-  preload: false,
-});
 
 export default function DdayParagraph({
   title,

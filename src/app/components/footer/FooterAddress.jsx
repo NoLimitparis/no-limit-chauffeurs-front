@@ -1,12 +1,7 @@
 import styles from "@/app/styles/footer/footer-address.module.css";
 import { Link } from "@/i18n/nvavigation";
 import { getTranslations } from "next-intl/server";
-import { Roboto } from "next/font/google";
-
-const roboto = Roboto({
-  weight: ["700", "400"],
-  preload: false,
-});
+import { roboto400_700 as roboto } from "@/app/fonts";
 
 export default async function FooterAddress() {
   const t = await getTranslations("Home.Footer.Address");
