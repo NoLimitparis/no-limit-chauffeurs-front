@@ -1,6 +1,9 @@
 .heroContact {
   width: 100%;
-  height: 100svh;
+  /* No fixed height: the section grows with the booking form. */
+  min-height: 100svh;
+  padding: 118px 0 60px;
+  box-sizing: border-box;
   display: flex;
   justify-content: center;
   position: relative;
@@ -12,12 +15,6 @@
 
 @media screen and (max-width: 1024px) {
   .heroContact {
-    padding: 0 30px;
-  }
-}
-
-@media screen and (max-width: 800px) {
-  .heroContact {
-    height: 1580px;
+    padding: 118px 30px 60px;
   }
 }
