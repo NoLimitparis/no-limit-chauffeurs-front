@@ -72,7 +72,6 @@ export default async function VehicleCard({ vehicle }) {
           </div>
         </div>
       </div>
-      <p className={`${styles.discover} ${montserrat.className}`}>Discover →</p>
     </Link>
   );
 }
