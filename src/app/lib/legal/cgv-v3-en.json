@@ -141,7 +141,7 @@
       "title": "7. Hourly service",
       "blocks": [
         "7.1. Duration. Hourly services are invoiced for a minimum duration that depends on the vehicle category. This duration appears in the rate card published on nolimitchauffeur.com and is restated in the quote. It is counted from the agreed pick-up time until the last drop-off.",
-        "7.2. Overtime. The end of the hourly service is the end time stated on the order form. The Client benefits from a 15-minute grace period, free of charge. Beyond that, extra time is charged per 30-minute period or part thereof, at a price that depends on the vehicle category and the city: each period costs half of the hourly rate shown in the rate card (for example, in Paris, €52.50 for an E-Class and €155 for a Maybach), and the grace period is then no longer free. As soon as the scheduled end is exceeded, the chauffeur informs the Client in the WhatsApp group; extra time is justified under the conditions of Article 6.8.",
+        "7.2. Overtime. The end of the hourly service is the end time stated on the order form. The Client benefits from a 15-minute grace period, free of charge. Beyond that, extra time is charged per 30-minute period or part thereof, at a price that depends on the vehicle category and the city: each period costs half of the hourly rate shown in the rate card (for example, in Paris, €45 for an E-Class and €155 for a Maybach), and the grace period is then no longer free. As soon as the scheduled end is exceeded, the chauffeur informs the Client in the WhatsApp group; extra time is justified under the conditions of Article 6.8.",
         {
           "headers": [
             "Scheduled end",
