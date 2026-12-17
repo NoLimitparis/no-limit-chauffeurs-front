@@ -19,8 +19,9 @@ export default function TourPricing({ slug }) {
       {tour && (
         <>
           <p className={styles.lead}>
-            From <strong>{formatEuro(tour.prices[0].price)}</strong> per vehicle, VAT included ·
-            departure {tour.departure} · about {tour.hours} hours and {tour.km} km
+            From <strong>{formatEuro(tour.prices[0].price)}</strong> in E-Class, per vehicle, VAT included
+            <br />
+            Departure and return: {tour.departure} · about {tour.km} km round trip · about {tour.hours} hours
           </p>
           <div className={styles.grid}>
             {tour.prices.map(({ vehicle, price }) => (
