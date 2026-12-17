@@ -1,4 +1,4 @@
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import Image from "next/image";
 import { getLocale } from "next-intl/server";
 import { Montserrat, Noto_Serif_Display } from "next/font/google";
@@ -38,7 +38,7 @@ export async function generateMetadata({ params }) {
     title: page.metaTitle,
     description:
       page.metaDescription ?? `${page.name} with a professional chauffeur in Paris and across Europe. ${page.tagline}${from}`,
-    alternates: { canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/fleet/${slug}` },
+    alternates: { canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/fleet/${page.slug}` },
     openGraph: page.image ? { images: [{ url: page.image }] } : undefined,
   };
 }
@@ -57,6 +57,7 @@ export default async function VehiclePage({ params }) {
   const locale = await getLocale();
   const { page, pages } = await getVehiclePage(slug, locale);
   if (!page) notFound();
+  if (page.slug !== slug) permanentRedirect(`/${locale}/fleet/${page.slug}`);
 
   const prices = getParisPrices(page);
   const kmRate = prices ? EXTRA_KILOMETRE_RATES[prices.index] : null;

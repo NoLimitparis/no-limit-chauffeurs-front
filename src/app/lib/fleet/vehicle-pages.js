@@ -11,9 +11,10 @@ const slugify = (text) =>
     .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 // URL of a vehicle: its Strapi slug, or brand + model when the slug is empty.
-export const vehicleSlug = (vehicle) =>
-  vehicle.slug?.trim() ||
+const brandModelSlug = (vehicle) =>
   slugify([vehicle.marque_vehicule, vehicle.modele_vehicule].filter(Boolean).join(" "));
+
+export const vehicleSlug = (vehicle) => vehicle.slug?.trim() || brandModelSlug(vehicle);
 
 // "Mercedes-Benz S Class" → "Mercedes-Benz S-Class" when no display name is set.
 const defaultName = (vehicle) =>
@@ -32,6 +33,9 @@ function toPage(vehicle) {
     }));
   return {
     slug: vehicleSlug(vehicle),
+    // Brand + model address (e.g. mercedes-benz-s-class): still answers and
+    // redirects to the Strapi slug, so older links never end on a 404.
+    aliases: [brandModelSlug(vehicle)],
     name,
     order: vehicle.ordre_affichage ?? 0,
     category: vehicle.categorie?.trim() || null,
@@ -66,7 +70,8 @@ export async function getVehiclePages(locale = "en") {
 
 export async function getVehiclePage(slug, locale = "en") {
   const pages = await getVehiclePages(locale);
-  return { page: pages.find((p) => p.slug === slug) ?? null, pages };
+  const page = pages.find((p) => p.slug === slug) ?? pages.find((p) => p.aliases.includes(slug)) ?? null;
+  return { page, pages };
 }
 
 // Paris starting prices of the vehicle's rate card category.
