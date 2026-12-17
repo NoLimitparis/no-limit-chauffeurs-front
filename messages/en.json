@@ -307,14 +307,19 @@
     "label_firstname": "Fullname*",
     "label_phone": "Phone*",
     "label_email": "E-mail*",
-    "label_departure_date": "Pick up date*",
-    "label_arrival_location": "Arrival location*",
-    "label_train_flight_number": "Train or flight number*",
+    "label_departure_date": "Pick-up date*",
+    "label_pickup_time": "Pick-up time*",
+    "label_pickup_location": "Pick-up location*",
+    "label_destination": "Destination",
+    "label_destination_required": "Destination*",
+    "label_train_flight_number": "Train or flight number",
+    "label_train_flight_number_required": "Train or flight number*",
     "label_passengers": "Number of passengers*",
+    "label_luggage": "Number of luggage",
     "label_service_type": "Service type*",
     "service_placeholder": "Select a service",
     "service_options": {
-      "airport_transfer": "Airport transfer",
+      "airport_transfer": "Airport or train station transfer",
       "hourly_chauffeur": "Hourly chauffeur service",
       "private_chauffeur": "Private chauffeur",
       "wedding_chauffeur": "Wedding chauffeur"
@@ -341,6 +346,8 @@
     },
     "Errors": {
       "required_date": "Date is required",
+      "required_time": "Please enter the pick-up time.",
+      "required_transfer": "For an airport or train station transfer, please enter the flight or train number and the destination.",
       "required_cgv": "You must accept the terms of sale before submitting.",
       "required_service": "Please select a service.",
       "required_vehicle": "Please select a vehicle from the fleet.",
@@ -386,6 +393,9 @@
     "quote_title": "A tailored journey?",
     "quote_text": "Long distance, events or special requests: we will reply with a personalized quote.",
     "quote_button": "Request your personalized quote",
+    "downloads_title": "Download our rate cards",
+    "download_full": "Full rate card (PDF, French)",
+    "download_alps": "Alps winter rate card – Courchevel & Megève (PDF, French)",
     "notes": "Starting prices per vehicle, local VAT included. For hourly service, driver's meals and parking are extra. High season: +20% depending on the destination. Major events on quote. Payment in CHF available on request in Switzerland."
   },
   "PricesPage": {
@@ -858,7 +868,7 @@
   "SalesTerms": {
     "metadata": {
       "title": "General Terms and Conditions of Sale | No Limit Chauffeur",
-      "description": "Read No Limit Chauffeur’s final Version 3 General Terms and Conditions of Sale, effective 9 December 2026, including both annexes."
+      "description": "Read No Limit Chauffeur’s Terms and Conditions of Sale: Version 3 of 9 December 2026, updated on 16 December 2026."
     },
     "download": "Download PDF (English)",
     "download_original": "Download original PDF (French)",
