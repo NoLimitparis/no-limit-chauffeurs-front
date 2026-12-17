@@ -46,7 +46,9 @@ function toPage(vehicle) {
     equipment: lines(vehicle.equipements),
     specs: (vehicle.caracteristiques ?? []).filter((s) => s?.libelle && s?.valeur),
     image,
-    photos: [...(image ? [{ src: image, alt: `${name} with chauffeur, No Limit Chauffeur` }] : []), ...gallery],
+    // Detail page: the Strapi gallery first (interior photos lead), then the
+    // fleet card photo. The fleet cards keep showing image_vehicule.
+    photos: [...gallery, ...(image ? [{ src: image, alt: `${name} with chauffeur, No Limit Chauffeur` }] : [])],
     seats: vehicle.nombre_places,
     luggage: vehicle.nombre_bagages,
     rateId: vehicle.grille_tarifaire ?? null,
