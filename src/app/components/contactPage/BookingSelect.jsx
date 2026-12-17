@@ -1,11 +1,5 @@
-import { Montserrat } from "next/font/google";
+import { montserrat400 as montserrat } from "@/app/fonts";
 import styles from "@/app/styles/contactPage/input.module.css";
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400"],
-  preload: false,
-});
 
 export default function BookingSelect({ id, label, placeholder, options, value, onChange, disabled, unavailableMessage }) {
   const unavailable = options.length === 0;

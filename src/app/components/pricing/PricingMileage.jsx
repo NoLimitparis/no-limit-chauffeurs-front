@@ -1,10 +1,7 @@
 import styles from "@/app/styles/pricing/pricing-explorer.module.css";
 import { getTranslations } from "next-intl/server";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
+import { montserrat300_400_500 as montserrat, notoSerifDisplay400_700 as noto } from "@/app/fonts";
 import { VEHICLES, EXTRA_KILOMETRE_RATES, INCLUDED_KM_PER_HOUR } from "@/app/lib/pricing/rates";
-
-const noto = Noto_Serif_Display({ subsets: ["latin"], weight: ["400", "700"], preload: false });
-const montserrat = Montserrat({ subsets: ["latin"], weight: ["300", "400", "500"], preload: false });
 
 export default async function PricingMileage() {
   const t = await getTranslations("PricingPage.mileage");

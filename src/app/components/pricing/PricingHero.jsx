@@ -1,21 +1,8 @@
 import styles from "@/app/styles/pricing/pricing-hero.module.css";
 import { getTranslations } from "next-intl/server";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
+import { notoSerifDisplay700Italic as noto, montserrat300_400 as montserrat } from "@/app/fonts";
 import Image from "next/image";
 import PricingHeroBackdrop from "./PricingHeroBackdrop";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["700"],
-  style: ["italic"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["300", "400"],
-  preload: false,
-});
 
 export default async function PricingHero() {
   const t = await getTranslations("PricingPage");

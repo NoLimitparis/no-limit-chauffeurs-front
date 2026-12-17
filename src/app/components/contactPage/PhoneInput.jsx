@@ -1,6 +1,6 @@
 "use client";
 
-import { Montserrat } from "next/font/google";
+import { montserrat400 as montserrat } from "@/app/fonts";
 import styles from "@/app/styles/contactPage/phone-input.module.css";
 import { useState, useEffect, useMemo, useRef, useId } from "react";
 import {
@@ -13,12 +13,6 @@ import {
 import examples from "libphonenumber-js/mobile/examples";
 import Image from "next/image";
 import { useTranslations, useLocale } from "next-intl";
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400"],
-  preload: false,
-});
 
 // Country used when several share a calling code and the number
 // is still too short to tell them apart (+1, +44, +7…).

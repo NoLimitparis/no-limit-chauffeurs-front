@@ -5,15 +5,9 @@ import { useTranslations } from "next-intl";
 import styles from "@/app/styles/navbar/mobile-menu.module.css";
 import { useEffect, useState, useId } from "react";
 import { Link } from "@/i18n/nvavigation";
-import { Montserrat } from "next/font/google";
+import { montserrat400 as montserrat } from "@/app/fonts";
 import { privateTours } from "@/app/lib/tours/navigation";
 import { getServicesNavigation } from "@/app/lib/airports/navigation";
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400"],
-  preload: false,
-});
 
 function Chevron({ open }) {
   return (

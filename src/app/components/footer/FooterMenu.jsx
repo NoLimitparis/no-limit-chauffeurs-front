@@ -2,14 +2,8 @@ import styles from "@/app/styles/footer/footer-menu.module.css";
 import FooterServicesMenu from "./FooterServicesMenu";
 import FooterDestinationsMenu from "./FooterDestinationsMenu";
 import Link from "next/link";
-import { Montserrat } from "next/font/google";
+import { montserrat400_700 as montserrat } from "@/app/fonts";
 import FooterProMenu from "./FooterProMenu";
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  preload: false,
-});
 
 export default async function FooterMenu() {
   return (

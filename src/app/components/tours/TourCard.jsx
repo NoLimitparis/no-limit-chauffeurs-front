@@ -1,11 +1,8 @@
 import Image from "next/image";
 import { Link } from "@/i18n/nvavigation";
-import { Montserrat, Noto_Serif_Display } from "next/font/google";
+import { notoSerifDisplay400 as noto, montserrat400_600_700 as montserrat } from "@/app/fonts";
 import heroStyles from "@/app/components/b2b-pages/hero/hero.module.css";
 import styles from "./tours.module.css";
-
-const noto = Noto_Serif_Display({ subsets: ["latin"], weight: ["400"], preload: false });
-const montserrat = Montserrat({ subsets: ["latin"], weight: ["400", "600", "700"], preload: false });
 
 // Keep the white pill and offset outline from the site's existing hero CTA.
 export function TourLink({ href, children, anchor = false }) {

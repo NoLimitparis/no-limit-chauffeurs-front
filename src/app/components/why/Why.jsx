@@ -1,19 +1,7 @@
 import styles from "@/app/styles/why/why.module.css";
 import { Link } from "@/i18n/nvavigation";
 import { getTranslations } from "next-intl/server";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["600"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
-  preload: false,
-});
+import { notoSerifDisplay600 as noto, montserrat400_600_700 as montserrat } from "@/app/fonts";
 
 export default async function Why({ variant, finalData }) {
   const t = await getTranslations("Home.Why");

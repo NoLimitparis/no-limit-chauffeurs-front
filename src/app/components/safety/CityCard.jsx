@@ -1,12 +1,6 @@
 import styles from "@/app/styles/safety/city-card.module.css";
 import { Link } from "@/i18n/nvavigation";
-import { Montserrat } from "next/font/google";
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["600"],
-  preload: false,
-});
+import { montserrat600 as montserrat } from "@/app/fonts";
 
 export default async function CityCard({ city, country }) {
   return (

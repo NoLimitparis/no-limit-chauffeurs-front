@@ -1,12 +1,6 @@
 import { Link } from "@/i18n/nvavigation";
-import { Montserrat } from "next/font/google";
+import { montserrat400_600_700 as montserrat } from "@/app/fonts";
 import styles from "@/app/styles/layout/cta-button.module.css";
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
-  preload: false,
-});
 
 export default function CtaButton({ href, children }) {
   return (

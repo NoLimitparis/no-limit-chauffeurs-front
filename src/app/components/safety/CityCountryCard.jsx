@@ -1,19 +1,7 @@
 import styles from "@/app/styles/safety/city-country-card.module.css";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
+import { notoSerifDisplay700 as noto, montserrat400_600 as montserrat } from "@/app/fonts";
 import { Link } from "@/i18n/nvavigation";
 import { getTranslations } from "next-intl/server";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["700"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "600"],
-  preload: false,
-});
 
 export default async function CityCountryCard({ city, country }) {
   const t = await getTranslations("Country.City_Country_Cards");

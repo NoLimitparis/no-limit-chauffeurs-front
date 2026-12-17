@@ -1,18 +1,6 @@
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
+import { montserrat400_700 as montserrat, notoSerifDisplay700 as noto } from "@/app/fonts";
 import { getTranslations } from "next-intl/server";
 import styles from "./about-us-pro.module.css";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["700"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["700", "400"],
-  preload: false,
-});
 
 export default async function AboutUsPro({ title, paragraph }) {
   const t = await getTranslations("Home.AboutUs");

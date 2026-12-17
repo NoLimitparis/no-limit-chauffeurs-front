@@ -1,18 +1,6 @@
-import { Montserrat, Noto_Serif_Display } from "next/font/google";
+import { montserrat400 as montserrat, notoSerifDisplay400 as noto } from "@/app/fonts";
 import styles from "./about.module.css";
 import Paragraph from "../../b2b-pages/reusable/paragraph/Paragraph";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["400"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400"],
-  preload: false,
-});
 
 export default function About({
   background,

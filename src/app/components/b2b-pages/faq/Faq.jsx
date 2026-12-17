@@ -1,12 +1,6 @@
 import Argument from "../../services-page/Argument";
 import styles from "./faq.module.css";
-import { Noto_Serif_Display } from "next/font/google";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["600", "400"],
-  style: ["italic", "normal"],
-});
+import { notoSerifDisplay400_600NormalItalicPreload as noto } from "@/app/fonts/faq";
 
 export default function Faq({
   title,

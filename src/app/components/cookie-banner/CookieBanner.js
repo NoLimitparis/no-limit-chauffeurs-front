@@ -4,14 +4,8 @@ import CookieConsent from "react-cookie-consent";
 import { useTranslations } from "next-intl";
 import styles from "@/app/styles/cookie-banner/cookie-banner.module.css";
 import Image from "next/image";
-import { Montserrat } from "next/font/google";
+import { montserrat400_700 as montserrat } from "@/app/fonts";
 import { useRouter } from "next/navigation";
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  preload: false,
-});
 
 export default function CookieBanner() {
   const t = useTranslations("Home");

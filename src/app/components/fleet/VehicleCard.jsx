@@ -1,21 +1,9 @@
 import styles from "@/app/styles/fleet/vehicle-card.module.css";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
+import { notoSerifDisplay700 as noto, montserrat400 as montserrat } from "@/app/fonts";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/nvavigation";
 import { vehicleSlug } from "@/app/lib/fleet/vehicle-pages";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["700"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400"],
-  preload: false,
-});
 
 export default async function VehicleCard({ vehicle }) {
   const t = await getTranslations("Home.Fleet");

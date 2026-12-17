@@ -1,13 +1,7 @@
 import { Link } from "@/i18n/nvavigation";
-import { Montserrat } from "next/font/google";
+import { montserrat400_700 as montserrat } from "@/app/fonts";
 import styles from "@/app/styles/footer/footer-menu.module.css";
 import { getTranslations } from "next-intl/server";
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  preload: false,
-});
 
 export default async function FooterProMenu() {
   const t = await getTranslations("Home.Footer.Menu");

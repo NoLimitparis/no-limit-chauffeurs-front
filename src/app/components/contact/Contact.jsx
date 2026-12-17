@@ -1,19 +1,7 @@
 import styles from "@/app/styles/contact/contact.module.css";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
+import { notoSerifDisplay600 as noto, montserrat400_600_700 as montserrat } from "@/app/fonts";
 import { getTranslations } from "next-intl/server";
 import CtaButton from "@/app/components/layout/CtaButton";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["600"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
-  preload: false,
-});
 
 export default async function Contact({ variant, finalData }) {
   const t = await getTranslations("Home.Contact");

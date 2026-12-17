@@ -1,18 +1,5 @@
 import styles from "@/app/styles/services-page/subHero/subHero.module.css";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["600"],
-  style: ["italic"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["700", "400"],
-  preload: false,
-});
+import { montserrat400_700 as montserrat, notoSerifDisplay600Italic as noto } from "@/app/fonts";
 
 export default function SubHero({
   paragraph,

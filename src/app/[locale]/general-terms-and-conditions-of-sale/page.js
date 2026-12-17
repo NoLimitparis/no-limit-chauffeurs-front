@@ -5,10 +5,7 @@ import terms from "@/app/lib/legal/cgv-v3-en.json";
 import cgv from "@/app/lib/legal/cgv-version.json";
 import styles from "@/app/styles/terms-and-conditions/sales-terms.module.css";
 import { getLocale, getTranslations } from "next-intl/server";
-import { Montserrat, Noto_Serif_Display } from "next/font/google";
-
-const noto = Noto_Serif_Display({ subsets: ["latin"], weight: ["600"], style: ["italic"], preload: false });
-const montserrat = Montserrat({ subsets: ["latin"], weight: ["400", "700"], preload: false });
+import { montserrat400_700 as montserrat, notoSerifDisplay600Italic as noto } from "@/app/fonts";
 
 export const revalidate = 3600;
 

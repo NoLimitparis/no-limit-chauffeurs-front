@@ -1,19 +1,6 @@
 import styles from "@/app/styles/terms-and-conditions/hero-terms.module.css";
 import { getTranslations } from "next-intl/server";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["600"],
-  style: ["italic"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400"],
-  preload: false,
-});
+import { notoSerifDisplay600Italic as noto, montserrat400 as montserrat } from "@/app/fonts";
 
 export default async function HeroTerms({ title }) {
   const t = await getTranslations("TermsAndConditions.Hero");

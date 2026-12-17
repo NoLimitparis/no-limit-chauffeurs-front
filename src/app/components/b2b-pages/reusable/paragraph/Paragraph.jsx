@@ -1,17 +1,5 @@
-import { Montserrat, Noto_Serif_Display } from "next/font/google";
+import { montserrat400_700 as montserrat, notoSerifDisplay400 as noto } from "@/app/fonts";
 import styles from "./paragraph.module.css";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["400"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  preload: false,
-});
 
 export default function Paragraph({
   title,

@@ -1,11 +1,5 @@
 import styles from "@/app/styles/contactPage/input.module.css";
-import { Montserrat } from "next/font/google";
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400"],
-  preload: false,
-});
+import { montserrat400 as montserrat } from "@/app/fonts";
 
 export default function Input({
   label,

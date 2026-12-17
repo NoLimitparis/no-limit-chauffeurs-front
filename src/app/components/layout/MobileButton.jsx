@@ -2,13 +2,7 @@ import styles from "@/app/styles/navbar/mobile-button.module.css";
 import { Link } from "@/i18n/nvavigation";
 import { getTranslations } from "next-intl/server";
 import Image from "next/image";
-import { Roboto } from "next/font/google";
-
-const roboto = Roboto({
-  subsets: ["latin"],
-  weight: ["300"],
-  preload: false,
-});
+import { roboto300 as roboto } from "@/app/fonts";
 
 export default async function MobileButton() {
   const t = await getTranslations("Home.Navbar");

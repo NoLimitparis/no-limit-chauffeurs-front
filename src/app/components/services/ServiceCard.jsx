@@ -1,20 +1,8 @@
 import styles from "@/app/styles/services/servicecard.module.css";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
+import { montserrat400_700 as montserrat, notoSerifDisplay400 as noto } from "@/app/fonts";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/nvavigation";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["400"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  preload: false,
-});
 
 export default async function ServiceCard({
   icon,

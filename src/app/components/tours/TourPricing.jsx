@@ -1,10 +1,7 @@
 import styles from "./tour-pricing.module.css";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
+import { montserrat300_400_500 as montserrat, notoSerifDisplay400_700 as noto } from "@/app/fonts";
 import { tourPrices, TOURS_RATES_PDF } from "@/app/lib/pricing/tours";
 import { EXTRA_KILOMETRE_RATES, formatEuro } from "@/app/lib/pricing/rates";
-
-const noto = Noto_Serif_Display({ subsets: ["latin"], weight: ["400", "700"], preload: false });
-const montserrat = Montserrat({ subsets: ["latin"], weight: ["300", "400", "500"], preload: false });
 
 // Price block for one tour page (slug), or the downloads only (no slug) on the tours overview.
 export default function TourPricing({ slug }) {

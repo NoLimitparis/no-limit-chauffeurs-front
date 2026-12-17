@@ -2,25 +2,13 @@
 
 import styles from "@/app/styles/navbar/navbar.module.css";
 import Image from "next/image";
-import { Montserrat, Roboto } from "next/font/google";
+import { montserrat400 as montserrat, roboto300 as roboto } from "@/app/fonts";
 import { Link } from "@/i18n/nvavigation";
 import { useTranslations } from "next-intl";
 import { useMenu } from "@/app/contexts/MobileMenuContext";
 import { useEffect, useState } from "react";
 import { privateTours } from "@/app/lib/tours/navigation";
 import DesktopServicesMenu from "./DesktopServicesMenu";
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400"],
-  preload: false,
-});
-
-const roboto = Roboto({
-  subsets: ["latin"],
-  weight: ["300"],
-  preload: false,
-});
 
 export default function Navbar() {
   const t = useTranslations("Home.Navbar");

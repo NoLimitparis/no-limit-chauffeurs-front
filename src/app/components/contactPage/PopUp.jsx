@@ -1,17 +1,11 @@
 "use client";
 
 import styles from "@/app/styles/contactPage/popup.module.css";
-import { Montserrat } from "next/font/google";
+import { montserrat700 as montserrat } from "@/app/fonts";
 import { useTranslations } from "next-intl";
 import { usePopUp } from "@/app/contexts/FormPopUpContext";
 import { useEffect } from "react";
 import Image from "next/image";
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["700"],
-  preload: false,
-});
 
 export default function PopUp() {
   const t = useTranslations("ContactPage.PopUp");

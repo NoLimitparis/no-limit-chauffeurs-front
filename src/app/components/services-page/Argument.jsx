@@ -1,17 +1,5 @@
 import styles from "@/app/styles/services-page/argument/argument.module.css";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["400"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  preload: false,
-});
+import { montserrat400_700 as montserrat, notoSerifDisplay400 as noto } from "@/app/fonts";
 
 export default function Argument({ title, paragraph, maxWidth }) {
   return (

@@ -11,15 +11,9 @@ import { getLocale, getTranslations } from "next-intl/server";
 import styles from "@/app/styles/services-page/luxury-vtc.module.css";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
 import Argument from "@/app/components/services-page/Argument";
-import { Noto_Serif_Display } from "next/font/google";
+import { notoSerifDisplay600ItalicPreload as noto } from "@/app/fonts/heading";
 
 export const revalidate = 3600;
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["600"],
-  style: ["italic"],
-});
 
 export const generateMetadata = async ({ params }) => {
   const t = await getTranslations("Services.LuxuryVtc");

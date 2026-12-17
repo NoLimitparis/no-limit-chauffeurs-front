@@ -3,21 +3,9 @@
 import styles from "@/app/styles/pricing/pricing-explorer.module.css";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/nvavigation";
-import { Noto_Serif_Display, Montserrat } from "next/font/google";
+import { montserrat300_400_500 as montserrat, notoSerifDisplay400_700 as noto } from "@/app/fonts";
 import { COUNTRIES, VEHICLES, formatEuro as euro, minimumHours } from "@/app/lib/pricing/rates";
 import { usePricingCity } from "@/app/contexts/PricingCityContext";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  preload: false,
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["300", "400", "500"],
-  preload: false,
-});
 
 export default function PricingExplorer() {
   const t = useTranslations("PricingPage");

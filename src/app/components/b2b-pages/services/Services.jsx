@@ -1,12 +1,6 @@
 import Paragraph from "../reusable/paragraph/Paragraph";
 import styles from "./services.module.css";
-import { Noto_Serif_Display } from "next/font/google";
-
-const noto = Noto_Serif_Display({
-  subsets: ["latin"],
-  weight: ["600"],
-  style: ["italic"],
-});
+import { notoSerifDisplay600ItalicPreload as noto } from "@/app/fonts/heading";
 
 export default function Services({
   title1,
