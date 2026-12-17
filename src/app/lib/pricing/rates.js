@@ -1,5 +1,5 @@
 // Starting prices shown on /[locale]/pricing, VAT included, in euros.
-// Source: "Grille tarifaire No Limit Chauffeur" (9 December 2026).
+// Source: "Grille tarifaire No Limit Chauffeur" (9 December 2026, Paris updated 17 December 2026).
 // Each city lists [airport transfer, hourly rate] per vehicle, in VEHICLES order.
 // null = vehicle not offered in that city.
 
@@ -48,7 +48,7 @@ export const COUNTRIES = [
       {
         name: "Paris",
         route: "CDG / Orly / Le Bourget",
-        prices: [[200, 105], [220, 125], [275, 145], [495, 200], [605, 310]],
+        prices: [[120, 90], [160, 105], [190, 130], [350, 160], [605, 310]],
       },
       {
         name: "Monaco",
