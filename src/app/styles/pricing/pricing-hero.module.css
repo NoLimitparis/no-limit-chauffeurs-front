@@ -8,10 +8,50 @@
   text-align: center;
   color: #fff;
   background: radial-gradient(ellipse at 70% 0%, #2a2a2a 0%, #0b0b0b 55%, #000 100%);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  > :not(.backdrop) {
+    position: relative;
+  }
 
   h1 {
     font-size: 56px;
     line-height: 1.1;
+  }
+}
+
+/* City hero image from Strapi, behind the text. */
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.backdropImage {
+  position: absolute;
+  inset: 0;
+  background-position: center;
+  background-size: cover;
+  opacity: 0;
+  transition: opacity 0.7s ease;
+}
+
+.backdropVisible {
+  opacity: 1;
+}
+
+/* Keeps the white titles readable on any photo. */
+.backdropShade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.45) 50%, rgba(0, 0, 0, 0.75) 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .backdropImage {
+    transition: none;
   }
 }
 
