@@ -14,7 +14,7 @@
   position: relative;
 
   /* Same box as the form's other fields (input.module.css):
-     43px tall + 2px border = 47px, no focus effect. */
+     43px tall + 2px border = 47px, gold focus effect. */
   > input {
     all: unset;
     width: 100%;
@@ -137,4 +137,15 @@
 .error {
   font-size: 14px;
   color: #ff8a80;
+}
+
+/* Focus effect, same as the other fields. */
+.inputsContainer > input, .dialCode { transition: border-color .2s ease, box-shadow .2s ease, background-color .2s ease; }
+.inputsContainer > input { cursor: text; }
+.inputsContainer > input:hover, .dialCode:hover { border-color: #FFC151; }
+.inputsContainer > input:focus, .dialCode:focus-visible {
+  outline: none;
+  border-color: #FFC151;
+  background-color: #000000b3;
+  box-shadow: 0 0 0 3px #ffc15140, 0 0 18px #ffc15159;
 }

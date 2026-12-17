@@ -15,3 +15,13 @@
   background: #00000080;
   border-radius: 15px;
 }
+
+/* Focus effect, same as the other fields. */
+.input { transition: border-color .2s ease, box-shadow .2s ease, background-color .2s ease; cursor: pointer; }
+.input:hover { border-color: #FFC151; }
+.input:focus, .input:focus-within {
+  outline: none;
+  border-color: #FFC151;
+  background-color: #000000b3;
+  box-shadow: 0 0 0 3px #ffc15140, 0 0 18px #ffc15159;
+}

@@ -54,3 +54,14 @@
   font-size: 13px;
   line-height: 1.5;
 }
+
+/* Focus effect: the field the client is typing in lights up in gold. */
+.inputContainer input, .vehicleSelect { transition: border-color .2s ease, box-shadow .2s ease, background-color .2s ease; cursor: text; }
+.vehicleSelect { cursor: pointer; }
+.inputContainer input:hover, .vehicleSelect:hover { border-color: #FFC151; }
+.inputContainer input:focus, .vehicleSelect:focus {
+  outline: none;
+  border-color: #FFC151;
+  background-color: #000000b3;
+  box-shadow: 0 0 0 3px #ffc15140, 0 0 18px #ffc15159;
+}
