@@ -31,20 +31,34 @@ export default function TourPricing({ slug }) {
             ))}
           </div>
           <p className={styles.notes}>
-            Prices are per vehicle, not per person. They include your private chauffeur for the day and{" "}
-            {tour.included} km ({tour.hours} hours × 20 km included per hour)
-            {tour.extraKm > 0 ? `, plus the ${tour.extraKm} extra km of the itinerary shown` : ""}. If the day runs longer or further, extra time is charged at the hourly rate and
-            extra kilometres at {EXTRA_KILOMETRE_RATES.map((r) => `€${r.toFixed(2)}`).join(" / ")} per km
-            (E-Class / V-Class / S-Class / Range Rover / Maybach). Tolls, parking, the chauffeur&apos;s meal,
-            entries and tastings are not included.
+            {tour.fixed ? (
+              <>
+                All-inclusive price per vehicle, not per person: your private chauffeur for about {tour.hours} hours,
+                fuel, motorway tolls and the {tour.km} km of the itinerary. If the day runs longer or further, extra
+                time is charged at the hourly rate and extra kilometres at{" "}
+                {EXTRA_KILOMETRE_RATES.map((r) => `€${r.toFixed(2)}`).join(" / ")} per km (E-Class / V-Class /
+                S-Class / Range Rover / Maybach). Parking, the chauffeur&apos;s meal, entries and tastings are not
+                included.
+              </>
+            ) : (
+              <>
+                Prices are per vehicle, not per person. They include your private chauffeur for the day and{" "}
+                {tour.included} km ({tour.hours} hours × 20 km included per hour)
+                {tour.extraKm > 0 ? `, plus the ${tour.extraKm} extra km of the itinerary shown` : ""}. If the day
+                runs longer or further, extra time is charged at the hourly rate and extra kilometres at{" "}
+                {EXTRA_KILOMETRE_RATES.map((r) => `€${r.toFixed(2)}`).join(" / ")} per km (E-Class / V-Class /
+                S-Class / Range Rover / Maybach). Tolls, parking, the chauffeur&apos;s meal, entries and tastings
+                are not included.
+              </>
+            )}
           </p>
         </>
       )}
 
       {!tour && (
         <p className={styles.lead}>
-          Starting prices for every D-Day and wine tour, per vehicle and VAT included. Each hour of the tour
-          includes 20 km; extra kilometres are charged per km.
+          Starting prices for every D-Day and wine tour, per vehicle and VAT included. Tours from Paris are
+          all-inclusive, tolls included; regional tours include 20 km per hour.
         </p>
       )}
 

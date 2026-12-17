@@ -1,6 +1,8 @@
 // Private tour starting prices, VAT included, computed from the Paris hourly
 // rates in rates.js: hours × hourly rate, 20 km included per hour, extra
 // kilometres at the vehicle's per-km rate, rounded up to the next €10.
+// Tours departing from Paris use all-inclusive fixed prices (tolls included),
+// aligned on the market (17 Dec 2026): `fixed` = [E, V, S, Range Rover, Maybach].
 // Keep in sync with the downloadable PDFs in /public/tours/rates.
 import { COUNTRIES, VEHICLES, EXTRA_KILOMETRE_RATES, INCLUDED_KM_PER_HOUR } from "./rates";
 
@@ -10,16 +12,16 @@ export const TOURS_RATES_PDF = {
 };
 
 export const TOURS = {
-  "normandy-dday-tours": { name: "Normandy D-Day Tours", departure: "Paris", hours: 13, km: 650 },
-  "normandy-tours-from-paris": { name: "Normandy Tours from Paris", departure: "Paris", hours: 13, km: 650 },
-  "private-normandy-tours": { name: "Private Normandy Tours", departure: "Paris", hours: 13, km: 650 },
-  "omaha-beach": { name: "Omaha Beach", departure: "Paris", hours: 13, km: 620 },
-  "american-cemetery-normandy": { name: "American Cemetery", departure: "Paris", hours: 12, km: 600 },
-  "utah-beach": { name: "Utah Beach", departure: "Paris", hours: 14, km: 720 },
-  "gold-beach": { name: "Gold Beach", departure: "Paris", hours: 12, km: 580 },
-  champagne: { name: "Champagne wine tour", departure: "Paris", hours: 10, km: 330 },
-  "loire-valley": { name: "Loire Valley wine tour", departure: "Paris", hours: 12, km: 500 },
-  normandy: { name: "Normandy cider & Calvados tour", departure: "Paris", hours: 11, km: 450 },
+  "normandy-dday-tours": { name: "Normandy D-Day Tours", departure: "Paris", hours: 13, km: 650, fixed: [1450, 1790, 2290, 2990, 4790] },
+  "normandy-tours-from-paris": { name: "Normandy Tours from Paris", departure: "Paris", hours: 13, km: 650, fixed: [1450, 1790, 2290, 2990, 4790] },
+  "private-normandy-tours": { name: "Private Normandy Tours", departure: "Paris", hours: 13, km: 650, fixed: [1450, 1790, 2290, 2990, 4790] },
+  "omaha-beach": { name: "Omaha Beach", departure: "Paris", hours: 13, km: 620, fixed: [1450, 1790, 2290, 2990, 4790] },
+  "american-cemetery-normandy": { name: "American Cemetery", departure: "Paris", hours: 12, km: 600, fixed: [1450, 1790, 2290, 2990, 4790] },
+  "utah-beach": { name: "Utah Beach", departure: "Paris", hours: 14, km: 720, fixed: [1450, 1790, 2290, 2990, 4790] },
+  "gold-beach": { name: "Gold Beach", departure: "Paris", hours: 12, km: 580, fixed: [1450, 1790, 2290, 2990, 4790] },
+  champagne: { name: "Champagne wine tour", departure: "Paris", hours: 10, km: 330, fixed: [1270, 1480, 1800, 2290, 3920] },
+  "loire-valley": { name: "Loire Valley wine tour", departure: "Paris", hours: 12, km: 500, fixed: [1780, 2090, 2520, 3270, 5330] },
+  normandy: { name: "Normandy cider & Calvados tour", departure: "Paris", hours: 11, km: 450, fixed: [1610, 1890, 2280, 2950, 4830] },
   burgundy: { name: "Burgundy wine tour", departure: "Beaune or Dijon", hours: 8, km: 160 },
   bordeaux: { name: "Bordeaux wine tour", departure: "Bordeaux", hours: 8, km: 160 },
   alsace: { name: "Alsace wine tour", departure: "Colmar or Strasbourg", hours: 8, km: 160 },
@@ -39,6 +41,7 @@ export function tourPrices(slug) {
   const prices = VEHICLES.map((vehicle, i) => {
     const hourly = paris.prices[i]?.[1];
     if (hourly == null) return null;
+    if (tour.fixed) return { vehicle, price: tour.fixed[i] };
     const total = tour.hours * hourly + extraKm * EXTRA_KILOMETRE_RATES[i];
     return { vehicle, price: Math.ceil(total / 10) * 10 };
   }).filter(Boolean);
