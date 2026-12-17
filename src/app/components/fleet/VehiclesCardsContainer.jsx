@@ -20,7 +20,11 @@ export default async function VehiclesCardsContainer({ variant } = {}) {
     const index = order.indexOf(key);
     return index === -1 ? order.length : index;
   };
-  const displayVehicles = variant === "dday" ? [...vehicles].sort((a, b) => rank(a) - rank(b)) : vehicles;
+  // "Display order" set in Strapi wins; otherwise keep the previous order.
+  const hasOrder = vehicles.some((v) => v.ordre_affichage > 0);
+  const displayVehicles = hasOrder
+    ? [...vehicles].sort((a, b) => (a.ordre_affichage || 99) - (b.ordre_affichage || 99))
+    : variant === "dday" ? [...vehicles].sort((a, b) => rank(a) - rank(b)) : vehicles;
 
   return (
     <div className={`${styles.cardsContainer} ${variant === "dday" ? styles.dday : ""}`}>
