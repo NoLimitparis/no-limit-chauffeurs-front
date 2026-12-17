@@ -149,3 +149,4 @@
   background-color: #000000b3;
   box-shadow: 0 0 0 3px #ffc15140, 0 0 18px #ffc15159;
 }
+.inputsContainer > input { caret-color: #FFC151; }
