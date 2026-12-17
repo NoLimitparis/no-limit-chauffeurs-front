@@ -118,7 +118,7 @@ export default async function sitemap() {
       },
       {
         url: `${SITE_URL}/${locale}/general-terms-and-conditions-of-sale`,
-        lastModified: new Date("2026-12-09"),
+        lastModified: new Date("2026-12-16"),
       },
       {
         url: `${SITE_URL}/${locale}/terms-and-conditions`,

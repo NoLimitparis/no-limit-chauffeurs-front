@@ -41,12 +41,18 @@ export default function ContactForm({ vehicles }) {
   const [dial, setDial] = useState("");
   const [mail, setMail] = useState("");
   const [selectedDate, setSelectedDate] = useState(null);
-  const [arrivalLocation, setArrivalLocation] = useState("");
+  const [pickupTime, setPickupTime] = useState("");
+  const [pickupLocation, setPickupLocation] = useState("");
+  const [destination, setDestination] = useState("");
   const [trainNumber, setTrainNumber] = useState("");
   const [numberOfPassengers, setNumberOfPassengers] = useState(1);
+  const [numberOfLuggage, setNumberOfLuggage] = useState("");
   const [serviceType, setServiceType] = useState("");
   const [vehicleType, setVehicleType] = useState("");
   const validService = serviceOptions.some((option) => option.value === serviceType);
+  // Airport and train-station transfers need the flight/train number and the destination;
+  // hourly, private and wedding bookings do not.
+  const isTransfer = serviceType === "Airport transfer";
   const [details, setDetails] = useState("");
   const [accepted, setAccepted] = useState(false);
   const [loading, setLoading] = useState(false);
@@ -68,6 +74,14 @@ export default function ContactForm({ vehicles }) {
       setError(t("Errors.required_vehicle"));
       return;
     }
+    if (!/^([01]\d|2[0-3]):[0-5]\d$/.test(pickupTime)) {
+      setError(t("Errors.required_time"));
+      return;
+    }
+    if (isTransfer && (!trainNumber.trim() || !destination.trim())) {
+      setError(t("Errors.required_transfer"));
+      return;
+    }
     setLoading(true);
 
     const strapiUrl =
@@ -84,9 +98,12 @@ export default function ContactForm({ vehicles }) {
           telephone: dial + phone,
           email: mail,
           date_depart: selectedDate ? format(selectedDate, "yyyy-MM-dd") : null,
-          lieu_arrivee: arrivalLocation,
+          heure_prise_en_charge: pickupTime,
+          lieu_arrivee: pickupLocation,
+          lieu_destination: destination,
           numero_train_vol: trainNumber,
           nombre_passagers: Number(numberOfPassengers),
+          nombre_bagages: numberOfLuggage === "" ? null : Number(numberOfLuggage),
           type_service: serviceType,
           modele_vehicule: vehicleType,
           details,
@@ -111,9 +128,12 @@ export default function ContactForm({ vehicles }) {
         setPhone("");
         setMail("");
         setSelectedDate(null);
-        setArrivalLocation("");
+        setPickupTime("");
+        setPickupLocation("");
+        setDestination("");
         setTrainNumber("");
         setNumberOfPassengers(1);
+        setNumberOfLuggage("");
         setServiceType("");
         setVehicleType("");
         setDetails("");
@@ -156,24 +176,47 @@ export default function ContactForm({ vehicles }) {
             label={t("label_email")}
             required
           />
+          <BookingSelect
+            id="booking-service"
+            label={t("label_service_type")}
+            placeholder={t("service_placeholder")}
+            options={serviceOptions}
+            value={serviceType}
+            onChange={(e) => setServiceType(e.target.value)}
+            disabled={loading}
+          />
           <DateInput
             selected={selectedDate}
             onChange={(date) => setSelectedDate(date ? startOfDay(date) : null)}
             label={t("label_departure_date")}
           />
           <Input
-            value={arrivalLocation}
-            onChange={(e) => setArrivalLocation(e.target.value)}
-            type={"text"}
-            label={t("label_arrival_location")}
+            value={pickupTime}
+            onChange={(e) => setPickupTime(e.target.value)}
+            type={"time"}
+            label={t("label_pickup_time")}
             required
+          />
+          <Input
+            value={pickupLocation}
+            onChange={(e) => setPickupLocation(e.target.value)}
+            type={"text"}
+            label={t("label_pickup_location")}
+            required
+          />
+          <Input
+            value={destination}
+            onChange={(e) => setDestination(e.target.value)}
+            type={"text"}
+            label={t(isTransfer ? "label_destination_required" : "label_destination")}
+            required={isTransfer}
           />
           <Input
             value={trainNumber}
             onChange={(e) => setTrainNumber(e.target.value)}
             type={"text"}
-            label={t("label_train_flight_number")}
-            required
+            label={t(isTransfer ? "label_train_flight_number_required" : "label_train_flight_number")}
+            required={isTransfer}
           />
           <Input
             value={numberOfPassengers}
@@ -184,14 +227,13 @@ export default function ContactForm({ vehicles }) {
             label={t("label_passengers")}
             required
           />
-          <BookingSelect
-            id="booking-service"
-            label={t("label_service_type")}
-            placeholder={t("service_placeholder")}
-            options={serviceOptions}
-            value={serviceType}
-            onChange={(e) => setServiceType(e.target.value)}
-            disabled={loading}
+          <Input
+            value={numberOfLuggage}
+            min={0}
+            max={30}
+            onChange={(e) => setNumberOfLuggage(e.target.value)}
+            type={"number"}
+            label={t("label_luggage")}
           />
           <VehicleSelect
             vehicles={vehicles}
