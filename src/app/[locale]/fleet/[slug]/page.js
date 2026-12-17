@@ -209,6 +209,7 @@ export default async function VehiclePage({ params }) {
             <div className={styles.downloads}>
               <a href="/pricing/no-limit-chauffeur-rate-card-en.pdf" download>Full rate card (PDF, English)</a>
               <a href="/pricing/no-limit-chauffeur-rate-card.pdf" download>Full rate card (PDF, French)</a>
+              <a href="/pricing/no-limit-chauffeur-rate-card-alps-winter-en.pdf" download>Alps winter rate card (PDF, English)</a>
               <a href="/pricing/no-limit-chauffeur-rate-card-alps-winter.pdf" download>Alps winter rate card (PDF, French)</a>
             </div>
           </div>

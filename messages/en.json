@@ -396,7 +396,8 @@
     "downloads_title": "Download our rate cards",
     "download_full": "Full rate card (PDF, English)",
     "download_full_fr": "Full rate card (PDF, French)",
-    "download_alps": "Alps winter rate card – Courchevel & Megève (PDF, French)",
+    "download_alps": "Alps winter rate card – Courchevel & Megève (PDF, English)",
+    "download_alps_fr": "Alps winter rate card – Courchevel & Megève (PDF, French)",
     "notes": "Starting prices per vehicle, local VAT included. For hourly service, driver's meals and parking are extra. High season: +20% depending on the destination. Major events on quote. Payment in CHF available on request in Switzerland."
   },
   "PricesPage": {

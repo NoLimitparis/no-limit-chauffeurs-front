@@ -35,8 +35,11 @@ export default async function PricingQuote() {
           <a className={styles.download} href="/pricing/no-limit-chauffeur-rate-card.pdf" download>
             {t("download_full_fr")}
           </a>
-          <a className={styles.download} href="/pricing/no-limit-chauffeur-rate-card-alps-winter.pdf" download>
+          <a className={styles.download} href="/pricing/no-limit-chauffeur-rate-card-alps-winter-en.pdf" download>
             {t("download_alps")}
+          </a>
+          <a className={styles.download} href="/pricing/no-limit-chauffeur-rate-card-alps-winter.pdf" download>
+            {t("download_alps_fr")}
           </a>
         </div>
       </div>
