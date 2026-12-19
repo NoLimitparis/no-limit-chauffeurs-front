@@ -42,6 +42,21 @@ Apostrophes : utiliser ’ (typographique) ; une apostrophe droite devant `{` ca
 5. Vérifier la mise en page : `python3 scripts/i18n-fr/layout_scan.py http://localhost:3000 <liste_de_chemins> scan.json` puis `python3 scripts/i18n-fr/layout_report.py scan.json` (compare la langue à l’anglais : textes recouverts, coupés, boutons sur 2 lignes).
 6. Raccourcir dans la traduction les textes qui cassent la mise en page.
 
+## Historique : demandes et corrections du 19/12/2026 (Yann, Arthur, Claude)
+
+| Demande | Correction faite |
+|---|---|
+| Créer `fr.json` conforme à next-intl, ajouter le français dans la config, adapter les variables (ex. « Le Havre » pour « au Havre ») | Fait, avec des règles par variable (voir plus bas) |
+| Créer les variantes françaises directement dans Strapi via l'API | Fait par script ; les images des pays manquaient au début (pages pays en erreur 500), corrigé |
+| Page détail d'un véhicule (depuis la Flotte) encore en anglais | Tous les textes passés dans les traductions (namespace `VehiclePage`), prix au format français, légendes des photos traduites |
+| Menu des destinations : appel API sans la langue | `Navbar.jsx` et `MobileMenu.jsx` : `const locale = useLocale()` (next-intl) et `/api/countries?locale=${locale}` |
+| Pages pays : les cartes des villes recouvraient le texte, car le texte au-dessus du bouton passe sur 2 lignes en français | Marge ajoutée (`.cardsBelow` dans `safety.module.css`), l'anglais ne bouge pas |
+| Scanner toutes les pages FR et EN pour les textes trop longs ou trop courts | 768 rendus contrôlés ; boutons et titres raccourcis en français (ex. « Demander un devis sur mesure », « Événementiel », « Débarquement en Normandie ») |
+| « à Sardaigne », « Découvrez Sardaigne » | Corrigé automatiquement : « en Sardaigne », « la Sardaigne » |
+| CGV | Version française originale reprise mot pour mot du PDF V3 |
+
+Tout est fusionné dans main (dernier commit du guide : bf7be49). Le déploiement n'est peut-être pas automatique : vérifier avec Arthur.
+
 ## Points d’attention connus
 
 - Les cartes pays sous la section « sécurité » remontent de 300 px : la marge sous le texte est gérée par `.cardsBelow` dans `safety.module.css`.
