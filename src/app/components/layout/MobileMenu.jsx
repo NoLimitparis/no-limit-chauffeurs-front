@@ -1,7 +1,7 @@
 "use client";
 
 import { useMenu } from "@/app/contexts/MobileMenuContext";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import styles from "@/app/styles/navbar/mobile-menu.module.css";
 import { useEffect, useState, useId } from "react";
 import { Link } from "@/i18n/nvavigation";
@@ -75,6 +75,7 @@ function Dropdown({ id, label, items, openId, setOpenId, onNavigate, nested = fa
 
 export default function MobileMenu() {
   const t = useTranslations("Home.Navbar");
+  const locale = useLocale();
   const airportT = useTranslations("Airports");
   const { open, setOpen } = useMenu();
   const [openId, setOpenId] = useState(null);
@@ -102,7 +103,7 @@ export default function MobileMenu() {
     const fetchCountries = async () => {
       try {
         const res = await fetch(
-          `${process.env.NEXT_PUBLIC_API_URL}/api/countries`,
+          `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${locale}`,
         );
         const data = await res.json();
         setCountries(data.data ?? []);
@@ -112,7 +113,7 @@ export default function MobileMenu() {
     };
 
     fetchCountries();
-  }, []);
+  }, [locale]);
 
   const close = () => setOpen(false);
 

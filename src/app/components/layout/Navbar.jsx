@@ -4,7 +4,7 @@ import styles from "@/app/styles/navbar/navbar.module.css";
 import Image from "next/image";
 import { montserrat400 as montserrat, roboto300 as roboto } from "@/app/fonts";
 import { Link } from "@/i18n/nvavigation";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useMenu } from "@/app/contexts/MobileMenuContext";
 import { useEffect, useState } from "react";
 import { privateTours } from "@/app/lib/tours/navigation";
@@ -12,6 +12,7 @@ import DesktopServicesMenu from "./DesktopServicesMenu";
 
 export default function Navbar() {
   const t = useTranslations("Home.Navbar");
+  const locale = useLocale();
   const { open, setOpen } = useMenu();
   const [countries, setCountries] = useState([]);
   const [toursOpen, setToursOpen] = useState(false);
@@ -19,7 +20,7 @@ export default function Navbar() {
   useEffect(() => {
     const fetchCountries = async () => {
       const res = await fetch(
-        `${process.env.NEXT_PUBLIC_API_URL}/api/countries`,
+        `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${locale}`,
         {
           next: { revalidate: 3600 },
         },
@@ -30,7 +31,7 @@ export default function Navbar() {
     };
 
     fetchCountries();
-  }, []);
+  }, [locale]);
 
   return (
     <nav className={`${styles.navbar}`}>
