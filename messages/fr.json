@@ -86,7 +86,7 @@
         "description_pricing": "Réservez un chauffeur privé pour vos voyages d’affaires, vos trajets quotidiens ou vos événements privés aux mêmes tarifs clairs : transferts aéroport à partir de {airportFrom} et mise à disposition à partir de {hourlyFrom}, TVA incluse, selon la destination. Pour les longues distances, comme Paris – Courchevel, nous vous envoyons un devis sur mesure.",
         "description": "Profitez du confort d’un chauffeur personnel pour vos trajets du quotidien, vos voyages d’affaires ou vos événements privés, toujours en toute sérénité.",
         "description_country": "Profitez du confort d’un chauffeur personnel, idéal pour vos voyages d’affaires, vos événements privés ou vos trajets quotidiens, en toute sérénité.",
-        "description_city": "Découvrez {cityName} en tout confort avec notre service de chauffeur privé. Idéal pour vos voyages d’affaires, vos trajets quotidiens ou vos occasions privées.",
+        "description_city": "Découvrez {cityName, select, Sardaigne {la Sardaigne} other {{cityName}}} en tout confort avec notre service de chauffeur privé. Idéal pour vos voyages d’affaires, vos trajets quotidiens ou vos occasions privées.",
         "alt": "Icône chauffeur privé représentant un chauffeur avec casquette et lunettes",
         "button_cta": "service de chauffeur privé",
         "button_cta_city": "service de chauffeur privé {city, select, Sardaigne {en Sardaigne} other {à {city}}}"
@@ -123,7 +123,7 @@
       "title_city": "Votre sécurité {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}, assurée <br/>par un chauffeur formé à la protection",
       "title_country": "Votre sécurité en {country}, assurée <br/>par un chauffeur formé à la protection",
       "paragraph": "Nos chauffeurs ont suivi une formation spécialisée en <strong>conduite de protection rapprochée</strong> et maîtrisent les techniques de conduite défensive et d’anticipation pour garder le contrôle en toute situation.<br></br><br></br>Formés à la gestion du stress et aux imprévus, ils <strong>allient vigilance et calme</strong>, avec la précision d’un chauffeur professionnel.<br></br><br></br>Cette expertise vous garantit une expérience fluide, discrète et rassurante, pour voyager en toute confiance et en toute sérénité.",
-      "paragraph_city": "Votre sécurité lors de vos déplacements à <strong>{cityName}</strong> est notre priorité absolue.<br></br><br></br>Nos chauffeurs ont suivi une <strong>formation spécialisée en conduite de protection rapprochée</strong> et maîtrisent les techniques de conduite défensive et d’anticipation pour garder le contrôle en toute situation.<br></br><br></br>Formés à la gestion du stress et aux imprévus, <strong>nos chauffeurs</strong> allient vigilance et calme, avec la précision de professionnels expérimentés.<br></br><br></br>Cette expertise vous garantit une expérience fluide, discrète et rassurante, pour circuler en toute confiance et en toute sérénité {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}.",
+      "paragraph_city": "Votre sécurité lors de vos déplacements {cityName, select, Sardaigne {en <strong>Sardaigne</strong>} other {à <strong>{cityName}</strong>}} est notre priorité absolue.<br></br><br></br>Nos chauffeurs ont suivi une <strong>formation spécialisée en conduite de protection rapprochée</strong> et maîtrisent les techniques de conduite défensive et d’anticipation pour garder le contrôle en toute situation.<br></br><br></br>Formés à la gestion du stress et aux imprévus, <strong>nos chauffeurs</strong> allient vigilance et calme, avec la précision de professionnels expérimentés.<br></br><br></br>Cette expertise vous garantit une expérience fluide, discrète et rassurante, pour circuler en toute confiance et en toute sérénité {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}.",
       "paragraph_country": "Votre sécurité lors de vos déplacements en <strong>{country}</strong> est notre priorité absolue.<br></br><br></br>Nos chauffeurs ont suivi une <strong>formation spécialisée en conduite de protection rapprochée</strong> et maîtrisent les techniques de conduite défensive et d’anticipation pour garder le contrôle en toute situation.<br></br><br></br>Formés à la gestion du stress et aux imprévus, <strong>nos chauffeurs</strong> allient vigilance et calme, avec la précision de professionnels expérimentés.<br></br><br></br>Cette expertise vous garantit une expérience fluide, discrète et rassurante, pour voyager en toute confiance et en toute sérénité partout en {country}.",
       "title2": "Nos destinations en Europe",
       "title2_city": "Nos autres destinations en {country}",
@@ -266,6 +266,7 @@
     }
   },
   "ContactPage": {
+    "metadata": {"title": "Contact et devis chauffeur privé | No Limit Chauffeur", "description": "Demandez votre devis personnalisé pour un chauffeur privé, un transfert aéroport ou une mise à disposition à Paris et en Europe. Réponse rapide par e-mail ou WhatsApp."},
     "title": "Nous contacter",
     "label_firstname": "Nom complet*",
     "label_phone": "Téléphone*",
@@ -394,7 +395,7 @@
         "title": "Votre sécurité, assurée par un chauffeur formé à la protection",
         "title_city": "Votre sécurité {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}, assurée par un chauffeur formé à la protection",
         "paragraph": "Nos chauffeurs ont suivi une formation spécialisée en <strong>conduite de protection rapprochée</strong> et maîtrisent les techniques de conduite défensive et d’anticipation pour garder le contrôle en toute situation.<br></br><br></br>Formés à la gestion du stress et aux imprévus, ils <strong>allient vigilance et calme</strong>, avec la précision d’un chauffeur professionnel.<br></br><br></br>Cette expertise vous garantit une expérience fluide, discrète et rassurante, pour voyager en toute confiance et en toute sérénité.",
-        "paragraph_city": "Votre sécurité lors de vos déplacements à <strong>{cityName}</strong> est notre priorité absolue.<br></br><br></br>Nos chauffeurs ont suivi une <strong>formation spécialisée en conduite de protection rapprochée</strong> et maîtrisent les techniques de conduite défensive et d’anticipation pour garder le contrôle en toute situation.<br></br><br></br>Formés à la gestion du stress et aux imprévus, <strong>nos chauffeurs</strong> allient vigilance et calme, avec la précision de professionnels expérimentés.<br></br><br></br>Cette expertise vous garantit une expérience fluide, discrète et rassurante, pour circuler en toute confiance et en toute sérénité {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}."
+        "paragraph_city": "Votre sécurité lors de vos déplacements {cityName, select, Sardaigne {en <strong>Sardaigne</strong>} other {à <strong>{cityName}</strong>}} est notre priorité absolue.<br></br><br></br>Nos chauffeurs ont suivi une <strong>formation spécialisée en conduite de protection rapprochée</strong> et maîtrisent les techniques de conduite défensive et d’anticipation pour garder le contrôle en toute situation.<br></br><br></br>Formés à la gestion du stress et aux imprévus, <strong>nos chauffeurs</strong> allient vigilance et calme, avec la précision de professionnels expérimentés.<br></br><br></br>Cette expertise vous garantit une expérience fluide, discrète et rassurante, pour circuler en toute confiance et en toute sérénité {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}."
       },
       "Europe": {
         "title": "Nous assurons vos transferts aéroport partout en Europe",
@@ -453,7 +454,7 @@
         "metatitle": "Chauffeur privé – Voiture de luxe et chauffeur particulier",
         "metadescription": "Réservez votre chauffeur privé avec No Limit Chauffeur. Discrétion, confort et flexibilité pour vos déplacements professionnels, vos visites de la ville ou tout trajet exigeant une attention personnalisée.",
         "metatitle_city": "Chauffeur privé {cityName} – Voiture de luxe et chauffeur particulier",
-        "metadescription_city": "Découvrez {cityName} avec No Limit Chauffeur, votre service de chauffeur privé : confort, discrétion et flexibilité pour chaque trajet, des rendez-vous d’affaires aux balades de loisir."
+        "metadescription_city": "Découvrez {cityName, select, Sardaigne {la Sardaigne} other {{cityName}}} avec No Limit Chauffeur, votre service de chauffeur privé : confort, discrétion et flexibilité pour chaque trajet, des rendez-vous d’affaires aux balades de loisir."
       },
       "Hero": {
         "title_service": "Service de chauffeur privé professionnel",
@@ -472,7 +473,7 @@
         "title": "Votre sécurité, assurée par un chauffeur formé à la protection",
         "title_city": "Votre sécurité {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}, assurée par un chauffeur formé à la protection",
         "paragraph": "Nos chauffeurs ont suivi une formation spécialisée en <strong>conduite de protection rapprochée</strong> et maîtrisent les techniques de conduite défensive et d’anticipation pour garder le contrôle en toute situation.<br></br><br></br>Formés à la gestion du stress et aux imprévus, ils <strong>allient vigilance et calme</strong>, avec la précision d’un chauffeur professionnel.<br></br><br></br>Cette expertise vous garantit une expérience fluide, discrète et rassurante, pour voyager en toute confiance et en toute sérénité.",
-        "paragraph_city": "Votre sécurité lors de vos déplacements à <strong>{cityName}</strong> est notre priorité absolue.<br></br><br></br>Nos chauffeurs ont suivi une <strong>formation spécialisée en conduite de protection rapprochée</strong> et maîtrisent les techniques de conduite défensive et d’anticipation pour garder le contrôle en toute situation.<br></br><br></br>Formés à la gestion du stress et aux imprévus, <strong>nos chauffeurs</strong> allient vigilance et calme, avec la précision de professionnels expérimentés.<br></br><br></br>Cette expertise vous garantit une expérience fluide, discrète et rassurante, pour circuler en toute confiance et en toute sérénité {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}.",
+        "paragraph_city": "Votre sécurité lors de vos déplacements {cityName, select, Sardaigne {en <strong>Sardaigne</strong>} other {à <strong>{cityName}</strong>}} est notre priorité absolue.<br></br><br></br>Nos chauffeurs ont suivi une <strong>formation spécialisée en conduite de protection rapprochée</strong> et maîtrisent les techniques de conduite défensive et d’anticipation pour garder le contrôle en toute situation.<br></br><br></br>Formés à la gestion du stress et aux imprévus, <strong>nos chauffeurs</strong> allient vigilance et calme, avec la précision de professionnels expérimentés.<br></br><br></br>Cette expertise vous garantit une expérience fluide, discrète et rassurante, pour circuler en toute confiance et en toute sérénité {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}.",
         "optional_title": "Une expérience sur mesure pour les voyageurs d’affaires et de loisirs",
         "optional_title_city": "Une expérience sur mesure pour les voyageurs d’affaires et de loisirs {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}",
         "optional_paragraph": "Chaque service de chauffeur privé No Limit Chauffeur s’adapte à votre style de vie, que vous soyez en voyage d’affaires ou en pleine escapade. Nos chauffeurs professionnels <strong>vous proposent un transport personnalisé</strong>, adapté à vos besoins : de la <link1>mise à disposition à l’heure</link1> pour vos rendez-vous et vos événements aux longues distances et aux excursions privées à travers l’Europe. Avec des chauffeurs multilingues qui allient connaissance du terrain et discrétion, chaque trajet se déroule avec fluidité, dans le respect total de votre confort et de votre emploi du temps.<br></br><br></br>Pour vos moments les plus importants, nos chauffeurs veillent à la perfection de chaque détail. Notre <link2>service de chauffeur pour mariage</link2> met à votre disposition des véhicules élégants, une ponctualité irréprochable et tout le raffinement que vous attendez. Des événements d’entreprise aux célébrations privées, No Limit Chauffeur crée des expériences de voyage sur mesure qui allient style, efficacité et sérénité.",
@@ -601,9 +602,9 @@
         "optional_title": "Comment fonctionne notre service de chauffeur à l’heure ?",
         "optional_paragraph": "Notre <strong>service de chauffeur à l’heure</strong> repose sur la souplesse et la simplicité : vous choisissez le nombre d’heures dont vous avez besoin, et un <link><strong>chauffeur privé</strong></link> reste à votre disposition pendant toute la durée de la prestation. Votre <strong>chauffeur professionnel</strong> arrive à l’heure convenue avec un véhicule premium de notre <strong>flotte de luxe</strong>, prêt à suivre votre itinéraire.<br></br><br></br><strong>Le temps d’attente est inclus</strong> : vous avancez à votre rythme, sans stress supplémentaire. Vous pouvez modifier votre programme à tout moment, nos chauffeurs gèrent les <strong>changements d’itinéraire de dernière minute</strong> et assurent des <strong>transitions fluides</strong> entre chaque arrêt.<br></br><br></br>Avec des <strong>prix transparents</strong>, des <strong>tarifs horaires prévisibles</strong> et <strong>aucun frais caché</strong>, vous profitez d’un <strong>chauffeur à la demande</strong>, pensé pour accompagner votre journée avec confort, discrétion et efficacité.",
         "title_city": "Votre sécurité {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}, assurée par un chauffeur formé à la protection",
-        "paragraph_city": "Votre sécurité lors de vos déplacements à <strong>{cityName}</strong> est notre priorité absolue.<br></br><br></br>Nos chauffeurs ont suivi une <strong>formation spécialisée en conduite de protection rapprochée</strong> et maîtrisent les techniques de conduite défensive et d’anticipation pour garder le contrôle en toute situation.<br></br><br></br>Formés à la gestion du stress et aux imprévus, <strong>nos chauffeurs</strong> allient vigilance et calme, avec la précision de professionnels expérimentés.<br></br><br></br>Cette expertise vous garantit une expérience fluide, discrète et rassurante, pour circuler en toute confiance et en toute sérénité {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}.",
+        "paragraph_city": "Votre sécurité lors de vos déplacements {cityName, select, Sardaigne {en <strong>Sardaigne</strong>} other {à <strong>{cityName}</strong>}} est notre priorité absolue.<br></br><br></br>Nos chauffeurs ont suivi une <strong>formation spécialisée en conduite de protection rapprochée</strong> et maîtrisent les techniques de conduite défensive et d’anticipation pour garder le contrôle en toute situation.<br></br><br></br>Formés à la gestion du stress et aux imprévus, <strong>nos chauffeurs</strong> allient vigilance et calme, avec la précision de professionnels expérimentés.<br></br><br></br>Cette expertise vous garantit une expérience fluide, discrète et rassurante, pour circuler en toute confiance et en toute sérénité {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}.",
         "optional_title_city": "Comment fonctionne notre service de chauffeur à l’heure {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} ?",
-        "optional_paragraph_city": "Pensé pour la souplesse et la simplicité, notre service de chauffeur à l’heure {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} vous permet de <strong>définir le nombre d’heures nécessaires</strong>, tandis qu’un <link>chauffeur privé dédié {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}</link> reste entièrement à votre disposition pendant toute la prestation.<br></br><br></br>Votre chauffeur arrive à l’heure convenue avec un véhicule premium de notre flotte de luxe, <strong>prêt à suivre votre itinéraire</strong> et à s’adapter naturellement au rythme de votre journée. Le temps d’attente est inclus : vous avancez à votre rythme et ajustez votre programme selon vos besoins, entre deux rendez-vous ou pour un moment de détente près de lieux comme <strong>{iconicPlace}</strong>.<br></br><br></br>Les changements de dernière minute sont gérés en souplesse, sans perturbation ni pression. Avec des <strong>prix transparents, des tarifs horaires prévisibles et aucun frais caché</strong>, ce service à la demande vous offre une façon raffinée de vivre {cityName}, alliant discrétion, efficacité et la sérénité attendue d’une expérience de chauffeur premium."
+        "optional_paragraph_city": "Pensé pour la souplesse et la simplicité, notre service de chauffeur à l’heure {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} vous permet de <strong>définir le nombre d’heures nécessaires</strong>, tandis qu’un <link>chauffeur privé dédié {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}</link> reste entièrement à votre disposition pendant toute la prestation.<br></br><br></br>Votre chauffeur arrive à l’heure convenue avec un véhicule premium de notre flotte de luxe, <strong>prêt à suivre votre itinéraire</strong> et à s’adapter naturellement au rythme de votre journée. Le temps d’attente est inclus : vous avancez à votre rythme et ajustez votre programme selon vos besoins, entre deux rendez-vous ou pour un moment de détente près de lieux comme <strong>{iconicPlace}</strong>.<br></br><br></br>Les changements de dernière minute sont gérés en souplesse, sans perturbation ni pression. Avec des <strong>prix transparents, des tarifs horaires prévisibles et aucun frais caché</strong>, ce service à la demande vous offre une façon raffinée de vivre {cityName, select, Sardaigne {la Sardaigne} other {{cityName}}}, alliant discrétion, efficacité et la sérénité attendue d’une expérience de chauffeur premium."
       },
       "Complementary": {
         "title": "Services premium complémentaires",
@@ -626,7 +627,7 @@
         "Argument3": {
           "title": "Touristes premium",
           "paragraph": "Les voyageurs en quête d’une expérience raffinée peuvent découvrir la ville avec un chauffeur professionnel à l’heure, idéal pour les visites touristiques ou les escapades de luxe. Itinéraires flexibles et conseils locaux rendent chaque sortie simple et agréable.",
-          "paragraph_city": "Les touristes premium qui souhaitent découvrir {cityName} avec raffinement profitent de la liberté d’un chauffeur professionnel à l’heure, idéal pour les visites, les sorties culturelles ou les expériences exclusives près de lieux comme {iconicPlace}. Itinéraires flexibles et connaissance du terrain permettent à chaque sortie de se dérouler naturellement, en harmonie avec l’ambiance {cityAmbiance} de la ville."
+          "paragraph_city": "Les touristes premium qui souhaitent découvrir {cityName, select, Sardaigne {la Sardaigne} other {{cityName}}} avec raffinement profitent de la liberté d’un chauffeur professionnel à l’heure, idéal pour les visites, les sorties culturelles ou les expériences exclusives près de lieux comme {iconicPlace}. Itinéraires flexibles et connaissance du terrain permettent à chaque sortie de se dérouler naturellement, en harmonie avec l’ambiance {cityAmbiance} de la ville."
         },
         "Argument4": {
           "title": "Shopping et courses personnelles",
@@ -777,7 +778,7 @@
     },
     "download": "Télécharger le PDF (anglais)",
     "download_original": "Télécharger le PDF original (français)",
-    "translation": "Traduction anglaise"
+    "translation": "Texte original"
   },
   "TermsAndConditions": {
     "metadata": {
@@ -2931,5 +2932,162 @@
         "paragraph": "Visitez le cimetière et le mémorial américains de Colleville-sur-Mer, un lieu de mémoire qui surplombe la côte. Voyagez dans le confort et prenez le temps de vous recueillir, dans le calme et la discrétion."
       }
     }
+  },
+  "VehiclePage": {
+    "meta_from": " Transferts aéroport à partir de {price}, TVA incluse.",
+    "meta_fallback": "{name} avec chauffeur professionnel à Paris et partout en Europe. {tagline}{from}",
+    "ld_name": "{name} avec chauffeur",
+    "ld_service": "Service de chauffeur privé",
+    "ld_offer": "Transfert aéroport à Paris, prix de départ, TVA incluse",
+    "ld_home": "Accueil",
+    "stat_passengers": "passagers",
+    "stat_suitcases": "valises",
+    "stat_chauffeur": "chauffeur professionnel",
+    "book_vehicle": "Réserver ce véhicule",
+    "whatsapp": "Nous écrire sur WhatsApp",
+    "experience": "L’expérience {name}",
+    "chauffeur_paragraph": "Votre chauffeur vous ouvre la portière, s’occupe de vos bagages, s’adapte à votre rythme et vous attend entre deux rendez-vous. Chaque trajet est assuré avec discrétion, du premier message jusqu’à la dépose.",
+    "ideal_for": "Idéal pour",
+    "on_board": "À bord",
+    "may_vary": "Les équipements peuvent varier d’un véhicule à l’autre. Précisez-nous tout besoin particulier lors de la réservation.",
+    "glance": "En un coup d’œil",
+    "transfer_from": "Transfert aéroport à Paris à partir de",
+    "transfer_note": "CDG, Orly ou Le Bourget, TVA incluse",
+    "hourly_from": "Mise à disposition à partir de",
+    "per_hour": "/heure",
+    "hourly_note": "Minimum {hours} heures, {km} km inclus par heure",
+    "extra_km": "Kilomètre supplémentaire",
+    "extra_km_note": "Au-delà des kilomètres inclus, TVA incluse",
+    "rates": "Tarifs",
+    "on_request": "Sur demande",
+    "on_request_note": "Indiquez-nous la taille du groupe, vos dates et votre itinéraire : nous vous envoyons un devis sur mesure.",
+    "airport_include": "Les transferts aéroport comprennent",
+    "airport_include_note": "L’accueil avec pancarte nominative, le suivi du vol et 60 minutes d’attente après l’atterrissage réel.",
+    "glance_note": "Prix pour Paris. Autres villes et pays sur notre <link>page tarifs</link>.",
+    "dl_full_en": "Grille tarifaire complète (PDF, anglais)",
+    "dl_full_fr": "Grille tarifaire complète (PDF, français)",
+    "dl_alps_en": "Grille tarifaire hiver Alpes (PDF, anglais)",
+    "dl_alps_fr": "Grille tarifaire hiver Alpes (PDF, français)",
+    "steps_title": "Réservez en trois étapes",
+    "step1_title": "Envoyez votre demande",
+    "step1_text": "Dates, adresses et nombre de passagers, via le formulaire ou WhatsApp.",
+    "step2_title": "Recevez votre proposition",
+    "step2_text": "Nous confirmons le véhicule, le prix et chaque détail de votre trajet.",
+    "step3_title": "Retrouvez votre chauffeur",
+    "step3_text": "Le jour J, votre chauffeur vous attend, à l’heure.",
+    "book_named": "Réserver votre {name}",
+    "others": "Nos autres véhicules",
+    "others_meta": "{seats} passagers · {luggage} valises",
+    "discover": "Découvrir →",
+    "gallery_label": "Photos : {name}",
+    "prev_photo": "Photo précédente",
+    "next_photo": "Photo suivante",
+    "photo_alt_interior": "{name}, intérieur",
+    "photo_alt_main": "{name} avec chauffeur, No Limit Chauffeur",
+    "card_label": "Découvrir : {name}"
+  },
+  "PricingData": {
+    "names": {
+      "barcelona": "Barcelone",
+      "bordeaux": "Bordeaux",
+      "cannes": "Cannes",
+      "courchevel": "Courchevel",
+      "florence": "Florence",
+      "france": "France",
+      "geneva": "Genève",
+      "gstaad": "Gstaad",
+      "ibiza": "Ibiza",
+      "italy": "Italie",
+      "la-maddalena": "La Maddalena",
+      "lake-como": "Lac de Côme",
+      "london": "Londres",
+      "madrid": "Madrid",
+      "marbella": "Marbella",
+      "megeve": "Megève",
+      "milan": "Milan",
+      "monaco": "Monaco",
+      "paris": "Paris",
+      "portofino": "Portofino",
+      "rome": "Rome",
+      "saint-tropez": "Saint-Tropez",
+      "sardinia": "Sardaigne",
+      "spain": "Espagne",
+      "switzerland": "Suisse",
+      "united-kingdom": "Royaume-Uni",
+      "zurich": "Zurich",
+      "e-class": "Classe E",
+      "v-class": "Classe V",
+      "s-class": "Classe S",
+      "range-rover": "Range Rover",
+      "maybach": "Maybach"
+    },
+    "routes": {
+      "airport-ibiza-town": "Aéroport ↔ Ibiza ville",
+      "barajas-airport": "Aéroport de Barajas",
+      "cdg-orly-le-bourget": "CDG / Orly / Le Bourget",
+      "chambery-airport": "Aéroport de Chambéry",
+      "el-prat-airport": "Aéroport d’El Prat",
+      "fiumicino": "Fiumicino",
+      "florence-airport": "Aéroport de Florence",
+      "geneva-airport": "Aéroport de Genève",
+      "genoa-airport": "Aéroport de Gênes",
+      "heathrow-london-city-central-london": "Heathrow / London City ↔ centre de Londres",
+      "malpensa": "Malpensa",
+      "malpensa-como": "Malpensa ↔ Côme",
+      "malaga-airport": "Aéroport de Malaga",
+      "merignac-saint-jean-station": "Mérignac / gare Saint-Jean",
+      "nice-airport": "Aéroport de Nice",
+      "olbia-palau-port": "Olbia ↔ port de Palau",
+      "olbia-porto-cervo": "Olbia ↔ Porto Cervo",
+      "toulon-hyeres-airport": "Aéroport de Toulon-Hyères",
+      "zurich-airport": "Aéroport de Zurich"
+    },
+    "season": {
+      "june-to-september-20": "de juin à septembre, +20 %.",
+      "mid-december-to-march-20": "de mi-décembre à mars, +20 %.",
+      "20-december-to-5-january-and-february-20": "du 20 décembre au 5 janvier et en février, +20 %."
+    },
+    "events": {
+      "cannes-film-festival-mipim-mipcom-and-cannes-lions": "Festival de Cannes, MIPIM, MIPCOM et Cannes Lions.",
+      "fashion-week-and-design-week": "Fashion Week et Design Week.",
+      "formula-1-grand-prix-and-monaco-yacht-show": "Grand Prix de Formule 1 et Monaco Yacht Show.",
+      "mobile-world-congress-and-formula-1": "Mobile World Congress et Formule 1."
+    },
+    "details": {
+      "2-to-3-passengers-2-to-3-suitcases": "2 à 3 passagers, 2 à 3 valises",
+      "mercedes-2-to-3-passengers-2-to-3-suitcases": "Mercedes · 2 à 3 passagers, 2 à 3 valises",
+      "mercedes-2-to-3-passengers-up-to-3-suitcases": "Mercedes · 2 à 3 passagers, jusqu’à 3 valises",
+      "mercedes-3-to-7-passengers-2-to-6-suitcases": "Mercedes · 3 à 7 passagers, 2 à 6 valises"
+    },
+    "vat": {
+      "10": "10 %",
+      "20": "20 %",
+      "8-1": "8,1 %"
+    },
+    "departure": {
+      "paris": "Paris",
+      "beaune-or-dijon": "Beaune ou Dijon",
+      "bordeaux": "Bordeaux",
+      "colmar-or-strasbourg": "Colmar ou Strasbourg",
+      "lyon": "Lyon",
+      "lyon-or-avignon": "Lyon ou Avignon",
+      "aix-en-provence-or-avignon": "Aix-en-Provence ou Avignon",
+      "montpellier": "Montpellier"
+    }
+  },
+  "TourPricing": {
+    "title_tour": "Prix du circuit",
+    "title_overview": "Tarifs des circuits privés",
+    "lead": "À partir de <strong>{price}</strong> en Classe E, par véhicule, TVA incluse",
+    "route": "Départ et retour : {departure} · environ {km} km aller-retour · environ {hours} heures",
+    "fixed_notes": "Prix tout compris par véhicule, et non par personne : votre chauffeur privé pendant environ {hours} heures, le carburant, les péages et les {km} km de l’itinéraire. Si la journée se prolonge ou s’allonge, le temps supplémentaire est facturé au tarif horaire et les kilomètres supplémentaires à {rates} par km (Classe E / Classe V / Classe S / Range Rover / Maybach). Stationnement, repas du chauffeur, entrées et dégustations non compris.",
+    "regional_notes": "Prix par véhicule, et non par personne. Ils comprennent votre chauffeur privé pour la journée et {included} km ({hours} heures × 20 km inclus par heure){extra}. Si la journée se prolonge ou s’allonge, le temps supplémentaire est facturé au tarif horaire et les kilomètres supplémentaires à {rates} par km (Classe E / Classe V / Classe S / Range Rover / Maybach). Péages, stationnement, repas du chauffeur, entrées et dégustations non compris.",
+    "extra_km": ", plus les {km} km supplémentaires de l’itinéraire indiqué",
+    "overview_lead": "Prix de départ de chaque circuit du Débarquement et circuit œnologique, par véhicule et TVA incluse. Les circuits au départ de Paris sont tout compris, péages inclus ; les circuits régionaux incluent 20 km par heure.",
+    "dl_en": "Télécharger tous les tarifs des circuits (PDF, anglais)",
+    "dl_fr": "Télécharger tous les tarifs des circuits (PDF, français)"
+  },
+  "Common": {
+    "request_quote": "Demander votre devis personnalisé"
   }
 }

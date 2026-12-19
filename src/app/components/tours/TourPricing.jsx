@@ -1,71 +1,63 @@
 import styles from "./tour-pricing.module.css";
+import { useLocale, useTranslations } from "next-intl";
 import { montserrat300_400_500 as montserrat, notoSerifDisplay400_700 as noto } from "@/app/fonts";
 import { tourPrices, TOURS_RATES_PDF } from "@/app/lib/pricing/tours";
-import { EXTRA_KILOMETRE_RATES, formatEuro } from "@/app/lib/pricing/rates";
+import { EXTRA_KILOMETRE_RATES } from "@/app/lib/pricing/rates";
+import { label, euroFor } from "@/app/lib/i18n/label";
 
 // Price block for one tour page (slug), or the downloads only (no slug) on the tours overview.
 export default function TourPricing({ slug }) {
+  const t = useTranslations("TourPricing");
+  const td = useTranslations("PricingData");
+  const locale = useLocale();
+  const euro = euroFor(locale);
   const tour = slug ? tourPrices(slug) : null;
+  const kmRates = EXTRA_KILOMETRE_RATES.map((r) =>
+    locale === "fr" ? `${r.toFixed(2).replace(".", ",")} €` : `€${r.toFixed(2)}`,
+  ).join(" / ");
 
   return (
     <section className={`${styles.pricing} ${montserrat.className}`} aria-labelledby="tour-pricing-title">
       <h2 id="tour-pricing-title" className={noto.className}>
-        {tour ? "Tour prices" : "Private tour rates"}
+        {tour ? t("title_tour") : t("title_overview")}
       </h2>
 
       {tour && (
         <>
           <p className={styles.lead}>
-            From <strong>{formatEuro(tour.prices[0].price)}</strong> in E-Class, per vehicle, VAT included
+            {t.rich("lead", { price: euro(tour.prices[0].price), strong: (chunks) => <strong>{chunks}</strong> })}
             <br />
-            Departure and return: {tour.departure} · about {tour.km} km round trip · about {tour.hours} hours
+            {t("route", { departure: label(td, "departure", tour.departure), km: tour.km, hours: tour.hours })}
           </p>
           <div className={styles.grid}>
             {tour.prices.map(({ vehicle, price }) => (
               <div key={vehicle.id} className={styles.card}>
-                <span>{vehicle.name}</span>
-                <strong>{formatEuro(price)}</strong>
+                <span>{label(td, "names", vehicle.name)}</span>
+                <strong>{euro(price)}</strong>
               </div>
             ))}
           </div>
           <p className={styles.notes}>
-            {tour.fixed ? (
-              <>
-                All-inclusive price per vehicle, not per person: your private chauffeur for about {tour.hours} hours,
-                fuel, motorway tolls and the {tour.km} km of the itinerary. If the day runs longer or further, extra
-                time is charged at the hourly rate and extra kilometres at{" "}
-                {EXTRA_KILOMETRE_RATES.map((r) => `€${r.toFixed(2)}`).join(" / ")} per km (E-Class / V-Class /
-                S-Class / Range Rover / Maybach). Parking, the chauffeur&apos;s meal, entries and tastings are not
-                included.
-              </>
-            ) : (
-              <>
-                Prices are per vehicle, not per person. They include your private chauffeur for the day and{" "}
-                {tour.included} km ({tour.hours} hours × 20 km included per hour)
-                {tour.extraKm > 0 ? `, plus the ${tour.extraKm} extra km of the itinerary shown` : ""}. If the day
-                runs longer or further, extra time is charged at the hourly rate and extra kilometres at{" "}
-                {EXTRA_KILOMETRE_RATES.map((r) => `€${r.toFixed(2)}`).join(" / ")} per km (E-Class / V-Class /
-                S-Class / Range Rover / Maybach). Tolls, parking, the chauffeur&apos;s meal, entries and tastings
-                are not included.
-              </>
-            )}
+            {tour.fixed
+              ? t("fixed_notes", { hours: tour.hours, km: tour.km, rates: kmRates })
+              : t("regional_notes", {
+                  included: tour.included,
+                  hours: tour.hours,
+                  extra: tour.extraKm > 0 ? t("extra_km", { km: tour.extraKm }) : "",
+                  rates: kmRates,
+                })}
           </p>
         </>
       )}
 
-      {!tour && (
-        <p className={styles.lead}>
-          Starting prices for every D-Day and wine tour, per vehicle and VAT included. Tours from Paris are
-          all-inclusive, tolls included; regional tours include 20 km per hour.
-        </p>
-      )}
+      {!tour && <p className={styles.lead}>{t("overview_lead")}</p>}
 
       <div className={styles.downloads}>
         <a className={styles.download} href={TOURS_RATES_PDF.en} download>
-          Download all tour rates (PDF, English)
+          {t("dl_en")}
         </a>
         <a className={styles.download} href={TOURS_RATES_PDF.fr} download>
-          Download all tour rates (PDF, French)
+          {t("dl_fr")}
         </a>
       </div>
     </section>

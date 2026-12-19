@@ -22,14 +22,31 @@ const defaultName = (vehicle) =>
 
 const lines = (items) => (items ?? []).map((i) => i?.texte?.trim()).filter(Boolean);
 
-function toPage(vehicle) {
+// Default texts when Strapi leaves a field empty, per locale.
+const FALLBACK = {
+  en: { interior: (n) => `${n}, interior`, main: (n) => `${n} with chauffeur, No Limit Chauffeur`, title: (n) => `${n} with Chauffeur in Paris | No Limit Chauffeur` },
+  fr: { interior: (n) => `${n}, intérieur`, main: (n) => `${n} avec chauffeur, No Limit Chauffeur`, title: (n) => `${n} avec chauffeur à Paris | No Limit Chauffeur` },
+};
+
+// Strapi media alt texts are shared by all locales (written in English):
+// translate the usual patterns for the French pages.
+const frenchAlt = (alt) =>
+  alt
+    .replace(/\b([SEV])-Class\b/g, "Classe $1")
+    .replace(/^(.+) with chauffeur: rear seats in white leather$/, "$1 avec chauffeur : sièges arrière en cuir blanc")
+    .replace(/^(.+) interior: dashboard and front seats$/, "Intérieur $1 : tableau de bord et sièges avant")
+    .replace(/^(.+) in black, front view$/, "$1, carrosserie noire, vue de face")
+    .replace(/^(.+) in black, rear view$/, "$1, carrosserie noire, vue arrière");
+
+function toPage(vehicle, locale = "en") {
+  const fb = FALLBACK[locale] ?? FALLBACK.en;
   const name = vehicle.nom_affiche?.trim() || defaultName(vehicle);
   const image = vehicle.image_vehicule?.url ?? null;
   const gallery = (vehicle.galerie ?? [])
     .filter((photo) => photo?.url)
     .map((photo) => ({
       src: photo.formats?.large?.url ?? photo.url,
-      alt: photo.alternativeText || `${name}, interior`,
+      alt: photo.alternativeText ? (locale === "fr" ? frenchAlt(photo.alternativeText) : photo.alternativeText) : fb.interior(name),
     }));
   return {
     slug: vehicleSlug(vehicle),
@@ -48,11 +65,11 @@ function toPage(vehicle) {
     image,
     // Detail page: the Strapi gallery first (interior photos lead), then the
     // fleet card photo. The fleet cards keep showing image_vehicule.
-    photos: [...gallery, ...(image ? [{ src: image, alt: `${name} with chauffeur, No Limit Chauffeur` }] : [])],
+    photos: [...gallery, ...(image ? [{ src: image, alt: fb.main(name) }] : [])],
     seats: vehicle.nombre_places,
     luggage: vehicle.nombre_bagages,
     rateId: vehicle.grille_tarifaire ?? null,
-    metaTitle: vehicle.meta_title?.trim() || `${name} with Chauffeur in Paris | No Limit Chauffeur`,
+    metaTitle: vehicle.meta_title?.trim() || fb.title(name),
     metaDescription: vehicle.meta_description?.trim() || null,
   };
 }
@@ -64,7 +81,7 @@ export async function getVehiclePages(locale = "en") {
     const res = await fetch(`${API_URL}/api/vehicles?${query}`, { next: { revalidate: 3600 } });
     if (!res.ok) return [];
     const { data = [] } = await res.json();
-    return data.map(toPage).sort((a, b) => a.order - b.order);
+    return data.map((v) => toPage(v, locale)).sort((a, b) => a.order - b.order);
   } catch {
     return [];
   }

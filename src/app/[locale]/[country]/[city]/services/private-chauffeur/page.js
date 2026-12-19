@@ -44,6 +44,7 @@ export const generateMetadata = async ({ params }) => {
 
 export default async function PrivateChauffeurServiceCityPage({ params }) {
   const t = await getTranslations("Services.Private-chauffeur");
+  const tc = await getTranslations("Common");
 
   const locale = await getLocale();
 
@@ -116,7 +117,7 @@ export default async function PrivateChauffeurServiceCityPage({ params }) {
             title={elements.Booking.title}
             paragraph={elements.Booking.paragraph}
             maxWidth={"715px"}
-            button={"Request your personalized quote"}
+            button={tc("request_quote")}
             link={"/contact"}
             marginBottom={"200px"}
           />

@@ -1,14 +1,17 @@
 "use client";
 
 import styles from "@/app/styles/pricing/pricing-explorer.module.css";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { label, euroFor } from "@/app/lib/i18n/label";
 import { Link } from "@/i18n/nvavigation";
 import { montserrat300_400_500 as montserrat, notoSerifDisplay400_700 as noto } from "@/app/fonts";
-import { COUNTRIES, VEHICLES, formatEuro as euro, minimumHours } from "@/app/lib/pricing/rates";
+import { COUNTRIES, VEHICLES, minimumHours } from "@/app/lib/pricing/rates";
 import { usePricingCity } from "@/app/contexts/PricingCityContext";
 
 export default function PricingExplorer() {
   const t = useTranslations("PricingPage");
+  const td = useTranslations("PricingData");
+  const euro = euroFor(useLocale());
   // The selected city is shared with the hero, which shows its photo.
   const { country, city, pickCountry, pickCity } = usePricingCity();
 
@@ -24,7 +27,7 @@ export default function PricingExplorer() {
               className={`${styles.countryButton} ${c.id === country.id ? styles.active : ""}`}
               onClick={() => pickCountry(c)}
             >
-              {c.name}
+              {label(td, "names", c.name)}
             </button>
           ))}
         </div>
@@ -38,16 +41,16 @@ export default function PricingExplorer() {
               className={`${styles.cityButton} ${c.name === city.name ? styles.activeCity : ""}`}
               onClick={() => pickCity(c.name)}
             >
-              {c.name}
+              {label(td, "names", c.name)}
             </button>
           ))}
         </div>
 
         <div className={styles.cityHeader}>
-          <h2 className={noto.className}>{city.name}</h2>
+          <h2 className={noto.className}>{label(td, "names", city.name)}</h2>
           <p>
-            {t("reference_transfer", { route: city.route })} ·{" "}
-            {t("vat_included", { rate: country.vat })}
+            {t("reference_transfer", { route: label(td, "routes", city.route) })} ·{" "}
+            {t("vat_included", { rate: label(td, "vat", country.vat) })}
           </p>
         </div>
 
@@ -57,8 +60,8 @@ export default function PricingExplorer() {
             return (
               <article key={vehicle.id} className={styles.card}>
                 <div>
-                  <h3 className={noto.className}>{vehicle.name}</h3>
-                  <p className={styles.details}>{vehicle.details}</p>
+                  <h3 className={noto.className}>{label(td, "names", vehicle.name)}</h3>
+                  <p className={styles.details}>{label(td, "details", vehicle.details)}</p>
                 </div>
                 <span className={styles.rule}></span>
                 {price ? (
@@ -99,12 +102,12 @@ export default function PricingExplorer() {
         )}
 
         {city.events && (
-          <p className={styles.countryNote}><strong>{t("events_on_request")}</strong> {city.events}</p>
+          <p className={styles.countryNote}><strong>{t("events_on_request")}</strong> {label(td, "events", city.events)}</p>
         )}
 
         {city.season && (
           <p className={styles.season}>
-            <strong>{t("high_season")}</strong> {city.season}
+            <strong>{t("high_season")}</strong> {label(td, "season", city.season)}
           </p>
         )}
       </div>

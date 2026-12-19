@@ -29,6 +29,7 @@ export async function generateMetadata() {
 
 export default async function PrivateChauffeurPage() {
   const t = await getTranslations("Services.Private-chauffeur");
+  const tc = await getTranslations("Common");
   const locale = await getLocale();
 
   const elements = getElements(t, locale);
@@ -86,7 +87,7 @@ export default async function PrivateChauffeurPage() {
             title={elements.Booking.title}
             paragraph={elements.Booking.paragraph}
             maxWidth={"715px"}
-            button={"Request your personalized quote"}
+            button={tc("request_quote")}
             link={"/contact"}
             marginBottom={"200px"}
           />

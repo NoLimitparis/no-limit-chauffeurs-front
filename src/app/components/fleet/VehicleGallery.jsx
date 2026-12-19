@@ -4,7 +4,7 @@ import { useRef, useState } from "react";
 import styles from "@/app/styles/fleet/vehicle-page.module.css";
 
 // Swipeable photo gallery with a "1 / 4" counter and arrows.
-export default function VehicleGallery({ photos, name }) {
+export default function VehicleGallery({ photos, label, prevLabel, nextLabel }) {
   const track = useRef(null);
   const [index, setIndex] = useState(0);
 
@@ -21,7 +21,7 @@ export default function VehicleGallery({ photos, name }) {
   };
 
   return (
-    <div className={styles.gallery} aria-roledescription="carousel" aria-label={`${name} photos`}>
+    <div className={styles.gallery} aria-roledescription="carousel" aria-label={label}>
       <div className={styles.galleryTrack} ref={track} onScroll={onScroll}>
         {photos.map((photo, i) => (
           <figure key={photo.src} className={styles.slide} aria-label={`${i + 1} / ${photos.length}`}>
@@ -32,9 +32,9 @@ export default function VehicleGallery({ photos, name }) {
       </div>
       {photos.length > 1 && (
       <div className={styles.galleryBar}>
-        <button type="button" onClick={() => goTo(index - 1)} aria-label="Previous photo">‹</button>
+        <button type="button" onClick={() => goTo(index - 1)} aria-label={prevLabel}>‹</button>
         <span aria-live="polite">{index + 1} / {photos.length}</span>
-        <button type="button" onClick={() => goTo(index + 1)} aria-label="Next photo">›</button>
+        <button type="button" onClick={() => goTo(index + 1)} aria-label={nextLabel}>›</button>
       </div>
       )}
     </div>

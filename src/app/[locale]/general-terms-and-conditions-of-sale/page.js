@@ -1,7 +1,8 @@
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import HeroTerms from "@/app/components/terms-and-conditions/HeroTerms";
 import { salesTermsJsonLd } from "@/app/lib/structured-data/pages/legal";
-import terms from "@/app/lib/legal/cgv-v3-en.json";
+import termsEn from "@/app/lib/legal/cgv-v3-en.json";
+import termsFr from "@/app/lib/legal/cgv-v3-fr.json";
 import cgv from "@/app/lib/legal/cgv-version.json";
 import styles from "@/app/styles/terms-and-conditions/sales-terms.module.css";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -40,13 +41,16 @@ function TermsBlock({ block }) {
 
 export default async function SalesTermsPage() {
   const t = await getTranslations("SalesTerms");
+  const locale = await getLocale();
+  // French: the original legal text; other locales: the English translation.
+  const terms = locale === "fr" ? termsFr : termsEn;
   const jsonLd = await salesTermsJsonLd();
   return (
     <>
       <JsonLd data={jsonLd} />
       <main>
         <HeroTerms title={terms.title} />
-        <article className={`${styles.article} ${montserrat.className}`} lang="en">
+        <article className={`${styles.article} ${montserrat.className}`} lang={locale === "fr" ? "fr" : "en"}>
           <div className={styles.intro}>
             <p>{terms.versionLabel} · {t("translation")}</p>
             <div className={styles.downloads}>
