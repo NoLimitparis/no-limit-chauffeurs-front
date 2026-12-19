@@ -7,7 +7,7 @@ const STRAPI_URL =
   process.env.STRAPI_URL ?? "https://wise-treasure-6a6758646d.strapiapp.com";
 
 export default async function sitemap() {
-  const LOCALES = ["en"];
+  const LOCALES = ["en", "fr"];
 
   //Pages statiques
 
