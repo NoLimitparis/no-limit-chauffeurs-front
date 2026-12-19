@@ -133,13 +133,13 @@
       "paragraph2_country": "No Limit Chauffeur vous accompagne dans les destinations les plus prestigieuses du pays, avec la même exigence de confort, de discrétion et d’excellence."
     },
     "Country_Cards": {
-      "label_button": "en savoir plus sur notre",
-      "button_text": "service de chauffeur privé en {country}"
+      "label_button": "découvrez notre",
+      "button_text": "chauffeur privé en {country}"
     },
     "Why": {
       "title": "Pourquoi choisir No Limit Chauffeur ?",
       "paragraph": "Derrière chaque trajet avec <strong>No Limit Chauffeur</strong>, il y a une équipe qui écoute, anticipe et s’adapte.<br></br><br></br>De la réservation à la dépose, <strong>nous adaptons chaque aspect de votre expérience</strong> : véhicule souhaité, lieu de prise en charge, demandes particulières et confort à bord.<br></br><br></br>Nos chauffeurs incarnent nos valeurs de <strong>courtoisie, de discrétion et de professionnalisme</strong>. Chacun est soigneusement sélectionné et formé pour offrir un service marqué par la précision et une attention sincère.<br></br><br></br>Chez No Limit Chauffeur, nous ne proposons pas seulement un transport : nous créons un lien humain, <strong>pour votre confort, votre confidentialité et votre tranquillité d’esprit</strong> à chaque trajet.",
-      "button_text": "Demander votre devis personnalisé",
+      "button_text": "Demander un devis sur mesure",
       "paragraph_city": "Derrière chaque trajet avec No Limit Chauffeur {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}, il y a une équipe qui écoute, anticipe et s’adapte à vos besoins.<br></br><br></br>De la réservation à la dépose, <strong>nous adaptons chaque détail de votre expérience</strong> : véhicule souhaité, lieu de prise en charge, demandes particulières et confort à bord.<br></br><br></br>Nos chauffeurs incarnent nos valeurs de <strong>courtoisie, de discrétion et de professionnalisme</strong>. Chacun est soigneusement sélectionné et formé pour offrir un service marqué par la précision, la fiabilité et une attention sincère.<br></br><br></br>Chez No Limit Chauffeur, nous ne proposons pas seulement un transport {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} : nous créons un lien humain, <strong>pour votre confort, votre confidentialité et votre tranquillité d’esprit</strong> à chaque trajet.",
       "paragraph_country": "Derrière chaque trajet avec No Limit Chauffeur en {country}, il y a une équipe qui écoute, anticipe et s’adapte à vos besoins.<br></br><br></br>De la réservation à la dépose, <strong>nous adaptons chaque détail de votre expérience</strong> : véhicule souhaité, lieu de prise en charge, demandes particulières et confort à bord.<br></br><br></br>Nos chauffeurs incarnent nos valeurs de <strong>courtoisie, de discrétion et de professionnalisme</strong>. Chacun est soigneusement sélectionné et formé pour offrir un service marqué par la précision, la fiabilité et une attention sincère.<br></br><br></br>Chez No Limit Chauffeur, nous ne proposons pas seulement un transport en {country} : nous créons un lien humain, <strong>pour votre confort, votre confidentialité et votre tranquillité d’esprit</strong> à chaque trajet."
     },
@@ -171,10 +171,10 @@
       "description_wedding_planners": "Offrez à vos clients une expérience inoubliable grâce à des services de chauffeur élégants, pensés pour les mariages et les célébrations privées, avec un timing parfait et beaucoup de style.",
       "description_wedding_planners_city": "Offrez à vos clients une expérience inoubliable grâce à des services de chauffeur élégants, pensés pour les mariages et les célébrations privées {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}, avec un timing parfait, du confort et du style.",
       "button_text_wedding_planners": "pour les wedding planners",
-      "title_event_organizers": "Organisateurs d’événements",
+      "title_event_organizers": "Événementiel",
       "description_event_organizers": "Appuyez-vous sur nos chauffeurs dédiés pour vos événements d’entreprise, vos galas ou votre logistique VIP, avec des solutions sur mesure à la hauteur de votre exigence.",
       "description_event_organizers_city": "Appuyez-vous sur nos chauffeurs professionnels pour vos événements d’entreprise, vos galas et votre logistique VIP {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}, avec des solutions sur mesure à la hauteur de votre exigence.",
-      "button_text_event_organizers": "pour les organisateurs d’événements",
+      "button_text_event_organizers": "pour l’événementiel",
       "title_travel_agencies": "Agences de voyage",
       "description_travel_agencies": "Enrichissez vos offres de voyage haut de gamme avec des transferts personnalisés, des chauffeurs multilingues et des véhicules premium, pour le confort et la sérénité de vos clients.",
       "description_travel_agencies_city": "Enrichissez vos séjours haut de gamme en {country} avec des transferts personnalisés, des chauffeurs multilingues et des véhicules de luxe. Offrez à vos clients le meilleur de l’hospitalité locale, en toute sérénité.",
@@ -187,7 +187,7 @@
     "Contact": {
       "title": "Contacter No Limit Chauffeur",
       "description": "Chaque voyage commence par une conversation. Parlez-nous de vos projets, nous nous occupons de chaque détail, de la prise en charge à l’arrivée.",
-      "button_cta": "Demander votre devis personnalisé",
+      "button_cta": "Demander un devis sur mesure",
       "title_country": "Comment réserver votre chauffeur en {country} ?",
       "description_country": "Que vous soyez prêt à réserver ou que vous étudiiez simplement vos options en {country}, notre équipe est là pour vous accompagner.<br></br><br></br>Remplissez le formulaire ci-dessous avec les détails de votre voyage et vos préférences. Plus nous en savons, mieux nous pouvons adapter <strong>votre expérience avec chauffeur.</strong> Nous revenons vers vous rapidement avec une réponse personnalisée.<br></br><br></br>Pour toute demande urgente, n’hésitez pas à nous contacter directement sur WhatsApp.",
       "title_city": "Comment réserver votre chauffeur {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} ?",
@@ -204,7 +204,7 @@
         "title_destinations": "Nos destinations",
         "title_pro": "Professionnels",
         "li_wedding_planners": "Wedding planners",
-        "li_event_organizers": "Organisateurs d’événements",
+        "li_event_organizers": "Événementiel",
         "li_travel_agencies": "Agences de voyage",
         "li_conciergeries": "Conciergeries"
       },
@@ -218,15 +218,15 @@
         },
         "terms": {
           "title": "Conditions générales <br></br> & confidentialité",
-          "link1": "Conditions générales d’utilisation",
-          "link2": "Politique de protection des données personnelles",
+          "link1": "Conditions d’utilisation",
+          "link2": "Protection des données",
           "link3": "Plan du site",
           "link4": "Conditions Générales de Vente",
           "link5": "Mentions légales"
         },
         "contact": {
           "title": "Contact",
-          "button_text": "Demander votre devis personnalisé"
+          "button_text": "Demander un devis sur mesure"
         },
         "partner": {
           "title": "Partenaire",
@@ -253,7 +253,7 @@
       "subtitle2": "pensé pour vous"
     },
     "City_Country_Cards": {
-      "label_button": "Découvrez notre service de chauffeur privé ",
+      "label_button": "Notre chauffeur privé ",
       "button_text": " {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}"
     }
   },
@@ -353,7 +353,7 @@
     "waiting_notes": "Les transferts aéroport comprennent l’accueil avec pancarte nominative, le parking, le suivi du vol et 60 minutes d’attente après l’atterrissage réel. Attente supplémentaire : 60 €/heure (Classe E, Classe V) ou 90 €/heure (Classe S, Range Rover, Maybach), par tranche de 15 minutes entamée. Une majoration de 20 % s’applique la nuit (22 h–6 h), le dimanche et les jours fériés ; elle ne se cumule pas avec la majoration haute saison.",
     "quote_title": "Un trajet sur mesure ?",
     "quote_text": "Longue distance, événements ou demandes particulières : nous vous répondons avec un devis personnalisé.",
-    "quote_button": "Demander votre devis personnalisé",
+    "quote_button": "Demander un devis sur mesure",
     "downloads_title": "Téléchargez nos grilles tarifaires",
     "download_full": "Grille tarifaire complète (PDF, anglais)",
     "download_full_fr": "Grille tarifaire complète (PDF, français)",
@@ -410,7 +410,7 @@
         "alt": "Icône représentant les services premium complémentaires",
         "Arguments": {
           "meet_greet_service": {
-            "title": "Accueil personnalisé (Meet & Greet)",
+            "title": "Accueil personnalisé",
             "paragraph": "Commencez votre voyage en toute simplicité grâce à notre service d’accueil personnalisé. <strong>Votre chauffeur vous attend directement dans le hall des arrivées</strong>, vous aide avec vos bagages et vous accompagne jusqu’à votre véhicule.",
             "paragraph_city": "Commencez votre séjour en toute simplicité grâce à notre service d’accueil personnalisé. <strong>Votre chauffeur vous attend directement</strong> dans le hall des arrivées, vous aide avec vos bagages et vous accompagne jusqu’à votre véhicule."
           },
@@ -446,7 +446,7 @@
         "title_city": "Comment réserver votre transfert aéroport {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} ?",
         "paragraph": "Réserver votre transfert aéroport avec No Limit Chauffeur, c’est simple. Il vous suffit de <strong>remplir notre formulaire avec les détails de votre voyage</strong> (trajet, véhicule et heure de prise en charge) et <strong>notre équipe confirme rapidement votre réservation</strong>.<br></br><br></br>Pour toute demande urgente, vous pouvez aussi <strong>nous contacter directement sur WhatsApp</strong>.",
         "paragraph_city": "Réserver votre transfert aéroport {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} avec No Limit Chauffeur, c’est simple. Il vous suffit de <strong>remplir notre formulaire avec les détails de votre voyage</strong> (trajet, véhicule et heure de prise en charge) et <strong>notre équipe confirme rapidement votre réservation</strong>.<br></br><br></br>Pour toute demande urgente, vous pouvez aussi <strong>nous contacter directement sur WhatsApp</strong>.",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       }
     },
     "Private-chauffeur": {
@@ -541,7 +541,7 @@
         "title_howto_city": "Comment réserver votre service de limousine {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} ?",
         "paragraph_howto": "Que vous connaissiez déjà votre programme ou que vous prépariez encore votre voyage, réserver votre <strong>service de limousine</strong> est simple et rapide.<br></br><br></br>Indiquez votre itinéraire, le véhicule souhaité et vos demandes particulières dans le formulaire ci-dessous. Cela nous permet de construire une <strong>expérience de transport sur mesure</strong>, parfaitement adaptée à vos besoins.<br></br><br></br>Notre équipe revient vers vous rapidement avec une proposition personnalisée, incluant des prix clairs et des options de réservation adaptées à vos projets.<br></br><br></br>Si vous avez besoin d’une assistance immédiate, contactez-nous simplement sur WhatsApp et nous organiserons votre <strong>limousine avec chauffeur</strong> sans attendre.",
         "paragraph_howto_city": "Réserver votre service de limousine {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} se fait en toute simplicité, que votre itinéraire soit déjà défini ou encore en construction. En <strong>nous indiquant les détails de votre voyage, le véhicule souhaité et vos attentes particulières</strong> dans le formulaire ci-dessous, notre équipe peut organiser une expérience de transport parfaitement alignée sur votre emploi du temps et sur le niveau d’exigence que vous attendez.<br></br><br></br>Vous recevrez <strong>rapidement une proposition personnalisée</strong>, avec des prix transparents et des options de réservation flexibles, pour confirmer en toute confiance. Pour les demandes urgentes ou les ajustements de dernière minute, notre équipe reste disponible sur WhatsApp pour organiser votre <strong>limousine avec chauffeur</strong> sans attendre, pour une expérience fluide et efficace dès le premier contact.",
-        "button_howto": "Demander votre devis personnalisé",
+        "button_howto": "Demander un devis sur mesure",
         "alt_limousine": "Icône représentant une limousine avec un point d’interrogation",
         "alt_howto": "Icône représentant un écran d’ordinateur avec une limousine"
       },
@@ -639,7 +639,7 @@
         "title_city": "Comment réserver votre chauffeur à l’heure {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} ?",
         "paragraph": "Réserver votre <strong>chauffeur à l’heure</strong> est simple et rapide.<br></br><br></br>Envoyez-nous votre programme, le lieu de prise en charge souhaité et le nombre d’heures nécessaires via le formulaire ci-dessous. Cela nous permet de construire un <strong>service de chauffeur personnalisé</strong>, parfaitement adapté à votre journée.<br></br><br></br>Vous recevrez rapidement une réponse sur mesure avec des tarifs clairs, une <strong>réservation à l’heure flexible</strong> et le choix parmi notre flotte de véhicules de luxe.<br></br><br></br>Pour une demande urgente ou une disponibilité de dernière minute, contactez-nous immédiatement sur WhatsApp : notre équipe vous attribue un <strong>chauffeur professionnel</strong> et organise votre trajet sans attendre.",
         "paragraph_city": "Réserver votre <strong>chauffeur à l’heure {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}</strong> se fait sans effort et rapidement.<br></br><br></br>Il vous suffit de <strong>nous indiquer votre programme, le lieu de prise en charge souhaité et le nombre d’heures nécessaires</strong> : notre équipe construit une expérience de chauffeur parfaitement alignée sur votre journée.<br></br><br></br>Vous recevrez rapidement une réponse personnalisée détaillant des tarifs clairs, des formules horaires flexibles et l’accès à notre flotte de luxe, en toute transparence dès le départ.<br></br><br></br>Pour les demandes urgentes ou les <strong>besoins de dernière minute, le contact direct sur WhatsApp</strong> nous permet d’attribuer rapidement un chauffeur professionnel et d’organiser votre trajet sans attendre, pour circuler {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} en toute confiance, dans le confort et la sérénité.",
-        "button": "Demander votre devis personnalisé",
+        "button": "Demander un devis sur mesure",
         "alt": "Icône représentant un écran d’ordinateur avec une limousine en arrière-plan"
       },
       "Faq": {
@@ -691,7 +691,7 @@
         "paragraph_city": "Chaque mariage est unique, et votre transport {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} doit l’être aussi. Nos formules de location de voiture de mariage s’adaptent à votre programme, à vos lieux de réception, à deux pas de lieux comme {iconicPlace}, et à vos envies, que vous prépariez une cérémonie intime ou une grande célébration sur plusieurs lieux.<br></br><br></br>De la voiture des mariés avec chauffeur à une navette complète pour vos invités, nous gérons chaque détail de la logistique de transport de votre mariage {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}.",
         "alt_icon_wedding": "Icône représentant une alliance avec un cœur",
         "BridalCar": {
-          "title": "Voiture des mariés avec chauffeur",
+          "title": "Voiture des mariés",
           "paragraph": "Votre arrivée mérite d’être inoubliable. Notre chauffeur privé pour les mariés vous assure une arrivée fluide et élégante à la cérémonie, puis un départ détendu en jeunes mariés. <br></br><br></br> Choisissez parmi notre flotte de véhicules luxueux, ajoutez une décoration florale pour la voiture ou un service de champagne à bord, et profitez de chaque instant sans stress. Votre chauffeur gère la logistique de la cérémonie pendant que vous vous concentrez sur l’essentiel.",
           "paragraph_city": "Votre arrivée mérite d’être inoubliable. Notre <link>chauffeur privé {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}</link> pour les mariés vous assure une arrivée fluide et élégante à la cérémonie, puis un départ détendu en jeunes mariés.<br></br><br></br>Choisissez parmi notre flotte de véhicules luxueux, ajoutez une décoration florale ou un service de champagne, et profitez de chaque instant sans stress. Votre chauffeur gère la logistique de la cérémonie pendant que vous vous concentrez sur l’essentiel."
         },
@@ -725,7 +725,7 @@
       "HowTo": {
         "title": "Comment réserver votre voiture de mariage ?",
         "paragraph": "Que vos projets de mariage soient arrêtés ou encore en construction, réserver votre voiture de mariage est simple et rapide.<br></br><br></br>Indiquez la date de votre mariage, le véhicule souhaité et vos demandes particulières dans le formulaire ci-dessous. Précisez les horaires, les lieux, le nombre d’invités à transporter et des détails comme la décoration florale ou le service de champagne. Cela nous permet de concevoir une solution de transport luxueuse, adaptée à votre célébration.<br></br><br></br>Notre équipe revient vers vous rapidement avec une proposition personnalisée, incluant des prix clairs et des options de réservation flexibles qui correspondent à vos envies. Vous préparez un mariage à destination ou avez besoin d’une aide immédiate ? Contactez-nous simplement sur WhatsApp et nous organiserons votre véhicule de mariage sans attendre.",
-        "button_text": "Demander votre devis personnalisé",
+        "button_text": "Demander un devis sur mesure",
         "title_city": "Comment réserver votre voiture de mariage {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} ?",
         "paragraph_city": "Réserver votre voiture de mariage {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} se fait en toute simplicité, que vos projets soient arrêtés ou encore en construction.<br></br><br></br>Indiquez la date de votre mariage, le véhicule souhaité et vos demandes particulières dans le formulaire. Précisez les horaires, les lieux (par exemple près de lieux comme {iconicPlace}), le nombre d’invités à transporter et des détails comme la décoration florale ou le service de champagne. Cela nous permet de concevoir une solution de transport luxueuse, adaptée à votre célébration.<br></br><br></br>Notre équipe revient vers vous rapidement avec une proposition personnalisée, incluant des prix clairs et des options de réservation flexibles qui correspondent à vos envies.<br></br><br></br>Vous préparez un mariage à destination ou avez besoin d’une aide immédiate ? Contactez-nous simplement sur WhatsApp et nous organiserons votre véhicule de mariage {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} sans attendre.",
         "alt": "Icône représentant un écran d’ordinateur avec une limousine en arrière-plan"
@@ -968,7 +968,7 @@
         "title2": "Comment réserver votre chauffeur pour un mariage ?",
         "paragraph2": "Chaque partenariat commence par une conversation. Indiquez la date du mariage, les lieux, le nombre d’invités et vos exigences particulières via notre formulaire. Notre équipe vous répond rapidement avec une <strong>proposition personnalisée</strong> : options de véhicules, affectation des chauffeurs, suppléments décoration et tarifs adaptés à votre événement. Nos formules s’adaptent à toutes les échelles, du simple transfert pour une cérémonie intime à une opération d’une journée entière sur plusieurs lieux. <br></br><br></br>Pour les célébrations qui nécessitent un <link>chauffeur mariage</link> pour les mariés en plus de la logistique complète des invités, nous préparons un plan détaillé couvrant chaque transfert de la journée. Pour une assistance immédiate, contactez-nous sur WhatsApp. Nous vous répondons avec des prix clairs, un planning flexible et un plan de transport entièrement pensé autour de votre événement.",
         "alt2": "Icône représentant une limousine sur un écran d’ordinateur",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       },
       "Faq": {
         "title": "Questions fréquentes sur le transport de mariage",
@@ -1037,7 +1037,7 @@
         "title2": "Comment réserver un chauffeur pour les clients de votre agence",
         "paragraph2": "Chaque partenariat commence par une conversation. Indiquez les dates de voyage de vos clients, les destinations, la taille des groupes et vos exigences particulières via notre formulaire. Notre équipe vous répond rapidement avec une <strong>proposition personnalisée</strong> : options de véhicules, affectation des chauffeurs et tarifs tout compris, sans frais cachés. Des conditions d’annulation flexibles et un temps d’attente offert sont inclus dans chaque réservation. Nos formules s’adaptent à toutes les échelles, du simple transfert aéroport à une opération de plusieurs jours dans plusieurs villes, mise à disposition à l’heure comprise.<br></br><br></br>Pour une assistance immédiate, contactez-nous sur WhatsApp. Tarifs de transferts aéroport, prix régionaux, tarifs de groupe compétitifs ou devis longue distance : nous vous répondons avec une grille tarifaire transparente et un plan de transport entièrement pensé autour du voyage de vos clients.",
         "alt2": "Icône représentant la réservation d’un chauffeur",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       },
       "Faq": {
         "title": "Questions fréquentes sur nos services de chauffeur pour les agences de voyage",
@@ -1106,7 +1106,7 @@
         "title2": "Comment réserver un chauffeur pour votre conciergerie",
         "paragraph2": "Chaque partenariat commence par une conversation. Indiquez les dates de vos clients, leurs destinations, leurs préférences et leurs exigences particulières via notre formulaire. Notre équipe vous répond rapidement avec une <strong>proposition personnalisée</strong> : options de véhicules, affectation des chauffeurs et tarifs flexibles adaptés à vos besoins, à l’heure, à la journée ou à la semaine, sans frais cachés. Des moyens de paiement flexibles et des comptes entreprise sont proposés à nos partenaires réguliers. Du simple transfert aéroport à l’itinéraire d’une semaine complète, nous nous adaptons à votre échelle.<br></br><br></br>Pour une assistance immédiate, contactez-nous sur WhatsApp. Nous vous répondons avec des prix clairs, un planning flexible et un plan de transport entièrement pensé autour du séjour de vos clients. Des conditions d’annulation souples sont prévues dans chaque accord.",
         "alt2": "Icône représentant la réservation d’un chauffeur",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       },
       "Faq": {
         "title": "Questions fréquentes sur nos services de chauffeur pour conciergeries",
@@ -1179,7 +1179,7 @@
         "title2": "Comment réserver votre chauffeur pour un événement ?",
         "paragraph2": "Chaque partenariat commence par une conversation. Indiquez les dates de votre événement, les lieux, le nombre d’invités et vos exigences particulières via notre formulaire, par téléphone ou par e-mail. Notre équipe vous répond rapidement avec une <strong>proposition personnalisée</strong> et un échange dédié autour du devis : options de véhicules, affectation des chauffeurs, suppléments de personnalisation et tarifs adaptés à vos besoins.<br></br><br></br>Nous proposons des forfaits à la journée, à la demi-journée et à l’heure, de jour comme de nuit. Nos tarifs flexibles s’adaptent à toutes les échelles, du simple transfert de dirigeant à une opération de plusieurs jours sur plusieurs lieux. Pour une assistance immédiate, contactez-nous sur WhatsApp. Nous vous répondons avec des prix clairs, un planning flexible et un plan de transport exclusif, entièrement pensé autour de votre événement.",
         "alt2": "Icône représentant la réservation d’un chauffeur",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       },
       "Faq": {
         "title": "Questions fréquentes sur le transport événementiel",
@@ -1245,7 +1245,7 @@
         "title2": "Comment réserver votre chauffeur pour un circuit dans le Bordelais ?",
         "paragraph2": "Chaque voyage commence par une conversation. Indiquez-nous les villages qui vous intéressent, vos dates et vos demandes particulières via notre formulaire : notre équipe vous répondra rapidement avec une proposition personnalisée, incluant véhicule, chauffeur et tarif adaptés à votre séjour dans le Bordelais.<br></br><br></br>Pour une assistance immédiate, contactez-nous sur WhatsApp. Nous répondons rapidement avec des prix clairs, un choix de véhicules et un itinéraire flexible pensé pour vous.",
         "alt2": "Icône représentant la réservation d’un chauffeur",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       }
     },
     "Burgundy": {
@@ -1282,7 +1282,7 @@
         "title2": "Comment réserver votre chauffeur pour un circuit en Bourgogne ?",
         "paragraph2": "Chaque voyage commence par une conversation. Indiquez-nous les villages qui vous intéressent, vos dates et vos demandes particulières via notre formulaire : notre équipe vous répondra rapidement avec une proposition personnalisée, incluant véhicule, chauffeur et tarif adaptés à votre séjour en Bourgogne.<br></br><br></br>Pour une assistance immédiate, contactez-nous sur WhatsApp. Nous répondons rapidement avec des prix clairs, un choix de véhicules et un itinéraire flexible pensé pour vous.",
         "alt2": "Icône représentant la réservation d’un chauffeur",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       }
     },
     "Champagne": {
@@ -1321,7 +1321,7 @@
         "title2": "Comment réserver votre chauffeur pour un circuit en Champagne",
         "paragraph2": "Chaque voyage commence par une conversation. Indiquez-nous les villages qui vous intéressent, vos dates et vos demandes particulières via notre formulaire : notre équipe vous répondra rapidement avec une proposition personnalisée, incluant véhicule, chauffeur et tarif adaptés à votre séjour en Champagne.<br></br><br></br>Pour une assistance immédiate, contactez-nous sur WhatsApp. Nous répondons rapidement avec des prix clairs, un choix de véhicules et un itinéraire flexible pensé pour vous.",
         "alt2": "Icône représentant la réservation d’un chauffeur",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       }
     },
     "Provence": {
@@ -1360,7 +1360,7 @@
         "title2": "Comment réserver votre chauffeur pour un circuit en Provence",
         "paragraph2": "Chaque voyage commence par une conversation. Indiquez-nous les villages qui vous intéressent, vos dates et vos demandes particulières via notre formulaire : notre équipe vous répondra rapidement avec une proposition personnalisée, incluant véhicule, chauffeur et tarif adaptés à votre séjour en Provence.<br></br><br></br>Pour une assistance immédiate, contactez-nous sur WhatsApp. Nous répondons rapidement avec des prix clairs, un choix de véhicules et un itinéraire flexible pensé pour vous.",
         "alt2": "Icône représentant la réservation d’un chauffeur",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       }
     },
     "LoireValley": {
@@ -1393,7 +1393,7 @@
         "title2": "Comment réserver votre chauffeur pour un circuit dans la vallée de la Loire",
         "paragraph2": "Chaque voyage commence par une conversation. Indiquez-nous les villages qui vous intéressent, vos dates et vos demandes particulières via notre formulaire : notre équipe vous répondra rapidement avec une proposition personnalisée, incluant véhicule, chauffeur et tarif adaptés à votre séjour dans la vallée de la Loire.<br></br><br></br>Pour une assistance immédiate, contactez-nous sur WhatsApp. Nous répondons rapidement avec des prix clairs, un choix de véhicules et un itinéraire flexible pensé pour vous.",
         "alt2": "Icône représentant la réservation d’un chauffeur",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       }
     },
     "Alsace": {
@@ -1426,7 +1426,7 @@
         "title2": "Comment réserver votre chauffeur pour un circuit en Alsace",
         "paragraph2": "Chaque voyage commence par une conversation. Indiquez-nous les villages qui vous intéressent, vos dates et vos demandes particulières via notre formulaire : notre équipe vous répondra rapidement avec une proposition personnalisée, incluant véhicule, chauffeur et tarif adaptés à votre séjour en Alsace.<br></br><br></br>Pour une assistance immédiate, contactez-nous sur WhatsApp. Nous répondons rapidement avec des prix clairs, un choix de véhicules et un itinéraire flexible pensé pour vous.",
         "alt2": "Icône représentant la réservation d’un chauffeur",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       }
     },
     "RhoneValley": {
@@ -1459,7 +1459,7 @@
         "title2": "Comment réserver votre chauffeur pour un circuit dans la vallée du Rhône",
         "paragraph2": "Chaque voyage commence par une conversation. Indiquez-nous les appellations qui vous intéressent, vos dates et vos demandes particulières via notre formulaire : notre équipe vous répondra rapidement avec une proposition personnalisée, incluant véhicule, chauffeur et tarif adaptés à votre séjour dans la vallée du Rhône.<br></br><br></br>Pour une assistance immédiate, contactez-nous sur WhatsApp. Nous répondons rapidement avec des prix clairs, un choix de véhicules et un itinéraire flexible pensé pour vous.",
         "alt2": "Icône représentant la réservation d’un chauffeur",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       }
     },
     "Beaujolais": {
@@ -1492,7 +1492,7 @@
         "title2": "Comment réserver votre chauffeur pour un circuit dans le Beaujolais",
         "paragraph2": "Chaque voyage commence par une conversation. Parlez-nous de votre projet via notre formulaire ou sur WhatsApp : notre équipe vous répond avec une proposition personnalisée, incluant véhicule, chauffeur et tarif adaptés à votre séjour dans le Beaujolais.",
         "alt2": "Icône représentant la réservation d’un chauffeur",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       }
     },
     "Languedoc": {
@@ -1525,7 +1525,7 @@
         "title2": "Comment réserver votre chauffeur pour un circuit dans le Languedoc",
         "paragraph2": "Chaque voyage commence par une conversation. Indiquez-nous les villages qui vous intéressent, vos dates et vos demandes particulières via notre formulaire : notre équipe vous répondra rapidement avec une proposition personnalisée, incluant véhicule, chauffeur et tarif adaptés à votre séjour dans le Languedoc.<br></br><br></br>Pour une assistance immédiate, contactez-nous sur WhatsApp. Nous répondons rapidement avec des prix clairs, un choix de véhicules et un itinéraire flexible pensé pour vous.",
         "alt2": "Icône représentant la réservation d’un chauffeur",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       }
     },
     "Normandy": {
@@ -1564,7 +1564,7 @@
         "title2": "Comment réserver votre chauffeur pour un circuit en Normandie",
         "paragraph2": "Chaque voyage commence par une conversation. Indiquez-nous les villages qui vous intéressent, vos dates et vos demandes particulières via notre formulaire : notre équipe vous répondra rapidement avec une proposition personnalisée, incluant véhicule, chauffeur et tarif adaptés à votre séjour en Normandie.<br></br><br></br>Pour une assistance immédiate, contactez-nous sur WhatsApp. Nous répondons rapidement avec des prix clairs, un choix de véhicules et un itinéraire flexible pensé pour vous.",
         "alt2": "Icône représentant la réservation d’un chauffeur",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       }
     }
   },
@@ -1614,7 +1614,7 @@
         "paragraph1": "Derrière chaque voyage en Normandie avec <home>No Limit Chauffeur</home>, il y a une équipe qui écoute, anticipe et s’adapte. Forts d’excellents avis de voyageurs du monde entier, nous <strong>adaptons chaque détail</strong> à vos envies, de l’heure de départ à l’ordre de vos visites.\n\nNos chauffeurs incarnent la <strong>courtoisie, la discrétion et le professionnalisme</strong> : vous voyagez dans le confort pendant qu’ils s’occupent de la route. Service multilingue, professionnels formés à la sécurité et couverture complète de Paris à la Normandie et dans toute l’Europe : votre seule préoccupation est de rendre hommage à l’histoire qui s’offre à vous.",
         "title2": "Comment réserver votre chauffeur pour un circuit du Débarquement en Normandie ?",
         "paragraph2": "Chaque voyage commence par une conversation. Indiquez-nous vos dates, votre point de départ et les sites que vous souhaitez visiter : notre équipe vous répondra rapidement avec une <strong>proposition personnalisée</strong>, incluant véhicule, chauffeur et itinéraire sur mesure.\n\nPour une assistance immédiate, contactez-nous sur WhatsApp. Nous répondons rapidement avec des prix clairs, un choix de véhicules et un programme flexible pensé pour vous.",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       }
     },
     "UtahBeach": {
@@ -1658,7 +1658,7 @@
         "paragraph1": "Derrière chaque journée à Utah Beach avec No Limit Chauffeur, il y a une équipe qui écoute, anticipe et s’adapte. Votre expérience à Utah Beach, c’est vous qui la dessinez : nous <strong>adaptons chaque détail</strong> à vos envies, de l’heure de départ à l’ordre des sites.\n\nNos chauffeurs incarnent la <strong>courtoisie, la discrétion et le professionnalisme</strong> : vous voyagez dans le confort pendant qu’ils s’occupent de la route. Service multilingue, professionnels formés à la sécurité et couverture complète de la Normandie : votre seule préoccupation est l’histoire du Débarquement elle-même.",
         "title2": "Comment réserver votre chauffeur pour votre circuit à Utah Beach ?",
         "paragraph2": "Chaque voyage commence par une conversation. Indiquez-nous votre date, votre point de départ et les lieux de mémoire qui comptent le plus pour vous : notre équipe vous répondra rapidement avec une <strong>proposition personnalisée</strong> (véhicule, chauffeur et tarif transparent adaptés à votre journée).\n\nPour une assistance immédiate, contactez-nous sur WhatsApp : prix clairs, choix de véhicules et programme flexible pensé pour vous.",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       }
     },
     "GoldBeach": {
@@ -1694,7 +1694,7 @@
         "paragraph1": "Derrière chaque journée sur les plages britanniques avec No Limit Chauffeur, il y a une équipe qui écoute, anticipe et s’adapte. Parmi tous les circuits sur la Seconde Guerre mondiale, le vôtre est le seul écrit autour de vous : <strong>nous adaptons chaque détail</strong>, et nos chauffeurs apportent <strong>courtoisie, discrétion et professionnalisme</strong> à chaque kilomètre entre plages et mémoriaux.",
         "title2": "Comment réserver votre chauffeur pour votre circuit à Gold Beach ?",
         "paragraph2": "Chaque voyage commence par une conversation. Indiquez-nous votre date, votre point de départ et les excursions qui vous intéressent : notre équipe vous répondra rapidement avec une <strong>proposition personnalisée</strong> (véhicule, chauffeur et tarif adaptés à votre journée).\n\nPour une assistance immédiate, contactez-nous sur WhatsApp : prix clairs, choix de véhicules et programme flexible pensé pour vous.",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       }
     },
     "AmericanCemeteryNormandy": {
@@ -1738,7 +1738,7 @@
         "paragraph1": "Derrière chaque visite avec <home>No Limit Chauffeur</home>, il y a une équipe qui écoute, anticipe et s’adapte. Votre journée, c’est vous qui la dessinez : nous <strong>adaptons chaque détail</strong> à vos souhaits.\n\nNos chauffeurs incarnent la <strong>courtoisie, la discrétion et le professionnalisme,</strong> pour que vous voyagiez dans le confort pendant qu’ils s’occupent de la route. Service multilingue, professionnels formés à la sécurité et couverture complète de Paris à la Normandie : votre seule préoccupation est le moment lui-même.\n",
         "title2": "Comment réserver votre chauffeur pour visiter le cimetière américain",
         "paragraph2": "Chaque voyage commence par une conversation. Indiquez-nous vos dates, votre point de départ et les sites que vous souhaitez inclure : notre équipe vous répondra rapidement avec une <strong>proposition personnalisée</strong> (véhicule, chauffeur et tarif adaptés à votre journée).\n\nPour une assistance immédiate, contactez-nous sur WhatsApp : prix clairs, choix de véhicules et programme flexible pensé pour vous.",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       }
     },
     "NormandyToursFromParis": {
@@ -1794,7 +1794,7 @@
         "paragraph1": "Derrière chaque excursion avec <home>No Limit Chauffeur</home>, il y a une équipe qui écoute, anticipe et s’adapte. Votre journée sur les plages du Débarquement, c’est vous qui la dessinez : nous adaptons chaque détail à vos envies, jusqu’à l’ordre des plages.\n\nNos chauffeurs incarnent la <strong>courtoisie, la discrétion et le professionnalisme</strong> : vous voyagez dans le confort pendant qu’ils s’occupent de la route. Ils parlent plusieurs langues et sont formés à la conduite de sécurité : votre seule préoccupation est l’histoire qui s’offre à vous.",
         "title2": "Comment réserver votre chauffeur pour une journée en Normandie ?",
         "paragraph2": "Chaque voyage commence par une conversation. Indiquez-nous votre date, votre adresse de prise en charge et les sites normands qui comptent le plus pour vous : notre équipe vous répondra rapidement avec une <strong>proposition personnalisée</strong> (véhicule, chauffeur et tarif transparent adaptés à votre journée, sans frais cachés).\n\nPour une assistance immédiate, contactez-nous sur WhatsApp : prix clairs, choix de véhicules et programme flexible pensé pour vous. Pour un circuit entièrement personnalisé, un court appel suffit souvent à tout organiser.",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       }
     },
     "PrivateNormandyTours": {
@@ -1834,7 +1834,7 @@
         "paragraph1": "Derrière chaque journée privée avec <home>No Limit Chauffeur</home>, il y a une équipe qui écoute, anticipe et s’adapte. Votre itinéraire en Normandie, c’est vous qui le dessinez : nous adaptons chaque détail, jusqu’au tout dernier arrêt.\n\nNos chauffeurs incarnent la courtoisie, la discrétion et le professionnalisme : vous voyagez dans le confort pendant qu’ils s’occupent de la route. Ils parlent plusieurs langues et sont formés à la conduite de sécurité : votre seule préoccupation est la journée elle-même.",
         "title2": "Comment réserver votre chauffeur pour votre circuit privé en Normandie",
         "paragraph2": "Chaque voyage commence par une conversation. Indiquez-nous vos dates, votre point de départ et les lieux qui comptent pour vous : notre équipe vous répondra rapidement avec une <strong>proposition personnalisée</strong> (véhicule, chauffeur et tarif transparent adaptés à votre itinéraire).\n\nPour une assistance immédiate, contactez-nous sur WhatsApp : prix clairs, choix de véhicules et programme flexible pensé pour vous.",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       }
     },
     "OmahaBeach": {
@@ -1882,7 +1882,7 @@
         "paragraph1": "Derrière chaque journée à Omaha avec <home>No Limit Chauffeur</home>, il y a une équipe qui écoute, anticipe et s’adapte. Parmi tous les circuits historiques en Normandie, votre expérience à Omaha Beach est la seule construite autour de vous : nous <strong>adaptons chaque détail</strong>, de l’heure de départ à l’ordre des sites.\n\nNos chauffeurs incarnent la <strong>courtoisie, la discrétion et le professionnalisme</strong> : vous voyagez dans le confort pendant qu’ils s’occupent de la route. Ils parlent anglais, sont formés à la conduite de sécurité et connaissent chaque route derrière la plage : votre attention reste sur la plage elle-même.",
         "title2": "Comment réserver votre chauffeur pour votre circuit à Omaha Beach ?",
         "paragraph2": "Chaque voyage commence par une conversation. Indiquez-nous votre date, votre point de départ et les sites qui comptent le plus pour vous : notre équipe vous répondra rapidement avec une <strong>proposition personnalisée</strong> (véhicule, chauffeur et tarif transparent adaptés à votre journée).\n\nPour une assistance immédiate, contactez-nous sur WhatsApp : prix clairs, choix de véhicules et programme flexible pensé pour vous.",
-        "cta": "Demander votre devis personnalisé"
+        "cta": "Demander un devis sur mesure"
       }
     }
   },
@@ -1917,7 +1917,7 @@
         "paragraph": "En complément de notre service de transfert depuis l’aéroport de Stansted, No Limit Chauffeur reste à votre disposition pour des <strong>options premium exclusives qui subliment votre séjour</strong>. Que vous ayez besoin d’un <WeddingChauffeur>chauffeur pour votre mariage à Londres</WeddingChauffeur> ou d’un <HourlyChauffeur>chauffeur à l’heure à Londres</HourlyChauffeur>, chaque service est pensé pour offrir le même niveau de confort, de discrétion et de fiabilité qui fait notre signature."
       },
       "MeetGreet": {
-        "title": "Accueil personnalisé (Meet & Greet)",
+        "title": "Accueil personnalisé",
         "paragraph": "Commencez votre séjour à Londres en toute simplicité grâce à notre service d’accueil personnalisé. <strong>Votre chauffeur vous attend directement</strong> dans le hall des arrivées de Stansted, vous aide avec vos bagages et vous accompagne jusqu’à votre véhicule."
       },
       "FlightMonitoring": {
@@ -1979,7 +1979,7 @@
         "paragraph": "En complément de notre service de transfert depuis l’aéroport de Sabadell, No Limit Chauffeur reste à votre disposition pour des <strong>options premium exclusives qui subliment votre séjour</strong>. Que vous ayez besoin d’un <WeddingChauffeur>chauffeur pour votre mariage à Barcelone</WeddingChauffeur> ou d’un <HourlyChauffeur>chauffeur à l’heure à Barcelone</HourlyChauffeur>, chaque service est pensé pour offrir le même niveau de confort, de discrétion et de fiabilité qui fait notre signature."
       },
       "MeetGreet": {
-        "title": "Accueil personnalisé (Meet & Greet)",
+        "title": "Accueil personnalisé",
         "paragraph": "Commencez votre séjour à Barcelone en toute simplicité grâce à notre service d’accueil personnalisé. <strong>Votre chauffeur vous attend directement</strong> dans le hall des arrivées de Sabadell, vous aide avec vos bagages et vous accompagne jusqu’à votre véhicule."
       },
       "FlightMonitoring": {
@@ -2041,7 +2041,7 @@
         "paragraph": "En complément de notre service de transfert depuis l’aéroport d’Orly, No Limit Chauffeur reste à votre disposition pour des <strong>options premium exclusives qui subliment votre séjour</strong>. Que vous ayez besoin d’un <WeddingChauffeur>chauffeur pour votre mariage à Paris</WeddingChauffeur> ou d’un <HourlyChauffeur>chauffeur à l’heure à Paris</HourlyChauffeur>, chaque service est pensé pour offrir le même niveau de confort, de discrétion et de fiabilité qui fait notre signature."
       },
       "MeetGreet": {
-        "title": "Accueil personnalisé (Meet & Greet)",
+        "title": "Accueil personnalisé",
         "paragraph": "Commencez votre séjour à Paris en toute simplicité grâce à notre service d’accueil personnalisé. <strong>Votre chauffeur vous attend directement</strong> dans le hall des arrivées d’Orly, vous aide avec vos bagages et vous accompagne jusqu’à votre véhicule."
       },
       "FlightMonitoring": {
@@ -2103,7 +2103,7 @@
         "paragraph": "En complément de notre service de transfert depuis l’aéroport de Malpensa, No Limit Chauffeur reste à votre disposition pour des <strong>options premium exclusives qui subliment votre séjour</strong>. Que vous ayez besoin d’un <WeddingChauffeur>chauffeur pour votre mariage à Milan</WeddingChauffeur> ou d’un <HourlyChauffeur>chauffeur à l’heure à Milan</HourlyChauffeur>, chaque service est pensé pour offrir le même niveau de confort, de discrétion et de fiabilité qui fait notre signature."
       },
       "MeetGreet": {
-        "title": "Accueil personnalisé (Meet & Greet)",
+        "title": "Accueil personnalisé",
         "paragraph": "Commencez votre séjour à Milan en toute simplicité grâce à notre service d’accueil personnalisé. <strong>Votre chauffeur vous attend directement</strong> dans le hall des arrivées de Malpensa, vous aide avec vos bagages et vous accompagne jusqu’à votre véhicule."
       },
       "FlightMonitoring": {
@@ -2165,7 +2165,7 @@
         "paragraph": "En complément de notre service de transfert depuis l’aéroport de Luton, No Limit Chauffeur reste à votre disposition pour des <strong>options premium exclusives qui subliment votre séjour</strong>. Que vous ayez besoin d’un <WeddingChauffeur>chauffeur pour votre mariage à Londres</WeddingChauffeur> ou d’un <HourlyChauffeur>chauffeur à l’heure à Londres</HourlyChauffeur>, chaque service est pensé pour offrir le même niveau de confort, de discrétion et de fiabilité qui fait notre signature."
       },
       "MeetGreet": {
-        "title": "Accueil personnalisé (Meet & Greet)",
+        "title": "Accueil personnalisé",
         "paragraph": "Commencez votre séjour à Londres en toute simplicité grâce à notre service d’accueil personnalisé. <strong>Votre chauffeur vous attend directement</strong> dans le hall des arrivées de Luton, vous aide avec vos bagages et vous accompagne jusqu’à votre véhicule."
       },
       "FlightMonitoring": {
@@ -2227,7 +2227,7 @@
         "paragraph": "En complément de notre service de transfert depuis l’aéroport de London City, No Limit Chauffeur reste à votre disposition pour des <strong>options premium exclusives qui subliment votre séjour</strong>. Que vous ayez besoin d’un <WeddingChauffeur>chauffeur pour votre mariage à Londres</WeddingChauffeur> ou d’un <HourlyChauffeur>chauffeur à l’heure à Londres</HourlyChauffeur>, chaque service est pensé pour offrir le même niveau de confort, de discrétion et de fiabilité qui fait notre signature."
       },
       "MeetGreet": {
-        "title": "Accueil personnalisé (Meet & Greet)",
+        "title": "Accueil personnalisé",
         "paragraph": "Commencez votre séjour à Londres en toute simplicité grâce à notre service d’accueil personnalisé. <strong>Votre chauffeur vous attend directement</strong> dans le hall des arrivées de London City, vous aide avec vos bagages et vous accompagne jusqu’à votre véhicule."
       },
       "FlightMonitoring": {
@@ -2289,7 +2289,7 @@
         "paragraph": "En complément de notre service de transfert depuis l’aéroport de Linate, No Limit Chauffeur reste à votre disposition pour des <strong>options premium exclusives qui subliment votre séjour</strong>. Que vous ayez besoin d’un <WeddingChauffeur>chauffeur pour votre mariage à Milan</WeddingChauffeur> ou d’un <HourlyChauffeur>chauffeur à l’heure à Milan</HourlyChauffeur>, chaque service est pensé pour offrir le même niveau de confort, de discrétion et de fiabilité qui fait notre signature."
       },
       "MeetGreet": {
-        "title": "Accueil personnalisé (Meet & Greet)",
+        "title": "Accueil personnalisé",
         "paragraph": "Commencez votre séjour à Milan en toute simplicité grâce à notre service d’accueil personnalisé. <strong>Votre chauffeur vous attend directement</strong> dans le hall des arrivées de Linate, vous aide avec vos bagages et vous accompagne jusqu’à votre véhicule."
       },
       "FlightMonitoring": {
@@ -2351,7 +2351,7 @@
         "paragraph": "En complément de notre service de transfert depuis l’aéroport de Le Bourget, No Limit Chauffeur reste à votre disposition pour des <strong>options premium exclusives qui subliment votre séjour</strong>. Que vous ayez besoin d’un <WeddingChauffeur>chauffeur pour votre mariage à Paris</WeddingChauffeur> ou d’un <HourlyChauffeur>chauffeur à l’heure à Paris</HourlyChauffeur>, chaque service est pensé pour offrir le même niveau de confort, de discrétion et de fiabilité qui fait notre signature."
       },
       "MeetGreet": {
-        "title": "Accueil personnalisé (Meet & Greet)",
+        "title": "Accueil personnalisé",
         "paragraph": "Commencez votre séjour à Paris en toute simplicité grâce à notre service d’accueil personnalisé. <strong>Votre chauffeur vous attend directement</strong> dans le hall des arrivées de Le Bourget, vous aide avec vos bagages et vous accompagne jusqu’à votre véhicule."
       },
       "FlightMonitoring": {
@@ -2413,7 +2413,7 @@
         "paragraph": "En complément de notre service de transfert depuis l’aéroport de Heathrow, No Limit Chauffeur reste à votre disposition pour des <strong>options premium exclusives qui subliment votre séjour</strong>. Que vous ayez besoin d’un <WeddingChauffeur>chauffeur pour votre mariage à Londres</WeddingChauffeur> ou d’un <HourlyChauffeur>chauffeur à l’heure à Londres</HourlyChauffeur>, chaque service est pensé pour offrir le même niveau de confort, de discrétion et de fiabilité qui fait notre signature."
       },
       "MeetGreet": {
-        "title": "Accueil personnalisé (Meet & Greet)",
+        "title": "Accueil personnalisé",
         "paragraph": "Commencez votre séjour à Londres en toute simplicité grâce à notre service d’accueil personnalisé. <strong>Votre chauffeur vous attend directement</strong> dans le hall des arrivées de Heathrow, vous aide avec vos bagages et vous accompagne jusqu’à votre véhicule."
       },
       "FlightMonitoring": {
@@ -2475,7 +2475,7 @@
         "paragraph": "En complément de notre service de transfert depuis l’aéroport de Gatwick, No Limit Chauffeur reste à votre disposition pour des <strong>options premium exclusives qui subliment votre séjour</strong>. Que vous ayez besoin d’un <WeddingChauffeur>chauffeur pour votre mariage à Londres</WeddingChauffeur> ou d’un <HourlyChauffeur>chauffeur à l’heure à Londres</HourlyChauffeur>, chaque service est pensé pour offrir le même niveau de confort, de discrétion et de fiabilité qui fait notre signature."
       },
       "MeetGreet": {
-        "title": "Accueil personnalisé (Meet & Greet)",
+        "title": "Accueil personnalisé",
         "paragraph": "Commencez votre séjour à Londres en toute simplicité grâce à notre service d’accueil personnalisé. <strong>Votre chauffeur vous attend directement</strong> dans le hall des arrivées de Gatwick, vous aide avec vos bagages et vous accompagne jusqu’à votre véhicule."
       },
       "FlightMonitoring": {
@@ -2537,7 +2537,7 @@
         "paragraph": "En complément de notre service de transfert depuis l’aéroport de Fiumicino, No Limit Chauffeur reste à votre disposition pour des <strong>options premium exclusives qui subliment votre séjour</strong>. Que vous ayez besoin d’un <WeddingChauffeur>chauffeur pour votre mariage à Rome</WeddingChauffeur> ou d’un <HourlyChauffeur>chauffeur à l’heure à Rome</HourlyChauffeur>, chaque service est pensé pour offrir le même niveau de confort, de discrétion et de fiabilité qui fait notre signature."
       },
       "MeetGreet": {
-        "title": "Accueil personnalisé (Meet & Greet)",
+        "title": "Accueil personnalisé",
         "paragraph": "Commencez votre séjour à Rome en toute simplicité grâce à notre service d’accueil personnalisé. <strong>Votre chauffeur vous attend directement</strong> dans le hall des arrivées de Fiumicino, vous aide avec vos bagages et vous accompagne jusqu’à votre véhicule."
       },
       "FlightMonitoring": {
@@ -2599,7 +2599,7 @@
         "paragraph": "En complément de notre service de transfert depuis l’aéroport d’El Prat, No Limit Chauffeur reste à votre disposition pour des <strong>options premium exclusives qui subliment votre séjour</strong>. Que vous ayez besoin d’un <WeddingChauffeur>chauffeur pour votre mariage à Barcelone</WeddingChauffeur> ou d’un <HourlyChauffeur>chauffeur à l’heure à Barcelone</HourlyChauffeur>, chaque service est pensé pour offrir le même niveau de confort, de discrétion et de fiabilité qui fait notre signature."
       },
       "MeetGreet": {
-        "title": "Accueil personnalisé (Meet & Greet)",
+        "title": "Accueil personnalisé",
         "paragraph": "Commencez votre séjour à Barcelone en toute simplicité grâce à notre service d’accueil personnalisé. <strong>Votre chauffeur vous attend directement</strong> dans le hall des arrivées d’El Prat, vous aide avec vos bagages et vous accompagne jusqu’à votre véhicule."
       },
       "FlightMonitoring": {
@@ -2661,7 +2661,7 @@
         "paragraph": "En complément de notre service de transfert depuis l’aéroport de Ciampino, No Limit Chauffeur reste à votre disposition pour des <strong>options premium exclusives qui subliment votre séjour</strong>. Que vous ayez besoin d’un <WeddingChauffeur>chauffeur pour votre mariage à Rome</WeddingChauffeur> ou d’un <HourlyChauffeur>chauffeur à l’heure à Rome</HourlyChauffeur>, chaque service est pensé pour offrir le même niveau de confort, de discrétion et de fiabilité qui fait notre signature."
       },
       "MeetGreet": {
-        "title": "Accueil personnalisé (Meet & Greet)",
+        "title": "Accueil personnalisé",
         "paragraph": "Commencez votre séjour à Rome en toute simplicité grâce à notre service d’accueil personnalisé. <strong>Votre chauffeur vous attend directement</strong> dans le hall des arrivées de Ciampino, vous aide avec vos bagages et vous accompagne jusqu’à votre véhicule."
       },
       "FlightMonitoring": {
@@ -2723,7 +2723,7 @@
         "paragraph": "En complément de notre service de transfert depuis l’aéroport de Charles-de-Gaulle, No Limit Chauffeur reste à votre disposition pour des <strong>options premium exclusives qui subliment votre séjour</strong>. Que vous ayez besoin d’un <WeddingChauffeur>chauffeur pour votre mariage à Paris</WeddingChauffeur> ou d’un <HourlyChauffeur>chauffeur à l’heure à Paris</HourlyChauffeur>, chaque service est pensé pour offrir le même niveau de confort, de discrétion et de fiabilité qui fait notre signature."
       },
       "MeetGreet": {
-        "title": "Accueil personnalisé (Meet & Greet)",
+        "title": "Accueil personnalisé",
         "paragraph": "Commencez votre séjour à Paris en toute simplicité grâce à notre service d’accueil personnalisé. <strong>Votre chauffeur vous attend directement</strong> dans le hall des arrivées de Charles-de-Gaulle, vous aide avec vos bagages et vous accompagne jusqu’à votre véhicule."
       },
       "FlightMonitoring": {
@@ -2785,7 +2785,7 @@
         "paragraph": "En complément de notre service de transfert depuis l’aéroport de Bergame, No Limit Chauffeur reste à votre disposition pour des <strong>options premium exclusives qui subliment votre séjour</strong>. Que vous ayez besoin d’un <WeddingChauffeur>chauffeur pour votre mariage à Milan</WeddingChauffeur> ou d’un <HourlyChauffeur>chauffeur à l’heure à Milan</HourlyChauffeur>, chaque service est pensé pour offrir le même niveau de confort, de discrétion et de fiabilité qui fait notre signature."
       },
       "MeetGreet": {
-        "title": "Accueil personnalisé (Meet & Greet)",
+        "title": "Accueil personnalisé",
         "paragraph": "Commencez votre séjour à Milan en toute simplicité grâce à notre service d’accueil personnalisé. <strong>Votre chauffeur vous attend directement</strong> dans le hall des arrivées de Bergame, vous aide avec vos bagages et vous accompagne jusqu’à votre véhicule."
       },
       "FlightMonitoring": {
@@ -2832,12 +2832,12 @@
     "Wine": {
       "title": "Explorez les plus grandes régions viticoles de France",
       "paragraph": "Avec dix grandes régions viticoles, la France offre une diversité inégalée de terroirs, de cépages et d’<strong>histoire viticole</strong>, le cadre idéal pour des <strong>circuits œnologiques</strong>. Le long des <strong>routes des vins de France</strong>, chaque région révèle une expression unique de la terre, du climat et de siècles de savoir-faire.",
-      "button": "Circuits œnologiques : {destination}"
+      "button": "{destination} →"
     },
     "Dday": {
       "title": "Explorez les sites du Débarquement en Normandie",
       "paragraph": "Des plages du Débarquement aux mémoriaux et musées de Normandie, découvrez les lieux qui racontent l’histoire du Jour J. Profitez d’un <strong>service de chauffeur privé</strong> qui vous laisse la liberté de découvrir chaque site à votre rythme.",
-      "button": "Découvrir : {destination}"
+      "button": "{destination} →"
     },
     "Includes": {
       "title": "Ce que comprend votre service de chauffeur privé",
@@ -2858,7 +2858,7 @@
     "Booking": {
       "title": "Comment réserver votre chauffeur pour un circuit en France",
       "paragraph": "Chaque voyage commence par une conversation. Indiquez-nous vos destinations, vos dates et vos demandes particulières via <link>notre formulaire</link> : notre équipe vous répondra rapidement avec une proposition personnalisée, incluant véhicule, chauffeur et tarif adaptés à votre voyage.\n\nPour une assistance immédiate, contactez-nous sur WhatsApp. Nous répondons rapidement avec des prix clairs, un choix de véhicules et un itinéraire flexible pensé pour vous.",
-      "cta": "Demander votre devis personnalisé"
+      "cta": "Demander un devis sur mesure"
     },
     "WineCards": {
       "bordeaux": {
@@ -2904,11 +2904,11 @@
     },
     "DdayCards": {
       "normandy-dday-tours": {
-        "title": "Circuits du Débarquement en Normandie",
+        "title": "Débarquement en Normandie",
         "paragraph": "Découvrez l’histoire du Débarquement en Normandie avec un chauffeur privé dédié. Visitez les plages, les mémoriaux et les musées à votre rythme, en prenant le temps d’en mesurer toute la portée."
       },
       "normandy-tours-from-paris": {
-        "title": "Excursions en Normandie au départ de Paris",
+        "title": "Normandie depuis Paris",
         "paragraph": "Partez de Paris à bord d’un véhicule de luxe privé pour rejoindre la Normandie. Votre chauffeur s’occupe de la route et de la logistique, et vous laisse libre d’explorer la côte, les sites historiques et la campagne."
       },
       "private-normandy-tours": {
@@ -2928,7 +2928,7 @@
         "paragraph": "Découvrez Gold Beach et le littoral normand, en prenant le temps de visiter à votre rythme les sites historiques et les mémoriaux. Profitez de transferts privés fluides entre chaque étape."
       },
       "american-cemetery-normandy": {
-        "title": "Cimetière américain de Normandie",
+        "title": "Cimetière américain",
         "paragraph": "Visitez le cimetière et le mémorial américains de Colleville-sur-Mer, un lieu de mémoire qui surplombe la côte. Voyagez dans le confort et prenez le temps de vous recueillir, dans le calme et la discrétion."
       }
     }
@@ -3084,10 +3084,10 @@
     "regional_notes": "Prix par véhicule, et non par personne. Ils comprennent votre chauffeur privé pour la journée et {included} km ({hours} heures × 20 km inclus par heure){extra}. Si la journée se prolonge ou s’allonge, le temps supplémentaire est facturé au tarif horaire et les kilomètres supplémentaires à {rates} par km (Classe E / Classe V / Classe S / Range Rover / Maybach). Péages, stationnement, repas du chauffeur, entrées et dégustations non compris.",
     "extra_km": ", plus les {km} km supplémentaires de l’itinéraire indiqué",
     "overview_lead": "Prix de départ de chaque circuit du Débarquement et circuit œnologique, par véhicule et TVA incluse. Les circuits au départ de Paris sont tout compris, péages inclus ; les circuits régionaux incluent 20 km par heure.",
-    "dl_en": "Télécharger tous les tarifs des circuits (PDF, anglais)",
-    "dl_fr": "Télécharger tous les tarifs des circuits (PDF, français)"
+    "dl_en": "Tarifs des circuits (PDF, anglais)",
+    "dl_fr": "Tarifs des circuits (PDF, français)"
   },
   "Common": {
-    "request_quote": "Demander votre devis personnalisé"
+    "request_quote": "Demander un devis sur mesure"
   }
 }

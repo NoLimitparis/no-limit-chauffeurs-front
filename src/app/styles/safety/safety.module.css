@@ -77,3 +77,12 @@
     }
   }
 }
+
+/* The country cards below are pulled up by 300px (margin-top: -300px): keep
+   enough room under the text so that they never cover it, whatever the
+   length of the text in each language. */
+@media screen and (min-width: 850px) {
+  .cardsBelow .destinations {
+    margin-bottom: 340px;
+  }
+}

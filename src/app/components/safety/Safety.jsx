@@ -52,7 +52,10 @@ export default async function Safety({ variant, finalData }) {
   }
 
   return (
-    <section className={styles.safetyContainer}>
+    <section
+      // Home and country pages: the destination cards below overlap this section by 300px.
+      className={`${styles.safetyContainer} ${variant !== "city" ? styles.cardsBelow : ""}`}
+    >
       <div className={styles.titleParagraph}>
         <h2 className={noto.className}>
           <i
