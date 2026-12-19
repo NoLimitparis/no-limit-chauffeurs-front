@@ -30,6 +30,7 @@ export default async function AboutUs({ variant, finalData }) {
     });
   } else {
     paragraph = t.rich("paragraph", {
+      years: new Date().getFullYear() - 2008,
       link: (chunks) => <Link href={"/"}>{chunks}</Link>,
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,

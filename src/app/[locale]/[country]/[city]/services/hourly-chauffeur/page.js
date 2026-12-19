@@ -1,3 +1,4 @@
+import { alternatesFor } from "@/app/lib/i18n/alternates";
 import { notFound } from "next/navigation";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { cityServiceJsonLd } from "@/app/lib/structured-data/pages/services";
@@ -38,7 +39,7 @@ export const generateMetadata = async ({ params }) => {
       cityName: city.nom_ville,
     }),
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/${city.country.slug}/${city.slug}/services/hourly-chauffeur`,
+      ...alternatesFor(`${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/${city.country.slug}/${city.slug}/services/hourly-chauffeur`, locale),
     },
   };
 };

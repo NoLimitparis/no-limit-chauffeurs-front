@@ -1,3 +1,4 @@
+import { seoValues } from "@/app/lib/pricing/seo";
 import { getLocale, getTranslations } from "next-intl/server";
 import { graph, webPageNode, breadcrumbNode, serviceNode, url } from "../builders";
 
@@ -7,10 +8,11 @@ export async function airportJsonLd(slug) {
   const airport = AIRPORTS[slug];
   const locale = await getLocale();
   const t = await getTranslations(airport.namespace);
+  const seo = seoValues(await getLocale());
   const path = `/${locale}/airports/${slug}`;
   const serviceId = `${url(path)}#service`;
-  const name = t("metadata.title");
-  const description = t("metadata.description");
+  const name = t("metadata.title", seo);
+  const description = t("metadata.description", seo);
   const airportPlace = {
     "@type": "Airport",
     name: airport.name,

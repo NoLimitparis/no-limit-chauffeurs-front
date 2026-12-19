@@ -9,10 +9,23 @@ import Footer from "../components/footer/Footer";
 import CookieBanner from "../components/cookie-banner/CookieBanner";
 import JsonLd from "../components/JsonLd/JsonLd";
 import { graph, organizationNodes } from "../lib/structured-data/builders";
+import { url } from "../lib/structured-data/site";
 
-export const metadata = {
-  title: "No Limit Chauffeurs",
-};
+// Default share tags (LinkedIn, WhatsApp, Facebook). Pages that set their own
+// openGraph replace these; the others share their own <title> and description
+// with this image, in the page's language.
+export async function generateMetadata({ params }) {
+  const { locale } = await params;
+  return {
+    title: "No Limit Chauffeur",
+    openGraph: {
+      siteName: "No Limit Chauffeur",
+      type: "website",
+      locale: locale === "fr" ? "fr_FR" : "en_GB",
+      images: [url("/og/no-limit-chauffeur.jpg")],
+    },
+  };
+}
 
 export default async function LocaleLayout({ children, params }) {
   const { locale } = await params;

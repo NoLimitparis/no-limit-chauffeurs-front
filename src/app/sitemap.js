@@ -1,3 +1,4 @@
+import { alternatesFor } from "./lib/i18n/alternates";
 import { getVehiclePages } from "@/app/lib/fleet/vehicle-pages";
 import { SITE_URL as canonicalSiteUrl } from "./lib/structured-data/site";
 import { FRANCE_TOURS_PATH } from "./lib/tours/navigation";
@@ -289,11 +290,21 @@ export default async function sitemap() {
     });
   });
 
+  // hreflang: each URL lists its English and French equivalents.
+  const withLanguages = (entry) => {
+    const locale = LOCALES.find(
+      (l) => entry.url === `${SITE_URL}/${l}` || entry.url.startsWith(`${SITE_URL}/${l}/`),
+    );
+    if (!locale) return entry;
+    const { languages } = alternatesFor(entry.url, locale);
+    return { ...entry, alternates: { languages } };
+  };
+
   return [
     ...staticUrls,
     ...countriesPages,
     ...citiesPage,
     ...vehiclePages,
     ...cityServicesPages,
-  ];
+  ].map(withLanguages);
 }

@@ -1,3 +1,4 @@
+import { alternatesFor } from "@/app/lib/i18n/alternates";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { professionalJsonLd } from "@/app/lib/structured-data/pages/professionals";
 import AboutUsPro from "@/app/components/b2b-pages/about-us-pro/AboutUsPro";
@@ -22,7 +23,7 @@ export const generateMetadata = async () => {
     description: t("metadata.description"),
 
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/professionals/conciergeries`,
+      ...alternatesFor(`${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/professionals/conciergeries`, locale),
     },
   };
 };

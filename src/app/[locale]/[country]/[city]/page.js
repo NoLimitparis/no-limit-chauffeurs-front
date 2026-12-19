@@ -1,3 +1,4 @@
+import { alternatesFor } from "@/app/lib/i18n/alternates";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { cityJsonLd } from "@/app/lib/structured-data/pages/places";
 import AboutUs from "@/app/components/about/AboutUs";
@@ -32,7 +33,7 @@ export async function generateMetadata({ params }) {
     description: finalData.meta_description,
 
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/${country}/${city}`,
+      ...alternatesFor(`${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/${country}/${city}`, locale),
     },
   };
 }

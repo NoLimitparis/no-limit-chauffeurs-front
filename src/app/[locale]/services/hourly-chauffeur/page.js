@@ -1,3 +1,5 @@
+import { alternatesFor } from "@/app/lib/i18n/alternates";
+import { seoValues } from "@/app/lib/pricing/seo";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { serviceJsonLd } from "@/app/lib/structured-data/pages/services";
 import Fleet from "@/app/components/fleet/Fleet";
@@ -16,14 +18,15 @@ export const revalidate = 3600;
 
 export async function generateMetadata() {
   const t = await getTranslations("Services.Hourly_Chauffeur");
+  const seo = seoValues(await getLocale());
   const locale = await getLocale();
 
   return {
-    title: t("metadata.metatitle"),
-    description: t("metadata.metadescription"),
+    title: t("metadata.metatitle", seo),
+    description: t("metadata.metadescription", seo),
 
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/services/hourly-chauffeur`,
+      ...alternatesFor(`${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/services/hourly-chauffeur`, locale),
     },
   };
 }

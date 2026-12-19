@@ -1,4 +1,5 @@
 // JSON-LD for the seven D-Day private chauffeur tour pages.
+import { seoValues } from "@/app/lib/pricing/seo";
 import { getLocale, getTranslations } from "next-intl/server";
 import { graph, webPageNode, breadcrumbNode, serviceNode, url } from "../builders";
 
@@ -52,10 +53,11 @@ export async function ddayTourJsonLd(slug) {
   const { namespace, areaServed } = PAGES[slug];
   const locale = await getLocale();
   const t = await getTranslations(namespace);
+  const seo = seoValues(await getLocale());
   const path = `/${locale}/dday/${slug}`;
   const serviceId = `${url(path)}#service`;
-  const name = t("metadata.title");
-  const description = t("metadata.description");
+  const name = t("metadata.title", seo);
+  const description = t("metadata.description", seo);
 
   const breadcrumbs = [];
   if (slug !== "normandy-dday-tours") {

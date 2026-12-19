@@ -1,7 +1,8 @@
 // JSON-LD of the five service pages, nationwide (/en/services/…)
 // and per city (/en/{country}/{city}/services/…).
 // One function per page: each sets its own name, description, prices and FAQ.
-import { getTranslations } from "next-intl/server";
+import { seoValues } from "@/app/lib/pricing/seo";
+import { getTranslations, getLocale } from "next-intl/server";
 import {
   graph,
   webPageNode,
@@ -95,6 +96,7 @@ const faqItems = (t, faq, city) => {
 export async function serviceJsonLd(slug) {
   const config = CONFIG[slug];
   const t = await getTranslations(config.namespace);
+  const seo = seoValues(await getLocale());
   const path = `/en/services/${slug}`;
   const countries = await fetchCountries();
   const faq = faqItems(t, config.faq);
@@ -103,8 +105,8 @@ export async function serviceJsonLd(slug) {
   return graph(
     webPageNode({
       path,
-      name: t("metadata.metatitle"),
-      description: t("metadata.metadescription"),
+      name: t("metadata.metatitle", seo),
+      description: t("metadata.metadescription", seo),
       mainEntity: serviceId,
       hasFaq: faq.length > 0,
     }),
@@ -112,7 +114,7 @@ export async function serviceJsonLd(slug) {
     serviceNode({
       path,
       slug,
-      description: t("metadata.metadescription"),
+      description: t("metadata.metadescription", seo),
       areaServed: countryArea(countries),
       offers: config.offers(null),
     }),

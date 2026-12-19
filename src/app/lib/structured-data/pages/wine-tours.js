@@ -1,5 +1,6 @@
 // JSON-LD of the ten wine tour pages (/en/wine-tours/…).
-import { getTranslations } from "next-intl/server";
+import { seoValues } from "@/app/lib/pricing/seo";
+import { getTranslations, getLocale } from "next-intl/server";
 import { graph, webPageNode, breadcrumbNode, serviceNode, url } from "../builders";
 
 const REGIONS = {
@@ -18,14 +19,15 @@ const REGIONS = {
 export async function wineTourJsonLd(slug) {
   const { namespace, region } = REGIONS[slug];
   const t = await getTranslations(namespace);
+  const seo = seoValues(await getLocale());
   const path = `/en/wine-tours/${slug}`;
   const serviceId = `${url(path)}#service`;
 
   return graph(
     webPageNode({
       path,
-      name: t("metadata.title"),
-      description: t("metadata.description"),
+      name: t("metadata.title", seo),
+      description: t("metadata.description", seo),
       mainEntity: serviceId,
     }),
     breadcrumbNode(path, [{ name: `Wine tour in ${region}`, path }]),
@@ -33,7 +35,7 @@ export async function wineTourJsonLd(slug) {
       path,
       id: serviceId,
       name: `Wine tour with private chauffeur in ${region}`,
-      description: t("metadata.description"),
+      description: t("metadata.description", seo),
       areaServed: {
         "@type": "AdministrativeArea",
         name: region,

@@ -1,3 +1,4 @@
+import { alternatesFor } from "@/app/lib/i18n/alternates";
 import { notFound, permanentRedirect } from "next/navigation";
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -38,7 +39,7 @@ export async function generateMetadata({ params }) {
     title: page.metaTitle,
     description:
       page.metaDescription ?? t("meta_fallback", { name: page.name, tagline: page.tagline ?? "", from }),
-    alternates: { canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/fleet/${page.slug}` },
+    alternates: { ...alternatesFor(`${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/fleet/${page.slug}`, locale) },
     openGraph: page.image ? { images: [{ url: page.image }] } : undefined,
   };
 }

@@ -1,3 +1,5 @@
+import { alternatesFor } from "@/app/lib/i18n/alternates";
+import { seoValues } from "@/app/lib/pricing/seo";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { ddayTourJsonLd } from "@/app/lib/structured-data/pages/dday";
 import { url } from "@/app/lib/structured-data/site";
@@ -19,15 +21,16 @@ export const revalidate = 3600;
 
 export const generateMetadata = async () => {
   const t = await getTranslations("Dday.NormandyToursFromParis");
+  const seo = seoValues(await getLocale());
   const locale = await getLocale();
-  const title = t("metadata.title");
-  const description = t("metadata.description");
+  const title = t("metadata.title", seo);
+  const description = t("metadata.description", seo);
 
   return {
     title,
     description,
     alternates: {
-      canonical: url(`/${locale}/dday/normandy-tours-from-paris`),
+      ...alternatesFor(url(`/${locale}/dday/normandy-tours-from-paris`), locale),
     },
     openGraph: {
       title,
