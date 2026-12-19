@@ -1,6 +1,6 @@
 # Traductions du site No Limit Chauffeur
 
-Guide pour ajouter ou maintenir une langue (français fait le 19/12/2026, italien et espagnol à venir).
+Guide pour ajouter ou maintenir une langue (français fait le 19/12/2026, italien le 19/12/2026, espagnol à venir).
 
 ## Où sont les textes
 
@@ -38,8 +38,8 @@ Apostrophes : utiliser ’ (typographique) ; une apostrophe droite devant `{` ca
 1. Activer la langue dans Strapi (Settings → Internationalization).
 2. Traduire `messages/en.json` en `messages/<langue>.json` (SEO écrit pour la langue, pas mot à mot).
 3. Ajouter la langue dans `src/i18n/routing.ts` et `src/app/sitemap.js`.
-4. Créer les variantes Strapi : adapter `scripts/i18n-fr/fr_content.json` puis lancer `STRAPI_TOKEN=… python3 scripts/i18n-fr/push_strapi.py` (recopie slugs, prix, images et relations depuis l’anglais).
-5. Vérifier la mise en page : `python3 scripts/i18n-fr/layout_scan.py http://localhost:3000 <liste_de_chemins> scan.json` puis `python3 scripts/i18n-fr/layout_report.py scan.json` (compare la langue à l’anglais : textes recouverts, coupés, boutons sur 2 lignes).
+4. Créer les variantes Strapi : adapter `scripts/i18n-fr/fr_content.json` (italien : `scripts/i18n-it/it_content.json`) puis lancer `STRAPI_TOKEN=… python3 scripts/i18n-<langue>/push_strapi.py` (recopie slugs, prix, images et relations depuis l’anglais). **Sans ces variantes, les pages pays, villes et flotte de la langue sont en 404** : les créer avant de mettre la langue en ligne.
+5. Vérifier la mise en page : `python3 scripts/i18n-fr/layout_scan.py http://localhost:3000 <liste_de_chemins> scan.json <langue>` puis `python3 scripts/i18n-fr/layout_report.py scan.json <langue>` (compare la langue à l’anglais : textes recouverts, coupés, boutons sur 2 lignes ; `<langue>` vaut `fr` par défaut).
 6. Raccourcir dans la traduction les textes qui cassent la mise en page.
 
 ## Historique : demandes et corrections du 19/12/2026 (Yann, Arthur, Claude)
@@ -63,7 +63,7 @@ Tout est fusionné dans main (dernier commit du guide : bf7be49). Le déploiemen
 - **Prix dans les descriptions** : jamais écrits à la main. Utiliser les variables `{airportFrom}`, `{hourlyFrom}`, `{includedKm}`, `{ddayFrom}`, `{champagneFrom}` (et `{years}` pour les années d’expérience dans `Home.AboutUs.paragraph`). Elles sont calculées dans `src/app/lib/pricing/seo.js` à partir de la grille (`rates.js`, `tours.js`), au format de la langue (« 1 450 € » en français).
 - **Adresses traduites** : `pathnames` dans `src/i18n/routing.ts` (ex. `/fr/tarifs`, `/fr/chauffeur-prive-paris`, `/fr/excursions/debarquement-normandie`). Les anciennes adresses françaises (`/fr/pricing`…) redirigent vers les nouvelles. Les pages Strapi (pays, villes, flotte) gardent leurs slugs. Pour une nouvelle langue, ajouter sa colonne à chaque ligne.
 - **hreflang** : `alternatesFor()` (`src/app/lib/i18n/alternates.js`) ajoute à chaque page ses versions dans toutes les langues + `x-default` (anglais). Le plan du site (`sitemap.js`) les liste aussi.
-- **Balises de partage** : image par défaut `public/og/no-limit-chauffeur.jpg` et `og:locale` dans `src/app/[locale]/layout.js`.
+- **Balises de partage** : image par défaut `public/og/no-limit-chauffeur.jpg` et `og:locale` dans `src/app/[locale]/layout.js`. Une page qui définit son propre `openGraph` remplace entièrement celui du layout : y mettre `...ogBase(locale)` (`src/app/lib/i18n/alternates.js`), sinon `og:locale` disparaît.
 - **Villes** : les titres et descriptions des pages ville viennent de Strapi (`meta_title`, `meta_description`) ; propositions prêtes dans `scripts/i18n-fr/fr_content.json`.
 
 ## Points d’attention connus
@@ -71,3 +71,18 @@ Tout est fusionné dans main (dernier commit du guide : bf7be49). Le déploiemen
 - Les cartes pays sous la section « sécurité » remontent de 300 px : la marge sous le texte est gérée par `.cardsBelow` dans `safety.module.css`.
 - Les textes alternatifs des photos Strapi sont communs à toutes les langues : traduits à la volée dans `src/app/lib/fleet/vehicle-pages.js`.
 - Sélecteur de langue : `src/app/components/layout/LanguageSwitcher.jsx` (drapeaux en SVG, lit `routing.locales`). Pour une nouvelle langue, ajouter son drapeau et son nom dans `FLAGS` et `NAMES`.
+
+## Italien (19/12/2026, rapport « Mission SEO – Version italienne »)
+
+Cible : les Italiens qui cherchent un chauffeur en Italie (Milan, Rome, lac de Côme, Sardaigne, Florence, Portofino) et ceux qui voyagent en France, Suisse, Espagne, Angleterre.
+
+- **Vouvoiement collectif « voi »** partout (vostro, vi, scoprite, contattateci).
+- **Mots-clés** : « NCC » (= VTC de luxe / limousine), « autista privato », « transfer aeroporto » dans les titres, meta et adresses ; « trasferimento » dans le corps du texte. Services : Transfer aeroporto, Autista a disposizione, Autista privato, NCC di lusso, Auto per matrimonio.
+- **Les chauffeurs « parlano inglese »** : ne jamais écrire qu’ils parlent italien.
+- **Véhicules** : Classe S / Classe E / Classe V. Typographie : apostrophe ’, prix au format italien (« 210 € », « 2,50 € »).
+- **Prix des meta** : variables en plus pour l’Italie, calculées depuis la grille : `{malpensaFrom}` (Milan, transfert), `{fiumicinoFrom}` (Rome, transfert), `{italyHourlyFrom}` (Milan, mise à disposition). Florence est moins chère que Fiumicino : « da {fiumicinoFrom} » seulement à côté de Fiumicino.
+- **Variables Strapi** : `{cityName, select, Sardegna {in Sardegna} other {a {cityName}}}` et la forme avec article `{cityName, select, Sardegna {la Sardegna} other {{cityName}}}` ; pays « in {country} » (les 5 sont féminins) ; `{cityAdjective}` = « di Parigi », « del Lago di Como » ; `{localEvent}` à l’infinitif (jamais « ad {localEvent} ») ; `{cityAmbiance}` adjectifs au féminin après « l’atmosfera ». Nom Strapi « Como » (pas « Lago di Como »), « Monaco » pour la principauté.
+- **Adresses** : `/it/prezzi`, `/it/contatti`, `/it/transfer-aeroporto`, `/it/autista-privato`, `/it/ncc-di-lusso`, `/it/autista-a-disposizione`, `/it/auto-matrimonio-con-autista`, `/it/aeroporti/milano-malpensa`, `/it/aeroporti/roma-fiumicino`…, `/it/tour-sbarco-normandia/…`, `/it/tour-del-vino/…`, `/it/tour-in-francia`, `/it/professionisti/…`. Les aéroports gardent le nom de la ville (comme en français) au lieu de `/it/aeroporti/malpensa` du rapport.
+- **Pas encore fait** (demande du rapport) : adresses de villes du type `/it/ncc-milano` et `/it/flotta`. Les slugs Strapi étant communs à toutes les langues, il faudrait une réécriture d’adresses dédiée.
+- **CGV** : pas de texte officiel italien, la page affiche la version anglaise (`lang="en"`). PDF des tarifs : anglais et français seulement.
+- **Strapi** : textes italiens des 5 pays, 22 villes et 6 véhicules dans `scripts/i18n-it/it_content.json`, avec les titres Google du rapport (Milan, Rome, Côme, Sardaigne, Italie).

@@ -15,6 +15,13 @@ export function label(t, group, text) {
   return t.has(key) ? t(key) : text;
 }
 
-// "€1,450" in English, "1 450 €" in French.
+// Languages that write the euro sign after the amount, with their number format.
+const AFTER = { fr: "fr-FR", it: "it-IT" };
+
+// "€1,450" in English, "1 450 €" in French, "1450 €" in Italian.
 export const euroFor = (locale) => (value) =>
-  locale === "fr" ? `${value.toLocaleString("fr-FR")} €` : `€${value.toLocaleString("en-GB")}`;
+  AFTER[locale] ? `${value.toLocaleString(AFTER[locale])} €` : `€${value.toLocaleString("en-GB")}`;
+
+// Per-kilometre rates with cents: "€2.50" in English, "2,50 €" in French and Italian.
+export const euroCentsFor = (locale) => (value) =>
+  AFTER[locale] ? `${value.toFixed(2).replace(".", ",")} €` : `€${value.toFixed(2)}`;

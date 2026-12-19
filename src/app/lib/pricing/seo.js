@@ -16,12 +16,18 @@ const lowestParis = (column) =>
     ),
   );
 
+// Cheapest price (column 0 = airport transfer, 1 = hourly) of a city of the grid.
+const lowestCity = (countryId, cityName, column) => {
+  const city = COUNTRIES.find((c) => c.id === countryId).cities.find((c) => c.name === cityName);
+  return Math.min(...city.prices.map((p) => p?.[column]).filter((p) => p != null));
+};
+
 const lowestTour = (slug) =>
   Math.min(...tourPrices(slug).prices.map((p) => p.price));
 
-// French: "1 450 €"; English: "€1,450".
+// French: "1 450 €"; Italian: "1450 €"; English: "€1,450".
 export function formatPrice(value, locale) {
-  return new Intl.NumberFormat(locale === "fr" ? "fr-FR" : "en-GB", {
+  return new Intl.NumberFormat({ fr: "fr-FR", it: "it-IT" }[locale] ?? "en-GB", {
     style: "currency",
     currency: "EUR",
     maximumFractionDigits: 0,
@@ -37,5 +43,9 @@ export function seoValues(locale) {
     ddayFrom: formatPrice(lowestTour("normandy-tours-from-paris"), locale),
     champagneFrom: formatPrice(lowestTour("champagne"), locale),
     years: new Date().getFullYear() - 2008,
+    // Italian pages (SEO report "Version italienne"): Milan = Malpensa row, Rome = Fiumicino row.
+    malpensaFrom: formatPrice(lowestCity("italy", "Milan", 0), locale),
+    fiumicinoFrom: formatPrice(lowestCity("italy", "Rome", 0), locale),
+    italyHourlyFrom: formatPrice(lowestCity("italy", "Milan", 1), locale),
   };
 }

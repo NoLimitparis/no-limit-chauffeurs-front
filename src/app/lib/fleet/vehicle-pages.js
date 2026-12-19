@@ -26,10 +26,11 @@ const lines = (items) => (items ?? []).map((i) => i?.texte?.trim()).filter(Boole
 const FALLBACK = {
   en: { interior: (n) => `${n}, interior`, main: (n) => `${n} with chauffeur, No Limit Chauffeur`, title: (n) => `${n} with Chauffeur in Paris | No Limit Chauffeur` },
   fr: { interior: (n) => `${n}, intérieur`, main: (n) => `${n} avec chauffeur, No Limit Chauffeur`, title: (n) => `${n} avec chauffeur à Paris | No Limit Chauffeur` },
+  it: { interior: (n) => `${n}, interni`, main: (n) => `${n} con autista, No Limit Chauffeur`, title: (n) => `${n} con autista a Parigi | No Limit Chauffeur` },
 };
 
 // Strapi media alt texts are shared by all locales (written in English):
-// translate the usual patterns for the French pages.
+// translate the usual patterns for the French and Italian pages.
 const frenchAlt = (alt) =>
   alt
     .replace(/\b([SEV])-Class\b/g, "Classe $1")
@@ -37,6 +38,17 @@ const frenchAlt = (alt) =>
     .replace(/^(.+) interior: dashboard and front seats$/, "Intérieur $1 : tableau de bord et sièges avant")
     .replace(/^(.+) in black, front view$/, "$1, carrosserie noire, vue de face")
     .replace(/^(.+) in black, rear view$/, "$1, carrosserie noire, vue arrière");
+
+// Same patterns for the Italian pages.
+const italianAlt = (alt) =>
+  alt
+    .replace(/\b([SEV])-Class\b/g, "Classe $1")
+    .replace(/^(.+) with chauffeur: rear seats in white leather$/, "$1 con autista: sedili posteriori in pelle bianca")
+    .replace(/^(.+) interior: dashboard and front seats$/, "Interni $1: plancia e sedili anteriori")
+    .replace(/^(.+) in black, front view$/, "$1 nera, vista frontale")
+    .replace(/^(.+) in black, rear view$/, "$1 nera, vista posteriore");
+
+const ALT = { fr: frenchAlt, it: italianAlt };
 
 function toPage(vehicle, locale = "en") {
   const fb = FALLBACK[locale] ?? FALLBACK.en;
@@ -46,7 +58,7 @@ function toPage(vehicle, locale = "en") {
     .filter((photo) => photo?.url)
     .map((photo) => ({
       src: photo.formats?.large?.url ?? photo.url,
-      alt: photo.alternativeText ? (locale === "fr" ? frenchAlt(photo.alternativeText) : photo.alternativeText) : fb.interior(name),
+      alt: photo.alternativeText ? (ALT[locale] ?? ((x) => x))(photo.alternativeText) : fb.interior(name),
     }));
   return {
     slug: vehicleSlug(vehicle),

@@ -1,3 +1,4 @@
+import { ogLocale } from "@/app/lib/i18n/alternates";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
@@ -21,7 +22,7 @@ export async function generateMetadata({ params }) {
     openGraph: {
       siteName: "No Limit Chauffeur",
       type: "website",
-      locale: locale === "fr" ? "fr_FR" : "en_GB",
+      locale: ogLocale(locale),
       images: [url("/og/no-limit-chauffeur.jpg")],
     },
   };

@@ -1,4 +1,4 @@
-import { alternatesFor } from "@/app/lib/i18n/alternates";
+import { alternatesFor, ogBase } from "@/app/lib/i18n/alternates";
 import { notFound, permanentRedirect } from "next/navigation";
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -7,12 +7,12 @@ import { Link } from "@/i18n/nvavigation";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import VehicleGallery from "@/app/components/fleet/VehicleGallery";
 import {
-  formatEuro,
   minimumHours,
   EXTRA_KILOMETRE_RATES,
   INCLUDED_KM_PER_HOUR,
 } from "@/app/lib/pricing/rates";
 import { getVehiclePage, getParisPrices } from "@/app/lib/fleet/vehicle-pages";
+import { euroFor, euroCentsFor } from "@/app/lib/i18n/label";
 import styles from "@/app/styles/fleet/vehicle-page.module.css";
 
 // Content comes from Strapi (vehicle model) and is refreshed every hour.
@@ -25,7 +25,7 @@ const keepTogether = (name) => name.replace(/-Class/g, "\u2011Class");
 // "Mercedes-Benz S-Class" → "S-Class" for short headings.
 const shortName = (name) => name.replace(/^Mercedes-(Benz|Maybach) /, "");
 // "€120" in English, "120 €" in French.
-const euro = (value, locale) => (locale === "fr" ? `${value.toLocaleString("fr-FR")} €` : formatEuro(value));
+const euro = (value, locale) => euroFor(locale)(value);
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
@@ -40,7 +40,7 @@ export async function generateMetadata({ params }) {
     description:
       page.metaDescription ?? t("meta_fallback", { name: page.name, tagline: page.tagline ?? "", from }),
     alternates: { ...alternatesFor(`${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/fleet/${page.slug}`, locale) },
-    openGraph: page.image ? { images: [{ url: page.image }] } : undefined,
+    openGraph: { ...ogBase(locale), ...(page.image ? { images: [{ url: page.image }] } : {}) },
   };
 }
 
@@ -185,7 +185,7 @@ export default async function VehiclePage({ params }) {
                   </div>
                   <div>
                     <small>{t("extra_km")}</small>
-                    <strong className={noto.className}>{locale === "fr" ? `${kmRate.toFixed(2).replace(".", ",")} €` : `€${kmRate.toFixed(2)}`}</strong>
+                    <strong className={noto.className}>{euroCentsFor(locale)(kmRate)}</strong>
                     <p>{t("extra_km_note")}</p>
                   </div>
                 </>

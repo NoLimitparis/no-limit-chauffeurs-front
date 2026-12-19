@@ -8,7 +8,7 @@ const STRAPI_URL =
   process.env.STRAPI_URL ?? "https://wise-treasure-6a6758646d.strapiapp.com";
 
 export default async function sitemap() {
-  const LOCALES = ["en", "fr"];
+  const LOCALES = ["en", "fr", "it"];
 
   //Pages statiques
 
@@ -290,7 +290,7 @@ export default async function sitemap() {
     });
   });
 
-  // hreflang: each URL lists its English and French equivalents.
+  // hreflang: each URL lists its equivalents in every language (en, fr, it).
   const withLanguages = (entry) => {
     const locale = LOCALES.find(
       (l) => entry.url === `${SITE_URL}/${l}` || entry.url.startsWith(`${SITE_URL}/${l}/`),

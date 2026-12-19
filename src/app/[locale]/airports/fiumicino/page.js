@@ -1,4 +1,5 @@
-import { alternatesFor } from "@/app/lib/i18n/alternates";
+import { seoValues } from "@/app/lib/pricing/seo";
+import { alternatesFor, ogBase } from "@/app/lib/i18n/alternates";
 import Image from "next/image";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { airportJsonLd } from "@/app/lib/structured-data/pages/airports";
@@ -17,14 +18,16 @@ export const revalidate = 3600;
 
 export async function generateMetadata() {
   const t = await getTranslations("Airports.Fiumicino");
+  const seo = seoValues(await getLocale());
   const locale = await getLocale();
-  const title = t("metadata.title");
-  const description = t("metadata.description");
+  const title = t("metadata.title", seo);
+  const description = t("metadata.description", seo);
   return {
     title,
     description,
     alternates: { ...alternatesFor(url(`/${locale}/airports/fiumicino`), locale) },
-    openGraph: { title, description, images: [url("/airports/fiumicino/hero.webp")] },
+    openGraph: {
+      ...ogBase(await getLocale()), title, description, images: [url("/airports/fiumicino/hero.webp")] },
   };
 }
 
