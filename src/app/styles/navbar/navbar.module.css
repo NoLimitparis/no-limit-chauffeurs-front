@@ -195,6 +195,7 @@
 
 .contactContainer {
   display: flex;
+  align-items: center;
   gap: 50px;
 
   a {
@@ -261,6 +262,25 @@
 
   .contactContainer {
     gap: 24px;
+  }
+
+  .contactContainer > ul {
+    gap: 8px;
+  }
+}
+
+@media screen and (max-width: 1260px) {
+  .logoMenuContainer {
+    gap: 24px;
+
+    ul {
+      gap: 14px;
+    }
+  }
+
+  .contactContainer {
+    gap: 14px;
+    margin-left: 10px;
   }
 }
 

@@ -8,6 +8,8 @@ import { Link } from "@/i18n/nvavigation";
 import { montserrat400 as montserrat } from "@/app/fonts";
 import { privateTours } from "@/app/lib/tours/navigation";
 import { getServicesNavigation } from "@/app/lib/airports/navigation";
+import LanguageSwitcher from "./LanguageSwitcher";
+import { Suspense } from "react";
 
 function Chevron({ open }) {
   return (
@@ -174,6 +176,9 @@ export default function MobileMenu() {
           setOpenId={setOpenId}
           onNavigate={close}
         />
+        <Suspense fallback={null}>
+          <LanguageSwitcher variant="mobile" onNavigate={close} />
+        </Suspense>
       </nav>
     </div>
   );
