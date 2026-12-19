@@ -1,13 +1,14 @@
 """Scan every EN/FR page for layout defects caused by text length.
 For each page and viewport, collects visible text elements with:
  - key (DOM path), tag, lines, overflow (text clipped), occluded (text covered by another element)
-Then compares FR to EN.
-Usage: python3 layout_scan.py BASE_URL URLS_FILE OUT_JSON
+Then compares the target language (FR by default) to EN.
+Usage: python3 layout_scan.py BASE_URL URLS_FILE OUT_JSON [LOCALE, default fr]
 """
 import asyncio, json, sys
 from playwright.async_api import async_playwright
 
 BASE, URLS, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
+TARGET = sys.argv[4] if len(sys.argv) > 4 else "fr"
 VIEWPORTS = {"desktop": (1440, 900), "mobile": (390, 844)}
 
 JS = r"""
@@ -83,7 +84,7 @@ async def main():
                 results[f"{loc}|{vp}|{path}"] = await scan(browser, f"{BASE}/{loc}{path}", vp)
                 if len(results) % 40 == 0:
                     print(len(results), flush=True); json.dump(results, open(OUT, "w"))
-        await asyncio.gather(*[job(pth, loc, vp) for pth in paths for loc in ("en", "fr") for vp in VIEWPORTS])
+        await asyncio.gather(*[job(pth, loc, vp) for pth in paths for loc in ("en", TARGET) for vp in VIEWPORTS])
         await browser.close()
     json.dump(results, open(OUT, "w"))
     print("done", len(results))

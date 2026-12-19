@@ -1,10 +1,11 @@
 import json, collections, sys, re
 d = json.load(open(sys.argv[1] if len(sys.argv) > 1 else '/tmp/scan.json'))
+TARGET = sys.argv[2] if len(sys.argv) > 2 else 'fr'   # language compared to EN
 errors = [k for k, v in d.items() if isinstance(v, dict)]
 issues = collections.defaultdict(list)   # signature -> pages
 for k, fr in d.items():
     loc, vp, path = k.split('|', 2)
-    if loc != 'fr' or isinstance(fr, dict):
+    if loc != TARGET or isinstance(fr, dict):
         continue
     en = d.get(f'en|{vp}|{path}')
     if not isinstance(en, list):

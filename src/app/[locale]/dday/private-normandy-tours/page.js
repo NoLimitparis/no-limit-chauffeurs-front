@@ -1,4 +1,4 @@
-import { alternatesFor } from "@/app/lib/i18n/alternates";
+import { alternatesFor, ogBase } from "@/app/lib/i18n/alternates";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { ddayTourJsonLd } from "@/app/lib/structured-data/pages/dday";
 import { url } from "@/app/lib/structured-data/site";
@@ -30,6 +30,7 @@ export const generateMetadata = async () => {
       ...alternatesFor(url(`/${locale}/dday/private-normandy-tours`), locale),
     },
     openGraph: {
+      ...ogBase(await getLocale()),
       title,
       description,
       images: [url("/dday/private-normandy-tours.png")],

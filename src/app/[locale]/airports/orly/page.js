@@ -1,4 +1,4 @@
-import { alternatesFor } from "@/app/lib/i18n/alternates";
+import { alternatesFor, ogBase } from "@/app/lib/i18n/alternates";
 import { seoValues } from "@/app/lib/pricing/seo";
 import Image from "next/image";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
@@ -26,7 +26,8 @@ export async function generateMetadata() {
     title,
     description,
     alternates: { ...alternatesFor(url(`/${locale}/airports/orly`), locale) },
-    openGraph: { title, description, images: [url("/airports/orly/hero.webp")] },
+    openGraph: {
+      ...ogBase(await getLocale()), title, description, images: [url("/airports/orly/hero.webp")] },
   };
 }
 

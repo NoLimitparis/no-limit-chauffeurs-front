@@ -28,10 +28,18 @@ const FLAGS = {
       <rect width="1" height="2" x="2" fill="#CE1126" />
     </svg>
   ),
+  it: (
+    <svg viewBox="0 0 3 2" aria-hidden="true">
+      <rect width="1" height="2" x="0" fill="#009246" />
+      <rect width="1" height="2" x="1" fill="#fff" />
+      <rect width="1" height="2" x="2" fill="#CE2B37" />
+    </svg>
+  ),
 };
 
 // Nom de chaque langue écrit dans cette langue (convention des sélecteurs).
-const NAMES = { en: "English", fr: "Français" };
+const NAMES = { en: "English", fr: "Français", it: "Italiano" };
+const LABEL = { en: "Choose language", fr: "Choisir la langue", it: "Scegli la lingua" };
 
 export default function LanguageSwitcher({ variant = "desktop", onNavigate }) {
   const locale = useLocale();
@@ -42,7 +50,7 @@ export default function LanguageSwitcher({ variant = "desktop", onNavigate }) {
   return (
     <ul
       className={`${styles.switcher} ${variant === "mobile" ? styles.mobile : ""}`}
-      aria-label={locale === "fr" ? "Choisir la langue" : "Choose language"}
+      aria-label={LABEL[locale] ?? LABEL.en}
     >
       {routing.locales.map((l) => (
         <li key={l} className={l === locale ? styles.current : undefined}>

@@ -3,7 +3,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { montserrat300_400_500 as montserrat, notoSerifDisplay400_700 as noto } from "@/app/fonts";
 import { tourPrices, TOURS_RATES_PDF } from "@/app/lib/pricing/tours";
 import { EXTRA_KILOMETRE_RATES } from "@/app/lib/pricing/rates";
-import { label, euroFor } from "@/app/lib/i18n/label";
+import { label, euroFor, euroCentsFor } from "@/app/lib/i18n/label";
 
 // Price block for one tour page (slug), or the downloads only (no slug) on the tours overview.
 export default function TourPricing({ slug }) {
@@ -12,9 +12,7 @@ export default function TourPricing({ slug }) {
   const locale = useLocale();
   const euro = euroFor(locale);
   const tour = slug ? tourPrices(slug) : null;
-  const kmRates = EXTRA_KILOMETRE_RATES.map((r) =>
-    locale === "fr" ? `${r.toFixed(2).replace(".", ",")} €` : `€${r.toFixed(2)}`,
-  ).join(" / ");
+  const kmRates = EXTRA_KILOMETRE_RATES.map(euroCentsFor(locale)).join(" / ");
 
   return (
     <section className={`${styles.pricing} ${montserrat.className}`} aria-labelledby="tour-pricing-title">

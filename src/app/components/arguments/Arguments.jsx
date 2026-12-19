@@ -36,7 +36,7 @@ export default async function Arguments({ variant, finalData }) {
     paragraphComplementary = t.rich("paragraph_complementary_services_city", {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
-      cityName: finalData.nom_pays,
+      cityName: finalData.nom_ville,
       cityAdjective: finalData.adjectif_ville,
     });
   } else {

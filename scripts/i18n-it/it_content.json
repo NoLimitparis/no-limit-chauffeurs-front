@@ -1,0 +1,428 @@
+{
+ "countries": {
+  "d6gswwlmpsawja0b0gfiww1q": {
+   "nom_pays": "Inghilterra",
+   "adjectif_pays": "dell’Inghilterra",
+   "slug": "england",
+   "description_card": "Trasferimenti discreti e puntuali a Londra, con autisti che uniscono l’eleganza britannica al lusso moderno.",
+   "meta_title": "Autista privato in Inghilterra – NCC di lusso a Londra",
+   "meta_description": "Prenotate il vostro autista privato in Inghilterra con No Limit Chauffeur: transfer aeroporto, autista a disposizione e NCC di lusso a Londra."
+  },
+  "c7m2928wxis4ya8tfzyie3v0": {
+   "nom_pays": "Francia",
+   "adjectif_pays": "della Francia",
+   "slug": "france",
+   "description_card": "Un servizio di autista privato raffinato in tutta la Francia, da Parigi a Cannes, Monaco, Saint-Tropez, Bordeaux, Courchevel e Megève, con l’eleganza francese a ogni viaggio.",
+   "meta_title": "Autista privato in Francia – NCC di lusso",
+   "meta_description": "Autista privato in Francia con No Limit Chauffeur: transfer aeroporto, autista a disposizione e NCC di lusso a Parigi, Cannes, Monaco e Saint-Tropez."
+  },
+  "zw786mdwl3yv7dmnoji9j70p": {
+   "nom_pays": "Italia",
+   "adjectif_pays": "dell’Italia",
+   "slug": "italy",
+   "description_card": "Scoprite le più belle destinazioni d’Italia, Milano, Roma, il Lago di Como, Firenze e Portofino, con il comfort di un autista privato, in tutta eleganza e serenità.",
+   "meta_title": "Autista privato in Italia: Milano, Roma, Como, Firenze",
+   "meta_description": "NCC di lusso in Italia con No Limit Chauffeur: transfer Malpensa, Linate e Fiumicino, autista a disposizione a Milano, Roma, Como, Firenze e in Sardegna."
+  },
+  "k1yj4o8wtgmwyibm3indesx7": {
+   "nom_pays": "Svizzera",
+   "adjectif_pays": "della Svizzera",
+   "slug": "switzerland",
+   "description_card": "Viaggiate in pieno comfort a Ginevra, Zurigo e Gstaad, con autisti che vi offrono un viaggio fluido e lussuoso verso le destinazioni più esclusive della Svizzera.",
+   "meta_title": "Autista privato in Svizzera – NCC di lusso",
+   "meta_description": "Autista privato in Svizzera con No Limit Chauffeur: transfer aeroporto, autista a disposizione e NCC di lusso a Ginevra, Zurigo e Gstaad."
+  },
+  "a1et0ygsbfjv3l94115ajaud": {
+   "nom_pays": "Spagna",
+   "adjectif_pays": "della Spagna",
+   "slug": "spain",
+   "description_card": "Viaggiate sereni a Barcellona, Madrid, Marbella e Ibiza, con un’esperienza che unisce il fascino mediterraneo a un autista di lusso.",
+   "meta_title": "Autista privato in Spagna – NCC di lusso",
+   "meta_description": "Autista privato in Spagna con No Limit Chauffeur: transfer aeroporto, autista a disposizione e NCC di lusso a Barcellona, Madrid, Marbella e Ibiza."
+  }
+ },
+ "cities": {
+  "mfpwcftwdtlk20nq1lmrqui2": {
+   "nom_ville": "Barcellona",
+   "slogan_ville": "la città di Gaudí",
+   "adjectif_ville": "di Barcellona",
+   "evenement_local": "partecipare al MWC di Barcellona",
+   "ambiance_ville": "modernista e vivace",
+   "lieu_emblematique": "la Sagrada Família",
+   "description_ville": "Scoprite Barcellona con comfort ed eleganza, dalla Sagrada Família e dal Passeig de Gràcia al Barrio Gotico e al Port Vell. Trasferimenti fluidi nel cuore vivace della Catalogna.",
+   "meta_title": "Autista privato a Barcellona – NCC di lusso",
+   "meta_description": "Prenotate il vostro autista privato a Barcellona con No Limit Chauffeur: transfer aeroporto El Prat, autista a disposizione e NCC di lusso."
+  },
+  "yab6esi5dtkptv8qtrazgvdo": {
+   "nom_ville": "Bordeaux",
+   "slogan_ville": "la capitale del vino",
+   "adjectif_ville": "di Bordeaux",
+   "evenement_local": "degustare i grandi cru alla festa Bordeaux Fête le Vin",
+   "ambiance_ville": "elegante e vinicola",
+   "lieu_emblematique": "la Place de la Bourse",
+   "description_ville": "Muovetevi sereni a Bordeaux, dal centro storico e dalla Place de la Bourse ai vigneti leggendari di Saint-Émilion e alla Cité du Vin. Un viaggio piacevole tra patrimonio ed eleganza.",
+   "meta_title": "Autista privato a Bordeaux – Vigneti e transfer",
+   "meta_description": "Transfer dall’aeroporto di Mérignac e dalla stazione Saint-Jean, tour tra i vigneti di Bordeaux e autista a disposizione. NCC di lusso."
+  },
+  "ya13vetkm4hhrr9wbl4zi5bu": {
+   "nom_ville": "Cannes",
+   "slogan_ville": "la città del glamour",
+   "adjectif_ville": "di Cannes",
+   "evenement_local": "assistere al Festival di Cannes",
+   "ambiance_ville": "glamour e cinematografica",
+   "lieu_emblematique": "la Croisette",
+   "description_ville": "Arrivate con stile sulla Croisette e al Palais des Festivals. Dai grandi hotel al Vieux-Port fino ai ristoranti sul mare, i nostri autisti garantiscono trasferimenti fluidi ed eleganti in tutta Cannes.",
+   "meta_title": "Autista privato a Cannes – NCC di lusso",
+   "meta_description": "Transfer aeroporto di Nizza – Cannes e autista a disposizione durante il Festival di Cannes, il MIPIM o i Cannes Lions. NCC di lusso."
+  },
+  "cfjdj02b0yypxrtcmu715s7a": {
+   "nom_ville": "Courchevel",
+   "slogan_ville": "la vetta dell’eleganza",
+   "adjectif_ville": "di Courchevel",
+   "evenement_local": "assistere alla Coppa del mondo di sci alpino",
+   "ambiance_ville": "alpina e raffinata",
+   "lieu_emblematique": "la vetta della Saulire",
+   "description_ville": "Raggiungete gli chalet di lusso di Courchevel 1850 e le piste delle Tre Valli in pieno comfort. Dall’altiporto agli hotel cinque stelle, i nostri autisti garantiscono trasferimenti in montagna sicuri ed eleganti.",
+   "meta_title": "Autista Courchevel – Transfer da Ginevra, Lione, Chambéry",
+   "meta_description": "Transfer da Ginevra, Lione o Chambéry a Courchevel con veicoli 4x4 attrezzati per l’inverno. Autista privato e autista a disposizione in stazione."
+  },
+  "n40meouvly8iwxe91n8icbh4": {
+   "nom_ville": "Firenze",
+   "slogan_ville": "la culla del Rinascimento",
+   "adjectif_ville": "di Firenze",
+   "evenement_local": "partecipare al Pitti Uomo",
+   "ambiance_ville": "artistica e rinascimentale",
+   "lieu_emblematique": "il Ponte Vecchio",
+   "description_ville": "Muovetevi senza fatica a Firenze, dal Duomo e dal Ponte Vecchio agli Uffizi e a Piazza della Signoria. Arte, bellezza e raffinatezza italiana a ogni viaggio.",
+   "meta_title": "NCC Firenze – Autista privato di lusso",
+   "meta_description": "Autista privato a Firenze con No Limit Chauffeur: transfer aeroporto di Firenze e Pisa, autista a disposizione e tour in Toscana con NCC di lusso."
+  },
+  "svwrpghsxmpg55w4c8i5142u": {
+   "nom_ville": "Ginevra",
+   "slogan_ville": "la città sul lago",
+   "adjectif_ville": "di Ginevra",
+   "evenement_local": "scoprire i Geneva Watch Days",
+   "ambiance_ville": "serena e lacustre",
+   "lieu_emblematique": "il Jet d’eau",
+   "description_ville": "Trasferimenti fluidi in tutta Ginevra, dal Lago Lemano e dalla città vecchia alle boutique di lusso di Rue du Rhône e al quartiere delle Nazioni Unite. Viaggiate in pieno comfort nella capitale diplomatica della Svizzera.",
+   "meta_title": "Autista privato a Ginevra – NCC di lusso",
+   "meta_description": "Autista privato a Ginevra con No Limit Chauffeur: transfer dall’aeroporto di Ginevra, transfer verso le stazioni sciistiche e NCC di lusso."
+  },
+  "vg00bqbf2ojpyuckgm6g7wpu": {
+   "nom_ville": "Gstaad",
+   "slogan_ville": "il rifugio alpino del lusso",
+   "adjectif_ville": "di Gstaad",
+   "evenement_local": "assistere all’EFG Swiss Open Gstaad",
+   "ambiance_ville": "alpina ed esclusiva",
+   "lieu_emblematique": "il Gstaad Palace",
+   "description_ville": "Trasferimenti senza pensieri a Gstaad, dagli chalet di lusso e dagli hotel cinque stelle alle boutique della Promenade e alle stazioni sciistiche vicine. Viaggiate in pieno comfort nel rifugio alpino più esclusivo della Svizzera.",
+   "meta_title": "Autista privato a Gstaad – NCC di lusso",
+   "meta_description": "Autista privato a Gstaad con No Limit Chauffeur: transfer da Ginevra, veicoli attrezzati per la neve e autista a disposizione in montagna."
+  },
+  "oegmxv0an50vegpdwyy3hhgu": {
+   "nom_ville": "Ibiza",
+   "slogan_ville": "l’isola della libertà",
+   "adjectif_ville": "di Ibiza",
+   "evenement_local": "festeggiare ai closing party di Ibiza",
+   "ambiance_ville": "bohémien e festosa",
+   "lieu_emblematique": "Dalt Vila",
+   "description_ville": "Viaggiate liberamente a Ibiza, dalla vivace città vecchia (Dalt Vila) e dalla Marina Botafoch ai beach club esclusivi e alle ville di lusso sul Mediterraneo. Dal giorno alla notte, sempre con stile.",
+   "meta_title": "Autista privato a Ibiza – NCC di lusso",
+   "meta_description": "Prenotate il vostro autista privato a Ibiza con No Limit Chauffeur: transfer aeroporto, ville e beach club, autista a disposizione e NCC di lusso."
+  },
+  "nz9flxmkztg77hig0s1e5y1u": {
+   "nom_ville": "La Maddalena",
+   "slogan_ville": "un arcipelago incontaminato dalle acque cristalline",
+   "adjectif_ville": "di La Maddalena",
+   "evenement_local": "partire per un’escursione privata in yacht nell’arcipelago",
+   "ambiance_ville": "isolana ed elegante",
+   "lieu_emblematique": "l’arcipelago di La Maddalena",
+   "description_ville": "Esplorate La Maddalena in tutta semplicità, tra porticcioli, spiagge riservate e panorami su questo paradiso insulare protetto. Trasferimenti fluidi, in un contesto intimo dove regnano eleganza e natura.",
+   "meta_title": "Autista privato a La Maddalena – Transfer da Olbia",
+   "meta_description": "Autista privato a La Maddalena con No Limit Chauffeur: transfer Olbia – Palau, autista a disposizione e NCC di lusso in Sardegna."
+  },
+  "mtmzkr5m1ru4wulljimhn5ns": {
+   "nom_ville": "Londra",
+   "slogan_ville": "dove la storia incontra la modernità",
+   "adjectif_ville": "di Londra",
+   "evenement_local": "assistere al torneo di Wimbledon",
+   "ambiance_ville": "cosmopolita e raffinata",
+   "lieu_emblematique": "Buckingham Palace",
+   "description_ville": "Trasferimenti fluidi in tutta Londra, da Mayfair e Knightsbridge a Buckingham Palace, al London Eye e al quartiere finanziario della City. Muovetevi con stile nella vivace capitale inglese.",
+   "meta_title": "Autista privato a Londra – NCC di lusso",
+   "meta_description": "Autista privato a Londra con No Limit Chauffeur: transfer da Heathrow e dagli altri aeroporti londinesi, autista a disposizione e NCC di lusso."
+  },
+  "rbod9sr2xw8pc7p5ovkb4d7b": {
+   "nom_ville": "Madrid",
+   "slogan_ville": "la capitale reale",
+   "adjectif_ville": "di Madrid",
+   "evenement_local": "festeggiare San Isidro",
+   "ambiance_ville": "regale ed energica",
+   "lieu_emblematique": "il Palazzo Reale",
+   "description_ville": "Muovetevi senza fatica a Madrid, dal maestoso Palazzo Reale e dal Parco del Retiro all’esclusivo quartiere di Salamanca e alla Gran Vía. I nostri autisti vi garantiscono un’esperienza raffinata nella capitale spagnola.",
+   "meta_title": "Autista privato a Madrid – NCC di lusso",
+   "meta_description": "Prenotate il vostro autista privato a Madrid con No Limit Chauffeur: transfer dall’aeroporto di Madrid-Barajas, autista a disposizione e NCC di lusso."
+  },
+  "e02zczd3o8tkzmeiotn5ttjt": {
+   "nom_ville": "Marbella",
+   "slogan_ville": "la perla dell’Andalusia",
+   "adjectif_ville": "di Marbella",
+   "evenement_local": "assistere allo Starlite Festival",
+   "ambiance_ville": "balneare e opulenta",
+   "lieu_emblematique": "Puerto Banús",
+   "description_ville": "Vivete il lusso sulla Costa del Sol con trasferimenti privati in tutta Marbella, da Puerto Banús e dalle sue boutique alle stradine della città vecchia e ai resort sul mare.",
+   "meta_title": "Autista privato a Marbella – NCC di lusso",
+   "meta_description": "Autista privato a Marbella con No Limit Chauffeur: transfer dall’aeroporto di Malaga, autista a disposizione e NCC di lusso sulla Costa del Sol."
+  },
+  "jeoop7fl2zlgthlmp0cu3i2n": {
+   "nom_ville": "Megève",
+   "slogan_ville": "il rifugio alpino",
+   "adjectif_ville": "di Megève",
+   "evenement_local": "ascoltare i concerti del Megève Jazz Festival",
+   "ambiance_ville": "alpina e tranquilla",
+   "lieu_emblematique": "la piazza del paese",
+   "description_ville": "Raggiungete Megève in pieno comfort, dal grazioso centro del paese e dalle piste del Mont d’Arbois ai ristoranti stellati e agli chalet di lusso. Un viaggio sereno nel cuore delle Alpi francesi.",
+   "meta_title": "Autista Megève – Transfer da Ginevra",
+   "meta_description": "Transfer Ginevra – Megève con autista privato, veicoli 4x4 attrezzati per l’inverno e autista a disposizione in stazione. Preventivo rapido."
+  },
+  "c73qehxbdbqznr6zc1bxuq9o": {
+   "nom_ville": "Milano",
+   "slogan_ville": "la capitale dello stile",
+   "adjectif_ville": "di Milano",
+   "evenement_local": "assistere alla Milano Fashion Week",
+   "ambiance_ville": "all’avanguardia e sofisticata",
+   "lieu_emblematique": "il Duomo di Milano",
+   "description_ville": "Trasferimenti fluidi in tutta Milano, dal Duomo e dalla Scala alle boutique di lusso di via Montenapoleone e al quartiere d’affari di Porta Nuova. Muovetevi con stile nella capitale italiana della moda.",
+   "meta_title": "NCC Milano – Autista privato di lusso",
+   "meta_description": "Transfer Malpensa e Linate, autista per Fashion Week e Design Week. Mercedes Classe E, S e V."
+  },
+  "rxe7918wv04c3xy69t2vq6un": {
+   "nom_ville": "Monaco",
+   "slogan_ville": "il principato del prestigio",
+   "adjectif_ville": "di Monaco",
+   "evenement_local": "assistere al Gran Premio di Monaco",
+   "ambiance_ville": "prestigiosa e azzurra",
+   "lieu_emblematique": "il Casinò di Monte-Carlo",
+   "description_ville": "Scoprite la raffinatezza del Principato di Monaco, dal Casinò di Monte-Carlo al Palazzo del Principe e allo Yacht Club. Muovetevi senza pensieri tra gli indirizzi di lusso e gli eventi esclusivi della Riviera.",
+   "meta_title": "Autista privato a Monaco – Transfer aeroporto di Nizza",
+   "meta_description": "Transfer Nizza – Principato di Monaco e autista a disposizione durante il Gran Premio e il Monaco Yacht Show. Mercedes Classe S, preventivo rapido."
+  },
+  "daafg52gxndg2eo0nitn887n": {
+   "nom_ville": "Parigi",
+   "slogan_ville": "la Ville Lumière",
+   "adjectif_ville": "di Parigi",
+   "evenement_local": "assistere alla Paris Fashion Week",
+   "ambiance_ville": "elegante e senza tempo",
+   "lieu_emblematique": "la Torre Eiffel",
+   "description_ville": "Muovetevi sereni in tutta Parigi, dagli Champs-Élysées alla Torre Eiffel, dal Louvre al Marais. Un servizio di autista privato raffinato tra i luoghi più iconici della Ville Lumière.",
+   "meta_title": "Autista privato a Parigi – NCC di lusso",
+   "meta_description": "Autista privato a Parigi con No Limit Chauffeur: transfer aeroporto CDG e Orly, autista a disposizione, NCC di lusso e autista per i vostri eventi."
+  },
+  "spj5bzrywmxp2g9zstqefkhy": {
+   "nom_ville": "Portofino",
+   "slogan_ville": "il gioiello della Riviera ligure",
+   "adjectif_ville": "di Portofino",
+   "evenement_local": "visitare Castello Brown",
+   "ambiance_ville": "balneare e da dolce vita",
+   "lieu_emblematique": "la Piazzetta",
+   "description_ville": "Arrivate con stile a Portofino, il gioiello della Riviera ligure. Dal porticciolo a piazza Martiri dell’Olivetta, dagli hotel sul mare alle calette nascoste, ogni trasferimento respira eleganza italiana.",
+   "meta_title": "Autista privato a Portofino – Transfer da Genova",
+   "meta_description": "Autista privato a Portofino con No Limit Chauffeur: transfer dagli aeroporti di Genova e Nizza, autista a disposizione e NCC di lusso in Riviera."
+  },
+  "ilh4cdnkz2eibe7tmpbd8yku": {
+   "nom_ville": "Roma",
+   "slogan_ville": "la Città Eterna",
+   "adjectif_ville": "di Roma",
+   "evenement_local": "visitare il Colosseo",
+   "ambiance_ville": "grandiosa e ricca di storia",
+   "lieu_emblematique": "il Colosseo",
+   "description_ville": "Esplorate Roma in pieno comfort, dal Colosseo e dal Vaticano alla Fontana di Trevi e a via Condotti. I nostri autisti vi garantiscono un viaggio fluido ed elegante nella Città Eterna.",
+   "meta_title": "NCC Roma – Autista privato Fiumicino",
+   "meta_description": "Transfer Fiumicino e Ciampino, autista privato a Roma per affari e turismo."
+  },
+  "xtk7eyci35jgjfidhslm6urt": {
+   "nom_ville": "Saint-Tropez",
+   "slogan_ville": "il gioiello della Costa Azzurra",
+   "adjectif_ville": "di Saint-Tropez",
+   "evenement_local": "assistere alle Voiles de Saint-Tropez",
+   "ambiance_ville": "chic e soleggiata",
+   "lieu_emblematique": "il Vieux-Port",
+   "description_ville": "Trasferimenti senza pensieri a Saint-Tropez, dalla spiaggia di Pampelonne e dal Club 55 al vivace Vieux-Port e a Place des Lices. Viaggiate in pieno comfort in questo simbolo mediterraneo del glamour francese.",
+   "meta_title": "Autista privato a Saint-Tropez – Transfer da Nizza",
+   "meta_description": "Transfer dagli aeroporti di Nizza e Tolone-Hyères a Saint-Tropez e autista a disposizione per tutta l’estate. NCC di lusso."
+  },
+  "kap4kp6vf86bh5o18b34e90w": {
+   "nom_ville": "Sardegna",
+   "slogan_ville": "l’isola mediterranea del lusso allo stato puro",
+   "adjectif_ville": "della Sardegna",
+   "evenement_local": "partecipare alle serate estive esclusive della Costa Smeralda",
+   "ambiance_ville": "selvaggia ed elegante",
+   "lieu_emblematique": "la Costa Smeralda",
+   "description_ville": "Viaggiate senza pensieri in Sardegna, dalle coste raffinate della Costa Smeralda alle spiagge isolate e ai graziosi borghi sul mare. Un viaggio piacevole su un’isola dove l’eleganza mediterranea incontra una natura incontaminata.",
+   "meta_title": "Transfer Olbia – Porto Cervo con autista",
+   "meta_description": "NCC di lusso in Costa Smeralda: transfer Olbia, Porto Cervo e La Maddalena."
+  },
+  "ov5be22kt21tcagd4sdzcw7e": {
+   "nom_ville": "Como",
+   "slogan_ville": "la città della seta, sul lago",
+   "adjectif_ville": "del Lago di Como",
+   "evenement_local": "assistere al Concorso d’Eleganza Villa d’Este",
+   "ambiance_ville": "lacustre e raffinata",
+   "lieu_emblematique": "Villa del Balbianello",
+   "description_ville": "Scoprite il Lago di Como con stile, dalle eleganti rive di Bellagio alla leggendaria Villa del Balbianello, tra trattorie raffinate e dimore storiche, davanti ai paesaggi mozzafiato dei laghi italiani.",
+   "meta_title": "Autista privato Lago di Como – Transfer Malpensa",
+   "meta_description": "Transfer Malpensa – Como e autista per ville ed eventi sul lago, da giugno a settembre."
+  },
+  "wimxb48o2ttdp38j0ry0x4vw": {
+   "nom_ville": "Zurigo",
+   "slogan_ville": "la capitale finanziaria della Svizzera",
+   "adjectif_ville": "di Zurigo",
+   "evenement_local": "assistere alla Street Parade di Zurigo",
+   "ambiance_ville": "svizzera e sofisticata",
+   "lieu_emblematique": "il Lindenhof",
+   "description_ville": "Viaggiate con raffinatezza a Zurigo, dalla Bahnhofstrasse e dal lago al quartiere finanziario e alla città vecchia. Muovetevi senza pensieri nel crocevia cosmopolita della Svizzera.",
+   "meta_title": "Autista privato a Zurigo – NCC di lusso",
+   "meta_description": "Prenotate il vostro autista privato a Zurigo con No Limit Chauffeur: transfer dall’aeroporto di Zurigo, autista a disposizione e NCC di lusso."
+  }
+ },
+ "vehicles": {
+  "si9nxawre087nhh0z3ahbidx": {
+   "modele_vehicule": "Classe V",
+   "nom_affiche": "Mercedes-Benz Classe V",
+   "categorie": "Van di prestigio",
+   "description_vehicule": "Spaziosa e versatile, ideale per gruppi e famiglie. Il comfort di un salotto, con spazio per rilassarsi anche con molti bagagli.",
+   "accroche": "Il comfort di un salotto per famiglie e piccoli gruppi.",
+   "introduction": "Spaziosa e versatile, la Classe V accoglie fino a sette passeggeri con i loro bagagli. Famiglie, team e piccole delegazioni viaggiano insieme, in comfort, con spazio per rilassarsi.",
+   "meta_title": "Mercedes-Benz Classe V con autista | No Limit Chauffeur",
+   "meta_description": "Mercedes-Benz Classe V con autista professionista a Parigi, Milano, Roma e in tutta Europa. Il comfort di un salotto per famiglie e piccoli gruppi.",
+   "ideal_pour": [
+    "Famiglie con bagagli",
+    "Piccoli gruppi e team",
+    "Transfer aeroporto con molte valigie",
+    "Gite in giornata e tour privati"
+   ],
+   "equipements": [
+    "Sette sedili confortevoli",
+    "Ampio spazio bagagli",
+    "Grandi porte scorrevoli",
+    "Climatizzazione",
+    "Autista professionista"
+   ]
+  },
+  "yfeakj57fyqhmgaywuijpqlu": {
+   "modele_vehicule": "Sprinter",
+   "nom_affiche": "Mercedes-Benz Sprinter",
+   "categorie": "Minibus premium",
+   "description_vehicule": "Spazioso e versatile, ideale per gruppi e delegazioni aziendali. Un connubio premium di comfort, riservatezza e grande capienza.",
+   "accroche": "Il comfort di grande capienza per gruppi e delegazioni.",
+   "introduction": "Fino a 19 passeggeri viaggiano insieme con i loro bagagli. Lo Sprinter è pensato per delegazioni aziendali, eventi e transfer di gruppo, con lo stesso livello di servizio delle nostre berline.",
+   "meta_title": "Mercedes-Benz Sprinter con autista | No Limit Chauffeur",
+   "meta_description": "Mercedes-Benz Sprinter con autista professionista a Parigi, Milano, Roma e in tutta Europa. Il comfort di grande capienza per gruppi e delegazioni.",
+   "ideal_pour": [
+    "Delegazioni aziendali",
+    "Eventi e congressi",
+    "Transfer aeroporto di gruppo",
+    "Matrimoni: trasporto degli invitati"
+   ],
+   "equipements": [
+    "Fino a 19 posti: tutto il gruppo viaggia insieme",
+    "Spazio per un massimo di 12 valigie",
+    "Climatizzazione",
+    "Autista professionista"
+   ]
+  },
+  "ao2jhlo15jmlzgoa9up6ixgx": {
+   "modele_vehicule": "Classe S",
+   "nom_affiche": "Mercedes-Benz Classe S",
+   "categorie": "Berlina di prima classe",
+   "description_vehicule": "La nostra berlina più raffinata, con un comfort da top manager e una tecnologia all’avanguardia per chi esige l’eccellenza in ogni dettaglio.",
+   "accroche": "Il riferimento per i viaggi d’affari e le serate in città.",
+   "introduction": "La Classe S è l’auto che i nostri clienti scelgono quando ogni dettaglio conta: uno spazio posteriore silenzioso e ampio per lavorare, telefonare o semplicemente riposare tra un appuntamento e l’altro, con la presenza discreta di un autista professionista.",
+   "meta_title": "Mercedes-Benz Classe S con autista | No Limit Chauffeur",
+   "meta_description": "Mercedes-Benz Classe S con autista professionista a Parigi, Milano, Roma e in tutta Europa. Il riferimento per i viaggi d’affari e le serate in città.",
+   "ideal_pour": [
+    "Appuntamenti d’affari e roadshow",
+    "Transfer aeroporto e stazione",
+    "Serate, cene ed eventi",
+    "Ospiti VIP e dirigenti"
+   ],
+   "equipements": [
+    "Ampio spazio per le gambe dietro",
+    "Abitacolo silenzioso e insonorizzato",
+    "Climatizzazione",
+    "Spazio bagagli per il vostro soggiorno",
+    "Autista professionista"
+   ]
+  },
+  "wqghxh6zzxzwyqapw6tt9i50": {
+   "modele_vehicule": "Classe E",
+   "nom_affiche": "Mercedes-Benz Classe E",
+   "categorie": "Berlina business",
+   "description_vehicule": "Elegante ed efficiente, ideale per brevi spostamenti in città o viaggi di lavoro. Una scelta discreta che unisce comfort e lusso ogni giorno.",
+   "accroche": "Elegante, efficiente e discreta per il lusso di ogni giorno.",
+   "introduction": "La Classe E unisce comfort ed efficienza per i vostri trasferimenti in città e i viaggi di lavoro. Una scelta raffinata per chi desidera un servizio con autista premium al giusto prezzo.",
+   "meta_title": "Mercedes-Benz Classe E con autista | No Limit Chauffeur",
+   "meta_description": "Mercedes-Benz Classe E con autista professionista a Parigi, Milano, Roma e in tutta Europa. Elegante, efficiente e discreta per il lusso di ogni giorno.",
+   "ideal_pour": [
+    "Transfer aeroporto e stazione",
+    "Spostamenti di lavoro in città",
+    "Dall’hotel agli appuntamenti",
+    "Viaggiatori singoli e coppie"
+   ],
+   "equipements": [
+    "Sedili posteriori confortevoli",
+    "Guida silenziosa e fluida",
+    "Climatizzazione",
+    "Agile nel traffico cittadino",
+    "Autista professionista"
+   ]
+  },
+  "o1itczohixsqz60nd1unorr1": {
+   "modele_vehicule": "Range Rover",
+   "nom_affiche": "Range Rover",
+   "categorie": "SUV di lusso",
+   "description_vehicule": "Prestigioso e potente, ideale per le lunghe distanze o per un arrivo che non passa inosservato. L’unione perfetta di prestazioni, comfort e stile.",
+   "accroche": "Prestigio e presenza, in città come in montagna.",
+   "introduction": "Potente e prestigioso, il Range Rover è ideale per i lunghi viaggi e per un arrivo che non passa inosservato. In inverno è il nostro veicolo di riferimento per le Alpi.",
+   "meta_title": "Range Rover con autista | No Limit Chauffeur",
+   "meta_description": "Range Rover con autista professionista a Parigi, Milano, Roma e in tutta Europa. Prestigio e presenza, in città come in montagna.",
+   "ideal_pour": [
+    "Lunghi viaggi",
+    "Stazioni sciistiche delle Alpi",
+    "Arrivi che lasciano il segno",
+    "Clienti che preferiscono un SUV"
+   ],
+   "equipements": [
+    "Quattro ruote motrici",
+    "Posizione di guida alta e dominante",
+    "Bagagliaio spazioso",
+    "Attrezzato per l’inverno sulle Alpi: gomme da neve e catene a bordo",
+    "Climatizzazione",
+    "Autista professionista"
+   ]
+  },
+  "pyjk613vbzdgnzpja9bfzctl": {
+   "modele_vehicule": "Classe S",
+   "nom_affiche": "Mercedes-Maybach Classe S",
+   "categorie": "Limousine d’eccezione",
+   "description_vehicule": "L’espressione massima del lusso e della raffinatezza. Ideale per chi cerca comfort, riservatezza ed eleganza eccezionali.",
+   "accroche": "L’espressione massima di comfort, riservatezza e prestigio.",
+   "introduction": "Per i clienti più esigenti, la Maybach offre un livello di raffinatezza e di silenzio che trasforma ogni viaggio in un salotto privato. Una scelta naturale per capi delegazione, celebrità e grandi occasioni.",
+   "meta_title": "Mercedes-Maybach Classe S con autista | No Limit Chauffeur",
+   "meta_description": "Mercedes-Maybach Classe S con autista professionista a Parigi, Milano, Roma e in tutta Europa. L’espressione massima di comfort, riservatezza e prestigio.",
+   "ideal_pour": [
+    "Trasporto di VIP e celebrità",
+    "Matrimoni e serate di gala",
+    "Visite ufficiali e delegazioni",
+    "Clienti dei grandi hotel"
+   ],
+   "equipements": [
+    "Spazio posteriore allungato, con uno spazio eccezionale per le gambe",
+    "Abitacolo raffinato ed eccezionalmente silenzioso",
+    "Climatizzazione",
+    "Arrivo discreto ed elegante",
+    "Autista professionista"
+   ]
+  }
+ }
+}
