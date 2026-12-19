@@ -7,6 +7,7 @@ import { vehicleSlug } from "@/app/lib/fleet/vehicle-pages";
 
 export default async function VehicleCard({ vehicle }) {
   const t = await getTranslations("Home.Fleet");
+  const tv = await getTranslations("VehiclePage");
   // Every card opens its vehicle page (/fleet/{slug}, slug from Strapi).
   const slug = vehicleSlug(vehicle);
   const name = vehicle.nom_affiche || [vehicle.marque_vehicule, vehicle.modele_vehicule].filter(Boolean).join(" ");
@@ -15,7 +16,7 @@ export default async function VehicleCard({ vehicle }) {
     <Link
       href={`/fleet/${slug}`}
       className={`${styles.cardContainer} ${styles.cardLink}`}
-      aria-label={`Discover the ${name}`}
+      aria-label={tv("card_label", { name })}
     >
       <div className={styles.title}>
         <h3 className={noto.className}>{vehicle.marque_vehicule}</h3>

@@ -1,6 +1,6 @@
 import { notFound, permanentRedirect } from "next/navigation";
 import Image from "next/image";
-import { getLocale } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { montserrat300_400_500 as montserrat, notoSerifDisplay700Italic as noto } from "@/app/fonts";
 import { Link } from "@/i18n/nvavigation";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
@@ -23,18 +23,21 @@ const WHATSAPP = "https://wa.link/capvtd";
 const keepTogether = (name) => name.replace(/-Class/g, "\u2011Class");
 // "Mercedes-Benz S-Class" → "S-Class" for short headings.
 const shortName = (name) => name.replace(/^Mercedes-(Benz|Maybach) /, "");
+// "€120" in English, "120 €" in French.
+const euro = (value, locale) => (locale === "fr" ? `${value.toLocaleString("fr-FR")} €` : formatEuro(value));
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const locale = await getLocale();
   const { page } = await getVehiclePage(slug, locale);
   if (!page) return {};
+  const t = await getTranslations("VehiclePage");
   const prices = getParisPrices(page);
-  const from = prices ? ` Airport transfers from ${formatEuro(prices.transfer)}, VAT included.` : "";
+  const from = prices ? t("meta_from", { price: euro(prices.transfer, locale) }) : "";
   return {
     title: page.metaTitle,
     description:
-      page.metaDescription ?? `${page.name} with a professional chauffeur in Paris and across Europe. ${page.tagline}${from}`,
+      page.metaDescription ?? t("meta_fallback", { name: page.name, tagline: page.tagline ?? "", from }),
     alternates: { canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/fleet/${page.slug}` },
     openGraph: page.image ? { images: [{ url: page.image }] } : undefined,
   };
@@ -55,6 +58,7 @@ export default async function VehiclePage({ params }) {
   const { page, pages } = await getVehiclePage(slug, locale);
   if (!page) notFound();
   if (page.slug !== slug) permanentRedirect(`/${locale}/fleet/${page.slug}`);
+  const t = await getTranslations("VehiclePage");
 
   const prices = getParisPrices(page);
   const kmRate = prices ? EXTRA_KILOMETRE_RATES[prices.index] : null;
@@ -69,8 +73,8 @@ export default async function VehiclePage({ params }) {
       {
         "@type": "Service",
         "@id": `${pageUrl}#service`,
-        name: `${page.name} with chauffeur`,
-        serviceType: "Chauffeur service",
+        name: t("ld_name", { name: page.name }),
+        serviceType: t("ld_service"),
         description: page.intro[0] ?? page.tagline,
         url: pageUrl,
         ...(page.image && { image: page.image }),
@@ -81,14 +85,14 @@ export default async function VehiclePage({ params }) {
             "@type": "Offer",
             price: prices.transfer,
             priceCurrency: "EUR",
-            description: "Airport transfer in Paris, starting price, VAT included",
+            description: t("ld_offer"),
           },
         }),
       },
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: `${base}/${locale}` },
+          { "@type": "ListItem", position: 1, name: t("ld_home"), item: `${base}/${locale}` },
           { "@type": "ListItem", position: 2, name: page.name, item: pageUrl },
         ],
       },
@@ -107,32 +111,28 @@ export default async function VehiclePage({ params }) {
               {page.tagline && <p className={styles.tagline}>{page.tagline}</p>}
               <Image className={styles.sep} src="/separator.svg" width={118} height={1} alt="" />
               <div className={styles.stats}>
-                {page.seats != null && <Stat value={page.seats} label="passengers" />}
-                {page.luggage != null && <Stat value={page.luggage} label="suitcases" />}
-                <Stat value={1} label="professional chauffeur" />
+                {page.seats != null && <Stat value={page.seats} label={t("stat_passengers")} />}
+                {page.luggage != null && <Stat value={page.luggage} label={t("stat_suitcases")} />}
+                <Stat value={1} label={t("stat_chauffeur")} />
               </div>
               <div className={styles.ctas}>
-                <Link className={styles.btn} href="/contact">Book this vehicle</Link>
+                <Link className={styles.btn} href="/contact">{t("book_vehicle")}</Link>
                 <a className={`${styles.btn} ${styles.ghost}`} href={WHATSAPP} target="_blank" rel="noopener noreferrer">
-                  WhatsApp us
+                  {t("whatsapp")}
                 </a>
               </div>
             </div>
-            {page.photos.length > 0 && <VehicleGallery photos={page.photos} name={page.name} />}
+            {page.photos.length > 0 && <VehicleGallery photos={page.photos} label={t("gallery_label", { name: page.name })} prevLabel={t("prev_photo")} nextLabel={t("next_photo")} />}
           </div>
         </section>
 
         <section className={styles.about}>
           <div className={styles.aboutIn}>
             <div>
-              <h2 className={noto.className}>The {shortName(page.name)} experience</h2>
+              <h2 className={noto.className}>{t("experience", { name: shortName(page.name) })}</h2>
               {page.intro.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
               {page.description && page.description !== page.tagline && <p>{page.description}</p>}
-              <p>
-                Your chauffeur opens the door, takes care of your luggage, adapts to your pace and
-                waits for you between appointments. Every journey is handled with discretion, from
-                the first message to the drop-off.
-              </p>
+              <p>{t("chauffeur_paragraph")}</p>
               {page.specs.length > 0 && (
                 <dl className={styles.specs}>
                   {page.specs.map((spec) => (
@@ -148,16 +148,16 @@ export default async function VehiclePage({ params }) {
               <div className={styles.idealFor}>
                 {page.idealFor.length > 0 && (
                   <>
-                    <h3>Ideal for</h3>
+                    <h3>{t("ideal_for")}</h3>
                     <ul>{page.idealFor.map((item) => <li key={item}>{item}</li>)}</ul>
                   </>
                 )}
                 {page.equipment.length > 0 && (
                   <>
-                    <h3 className={styles.onBoard}>On board</h3>
+                    <h3 className={styles.onBoard}>{t("on_board")}</h3>
                     <ul>{page.equipment.map((item) => <li key={item}>{item}</li>)}</ul>
                     <p className={styles.mayVary}>
-                      Equipment may vary from one vehicle to another. Tell us about any specific need when you book.
+                      {t("may_vary")}
                     </p>
                   </>
                 )}
@@ -168,74 +168,74 @@ export default async function VehiclePage({ params }) {
 
         <section className={styles.glance}>
           <div className={styles.in}>
-            <h2 className={noto.className}>At a glance</h2>
+            <h2 className={noto.className}>{t("glance")}</h2>
             <div className={styles.glanceGrid}>
               {prices ? (
                 <>
                   <div>
-                    <small>Paris airport transfer from</small>
-                    <strong className={noto.className}>{formatEuro(prices.transfer)}</strong>
-                    <p>CDG, Orly or Le Bourget, VAT included</p>
+                    <small>{t("transfer_from")}</small>
+                    <strong className={noto.className}>{euro(prices.transfer, locale)}</strong>
+                    <p>{t("transfer_note")}</p>
                   </div>
                   <div>
-                    <small>Hourly service from</small>
-                    <strong className={noto.className}>{formatEuro(prices.hourly)}<span>/hour</span></strong>
-                    <p>Minimum {minHours} hours, {INCLUDED_KM_PER_HOUR} km included per hour</p>
+                    <small>{t("hourly_from")}</small>
+                    <strong className={noto.className}>{euro(prices.hourly, locale)}<span>{t("per_hour")}</span></strong>
+                    <p>{t("hourly_note", { hours: minHours, km: INCLUDED_KM_PER_HOUR })}</p>
                   </div>
                   <div>
-                    <small>Extra kilometre</small>
-                    <strong className={noto.className}>€{kmRate.toFixed(2)}</strong>
-                    <p>Beyond the kilometres included, VAT included</p>
+                    <small>{t("extra_km")}</small>
+                    <strong className={noto.className}>{locale === "fr" ? `${kmRate.toFixed(2).replace(".", ",")} €` : `€${kmRate.toFixed(2)}`}</strong>
+                    <p>{t("extra_km_note")}</p>
                   </div>
                 </>
               ) : (
                 <div className={styles.wide}>
-                  <small>Rates</small>
-                  <strong className={noto.className}>On request</strong>
-                  <p>Tell us your group size, dates and itinerary: we send you a tailored quote.</p>
+                  <small>{t("rates")}</small>
+                  <strong className={noto.className}>{t("on_request")}</strong>
+                  <p>{t("on_request_note")}</p>
                 </div>
               )}
               <div>
-                <small>Airport transfers include</small>
-                <p>Meet and greet with a name sign, flight tracking and 60 minutes of waiting after actual landing.</p>
+                <small>{t("airport_include")}</small>
+                <p>{t("airport_include_note")}</p>
               </div>
             </div>
             <p className={styles.glanceNote}>
-              Prices for Paris. Other cities and countries on our <Link href="/pricing">pricing page</Link>.
+              {t.rich("glance_note", { link: (chunks) => <Link href="/pricing">{chunks}</Link> })}
             </p>
             <div className={styles.downloads}>
-              <a href="/pricing/no-limit-chauffeur-rate-card-en.pdf" download>Full rate card (PDF, English)</a>
-              <a href="/pricing/no-limit-chauffeur-rate-card.pdf" download>Full rate card (PDF, French)</a>
-              <a href="/pricing/no-limit-chauffeur-rate-card-alps-winter-en.pdf" download>Alps winter rate card (PDF, English)</a>
-              <a href="/pricing/no-limit-chauffeur-rate-card-alps-winter.pdf" download>Alps winter rate card (PDF, French)</a>
+              <a href="/pricing/no-limit-chauffeur-rate-card-en.pdf" download>{t("dl_full_en")}</a>
+              <a href="/pricing/no-limit-chauffeur-rate-card.pdf" download>{t("dl_full_fr")}</a>
+              <a href="/pricing/no-limit-chauffeur-rate-card-alps-winter-en.pdf" download>{t("dl_alps_en")}</a>
+              <a href="/pricing/no-limit-chauffeur-rate-card-alps-winter.pdf" download>{t("dl_alps_fr")}</a>
             </div>
           </div>
         </section>
 
         <section className={styles.steps}>
           <div className={styles.in}>
-            <h2 className={noto.className}>Book in three steps</h2>
+            <h2 className={noto.className}>{t("steps_title")}</h2>
             <ol>
               <li>
                 <span className={noto.className}>1</span>
-                <h3>Send your request</h3>
-                <p>Dates, addresses and number of passengers, by form or WhatsApp.</p>
+                <h3>{t("step1_title")}</h3>
+                <p>{t("step1_text")}</p>
               </li>
               <li>
                 <span className={noto.className}>2</span>
-                <h3>Receive your proposal</h3>
-                <p>We confirm the vehicle, the price and every detail of your journey.</p>
+                <h3>{t("step2_title")}</h3>
+                <p>{t("step2_text")}</p>
               </li>
               <li>
                 <span className={noto.className}>3</span>
-                <h3>Meet your chauffeur</h3>
-                <p>On the day, your chauffeur is waiting for you, on time.</p>
+                <h3>{t("step3_title")}</h3>
+                <p>{t("step3_text")}</p>
               </li>
             </ol>
             <div className={styles.ctasCenter}>
-              <Link className={styles.btn} href="/contact">Book the {shortName(page.name)}</Link>
+              <Link className={styles.btn} href="/contact">{t("book_named", { name: shortName(page.name) })}</Link>
               <a className={`${styles.btn} ${styles.ghost}`} href={WHATSAPP} target="_blank" rel="noopener noreferrer">
-                WhatsApp us
+                {t("whatsapp")}
               </a>
             </div>
           </div>
@@ -244,7 +244,7 @@ export default async function VehiclePage({ params }) {
         {others.length > 0 && (
           <section className={styles.others}>
             <div className={styles.in}>
-              <h2 className={noto.className}>Our other vehicles</h2>
+              <h2 className={noto.className}>{t("others")}</h2>
               <div className={styles.otherGrid}>
                 {others.map((v) => (
                   <Link key={v.slug} href={`/fleet/${v.slug}`} className={styles.otherCard}>
@@ -252,8 +252,8 @@ export default async function VehiclePage({ params }) {
                     <div className={styles.otherBody}>
                       {v.category && <small>{v.category}</small>}
                       <h3>{keepTogether(v.name)}</h3>
-                      <p>{v.seats} passengers · {v.luggage} suitcases</p>
-                      <span className={styles.discover}>Discover →</span>
+                      <p>{t("others_meta", { seats: v.seats, luggage: v.luggage })}</p>
+                      <span className={styles.discover}>{t("discover")}</span>
                     </div>
                   </Link>
                 ))}
