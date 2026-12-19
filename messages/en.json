@@ -3275,5 +3275,15 @@
   },
   "Common": {
     "request_quote": "Request your personalized quote"
+  },
+
+  "LanguageSwitcher": {
+    "label": "Choose your language",
+    "languages": {
+      "en": "English",
+      "fr": "Français",
+      "it": "Italiano",
+      "es": "Español"
+    }
   }
 }

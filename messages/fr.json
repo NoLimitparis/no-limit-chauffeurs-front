@@ -3089,5 +3089,15 @@
   },
   "Common": {
     "request_quote": "Demander un devis sur mesure"
+  },
+
+  "LanguageSwitcher": {
+    "label": "Choisir la langue",
+    "languages": {
+      "en": "English",
+      "fr": "Français",
+      "it": "Italiano",
+      "es": "Español"
+    }
   }
 }

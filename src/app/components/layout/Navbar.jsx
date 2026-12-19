@@ -9,6 +9,7 @@ import { useMenu } from "@/app/contexts/MobileMenuContext";
 import { useEffect, useState } from "react";
 import { privateTours } from "@/app/lib/tours/navigation";
 import DesktopServicesMenu from "./DesktopServicesMenu";
+import LanguageSwitcher from "./LanguageSwitcher";
 
 export default function Navbar() {
   const t = useTranslations("Home.Navbar");
@@ -129,6 +130,7 @@ export default function Navbar() {
         alt="Burger menu icon"
       />
       <div className={styles.contactContainer}>
+        <LanguageSwitcher />
         <div className={`${styles.buttonContact} ${roboto.className}`}>
           <div className={styles.overlay}></div>
           <Link href={"/contact"}>{t("contact_button")}</Link>

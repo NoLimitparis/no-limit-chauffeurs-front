@@ -254,6 +254,21 @@
   }
 }
 
+/* Leaves room for the language switcher before the burger menu takes over. */
+@media screen and (max-width: 1440px) {
+  .logoMenuContainer {
+    gap: 48px;
+
+    li {
+      font-size: 18px;
+    }
+  }
+
+  .contactContainer {
+    gap: 28px;
+  }
+}
+
 @media screen and (max-width: 1320px) {
   .logoMenuContainer {
     gap: 40px;
@@ -261,6 +276,20 @@
 
   .contactContainer {
     gap: 24px;
+  }
+}
+
+@media screen and (max-width: 1260px) {
+  .logoMenuContainer {
+    gap: 32px;
+
+    ul {
+      gap: 14px;
+    }
+  }
+
+  .contactContainer {
+    gap: 16px;
   }
 }
 

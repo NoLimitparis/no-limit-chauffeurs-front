@@ -8,6 +8,7 @@ import { Link } from "@/i18n/nvavigation";
 import { montserrat400 as montserrat } from "@/app/fonts";
 import { privateTours } from "@/app/lib/tours/navigation";
 import { getServicesNavigation } from "@/app/lib/airports/navigation";
+import LanguageSwitcher from "./LanguageSwitcher";
 
 function Chevron({ open }) {
   return (
@@ -175,6 +176,7 @@ export default function MobileMenu() {
           onNavigate={close}
         />
       </nav>
+      <LanguageSwitcher variant="mobile" onNavigate={close} />
     </div>
   );
 }
