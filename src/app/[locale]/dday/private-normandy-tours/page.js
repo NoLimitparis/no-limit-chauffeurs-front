@@ -32,7 +32,7 @@ export const generateMetadata = async () => {
     openGraph: {
       title,
       description,
-      images: [url("/dday/3b22a.png")],
+      images: [url("/dday/private-normandy-tours.png")],
     },
   };
 };
@@ -55,10 +55,10 @@ export default async function PrivateNormandyToursPage() {
           backgroundContent={
             <DdayBackground
               hero
-              desktop="/dday/3b22a.png"
+              desktop="/dday/private-normandy-tours.png"
               mobile={{
-                file: "/dday/3b22a.png",
-                style: { width: "385.45%", height: "84.67%", left: "-128.67%" },
+                file: "/dday/private-normandy-tours.png",
+                style: { width: "100%", height: "55%", left: 0, top: 0, objectFit: "cover", objectPosition: "55% 40%" },
               }}
             />
           }
