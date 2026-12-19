@@ -61,4 +61,4 @@ Tout est fusionné dans main (dernier commit du guide : bf7be49). Le déploiemen
 
 - Les cartes pays sous la section « sécurité » remontent de 300 px : la marge sous le texte est gérée par `.cardsBelow` dans `safety.module.css`.
 - Les textes alternatifs des photos Strapi sont communs à toutes les langues : traduits à la volée dans `src/app/lib/fleet/vehicle-pages.js`.
-- À faire : sélecteur de langue avec drapeaux.
+- Sélecteur de langue : `src/app/components/layout/LanguageSwitcher.jsx` (drapeaux en SVG, lit `routing.locales`). Pour une nouvelle langue, ajouter son drapeau et son nom dans `FLAGS` et `NAMES`.
