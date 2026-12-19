@@ -5,6 +5,11 @@ const withNextIntl = createNextIntlPlugin();
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: "standalone",
+  // Optimistic routing guesses a link's route from pages already seen. On a
+  // country page (/[locale]/[country]) it takes translated addresses such as
+  // /it/contatti for a country and re-requests them in a loop (thousands of
+  // requests a minute). Translated paths need the server's answer, so it is off.
+  experimental: { optimisticRouting: false },
   images: {
     remotePatterns: [new URL("https://flagcdn.com/**")],
   },
