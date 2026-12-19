@@ -1,6 +1,6 @@
-import { redirect } from "next/navigation";
+import { redirect } from "@/i18n/nvavigation";
 
 export default async function DdayIndex({ params }) {
   const { locale } = await params;
-  redirect(`/${locale}/dday/normandy-dday-tours`);
+  redirect({ href: "/dday/normandy-dday-tours", locale });
 }

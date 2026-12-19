@@ -1,7 +1,7 @@
 import styles from "@/app/styles/footer/footer-menu.module.css";
 import FooterServicesMenu from "./FooterServicesMenu";
 import FooterDestinationsMenu from "./FooterDestinationsMenu";
-import Link from "next/link";
+import { Link } from "@/i18n/nvavigation";
 import { montserrat400_700 as montserrat } from "@/app/fonts";
 import FooterProMenu from "./FooterProMenu";
 

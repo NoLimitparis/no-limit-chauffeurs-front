@@ -296,8 +296,8 @@ export default async function sitemap() {
       (l) => entry.url === `${SITE_URL}/${l}` || entry.url.startsWith(`${SITE_URL}/${l}/`),
     );
     if (!locale) return entry;
-    const { languages } = alternatesFor(entry.url, locale);
-    return { ...entry, alternates: { languages } };
+    const { canonical, languages } = alternatesFor(entry.url, locale);
+    return { ...entry, url: canonical, alternates: { languages } };
   };
 
   return [

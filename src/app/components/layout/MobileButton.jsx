@@ -12,7 +12,7 @@ export default async function MobileButton() {
       <div className={styles.buttonsContainer}>
         <div className={`${styles.contactButton} ${roboto.className}`}>
           <div className={styles.overlay}></div>
-          <Link href={"/contact"}>{t("contact_button")}</Link>
+          <Link href={"/contact"}>{t("contact_button_mobile")}</Link>
         </div>
         <Link href={"https://wa.link/capvtd"} target="_blank">
           <Image

@@ -15,12 +15,13 @@
       "menu_item3": "Nos circuits privés",
       "menu_item4": "Nos destinations",
       "contact_button": "Demander un devis",
+      "contact_button_mobile": "Nous contacter",
       "mobile_menu_label": "Menu principal",
       "Dropdown_services": {
         "item1": "Transfert aéroport",
         "item2": "Chauffeur à l’heure",
         "item3": "Chauffeur privé",
-        "item4": "Service de limousine",
+        "item4": "VTC de luxe",
         "item5": "Chauffeur mariage"
       },
       "Dropdown_airports": {
@@ -92,14 +93,14 @@
         "button_cta_city": "service de chauffeur privé {city, select, Sardaigne {en Sardaigne} other {à {city}}}"
       },
       "LuxuryVtcService": {
-        "title": "Service de limousine",
+        "title": "VTC de luxe",
         "description_pricing": "Voyagez en Mercedes Classe S, en Range Rover ou en Mercedes-Maybach avec un chauffeur professionnel. Prix à partir de {sClassFrom} pour un transfert en Classe S, {rangeRoverFrom} en Range Rover et {maybachFrom} en Maybach, TVA incluse, selon la destination.",
         "description": "Profitez de la liberté de trajets à la demande, sublimés par l’excellence de véhicules de luxe et de chauffeurs professionnels.",
         "description_country": "Profitez de la liberté de trajets à la demande partout en {country}, sublimés par l’excellence de véhicules de luxe et de chauffeurs professionnels.",
-        "description_city": "Profitez de trajets à la demande {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} avec notre service de limousine : véhicules premium et chauffeurs professionnels.",
+        "description_city": "Profitez de trajets à la demande {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} avec notre VTC de luxe : véhicules premium et chauffeurs professionnels.",
         "alt": "Icône service de limousine représentant une voiture premium et des étoiles",
-        "button_cta": "service de limousine",
-        "button_cta_city": "service de limousine {city, select, Sardaigne {en Sardaigne} other {à {city}}}"
+        "button_cta": "VTC de luxe",
+        "button_cta_city": "VTC de luxe {city, select, Sardaigne {en Sardaigne} other {à {city}}}"
       },
       "WeddingChauffeur": {
         "title": "Chauffeur mariage",
@@ -199,7 +200,7 @@
         "li_airport_transfer": "Transfert aéroport",
         "li_hourly_chauffeur": "Chauffeur à l’heure",
         "li_private_chauffeur": "Chauffeur privé",
-        "li_luxury_vtc": "Service de limousine",
+        "li_luxury_vtc": "VTC de luxe",
         "li_wedding_chauffeur": "Chauffeur mariage",
         "title_destinations": "Nos destinations",
         "title_pro": "Professionnels",
@@ -500,7 +501,7 @@
         "metatitle": "VTC de luxe à Paris – Classe S, Range Rover, Maybach",
         "metadescription": "Un VTC haut de gamme pour vos trajets à Paris : Mercedes Classe S, Range Rover ou Maybach avec chauffeur expérimenté.",
         "metatitle_city": "VTC de luxe {cityName} – Classe S et chauffeur privé",
-        "metadescription_city": "Découvrez un service de limousine raffiné {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} : véhicules de luxe, chauffeurs professionnels et confort absolu pour vos déplacements d’affaires, vos événements ou vos voyages VIP."
+        "metadescription_city": "VTC de luxe {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} : Mercedes Classe S, Range Rover ou Maybach avec chauffeur professionnel pour vos rendez-vous, événements et voyages VIP."
       },
       "Hero": {
         "title_service": "VTC de luxe avec chauffeur",

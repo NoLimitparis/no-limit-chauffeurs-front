@@ -57,6 +57,15 @@ Apostrophes : utiliser ’ (typographique) ; une apostrophe droite devant `{` ca
 
 Tout est fusionné dans main (dernier commit du guide : bf7be49). Le déploiement n'est peut-être pas automatique : vérifier avec Arthur.
 
+## SEO par langue (rapport « Mission SEO – Version française », 17/12/2026)
+
+- **Titres et descriptions** : écrits pour la langue, mot-clé en tête (~60 caractères pour le titre, ~155 pour la description). Rapport gardé dans le projet Claude « Site internet ».
+- **Prix dans les descriptions** : jamais écrits à la main. Utiliser les variables `{airportFrom}`, `{hourlyFrom}`, `{includedKm}`, `{ddayFrom}`, `{champagneFrom}` (et `{years}` pour les années d’expérience dans `Home.AboutUs.paragraph`). Elles sont calculées dans `src/app/lib/pricing/seo.js` à partir de la grille (`rates.js`, `tours.js`), au format de la langue (« 1 450 € » en français).
+- **Adresses traduites** : `pathnames` dans `src/i18n/routing.ts` (ex. `/fr/tarifs`, `/fr/chauffeur-prive-paris`, `/fr/excursions/debarquement-normandie`). Les anciennes adresses françaises (`/fr/pricing`…) redirigent vers les nouvelles. Les pages Strapi (pays, villes, flotte) gardent leurs slugs. Pour une nouvelle langue, ajouter sa colonne à chaque ligne.
+- **hreflang** : `alternatesFor()` (`src/app/lib/i18n/alternates.js`) ajoute à chaque page ses versions dans toutes les langues + `x-default` (anglais). Le plan du site (`sitemap.js`) les liste aussi.
+- **Balises de partage** : image par défaut `public/og/no-limit-chauffeur.jpg` et `og:locale` dans `src/app/[locale]/layout.js`.
+- **Villes** : les titres et descriptions des pages ville viennent de Strapi (`meta_title`, `meta_description`) ; propositions prêtes dans `scripts/i18n-fr/fr_content.json`.
+
 ## Points d’attention connus
 
 - Les cartes pays sous la section « sécurité » remontent de 300 px : la marge sous le texte est gérée par `.cardsBelow` dans `safety.module.css`.
