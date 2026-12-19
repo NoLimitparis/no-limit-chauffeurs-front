@@ -20,7 +20,8 @@ def push(t,doc,data):
     print(st,t,doc,(res.get('error') or {}).get('message','ok'))
 countries=en('countries'); cities=en('cities'); vehicles=en('vehicles')
 for doc,f in fr['countries'].items():
-    push('countries',doc,{**f,'slug':countries[doc]['slug']})
+    e=countries[doc]
+    push('countries',doc,{**f,'slug':e['slug'],'image_hero':media(e.get('image_hero')),'image_carte':media(e.get('image_carte'))})
 for doc,f in fr['cities'].items():
     e=cities[doc]
     push('cities',doc,{**f,'slug':e['slug'],'image_hero':media(e.get('image_hero')),'country':(e.get('country') or {}).get('documentId')})
