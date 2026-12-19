@@ -1,3 +1,4 @@
+import { alternatesFor } from "@/app/lib/i18n/alternates";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { legalNoticeJsonLd } from "@/app/lib/structured-data/pages/legal";
 import HeroTerms from "@/app/components/terms-and-conditions/HeroTerms";
@@ -13,7 +14,7 @@ export async function generateMetadata() {
   return {
     title: t("title"),
     description: t("description"),
-    alternates: { canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/legal-notice` },
+    alternates: { ...alternatesFor(`${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/legal-notice`, locale) },
   };
 }
 

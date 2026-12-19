@@ -1,3 +1,4 @@
+import { alternatesFor } from "@/app/lib/i18n/alternates";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { ddayTourJsonLd } from "@/app/lib/structured-data/pages/dday";
 import { url } from "@/app/lib/structured-data/site";
@@ -26,7 +27,7 @@ export const generateMetadata = async () => {
     title,
     description,
     alternates: {
-      canonical: url(`/${locale}/dday/american-cemetery-normandy`),
+      ...alternatesFor(url(`/${locale}/dday/american-cemetery-normandy`), locale),
     },
     openGraph: {
       title,

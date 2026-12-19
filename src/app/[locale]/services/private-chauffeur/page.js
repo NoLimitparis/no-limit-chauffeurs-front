@@ -1,3 +1,4 @@
+import { alternatesFor } from "@/app/lib/i18n/alternates";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { serviceJsonLd } from "@/app/lib/structured-data/pages/services";
 import Fleet from "@/app/components/fleet/Fleet";
@@ -22,7 +23,7 @@ export async function generateMetadata() {
     description: t("metadata.metadescription"),
 
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/services/private-chauffeur`,
+      ...alternatesFor(`${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/services/private-chauffeur`, locale),
     },
   };
 }

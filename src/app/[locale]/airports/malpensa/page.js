@@ -1,3 +1,4 @@
+import { alternatesFor } from "@/app/lib/i18n/alternates";
 import Image from "next/image";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { airportJsonLd } from "@/app/lib/structured-data/pages/airports";
@@ -22,7 +23,7 @@ export async function generateMetadata() {
   return {
     title,
     description,
-    alternates: { canonical: url(`/${locale}/airports/malpensa`) },
+    alternates: { ...alternatesFor(url(`/${locale}/airports/malpensa`), locale) },
     openGraph: { title, description, images: [url("/airports/malpensa/hero.webp")] },
   };
 }

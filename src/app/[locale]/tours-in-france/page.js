@@ -1,3 +1,4 @@
+import { alternatesFor } from "@/app/lib/i18n/alternates";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { toursOverviewJsonLd } from "@/app/lib/structured-data/pages/tours";
 import { url } from "@/app/lib/structured-data/site";
@@ -22,7 +23,7 @@ export async function generateMetadata() {
   return {
     title,
     description,
-    alternates: { canonical: url(`/${locale}${FRANCE_TOURS_PATH}`) },
+    alternates: { ...alternatesFor(url(`/${locale}${FRANCE_TOURS_PATH}`), locale) },
     openGraph: { title, description, images: [url("/tours/hero.webp")] },
   };
 }

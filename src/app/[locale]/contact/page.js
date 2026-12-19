@@ -1,3 +1,4 @@
+import { alternatesFor } from "@/app/lib/i18n/alternates";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { contactJsonLd } from "@/app/lib/structured-data/pages/contact";
 import HeroContact from "@/app/components/hero/HeroContact";
@@ -15,7 +16,7 @@ export const generateMetadata = async () => {
     title: t("title"),
     description: t("description"),
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/contact`,
+      ...alternatesFor(`${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/contact`, locale),
     },
   };
 };

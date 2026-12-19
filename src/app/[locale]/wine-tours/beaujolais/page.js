@@ -1,3 +1,4 @@
+import { alternatesFor } from "@/app/lib/i18n/alternates";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { wineTourJsonLd } from "@/app/lib/structured-data/pages/wine-tours";
 import About from "@/app/components/vineyards-pages/about/About";
@@ -20,7 +21,7 @@ export const generateMetadata = async () => {
     description: t("metadata.description"),
 
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/wine-tours/beaujolais`,
+      ...alternatesFor(`${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/wine-tours/beaujolais`, locale),
     },
   };
 };

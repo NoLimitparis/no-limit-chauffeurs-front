@@ -1,3 +1,5 @@
+import { alternatesFor } from "@/app/lib/i18n/alternates";
+import { seoValues } from "@/app/lib/pricing/seo";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { wineTourJsonLd } from "@/app/lib/structured-data/pages/wine-tours";
 import About from "@/app/components/vineyards-pages/about/About";
@@ -13,14 +15,15 @@ export const revalidate = 3600;
 
 export const generateMetadata = async () => {
   const t = await getTranslations("Vineyards.Champagne");
+  const seo = seoValues(await getLocale());
   const locale = await getLocale();
 
   return {
-    title: t("metadata.title"),
-    description: t("metadata.description"),
+    title: t("metadata.title", seo),
+    description: t("metadata.description", seo),
 
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/wine-tours/champagne`,
+      ...alternatesFor(`${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/wine-tours/champagne`, locale),
     },
   };
 };

@@ -1,6 +1,6 @@
 import styles from "@/app/styles/professionnals/professionnal-service-card.module.css";
 import { montserrat400_700 as montserrat, notoSerifDisplay400 as noto } from "@/app/fonts";
-import Link from "next/link";
+import { Link } from "@/i18n/nvavigation";
 
 export default async function ProfessionnalServiceCard({
   background,

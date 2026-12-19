@@ -1,3 +1,4 @@
+import { alternatesFor } from "@/app/lib/i18n/alternates";
 import Hero from "../components/hero/Hero";
 import { getTranslations } from "next-intl/server";
 import Partners from "../components/partners/Partners";
@@ -24,7 +25,7 @@ export async function generateMetadata() {
     title: t("metatitle"),
     description: t("metadescription"),
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}`,
+      ...alternatesFor(`${process.env.NEXT_PUBLIC_BASE_URL}/${locale}`, locale),
     },
   };
 }

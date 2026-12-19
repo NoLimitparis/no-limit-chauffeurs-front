@@ -1,3 +1,4 @@
+import { alternatesFor } from "@/app/lib/i18n/alternates";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { pricingJsonLd } from "@/app/lib/structured-data/pages/pricing";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -19,7 +20,7 @@ export async function generateMetadata() {
     title: t("metatitle"),
     description: t("metadescription"),
     alternates: {
-      canonical: `${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/pricing`,
+      ...alternatesFor(`${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/pricing`, locale),
     },
   };
 }

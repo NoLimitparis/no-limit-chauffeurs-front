@@ -1,8 +1,8 @@
 {
   "Home": {
     "metadata": {
-      "metadescription": "Chauffeur privé de luxe à Paris, sur la Côte d’Azur et partout en Europe : chauffeurs professionnels, véhicules haut de gamme et service sur mesure. Réservez votre VTC premium !",
-      "metatitle": "No Limit Chauffeur : chauffeur privé de luxe à Paris et en Europe"
+      "metadescription": "Chauffeur privé et VTC de luxe depuis 2008 : Paris, Cannes, Monaco, Saint-Tropez, Bordeaux, Courchevel, Megève. Transferts aéroport, mise à disposition.",
+      "metatitle": "Chauffeur privé de luxe à Paris et sur la Côte d’Azur"
     },
     "Cookies": {
       "cookie_consent_text": "Nous utilisons des <strong>cookies</strong> nécessaires au bon fonctionnement du site. Les autres cookies ne sont utilisés qu’avec votre consentement.",
@@ -14,13 +14,14 @@
       "menu_item2": "Professionnels",
       "menu_item3": "Nos circuits privés",
       "menu_item4": "Nos destinations",
-      "contact_button": "Nous contacter",
+      "contact_button": "Demander un devis",
+      "contact_button_mobile": "Nous contacter",
       "mobile_menu_label": "Menu principal",
       "Dropdown_services": {
         "item1": "Transfert aéroport",
         "item2": "Chauffeur à l’heure",
         "item3": "Chauffeur privé",
-        "item4": "Service de limousine",
+        "item4": "VTC de luxe",
         "item5": "Chauffeur mariage"
       },
       "Dropdown_airports": {
@@ -41,8 +42,8 @@
       }
     },
     "Hero": {
-      "title": "Transport de luxe",
-      "subtitle": "pensé pour vous"
+      "title": "Chauffeur privé à Paris",
+      "subtitle": "Le luxe du déplacement, pensé pour vous"
     },
     "Partners": {
       "title": "Nos partenaires",
@@ -50,7 +51,7 @@
       "play": "Reprendre le défilement des logos partenaires"
     },
     "Services": {
-      "title": "Nos services",
+      "title": "Nos services de chauffeur privé à Paris et en Europe",
       "title_pricing": "Nos services de chauffeur et nos tarifs",
       "subtitle_pricing": "Tous les prix de cette page sont des tarifs de départ par véhicule, TVA incluse, pour un chauffeur professionnel et une voiture de luxe. Comparez les prix des transferts aéroport et de la mise à disposition avec chauffeur à Paris, sur la Côte d’Azur, dans les Alpes, en Suisse, en Espagne et en Italie, puis découvrez chaque service pour trouver celui qui convient à votre trajet.",
       "subtitle": "Chez No Limit Chauffeur, chaque trajet est pensé pour votre confort, votre discrétion et votre temps. Chacun de nos services reflète notre exigence d’excellence : véhicules de luxe, chauffeurs professionnels et attention personnalisée à chaque étape de votre voyage.",
@@ -92,14 +93,14 @@
         "button_cta_city": "service de chauffeur privé {city, select, Sardaigne {en Sardaigne} other {à {city}}}"
       },
       "LuxuryVtcService": {
-        "title": "Service de limousine",
+        "title": "VTC de luxe",
         "description_pricing": "Voyagez en Mercedes Classe S, en Range Rover ou en Mercedes-Maybach avec un chauffeur professionnel. Prix à partir de {sClassFrom} pour un transfert en Classe S, {rangeRoverFrom} en Range Rover et {maybachFrom} en Maybach, TVA incluse, selon la destination.",
         "description": "Profitez de la liberté de trajets à la demande, sublimés par l’excellence de véhicules de luxe et de chauffeurs professionnels.",
         "description_country": "Profitez de la liberté de trajets à la demande partout en {country}, sublimés par l’excellence de véhicules de luxe et de chauffeurs professionnels.",
-        "description_city": "Profitez de trajets à la demande {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} avec notre service de limousine : véhicules premium et chauffeurs professionnels.",
+        "description_city": "Profitez de trajets à la demande {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} avec notre VTC de luxe : véhicules premium et chauffeurs professionnels.",
         "alt": "Icône service de limousine représentant une voiture premium et des étoiles",
-        "button_cta": "service de limousine",
-        "button_cta_city": "service de limousine {city, select, Sardaigne {en Sardaigne} other {à {city}}}"
+        "button_cta": "VTC de luxe",
+        "button_cta_city": "VTC de luxe {city, select, Sardaigne {en Sardaigne} other {à {city}}}"
       },
       "WeddingChauffeur": {
         "title": "Chauffeur mariage",
@@ -114,7 +115,7 @@
     },
     "AboutUs": {
       "title": "Voyagez sans limites avec <br></br> No Limit Chauffeur",
-      "paragraph": "<link>Chez No Limit Chauffeur</link>, nous vous offrons bien plus qu’un trajet : nous créons des expériences.<br></br><br></br>Pour nous, <strong>le luxe se niche dans les détails</strong> : dans la façon dont vous êtes accueilli, conduit et pris en charge.<br></br><br></br>Que vous voyagiez pour affaires ou pour le plaisir, notre mission est de transformer chaque trajet en <strong>expérience sur mesure</strong>, où le temps, le confort et la discrétion vont de pair.<br></br><br></br>Nos chauffeurs sont bien plus que des conducteurs : ce sont des <strong>professionnels dévoués à l’excellence</strong>. Anglophones et attentifs à chaque demande, ils assurent un service raffiné et personnalisé du début à la fin.<br></br><br></br>De Paris aux destinations les plus prestigieuses d’Europe, nous veillons à ce que chaque kilomètre offre le même raffinement et la même sérénité que votre destination elle-même.",
+      "paragraph": "Depuis 2008, <link>No Limit Chauffeur</link> conduit une clientèle d’affaires et internationale exigeante à Paris et partout en Europe : {years} ans d’expérience, et un réseau de chauffeurs en France, de Cannes à Monaco, de Saint-Tropez à Bordeaux, jusqu’à Courchevel et Megève.<br></br><br></br>Transfert aéroport à Roissy ou Orly, mise à disposition à l’heure, événement ou mariage : votre chauffeur privé vous attend en Mercedes Classe E, Classe S, Classe V ou Range Rover, avec <strong>la discrétion et la ponctualité d’un service haut de gamme</strong>.<br></br><br></br>Nos chauffeurs sont bien plus que des conducteurs : ce sont des <strong>professionnels dévoués à l’excellence</strong>. Anglophones et attentifs à chaque demande, ils assurent un service raffiné et personnalisé du début à la fin.<br></br><br></br>De Paris aux destinations les plus prestigieuses d’Europe, nous veillons à ce que chaque kilomètre offre le même raffinement et la même sérénité que votre destination elle-même.",
       "paragraph_city": "<link>Chez No Limit Chauffeur</link>, nous vous offrons bien plus qu’un transfert : nous créons des expériences {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}, {citySlogan}.<br></br><br></br>Pour nous, la véritable élégance se niche dans les détails : dans la façon dont vous êtes accueilli, conduit et pris en charge.<br></br><br></br>Que vous veniez {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} pour {localEvent}, pour vos rendez-vous d’affaires ou pour le plaisir, chaque trajet devient une expérience sur mesure où se rejoignent confort, discrétion et ponctualité.<br></br><br></br>Nos chauffeurs sont bien plus que des conducteurs : ce sont des professionnels formés, anglophones, attentifs à vos besoins et ambassadeurs de l’ambiance {cityAmbiance} qui caractérise la ville.<br></br><br></br>Des lieux emblématiques comme <strong>{iconicPlace}</strong> aux ruelles que seuls les habitants connaissent, nous veillons à ce que chacun de vos déplacements reflète le raffinement et la sérénité de la ville.",
       "paragraph_country": "<link>Chez No Limit Chauffeur</link>, nous vous offrons bien plus qu’un trajet : nous créons des expériences partout en {country}.<br></br><br></br>Pour nous, <strong>le luxe se niche dans les détails</strong> : dans la façon dont vous êtes accueilli, conduit et pris en charge.<br></br><br></br>Que vous voyagiez en {country} pour affaires ou pour le plaisir, notre mission est de transformer chaque déplacement en <strong>expérience sur mesure</strong>, où le temps, le confort et la discrétion vont de pair.<br></br><br></br>Nos chauffeurs sont bien plus que des conducteurs : ce sont des <strong>professionnels formés et dévoués à l’excellence.</strong> Anglophones et attentifs à chaque demande, ils assurent un service personnalisé à l’image du raffinement du pays.<br></br><br></br>Des villes les plus animées aux paysages les plus spectaculaires, nous veillons à ce que vos trajets en {country} soient aussi raffinés et sereins que votre destination elle-même."
     },
@@ -199,7 +200,7 @@
         "li_airport_transfer": "Transfert aéroport",
         "li_hourly_chauffeur": "Chauffeur à l’heure",
         "li_private_chauffeur": "Chauffeur privé",
-        "li_luxury_vtc": "Service de limousine",
+        "li_luxury_vtc": "VTC de luxe",
         "li_wedding_chauffeur": "Chauffeur mariage",
         "title_destinations": "Nos destinations",
         "title_pro": "Professionnels",
@@ -323,9 +324,9 @@
     }
   },
   "PricingPage": {
-    "metatitle": "Tarifs chauffeur privé en Europe | No Limit Chauffeur",
-    "metadescription": "Prix de départ des transferts aéroport et de la mise à disposition avec chauffeur à Paris, sur la Côte d’Azur, dans les Alpes, en Suisse, en Espagne, en Italie et au Royaume-Uni. TVA incluse.",
-    "title": "Nos tarifs",
+    "metatitle": "Tarifs chauffeur privé à Paris et en Europe",
+    "metadescription": "Prix TTC des transferts aéroport et de la mise à disposition à Paris, Monaco, Cannes, Saint-Tropez, Bordeaux, dans les Alpes et en Europe.",
+    "title": "Tarifs chauffeur privé",
     "subtitle": "des prix clairs partout en Europe",
     "intro": "Prix de départ par véhicule, TVA incluse. Choisissez votre destination pour voir les tarifs des transferts aéroport et de la mise à disposition avec chauffeur.",
     "country_label": "Pays",
@@ -373,13 +374,13 @@
   "Services": {
     "Airport-transfer": {
       "metadata": {
-        "metatitle": "Transfert aéroport – Voiture de luxe et chauffeur privé",
-        "metadescription": "No Limit Chauffeur assure vos transferts aéroport premium en véhicule de luxe avec chauffeur professionnel. Des trajets ponctuels, confortables et sans stress vers et depuis l’aéroport.",
-        "metatitle_city": "Transfert aéroport {cityName} – Voiture de luxe et chauffeur privé",
+        "metatitle": "Transfert aéroport avec chauffeur privé – Paris",
+        "metadescription": "Roissy, Orly, Le Bourget : accueil pancarte, suivi du vol, 60 min d’attente incluses. Berline ou van Mercedes. À partir de {airportFrom} TTC.",
+        "metatitle_city": "Transfert aéroport {cityName} avec chauffeur privé",
         "metadescription_city": "Avec No Limit Chauffeur, rejoindre l’aéroport ou en revenir {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} se fait dans le plus grand confort. Réservez dès aujourd’hui votre transfert privé, en toute sérénité."
       },
       "Hero": {
-        "title_service": "Service de transfert aéroport",
+        "title_service": "Transfert aéroport avec chauffeur privé",
         "title_service_city": "Transfert aéroport {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}",
         "title_paragraph": "Un trajet serein depuis l’aéroport, de l’arrivée à destination",
         "title_paragraph_city": "Un transfert aéroport serein {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}, de l’arrivée à destination",
@@ -451,13 +452,13 @@
     },
     "Private-chauffeur": {
       "metadata": {
-        "metatitle": "Chauffeur privé – Voiture de luxe et chauffeur particulier",
-        "metadescription": "Réservez votre chauffeur privé avec No Limit Chauffeur. Discrétion, confort et flexibilité pour vos déplacements professionnels, vos visites de la ville ou tout trajet exigeant une attention personnalisée.",
-        "metatitle_city": "Chauffeur privé {cityName} – Voiture de luxe et chauffeur particulier",
+        "metatitle": "Chauffeur privé à Paris – No Limit Chauffeur",
+        "metadescription": "Votre chauffeur personnel à Paris pour vos rendez-vous, dîners et déplacements. Discrétion, ponctualité, véhicules haut de gamme.",
+        "metatitle_city": "Chauffeur privé {cityName} – No Limit Chauffeur",
         "metadescription_city": "Découvrez {cityName, select, Sardaigne {la Sardaigne} other {{cityName}}} avec No Limit Chauffeur, votre service de chauffeur privé : confort, discrétion et flexibilité pour chaque trajet, des rendez-vous d’affaires aux balades de loisir."
       },
       "Hero": {
-        "title_service": "Service de chauffeur privé professionnel",
+        "title_service": "Chauffeur privé à Paris et en Europe",
         "title_service_city": "Chauffeur privé professionnel {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}",
         "title_paragraph": "L’excellence d’un service de chauffeur privé",
         "title_paragraph_city": "L’excellence d’un chauffeur privé {cityAdjective}",
@@ -497,14 +498,14 @@
     },
     "LuxuryVtc": {
       "metadata": {
-        "metatitle": "Service de limousine – Voiture de luxe et chauffeur privé",
-        "metadescription": "Profitez d’un service de limousine raffiné avec No Limit Chauffeur. Véhicules premium et chauffeurs professionnels pour vos événements d’entreprise, galas et déplacements de dirigeants.",
-        "metatitle_city": "Service de limousine {cityName} – Voiture de luxe et chauffeur privé",
-        "metadescription_city": "Découvrez un service de limousine raffiné {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} : véhicules de luxe, chauffeurs professionnels et confort absolu pour vos déplacements d’affaires, vos événements ou vos voyages VIP."
+        "metatitle": "VTC de luxe à Paris – Classe S, Range Rover, Maybach",
+        "metadescription": "Un VTC haut de gamme pour vos trajets à Paris : Mercedes Classe S, Range Rover ou Maybach avec chauffeur expérimenté.",
+        "metatitle_city": "VTC de luxe {cityName} – Classe S et chauffeur privé",
+        "metadescription_city": "VTC de luxe {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} : Mercedes Classe S, Range Rover ou Maybach avec chauffeur professionnel pour vos rendez-vous, événements et voyages VIP."
       },
       "Hero": {
-        "title_service": "Service de limousine",
-        "title_service_city": "Service de limousine {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}",
+        "title_service": "VTC de luxe avec chauffeur",
+        "title_service_city": "VTC de luxe {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}",
         "title_paragraph": "Ce que comprend notre service de limousine",
         "title_paragraph_city": "Ce que comprend notre service de limousine {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}",
         "paragraph": "Notre service de limousine vous offre une solution de transport haut de gamme complète, pensée pour le confort comme pour l’efficacité.<br></br><br></br>Chaque trajet comprend un <strong>véhicule de luxe avec chauffeur</strong>, un <strong>chauffeur professionnel</strong> formé aux standards du service premium et une assistance entièrement personnalisée tout au long de votre déplacement. Que vous ayez besoin de <link1>transferts aéroport</link1> fluides, d’un <link2>chauffeur dédié à l’heure</link2> ou du confort d’un <link3>service de chauffeur privé</link3> pour vos affaires ou vos loisirs, votre expérience est adaptée à votre emploi du temps et à vos attentes.<br></br><br></br>Avec une flotte de <strong>véhicules de luxe</strong>, une coordination en temps réel et des options de réservation flexibles, notre service de limousine s’adapte aux voyages d’affaires, aux événements et aux transferts du quotidien avec la même discrétion et la même excellence. Chaque détail est soigné pour vous garantir une expérience de <strong>transport VIP</strong> fluide, de la prise en charge à la dépose.",
@@ -575,13 +576,13 @@
     },
     "Hourly_Chauffeur": {
       "metadata": {
-        "metatitle": "Chauffeur à l’heure (mise à disposition) – Voiture de luxe et chauffeur privé",
-        "metadescription": "Réservez un chauffeur à l’heure avec No Limit Chauffeur. Des véhicules de luxe à votre disposition pour vos rendez-vous d’affaires, votre shopping ou vos besoins de transport VIP.",
-        "metatitle_city": "Chauffeur privé à l’heure {cityName} – Voiture de luxe et chauffeur privé",
+        "metatitle": "Chauffeur à l’heure à Paris – Mise à disposition",
+        "metadescription": "Un chauffeur et sa voiture à votre disposition, à l’heure ou à la journée. À partir de {hourlyFrom}/h, {includedKm} km inclus par heure.",
+        "metatitle_city": "Chauffeur à l’heure {cityName} – Mise à disposition",
         "metadescription_city": "Voyagez en toute liberté et dans le luxe grâce à notre service de chauffeur à l’heure {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}. Idéal pour vos affaires, vos loisirs ou vos besoins VIP."
       },
       "Hero": {
-        "title": "Chauffeur à l’heure",
+        "title": "Mise à disposition de chauffeur à l’heure",
         "title_city": "Chauffeur à l’heure {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}",
         "title_paragraph1": "En quoi consiste notre service de chauffeur à l’heure ?",
         "title_paragraph1_city": "En quoi consiste notre service de chauffeur à l’heure {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} ?",
@@ -660,13 +661,13 @@
     },
     "Wedding-chauffeur": {
       "metadata": {
-        "metatitle": "Location de voiture de mariage avec chauffeur – Voiture de luxe et chauffeur privé",
-        "metadescription": "Arrivez avec style le jour de votre mariage grâce à No Limit Chauffeur. Véhicules élégants, chauffeurs attentionnés et coordination parfaite pour une célébration inoubliable.",
-        "metatitle_city": "Voiture de mariage avec chauffeur {cityName} – Voiture de luxe et chauffeur privé",
+        "metatitle": "Voiture de mariage avec chauffeur – Paris",
+        "metadescription": "Classe S, Range Rover ou Maybach avec chauffeur pour votre mariage : arrivée des mariés, navettes des invités, coordination.",
+        "metatitle_city": "Voiture de mariage avec chauffeur {cityName}",
         "metadescription_city": "Rendez votre mariage {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}} inoubliable avec un service de chauffeur élégant : véhicules de luxe, chauffeurs attentionnés et coordination parfaite pour votre grand jour."
       },
       "Hero": {
-        "title": "Location de voiture de mariage avec chauffeur",
+        "title": "Voiture de mariage avec chauffeur",
         "title_city": "Voiture de mariage avec chauffeur {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}",
         "title_paragraph": "Que comprend notre service de chauffeur mariage ?",
         "title_paragraph_city": "Ce que comprend notre service de chauffeur mariage {cityName, select, Sardaigne {en Sardaigne} other {à {cityName}}}",
@@ -923,7 +924,7 @@
   "B2B": {
     "Wedding": {
       "metadata": {
-        "title": "Transport de mariage – Voiture de luxe et chauffeur privé pour wedding planners",
+        "title": "Chauffeur mariage pour wedding planners – Paris",
         "description": "Confiez la logistique de vos mariages à un chauffeur professionnel. Véhicules de luxe, coordination entre les lieux et transferts d’invités sans faute en France et en Europe."
       },
       "Hero": {
@@ -992,7 +993,7 @@
     },
     "TravelAgency": {
       "metadata": {
-        "title": "Chauffeur privé pour agences de voyage – Voiture de luxe et chauffeur",
+        "title": "Chauffeur pour agences de voyage – Paris et Europe",
         "description": "Un partenaire chauffeur fiable pour votre agence de voyage : véhicules de luxe, chauffeurs professionnels et transferts clients sans accroc en France et en Europe."
       },
       "Hero": {
@@ -1061,7 +1062,7 @@
     },
     "Concierge": {
       "metadata": {
-        "title": "Chauffeur privé pour conciergeries – Voiture de luxe et chauffeur",
+        "title": "Chauffeur pour conciergeries – Paris et Côte d’Azur",
         "description": "Un service de chauffeur dédié aux professionnels de la conciergerie : flotte de luxe, chauffeurs multilingues et transport discret de vos clients en France et en Europe."
       },
       "Hero": {
@@ -1130,8 +1131,8 @@
     },
     "EventOrganizers": {
       "metadata": {
-        "title": "Chauffeur privé pour organisateurs d’événements – Voiture de luxe et chauffeur",
-        "description": "Réservez un chauffeur privé pour vos événements : flotte de luxe, coordination de plusieurs véhicules et transport d’invités sans accroc en France et en Europe."
+        "title": "Chauffeur pour entreprises et événements – Paris",
+        "description": "Chauffeur événementiel à Paris, Cannes et Monaco : flotte de luxe, plusieurs véhicules coordonnés, transport des invités. Partenaire des organisateurs."
       },
       "Hero": {
         "title": "Chauffeur privé pour organisateurs d’événements, avec voiture de luxe",
@@ -1287,11 +1288,11 @@
     },
     "Champagne": {
       "metadata": {
-        "title": "Circuits œnologiques de luxe en Champagne – Chauffeur privé et voiture de luxe",
-        "description": "Réservez un circuit œnologique de luxe avec chauffeur en Champagne : dégustations VIP, caves des grandes Maisons et gastronomie étoilée, de Reims à Épernay."
+        "title": "Excursion en Champagne depuis Paris avec chauffeur",
+        "description": "Reims, Épernay et grandes maisons de champagne en journée privée avec chauffeur au départ de Paris. Dès {champagneFrom} TTC par véhicule."
       },
       "Hero": {
-        "title": "Circuits œnologiques de luxe en Champagne avec chauffeur privé et voiture de luxe",
+        "title": "Excursion en Champagne depuis Paris avec chauffeur privé",
         "paragraph": "Des caves crayeuses de Reims aux grandes Maisons d’Épernay, la Champagne est la région de vins effervescents la plus célèbre de France. Avec un <strong>chauffeur privé</strong> à votre service, vous passez des prestigieuses maisons de Champagne aux vignobles Premier Cru et aux tables étoilées à votre rythme, avec le <strong>confort et la sérénité</strong> qui définissent un véritable voyage de luxe en Champagne.",
         "before_cta": "Parlez-nous de votre projet et laissez-nous organiser",
         "cta": "votre chauffeur privé"
@@ -1744,11 +1745,11 @@
     "NormandyToursFromParis": {
       "metadata": {
         "breadcrumb": "Excursions en Normandie au départ de Paris",
-        "title": "Excursions en Normandie au départ de Paris avec chauffeur privé",
-        "description": "La côte du Débarquement est à trois heures de votre hôtel, et pourtant la plupart des excursions en Normandie au départ de Paris commencent à un point de rendez-vous, selon l’horaire de quelqu’un d’autre. Avec un chauffeur privé, la journée commence à votre porte et suit vos choix : Omaha Beach d’abord, ou le cimetière américain de Colleville dès l’ouverture, c’est vous qui décidez."
+        "title": "Excursion plages du Débarquement depuis Paris",
+        "description": "Journée privée en Normandie avec chauffeur : Omaha Beach, Pointe du Hoc, cimetière américain. Dès {ddayFrom} TTC par véhicule, péages inclus."
       },
       "Hero": {
-        "title": "Excursions en Normandie au départ de Paris avec chauffeur privé",
+        "title": "Excursion aux plages du Débarquement depuis Paris avec chauffeur privé",
         "paragraph": "La côte du Débarquement est à trois heures de votre hôtel, et pourtant la plupart des excursions en Normandie au départ de Paris commencent à un point de rendez-vous, selon l’horaire de quelqu’un d’autre. Avec un chauffeur privé, la journée commence à votre porte et suit vos choix : Omaha Beach d’abord, ou le cimetière américain de Colleville dès l’ouverture, <strong>c’est vous qui décidez</strong>.",
         "before_cta": "Parlez-nous de votre projet et laissez-nous organiser",
         "cta": "votre chauffeur privé"
@@ -2013,12 +2014,12 @@
     },
     "Orly": {
       "metadata": {
-        "title": "Transfert aéroport Paris-Orly avec chauffeur privé",
-        "description": "Dès votre atterrissage à l’aéroport de Paris-Orly (ORY), votre trajet jusqu’à Paris doit se faire sans effort.",
+        "title": "Chauffeur aéroport Paris-Orly – Transfert privé",
+        "description": "Transfert Orly – Paris avec chauffeur privé : accueil pancarte, suivi du vol, Mercedes. Prix fixe, dès {airportFrom} TTC.",
         "breadcrumb": "Aéroport de Paris-Orly"
       },
       "Hero": {
-        "title": "Transfert aéroport Paris-Orly avec chauffeur privé"
+        "title": "Chauffeur aéroport Orly : transfert privé vers Paris"
       },
       "Intro": {
         "title": "Votre transfert depuis l’aéroport de Paris-Orly, de l’atterrissage jusqu’à Paris",
@@ -2323,12 +2324,12 @@
     },
     "LeBourget": {
       "metadata": {
-        "title": "Transfert aéroport Paris-Le Bourget avec chauffeur privé",
-        "description": "Dès votre atterrissage à l’aéroport de Paris-Le Bourget (LBG), votre trajet jusqu’à Paris doit se faire sans effort.",
+        "title": "Chauffeur aéroport Le Bourget – Transfert vers Paris",
+        "description": "Transfert Le Bourget – Paris avec chauffeur privé pour vos vols privés : accueil pancarte, suivi du vol, Mercedes. Dès {airportFrom} TTC.",
         "breadcrumb": "Aéroport de Paris-Le Bourget"
       },
       "Hero": {
-        "title": "Transfert aéroport Paris-Le Bourget avec chauffeur privé"
+        "title": "Chauffeur aéroport Le Bourget : transfert privé vers Paris"
       },
       "Intro": {
         "title": "Votre transfert depuis l’aéroport de Paris-Le Bourget, de l’atterrissage jusqu’à Paris",
@@ -2695,12 +2696,12 @@
     },
     "CharlesDeGaulle": {
       "metadata": {
-        "title": "Transfert aéroport Paris-Charles-de-Gaulle avec chauffeur privé",
-        "description": "Dès votre atterrissage à l’aéroport Paris-Charles-de-Gaulle (CDG), votre trajet jusqu’à Paris doit se faire sans effort.",
+        "title": "Chauffeur aéroport Roissy Charles de Gaulle",
+        "description": "Transfert CDG – Paris avec chauffeur privé : accueil pancarte, suivi du vol, Mercedes. Prix fixe, dès {airportFrom} TTC.",
         "breadcrumb": "Aéroport Paris-Charles-de-Gaulle"
       },
       "Hero": {
-        "title": "Transfert aéroport Paris-Charles-de-Gaulle avec chauffeur privé"
+        "title": "Chauffeur aéroport Roissy Charles-de-Gaulle : transfert privé vers Paris"
       },
       "Intro": {
         "title": "Votre transfert depuis l’aéroport Paris-Charles-de-Gaulle, de l’atterrissage jusqu’à Paris",
