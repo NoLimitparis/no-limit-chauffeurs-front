@@ -6,6 +6,9 @@ import { GoogleAnalytics } from "@next/third-parties/google";
 import { cookies } from "next/headers";
 import Script from "next/script";
 
+// <html lang>: Portuguese is written for Brazil.
+const HTML_LANG = { pt: "pt-BR" };
+
 export default async function RootLayout({ children }) {
   const locale = await getLocale();
   const cookieStore = await cookies();
@@ -13,7 +16,7 @@ export default async function RootLayout({ children }) {
 
   return (
     <NextIntlClientProvider>
-      <html lang={locale}>
+      <html lang={HTML_LANG[locale] ?? locale}>
         <body>
           <MobileMenuContextProvider>
             {consent === "true" && (

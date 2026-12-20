@@ -105,6 +105,21 @@ Cible (choix de Yann, 20/12) : les gens aisés qui veulent un chauffeur **en Esp
 - **Formulaire de contact** : indicatif +34 par défaut (`LOCALE_COUNTRY` de `PhoneInput.jsx`).
 - **Test local** : le serveur `standalone` renvoie en boucle des 307 sur les adresses traduites (toutes langues, FR compris) ; utiliser `npx next dev` pour contrôler les pages.
 
+## Portugais du Brésil (20/12/2026, rapport « SEO portugais brésilien »)
+
+Cible (choix de Yann, 20/12) : les Brésiliens très aisés (millionnaires, milliardaires) qui voyagent en Europe. SEO général : Paris d’abord, puis la France, puis l’Espagne et l’Italie (et la Suisse, Londres).
+
+- **Préfixe `/pt/`**, `lang="pt-BR"` (`HTML_LANG` de `src/app/layout.js`), hreflang `pt` + `pt-BR` (`alternates.js`), `og:locale` `pt_BR`. Drapeau brésilien et « Português » dans `LanguageSwitcher.jsx`.
+- **« você »** partout ; apostrophe typographique ’. Prix au format brésilien : « € 1.450 », « € 2,50 » (`label.js`, `seo.js`).
+- **Mots-clés** : « motorista particular », « transfer aeroporto », « carro de luxo com motorista », « carro executivo », « motorista à disposição ». Noms brésiliens : Mônaco, Milão, Madri, Florença, Genebra, Zurique, Costa Azul. Les chauffeurs « falam inglês » : ne jamais écrire qu’ils parlent portugais.
+- **Grammaire des variables Strapi (pt)** : les pays sont tous féminins (« na {country} ») ; pour les villes, un `select` ICU donne « na Sardenha », « no Lago de Como », sinon « em X » : les clés du `select` doivent être exactement le `nom_ville` pt (« Sardenha », « Como »). `adjectif_ville` « de Paris » / « da Sardenha » / « do Lago de Como » ; `adjectif_pays` « da França » ; `ambiance_ville` au masculin (après « do clima ») ; `slogan_ville` et `lieu_emblematique` avec article ; `evenement_local` à l’infinitif. Textes dans `scripts/i18n-pt/pt_content.json`, poussés le 20/12 avec `scripts/i18n-pt/push_strapi.py` (jeton de Yann, jamais écrit dans un fichier).
+- **Adresses** : `/pt/precos`, `/pt/contato`, `/pt/transfer-aeroporto`, `/pt/motorista-particular-paris`, `/pt/carro-de-luxo-com-motorista`, `/pt/motorista-a-disposicao`, `/pt/carro-para-casamento`, `/pt/aeroportos/…` (milao-malpensa, roma-fiumicino, londres-heathrow…), `/pt/passeios/…` (Dia D, vinhos-bordeaux, champagne…), `/pt/passeios-na-franca`, `/pt/parceiros/…`, `/pt/condicoes-gerais-de-venda`, `/pt/mapa-do-site`.
+- **WhatsApp** : `src/app/lib/contact/whatsapp.js`. En portugais, le bouton ouvre WhatsApp avec un message pré-rempli en portugais (« Olá! Gostaria de um orçamento… ») ; les autres langues gardent le lien habituel.
+- **CGV** : `cgv-v3-pt.json` + `public/legal/no-limit-chauffeur-cgv-v3-2026-12-17-pt.pdf` (PDF portugais puis anglais).
+- **Tarifs des tours** : `scripts/tours-rates/strings-pt.json` → `public/tours/rates/no-limit-chauffeur-private-tours-rates-pt.pdf`.
+- **Formulaire de contact** : indicatif +55 par défaut (`LOCALE_COUNTRY` de `PhoneInput.jsx`).
+- **Test local** : définir `NEXT_PUBLIC_API_URL` (adresse Strapi) dans `.env.local` (non versionné), sinon toutes les pages renvoient 500.
+
 ## CGV d’une nouvelle langue (règle de Yann, 20/12/2026)
 
 Pour chaque langue ajoutée, les CGV de la partie de cette langue sont dans cette langue, et la version anglaise reste téléchargeable.

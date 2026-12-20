@@ -2,6 +2,7 @@ import { alternatesFor, ogBase } from "@/app/lib/i18n/alternates";
 import { notFound, permanentRedirect } from "next/navigation";
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
+import { whatsappHref } from "@/app/lib/contact/whatsapp";
 import { montserrat300_400_500 as montserrat, notoSerifDisplay700Italic as noto } from "@/app/fonts";
 import { Link } from "@/i18n/nvavigation";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
@@ -18,7 +19,6 @@ import styles from "@/app/styles/fleet/vehicle-page.module.css";
 // Content comes from Strapi (vehicle model) and is refreshed every hour.
 export const revalidate = 3600;
 
-const WHATSAPP = "https://wa.link/capvtd";
 
 // Keep "S-Class", "E-Class"… on one line (non-breaking hyphen).
 const keepTogether = (name) => name.replace(/-Class/g, "\u2011Class");
@@ -118,7 +118,7 @@ export default async function VehiclePage({ params }) {
               </div>
               <div className={styles.ctas}>
                 <Link className={styles.btn} href="/contact">{t("book_vehicle")}</Link>
-                <a className={`${styles.btn} ${styles.ghost}`} href={WHATSAPP} target="_blank" rel="noopener noreferrer">
+                <a className={`${styles.btn} ${styles.ghost}`} href={whatsappHref(locale)} target="_blank" rel="noopener noreferrer">
                   {t("whatsapp")}
                 </a>
               </div>
@@ -235,7 +235,7 @@ export default async function VehiclePage({ params }) {
             </ol>
             <div className={styles.ctasCenter}>
               <Link className={styles.btn} href="/contact">{t("book_named", { name: shortName(page.name) })}</Link>
-              <a className={`${styles.btn} ${styles.ghost}`} href={WHATSAPP} target="_blank" rel="noopener noreferrer">
+              <a className={`${styles.btn} ${styles.ghost}`} href={whatsappHref(locale)} target="_blank" rel="noopener noreferrer">
                 {t("whatsapp")}
               </a>
             </div>
