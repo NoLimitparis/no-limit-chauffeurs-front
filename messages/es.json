@@ -270,6 +270,8 @@
     }
   },
   "ContactPage": {
+    "prefill_title": "Su tarifa:",
+    "prefill_hourly": "Chófer por horas en {city} · {vehicle} · {hours} h · {price} IVA incluido · {km} km incluidos",
     "metadata": {
       "title": "No Limit Chauffeur | Solicite su presupuesto personalizado",
       "description": "Solicite su presupuesto personalizado de chófer privado en Madrid, Barcelona, Marbella, Ibiza y toda Europa. Respuesta rápida por correo o WhatsApp."
@@ -3098,5 +3100,23 @@
   },
   "Common": {
     "request_quote": "Solicite su presupuesto personalizado"
+  },
+  "HourlyCalculator": {
+    "title": "Calcule su tarifa",
+    "lead": "Chófer por horas en {city}: elija el coche y la duración, y el precio aparece al instante.",
+    "step_vehicle": "1. Su coche",
+    "step_hours": "2. Duración",
+    "per_hour": "{rate} / hora",
+    "hours": "{hours} h",
+    "less": "Una hora menos",
+    "more": "Una hora más",
+    "minimum": "Mínimo {hours} horas para este coche",
+    "total_label": "Su precio, IVA incluido",
+    "summary": "{vehicle} con chófer en {city}, durante {hours} horas",
+    "included_km": "{km} km incluidos",
+    "extra_km": "Kilómetro adicional: {rate}",
+    "vat": "IVA del {rate} incluido, precio por coche y no por persona",
+    "cta": "Reservar a esta tarifa",
+    "notes": "El kilometraje se lee en el cuentakilómetros al inicio y al final del servicio. Tiempo adicional: 15 minutos de cortesía y después se factura cada media hora iniciada, a la mitad de la tarifa por hora."
   }
 }

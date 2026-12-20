@@ -152,3 +152,20 @@
   box-shadow: 0 0 0 3px #ffc15140, 0 0 18px #ffc15159;
 }
 .textArea textarea { caret-color: #FFC151; }
+
+/* Recap of the price chosen in the hourly calculator */
+.quoteSummary {
+  width: 100%;
+  margin: 0 0 24px;
+  padding: 16px 20px;
+  border: 1px solid #ffc151;
+  border-radius: 15px;
+  background: #ffc1511a;
+  font-size: 16px;
+  line-height: 1.5;
+
+  strong {
+    color: #ffc151;
+    font-weight: 600;
+  }
+}

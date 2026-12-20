@@ -13,6 +13,11 @@ import styles from "@/app/styles/services-page/hourly-chauffeur.module.css";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
 import { notoSerifDisplay600ItalicPreload as noto } from "@/app/fonts/heading";
 import Argument from "@/app/components/services-page/Argument";
+import HourlyCalculator from "@/app/components/pricing/HourlyCalculator";
+
+// Cities whose hourly page shows the price calculator (Strapi slug → city name in rates.js).
+// Trial on Paris first (Yann, 20/12/2026).
+const CALCULATOR_CITIES = { "city-paris": "Paris" };
 
 export const revalidate = 3600;
 
@@ -81,6 +86,7 @@ export default async function HourlyChauffeurCityPage({ params }) {
           optionalTitle={elements.SubHero.title2}
           maxWidth={"750px"}
         />
+        {CALCULATOR_CITIES[city.slug] && <HourlyCalculator cityName={CALCULATOR_CITIES[city.slug]} />}
         <About
           title={elements.About.title}
           paragraph={elements.About.paragraph}

@@ -270,6 +270,8 @@
     }
   },
   "ContactPage": {
+    "prefill_title": "Ihr Preis:",
+    "prefill_hourly": "Chauffeur stundenweise in {city} · {vehicle} · {hours} Std. · {price} inkl. MwSt. · {km} km inklusive",
     "metadata": {
       "title": "Privatchauffeur buchen – No Limit Chauffeur",
       "description": "Fordern Sie Ihr persönliches Angebot an: Flughafentransfer, Chauffeur stundenweise, Hochzeit oder Privattour in Paris und ganz Europa. Antwort per E-Mail oder WhatsApp."
@@ -3098,5 +3100,23 @@
   },
   "Common": {
     "request_quote": "Persönliches Angebot anfordern"
+  },
+  "HourlyCalculator": {
+    "title": "Preis berechnen",
+    "lead": "Chauffeur stundenweise in {city}: Wählen Sie Fahrzeug und Dauer, der Preis erscheint sofort.",
+    "step_vehicle": "1. Ihr Fahrzeug",
+    "step_hours": "2. Dauer",
+    "per_hour": "{rate} / Stunde",
+    "hours": "{hours} Std.",
+    "less": "Eine Stunde weniger",
+    "more": "Eine Stunde mehr",
+    "minimum": "Mindestens {hours} Stunden für dieses Fahrzeug",
+    "total_label": "Ihr Preis inkl. MwSt.",
+    "summary": "{vehicle} mit Chauffeur in {city}, für {hours} Stunden",
+    "included_km": "{km} km inklusive",
+    "extra_km": "Zusätzlicher Kilometer: {rate}",
+    "vat": "Inkl. {rate} MwSt., Preis pro Fahrzeug, nicht pro Person",
+    "cta": "Zu diesem Preis buchen",
+    "notes": "Die Kilometer werden zu Beginn und am Ende der Fahrt am Tacho abgelesen. Mehrzeit: 15 Minuten Kulanz, danach Abrechnung je angefangene 30 Minuten zum halben Stundenpreis."
   }
 }

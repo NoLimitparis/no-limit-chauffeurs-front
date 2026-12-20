@@ -5,7 +5,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { notoSerifDisplay700 as noto, montserrat400 as montserrat } from "@/app/fonts";
 import Input from "./Input";
 import DateInput from "./DateInput";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { usePopUp } from "@/app/contexts/FormPopUpContext";
 import PhoneInput from "./PhoneInput";
 import VehicleSelect from "./VehicleSelect";
@@ -14,10 +14,14 @@ import { startOfDay, format } from "date-fns";
 import { Link } from "@/i18n/nvavigation";
 import cgv from "@/app/lib/legal/cgv-version.json";
 import { cgvDownloads } from "@/app/lib/legal/cgvDownloads";
+import { hourlyQuote, matchBookingVehicle } from "@/app/lib/pricing/hourly";
+import { label, euroFor } from "@/app/lib/i18n/label";
 
 export default function ContactForm({ vehicles }) {
   const t = useTranslations("ContactPage");
-  const [cgvFirst, cgvSecond] = cgvDownloads(useLocale());
+  const td = useTranslations("PricingData");
+  const locale = useLocale();
+  const [cgvFirst, cgvSecond] = cgvDownloads(locale);
   const { setIsOpenPopUp } = usePopUp();
   const serviceOptions = [
     { value: "Airport transfer", label: t("service_options.airport_transfer") },
@@ -47,6 +51,28 @@ export default function ContactForm({ vehicles }) {
   const [accepted, setAccepted] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
+  const [quoteSummary, setQuoteSummary] = useState("");
+
+  // Coming from the hourly price calculator (?service=hourly&city=Paris&vehicle=e-class&hours=10):
+  // the request is filled in, the price is computed again from the price grid.
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("service") !== "hourly") return;
+    const quote = hourlyQuote(params.get("city"), params.get("vehicle"), params.get("hours"));
+    if (!quote) return;
+    const summary = t("prefill_hourly", {
+      city: label(td, "names", params.get("city")),
+      vehicle: label(td, "names", quote.vehicle.name),
+      hours: quote.hours,
+      price: euroFor(locale)(quote.price),
+      km: quote.includedKm,
+    });
+    setServiceType("Hourly chauffeur service");
+    setVehicleType(matchBookingVehicle(vehicles, quote.vehicle.id));
+    setDetails(summary);
+    setQuoteSummary(summary);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -128,6 +154,7 @@ export default function ContactForm({ vehicles }) {
         setVehicleType("");
         setDetails("");
         setAccepted(false);
+        setQuoteSummary("");
         setIsOpenPopUp(true);
       } catch (error) {
         console.error("Submit error:", error);
@@ -144,6 +171,11 @@ export default function ContactForm({ vehicles }) {
         <h1 className={noto.className}>
           <i>{t("title")}</i>
         </h1>
+        {quoteSummary && (
+          <p className={`${styles.quoteSummary} ${montserrat.className}`} role="status">
+            <strong>{t("prefill_title")}</strong> {quoteSummary}
+          </p>
+        )}
         <form className={styles.form} onSubmit={handleSubmit}>
           <Input
             value={name}
