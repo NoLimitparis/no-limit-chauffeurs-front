@@ -367,8 +367,10 @@
     "downloads_title": "Onze prijslijsten downloaden",
     "download_full": "Volledige prijslijst (pdf, Engels)",
     "download_full_fr": "Volledige prijslijst (pdf, Frans)",
+    "download_full_local": "Volledige prijslijst (pdf, Nederlands)",
     "download_alps": "Winterprijzen Alpen – Courchevel & Megève (pdf, Engels)",
     "download_alps_fr": "Winterprijzen Alpen – Courchevel & Megève (pdf, Frans)",
+    "download_alps_local": "Winterprijzen Alpen – Courchevel & Megève (pdf, Nederlands)",
     "notes": "Vanafprijzen per auto incl. lokale btw. Bij boeking per uur komen de maaltijden van de chauffeur en parkeerkosten erbij. Hoogseizoen: +20% afhankelijk van de bestemming. Grote evenementen op aanvraag. Betaling in CHF mogelijk in Zwitserland op aanvraag."
   },
   "PricesPage": {
@@ -2976,8 +2978,10 @@
     "glance_note": "Prijzen voor Parijs. Andere steden en landen op onze <link>prijzenpagina</link>.",
     "dl_full_en": "Volledige prijslijst (pdf, Engels)",
     "dl_full_fr": "Volledige prijslijst (pdf, Frans)",
+    "dl_full_local": "Volledige prijslijst (pdf, Nederlands)",
     "dl_alps_en": "Winterprijzen Alpen (pdf, Engels)",
     "dl_alps_fr": "Winterprijzen Alpen (pdf, Frans)",
+    "dl_alps_local": "Winterprijzen Alpen (pdf, Nederlands)",
     "steps_title": "Boeken in drie stappen",
     "step1_title": "Aanvraag sturen",
     "step1_text": "Data, adressen en aantal passagiers, via het formulier of WhatsApp.",
