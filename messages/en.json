@@ -307,6 +307,8 @@
   },
 
   "ContactPage": {
+    "prefill_title": "Your price:",
+    "prefill_hourly": "Hourly chauffeur in {city} · {vehicle} · {hours} h · {price} VAT included · {km} km included",
     "metadata": {"title": "No Limit Chauffeurs | Request your personnalized quote", "description": "Request your personnalized quote"},
     "title": "Contact us",
     "label_firstname": "Fullname*",
@@ -3280,5 +3282,23 @@
   },
   "Common": {
     "request_quote": "Request your personalized quote"
+  },
+  "HourlyCalculator": {
+    "title": "Calculate your price",
+    "lead": "Hourly chauffeur in {city}: choose your car and how long you need it, and your price appears instantly.",
+    "step_vehicle": "1. Your car",
+    "step_hours": "2. Duration",
+    "per_hour": "{rate} / hour",
+    "hours": "{hours} h",
+    "less": "One hour less",
+    "more": "One hour more",
+    "minimum": "Minimum {hours} hours for this car",
+    "total_label": "Your price, VAT included",
+    "summary": "{vehicle} with chauffeur in {city}, for {hours} hours",
+    "included_km": "{km} km included",
+    "extra_km": "Extra kilometre: {rate}",
+    "vat": "VAT {rate} included, price per car, not per person",
+    "cta": "Book at this price",
+    "notes": "Mileage is read on the odometer at the start and end of the booking. Overtime: 15 minutes free, then charged per 30 minutes started, at half the hourly rate."
   }
 }

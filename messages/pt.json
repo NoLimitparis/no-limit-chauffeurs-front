@@ -270,6 +270,8 @@
     }
   },
   "ContactPage": {
+    "prefill_title": "Seu preço:",
+    "prefill_hourly": "Motorista à disposição em {city} · {vehicle} · {hours} h · {price} IVA incluído · {km} km incluídos",
     "metadata": {
       "title": "Reserve seu motorista – No Limit Chauffeur",
       "description": "Peça seu orçamento de motorista particular em Paris, na Costa Azul, na Itália, na Espanha e em toda a Europa. Resposta rápida por e-mail ou WhatsApp."
@@ -3098,5 +3100,23 @@
   },
   "Common": {
     "request_quote": "Pedir orçamento"
+  },
+  "HourlyCalculator": {
+    "title": "Calcule o seu preço",
+    "lead": "Motorista à disposição em {city}: escolha o carro e a duração, e o preço aparece na hora.",
+    "step_vehicle": "1. Seu carro",
+    "step_hours": "2. Duração",
+    "per_hour": "{rate} / hora",
+    "hours": "{hours} h",
+    "less": "Uma hora a menos",
+    "more": "Uma hora a mais",
+    "minimum": "Mínimo de {hours} horas para este carro",
+    "total_label": "Seu preço, IVA incluído",
+    "summary": "{vehicle} com motorista em {city}, por {hours} horas",
+    "included_km": "{km} km incluídos",
+    "extra_km": "Quilômetro adicional: {rate}",
+    "vat": "IVA de {rate} incluído, preço por carro e não por pessoa",
+    "cta": "Reservar por este preço",
+    "notes": "A quilometragem é registrada no hodômetro no início e no fim do serviço. Tempo extra: 15 minutos de tolerância, depois cobrança por meia hora iniciada, pela metade do preço por hora."
   }
 }
