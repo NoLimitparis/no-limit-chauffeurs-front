@@ -136,6 +136,22 @@ Cible (choix de Yann, 19/12) : les germanophones (Allemagne, Autriche, Suisse) q
 - **Formulaire de contact** : indicatif +49 par défaut (`LOCALE_COUNTRY` de `PhoneInput.jsx`).
 - **Contrôle de mise en page** : les adresses étant traduites, le scan compare chaque page EN à sa page DE d’après le `sitemap.xml` (alternates hreflang).
 
+## Néerlandais (20/12/2026, rapport « SEO néerlandais »)
+
+Cible (rapport validé par Yann, « OUI » du 20/12) : les néerlandophones aisés des Pays-Bas et de Flandre qui voyagent dans tous les pays du site, la France d’abord (Paris, Côte d’Azur, Alpes), puis l’Italie, l’Espagne, la Suisse et Londres. Une seule version `/nl/` pour les deux pays.
+
+- **Préfixe `/nl/`**, `lang="nl"`, hreflang `nl` + `nl-NL` et `nl-BE` (`alternates.js`), `og:locale` `nl_NL`. Drapeau néerlandais et « Nederlands » dans `LanguageSwitcher.jsx`.
+- **Vouvoiement « u »** partout ; guillemets ‘…’ ; apostrophe typographique ’ (une apostrophe droite casse l’ICU). Prix au format néerlandais : « € 1.450 », « € 2,50 », signe avant le montant (`BEFORE` de `label.js`, `seo.js`).
+- **Mots-clés** : « chauffeur Parijs », « privéchauffeur », « luchthaventransfer », « chauffeursdienst », « chauffeur per uur », « luxe chauffeursdienst », « trouwauto met chauffeur », « skitransfer », « wijntour ». « Taxi » seulement dans le texte (« alternatief voor de taxi »), jamais « limousineservice » ni « VTC » dans les titres. Eurostar / Gare du Nord depuis Amsterdam, Rotterdam, Anvers et Bruxelles. Noms néerlandais : Parijs, Londen, Milaan, Rome, Florence, Comomeer, Sardinië, Genève, Zürich, Nice, Bourgondië, Elzas, Loirevallei. Les chauffeurs « spreken vloeiend Engels » : ne jamais écrire qu’ils parlent néerlandais (question ouverte à Yann).
+- **Mots longs** : H1 sur photo ≤ 25 caractères (« Transfer Malpensa », « Wijntour Elzas »), césure automatique (`html[lang="nl"]` dans `globals.css`). Contrôle visuel à 375, 768 et 1440 px.
+- **Grammaire des variables Strapi (nl)** : un `select` ICU donne « op Sardinië », « op Ibiza », « aan het Comomeer », sinon « in X » (clés = `nom_ville` nl : « Sardinië », « Ibiza », « Como ») ; pour les pays, « in {country} » suffit. `adjectif_pays` « van Frankrijk » ; `adjectif_ville` « van Parijs », « van het Comomeer » ; `slogan_ville` avec article (après « – ») ; `ambiance_ville` adjectifs (après « de sfeer van de plek: ») ; `lieu_emblematique` et `evenement_local` avec article (« de Champs-Élysées », « het Colosseum »), placés après « rond », « als » ou « zoals ». Textes dans `scripts/i18n-nl/nl_content.json`, à pousser avec `scripts/i18n-nl/push_strapi.py` (jeton de Yann, jamais écrit dans un fichier).
+- **Adresses** : `/nl/prijzen`, `/nl/contact`, `/nl/luchthaventransfer`, `/nl/chauffeur-parijs`, `/nl/luxe-chauffeursdienst`, `/nl/chauffeur-per-uur`, `/nl/trouwauto-met-chauffeur`, `/nl/luchthavens/…` (parijs-charles-de-gaulle, milaan-malpensa, londen-heathrow…), `/nl/excursies/…` (D-Day), `/nl/wijntours/…`, `/nl/tours-in-frankrijk`, `/nl/partners/…`, `/nl/juridische-informatie`, `/nl/algemene-voorwaarden`, `/nl/sitemap-overzicht`.
+- **Pages aéroports** : générées depuis un modèle commun (mêmes phrases pour les 15 aéroports, données propres à chacun : distance, terminaux, compagnies, conseil). KLM ajoutée aux compagnies de Charles de Gaulle.
+- **WhatsApp** : message pré-rempli en néerlandais (`src/app/lib/contact/whatsapp.js`).
+- **CGV** : `cgv-v3-nl.json` + `public/legal/no-limit-chauffeur-cgv-v3-2026-12-17-nl.pdf` (PDF néerlandais puis anglais). `cgv_pdf.py` coupe aussi les mots néerlandais.
+- **Tarifs des tours** : `scripts/tours-rates/strings-nl.json` → `public/tours/rates/no-limit-chauffeur-private-tours-rates-nl.pdf` (prix « € 1.450 »).
+- **Formulaire de contact** : indicatif +31 par défaut (`LOCALE_COUNTRY` de `PhoneInput.jsx`, déjà présent).
+
 ## CGV d’une nouvelle langue (règle de Yann, 20/12/2026)
 
 Pour chaque langue ajoutée, les CGV de la partie de cette langue sont dans cette langue, et la version anglaise reste téléchargeable.
