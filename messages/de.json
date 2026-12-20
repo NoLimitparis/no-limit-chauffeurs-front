@@ -274,6 +274,8 @@
     "prefill_title": "Ihr Preis:",
     "prefill_hourly": "Chauffeur stundenweise in {city} · {vehicle} · {hours} Std. · {price} inkl. MwSt. · {km} km inklusive",
     "prefill_message": "Guten Tag, ich möchte einen Chauffeur stundenweise in {city} buchen: {vehicle}, für {hours} Stunden, zum Preis von {price} inkl. MwSt. ({km} km inklusive). Bitte kontaktieren Sie mich zur Bestätigung. Mit freundlichen Grüßen",
+    "prefill_tour": "{kind, select, wine {Weintour} other {Private Tour}} „{tour}“ · {vehicle} · ab {departure} · {price} inkl. MwSt.",
+    "prefill_tour_message": "Guten Tag, ich möchte {kind, select, wine {die private Weintour} other {die private Tour}} „{tour}“ ab {departure} buchen: {vehicle}, zum Preis von {price} inkl. MwSt. Bitte kontaktieren Sie mich zur Bestätigung. Mit freundlichen Grüßen",
     "metadata": {
       "title": "Privatchauffeur buchen – No Limit Chauffeur",
       "description": "Fordern Sie Ihr persönliches Angebot an: Flughafentransfer, Chauffeur stundenweise, Hochzeit oder Privattour in Paris und ganz Europa. Antwort per E-Mail oder WhatsApp."
@@ -3102,7 +3104,9 @@
     "overview_lead": "Startpreise aller D-Day- und Weintouren, pro Fahrzeug inkl. MwSt. Touren ab Paris sind Pauschalpreise inklusive Maut; regionale Touren beinhalten 20 km pro Stunde.",
     "dl_en": "Preise aller Touren herunterladen (PDF, Englisch)",
     "dl_fr": "Preise aller Touren herunterladen (PDF, Französisch)",
-    "dl_de": "Preise aller Touren herunterladen (PDF, Deutsch)"
+    "dl_de": "Preise aller Touren herunterladen (PDF, Deutsch)",
+    "book": "Buchen",
+    "book_hint": "Klicken Sie auf ein Fahrzeug, um diese Tour zu diesem Preis zu buchen."
   },
   "Common": {
     "request_quote": "Persönliches Angebot anfordern"

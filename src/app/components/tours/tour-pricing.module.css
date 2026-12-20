@@ -25,7 +25,21 @@
   flex-direction: column;
   gap: 8px;
   background: #ffffff08;
+  color: #fff;
+  text-decoration: none;
+  transition: border-color .3s ease-in-out, background .3s ease-in-out;
 }
+.card:hover, .card:focus-visible { border-color: #ffc151; background: #ffc1511a; }
+.book {
+  font-style: normal;
+  font-size: 13px;
+  color: #fff;
+  border-top: 1px solid #ffffff22;
+  padding-top: 8px;
+  margin-top: 2px;
+}
+.card:hover .book, .card:focus-visible .book { color: #ffc151; }
+.bookHint { margin: 16px 0 0; font-size: 14px; color: #cfcfcf; }
 .card span { font-size: 14px; color: #cfcfcf; letter-spacing: .04em; }
 .card strong { font-size: 24px; font-weight: 500; color: #ffc151; }
 .card:first-child { border-color: #ffc151; }

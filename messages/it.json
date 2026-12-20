@@ -274,6 +274,8 @@
     "prefill_title": "La vostra tariffa:",
     "prefill_hourly": "Autista a disposizione a {city} · {vehicle} · {hours} h · {price} IVA inclusa · {km} km inclusi",
     "prefill_message": "Buongiorno, vorrei prenotare un autista a disposizione a {city}: {vehicle}, per {hours} ore, alla tariffa di {price} IVA inclusa ({km} km inclusi). Potete ricontattarmi per la conferma? Cordiali saluti,",
+    "prefill_tour": "{kind, select, wine {Tour enologico} other {Tour privato}} «{tour}» · {vehicle} · partenza da {departure} · {price} IVA inclusa",
+    "prefill_tour_message": "Buongiorno, vorrei prenotare il {kind, select, wine {tour enologico privato} other {tour privato}} «{tour}» con partenza da {departure}: {vehicle}, alla tariffa di {price} IVA inclusa. Potete ricontattarmi per la conferma? Cordiali saluti,",
     "metadata": {
       "title": "Prenotate il vostro autista privato – No Limit Chauffeur",
       "description": "Richiedete un preventivo per autista privato, transfer aeroporto o autista a disposizione a Milano, Roma, Parigi e in Europa. Risposta rapida via e-mail o WhatsApp."
@@ -3101,7 +3103,9 @@
     "extra_km": ", più i {km} km extra dell’itinerario indicato",
     "overview_lead": "Prezzi di partenza di ogni tour dello sbarco e tour del vino, per veicolo e IVA inclusa. I tour da Parigi sono tutto compreso, pedaggi inclusi; i tour regionali includono 20 km per ora.",
     "dl_it": "Tariffe dei tour (PDF, italiano)",
-    "dl_en": "Tariffe dei tour (PDF, inglese)"
+    "dl_en": "Tariffe dei tour (PDF, inglese)",
+    "book": "Prenotate",
+    "book_hint": "Cliccate su un veicolo per prenotare questo tour a questa tariffa."
   },
   "Common": {
     "request_quote": "Richiedete un preventivo"

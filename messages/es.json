@@ -274,6 +274,8 @@
     "prefill_title": "Su tarifa:",
     "prefill_hourly": "Chófer por horas en {city} · {vehicle} · {hours} h · {price} IVA incluido · {km} km incluidos",
     "prefill_message": "Buenos días, quisiera reservar un chófer por horas en {city}: {vehicle}, durante {hours} horas, a la tarifa de {price} IVA incluido ({km} km incluidos). ¿Podrían ponerse en contacto conmigo para confirmar? Atentamente,",
+    "prefill_tour": "{kind, select, wine {Tour enológico} other {Tour privado}} «{tour}» · {vehicle} · salida desde {departure} · {price} IVA incluido",
+    "prefill_tour_message": "Buenos días, quisiera reservar el {kind, select, wine {tour enológico privado} other {tour privado}} «{tour}» con salida desde {departure}: {vehicle}, a la tarifa de {price} IVA incluido. ¿Podrían ponerse en contacto conmigo para confirmar? Atentamente,",
     "metadata": {
       "title": "No Limit Chauffeur | Solicite su presupuesto personalizado",
       "description": "Solicite su presupuesto personalizado de chófer privado en Madrid, Barcelona, Marbella, Ibiza y toda Europa. Respuesta rápida por correo o WhatsApp."
@@ -3102,7 +3104,9 @@
     "overview_lead": "Precios desde para cada tour del Desembarco y ruta del vino, por vehículo e IVA incluido. Los tours desde París son todo incluido, peajes incluidos; los tours regionales incluyen 20 km por hora.",
     "dl_es": "Descargar las tarifas de los tours (PDF, español)",
     "dl_en": "Descargar las tarifas de los tours (PDF, inglés)",
-    "dl_fr": "Descargar las tarifas de los tours (PDF, francés)"
+    "dl_fr": "Descargar las tarifas de los tours (PDF, francés)",
+    "book": "Reservar",
+    "book_hint": "Haga clic en un vehículo para reservar este tour a esta tarifa."
   },
   "Common": {
     "request_quote": "Solicite su presupuesto personalizado"

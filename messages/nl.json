@@ -274,6 +274,8 @@
     "prefill_title": "Uw prijs:",
     "prefill_hourly": "Chauffeur per uur in {city} · {vehicle} · {hours} uur · {price} incl. btw · {km} km inbegrepen",
     "prefill_message": "Goedendag, ik wil graag een chauffeur per uur in {city} boeken: {vehicle}, voor {hours} uur, tegen de prijs van {price} incl. btw ({km} km inbegrepen). Wilt u contact met mij opnemen om te bevestigen? Met vriendelijke groet,",
+    "prefill_tour": "{kind, select, wine {Wijntour} other {Privétour}} ‘{tour}’ · {vehicle} · vertrek vanuit {departure} · {price} incl. btw",
+    "prefill_tour_message": "Goedendag, ik wil graag {kind, select, wine {de privé-wijntour} other {de privétour}} ‘{tour}’ vanuit {departure} boeken: {vehicle}, tegen de prijs van {price} incl. btw. Wilt u contact met mij opnemen om te bevestigen? Met vriendelijke groet,",
     "metadata": {
       "title": "Privéchauffeur boeken – No Limit Chauffeur",
       "description": "Vraag uw persoonlijke offerte aan: luchthaventransfer, chauffeur per uur, bruiloft of privétour in Parijs en heel Europa. Antwoord per e-mail of WhatsApp."
@@ -3102,7 +3104,9 @@
     "overview_lead": "Startprijzen van alle D-Day- en wijntours, per voertuig incl. btw. Tours vanuit Parijs hebben een vaste prijs inclusief tol; regionale tours omvatten 20 km per uur.",
     "dl_en": "Alle tourprijzen (pdf, Engels)",
     "dl_fr": "Alle tourprijzen (pdf, Frans)",
-    "dl_nl": "Alle tourprijzen (pdf, Nederlands)"
+    "dl_nl": "Alle tourprijzen (pdf, Nederlands)",
+    "book": "Boeken",
+    "book_hint": "Klik op een voertuig om deze tour tegen deze prijs te boeken."
   },
   "Common": {
     "request_quote": "Persoonlijke offerte aanvragen"
