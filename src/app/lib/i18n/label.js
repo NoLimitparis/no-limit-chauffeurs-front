@@ -16,7 +16,7 @@ export function label(t, group, text) {
 }
 
 // Languages that write the euro sign after the amount, with their number format.
-const AFTER = { fr: "fr-FR", it: "it-IT", es: "es-ES", de: "de-DE" };
+const AFTER = { fr: "fr-FR", it: "it-IT", es: "es-ES", de: "de-DE", ru: "ru-RU" };
 
 // Brazilian Portuguese and Dutch write the euro sign first, with Brazilian number format: "€ 1.450".
 const BEFORE = { pt: "pt-BR", nl: "nl-NL" };

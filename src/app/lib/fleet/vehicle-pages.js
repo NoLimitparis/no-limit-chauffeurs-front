@@ -31,10 +31,11 @@ const FALLBACK = {
   pt: { interior: (n) => `${n}, interior`, main: (n) => `${n} com motorista, No Limit Chauffeur`, title: (n) => `${n} com motorista em Paris | No Limit Chauffeur` },
   de: { interior: (n) => `${n}, Innenraum`, main: (n) => `${n} mit Chauffeur, No Limit Chauffeur`, title: (n) => `${n} mit Chauffeur in Paris | No Limit Chauffeur` },
   nl: { interior: (n) => `${n}, interieur`, main: (n) => `${n} met chauffeur, No Limit Chauffeur`, title: (n) => `${n} met chauffeur in Parijs | No Limit Chauffeur` },
+  ru: { interior: (n) => `${n}, салон`, main: (n) => `${n} с водителем, No Limit Chauffeur`, title: (n) => `${n} с водителем в Париже | No Limit Chauffeur` },
 };
 
 // Strapi media alt texts are shared by all locales (written in English):
-// translate the usual patterns for the French, Italian, Spanish, Portuguese, German and Dutch pages.
+// translate the usual patterns for the French, Italian, Spanish, Portuguese, German, Dutch and Russian pages.
 const frenchAlt = (alt) =>
   alt
     .replace(/\b([SEV])-Class\b/g, "Classe $1")
@@ -118,7 +119,21 @@ const dutchAlt = (alt) =>
     .replace(/^(.+) interior: black leather seats and ambient lighting$/, "$1, interieur: zwartleren stoelen en sfeerverlichting")
     .replace(/^(.+) with chauffeur: aisle and black leather seats$/, "$1 met chauffeur: middenpad en zwartleren stoelen");
 
-const ALT = { fr: frenchAlt, it: italianAlt, es: spanishAlt, pt: portugueseAlt, de: germanAlt, nl: dutchAlt };
+// Same patterns for the Russian pages ("S-класс", "V-класс", as Mercedes-Benz writes them in Russian).
+const russianAlt = (alt) =>
+  alt
+    .replace(/\b([SEV])-Class\b/g, "$1-класс")
+    .replace(/^(.+) with chauffeur: rear seats in white leather$/, "$1 с водителем: задние сиденья из белой кожи")
+    .replace(/^(.+) interior: dashboard and front seats$/, "$1, салон: приборная панель и передние сиденья")
+    .replace(/^(.+) in black, front view$/, "$1, чёрный, вид спереди")
+    .replace(/^(.+) in black, rear view$/, "$1, чёрный, вид сзади")
+    .replace(/^(.+) with chauffeur: face-to-face lounge in white leather$/, "$1 с водителем: салон-лаунж с сиденьями лицом друг к другу из белой кожи")
+    .replace(/^(.+) interior: six white leather seats$/, "$1, салон: шесть сидений из белой кожи")
+    .replace(/^(.+) 20 seats: black leather passenger cabin$/, "$1 на 20 мест: пассажирский салон из чёрной кожи")
+    .replace(/^(.+) interior: black leather seats and ambient lighting$/, "$1, салон: сиденья из чёрной кожи и контурная подсветка")
+    .replace(/^(.+) with chauffeur: aisle and black leather seats$/, "$1 с водителем: проход и сиденья из чёрной кожи");
+
+const ALT = { fr: frenchAlt, it: italianAlt, es: spanishAlt, pt: portugueseAlt, de: germanAlt, nl: dutchAlt, ru: russianAlt };
 
 function toPage(vehicle, locale = "en") {
   const fb = FALLBACK[locale] ?? FALLBACK.en;

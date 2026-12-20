@@ -1,0 +1,62 @@
+{
+ "prefill_title": "Ваша цена:",
+ "prefill_hourly": "Водитель на час ⟦v:city⟧ · {vehicle} · {hours} ч · {price} с НДС · {km} км включено",
+ "metadata": {
+  "title": "Заказать личного водителя – No Limit Chauffeur",
+  "description": "Получите персональное предложение: трансфер из аэропорта, водитель на час, свадьба или индивидуальный тур в Париже, на Лазурном Берегу и по всей Европе. Ответ по e-mail, в WhatsApp или Telegram."
+ },
+ "title": "Свяжитесь с нами",
+ "label_firstname": "Имя и фамилия*",
+ "label_phone": "Телефон*",
+ "label_email": "E-mail*",
+ "label_departure_date": "Дата подачи*",
+ "label_pickup_time": "Время подачи*",
+ "label_pickup_location": "Место подачи*",
+ "label_destination": "Место назначения",
+ "label_destination_required": "Место назначения*",
+ "label_train_flight_number": "Номер поезда или рейса",
+ "label_train_flight_number_required": "Номер поезда или рейса*",
+ "label_passengers": "Количество пассажиров*",
+ "label_luggage": "Количество багажа",
+ "label_service_type": "Услуга*",
+ "service_placeholder": "Выберите услугу",
+ "service_options": {
+  "airport_transfer": "Трансфер из аэропорта или с вокзала",
+  "hourly_chauffeur": "Водитель на час",
+  "private_chauffeur": "Личный водитель",
+  "wedding_chauffeur": "Свадебный автомобиль"
+ },
+ "label_vehicle_type": "Автомобиль*",
+ "vehicle_placeholder": "Выберите автомобиль",
+ "vehicle_unavailable": "Автомобили временно недоступны. Обновите страницу и попробуйте ещё раз.",
+ "label_additional_details": "Дополнительная информация",
+ "WhatsApp": "Или через WhatsApp",
+ "button_wa": "Написать в WhatsApp",
+ "button_send": "Отправить",
+ "button_loading": "Загрузка…",
+ "alt_icon_dropdown_phone": "Стрелка вниз, открывающая список",
+ "phone_select_country": "Код страны: {country} {dial}. Изменить страну",
+ "phone_search": "Найти страну или код",
+ "phone_no_result": "Страна не найдена",
+ "phone_invalid": "Проверьте номер телефона.",
+ "cgv": {
+  "accept": "Я прочитал(а) и принимаю Общие условия продажи.",
+  "view": "Прочитать условия продажи",
+  "download": "Скачать PDF (русский)",
+  "download_original": "Скачать PDF (английский)"
+ },
+ "Errors": {
+  "required_date": "Укажите дату",
+  "required_time": "Укажите время подачи.",
+  "required_transfer": "Для трансфера из аэропорта или с вокзала укажите номер рейса или поезда и место назначения.",
+  "required_cgv": "Перед отправкой нужно принять условия продажи.",
+  "required_service": "Выберите услугу.",
+  "required_vehicle": "Выберите автомобиль из автопарка.",
+  "submit_failed": "Не удалось отправить запрос. Проверьте данные и попробуйте ещё раз. Если условия изменились, обновите страницу и примите актуальную версию."
+ },
+ "PopUp": {
+  "text": "Спасибо за запрос. Ваше сообщение отправлено.",
+  "alt": "Значок конверта",
+  "cta": "Закрыть"
+ }
+}

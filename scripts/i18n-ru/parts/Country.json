@@ -1,0 +1,12 @@
+{
+ "HeroCountry": {
+  "title": "Личный водитель",
+  "contact_text": "Забронировать",
+  "subtitle1": "Автомобили класса люкс ⟦v:country⟧",
+  "subtitle2": "для вас"
+ },
+ "City_Country_Cards": {
+  "label_button": "Наш личный водитель ",
+  "button_text": " ⟦v:cityName⟧"
+ }
+}

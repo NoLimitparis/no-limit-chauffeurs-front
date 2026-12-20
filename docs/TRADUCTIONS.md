@@ -152,6 +152,19 @@ Cible (rapport validé par Yann, « OUI » du 20/12) : les néerlandophones ais�
 - **Tarifs des tours** : `scripts/tours-rates/strings-nl.json` → `public/tours/rates/no-limit-chauffeur-private-tours-rates-nl.pdf` (prix « € 1.450 »).
 - **Formulaire de contact** : indicatif +31 par défaut (`LOCALE_COUNTRY` de `PhoneInput.jsx`, déjà présent).
 
+## Russe (20/12/2026, rapport « SEO russe »)
+
+Cible (rapport validé par Yann le 20/12) : les russophones très aisés où qu’ils vivent (Dubaï, Chypre, Monaco, Londres, Israël…), d’abord Côte d’Azur et Courchevel, puis Paris et les autres pays du site.
+
+- **Préfixe `/ru/`**, `lang="ru"`, hreflang `ru`, `og:locale` `ru_RU`. Adresses translittérées en latin (`/ru/ceny`, `/ru/aeroporty/…`). Pastille neutre « RU » au lieu du drapeau dans `LanguageSwitcher.jsx` (« Русский »).
+- **Telegram** : bouton Telegram à côté de WhatsApp en russe (`TELEGRAM_LOCALES` dans `src/app/lib/contact/whatsapp.js`, icône `public/navbar/telegram.svg`). Le lien utilise le numéro de téléphone ; à remplacer par le nom d’utilisateur Telegram de Yann quand il l’aura. Les textes disent « WhatsApp или Telegram ». Indicatif +7 par défaut (`PhoneInput.jsx`).
+- **Vouvoiement « вы »**. Mots : трансфер, личный водитель, аренда автомобиля с водителем, представительский автомобиль ; jamais лимузин ni такси dans les titres. Les chauffeurs « свободно говорят по-английски » : ne jamais écrire qu’ils parlent russe.
+- **Déclinaisons** : les textes sont écrits dans `scripts/i18n-ru/parts/<espace>.json` avec des marqueurs `⟦v:cityName⟧` (в/на + prépositionnel), `⟦a:…⟧`, `⟦a0:…⟧`, `⟦g:…⟧` pour `cityName`, `city`, `country`. `scripts/i18n-ru/build_ru.py` les transforme en `select` ICU (tables CITIES / COUNTRIES ; Монако, Сен-Тропе, Бордо, Портофино sont invariables ; « на озере Комо ») et écrit `messages/ru.json`. Une nouvelle ville = l’ajouter aux tables.
+- **Contrôles** : `python3 scripts/i18n-ru/check_parts.py` (clés, balises, variables : une clé russe n’utilise que des variables que le code passe, c’est-à-dire celles de la clé anglaise) puis `node scripts/i18n-ru/validate.mjs` (chaque texte se compile en ICU).
+- **Grammaire des variables Strapi (ru)** : `nom_ville` au nominatif (« Маддалена », « Комо ») ; `adjectif_ville` et `adjectif_pays` au génitif (« Парижа », « Франции »), placés après « из », « для гостей », « в атмосфере » ; `slogan_ville` au nominatif après « — » ; `evenement_local` à l’accusatif après « на » ; `lieu_emblematique` au nominatif après « таких мест, как » ; `ambiance_ville` adjectifs courts neutres après « где всё ». Textes dans `scripts/i18n-ru/ru_content.json`, à pousser avec `scripts/i18n-ru/push_strapi.py` (jeton de Yann, jamais écrit dans un fichier).
+- **Mots longs** : H1 sur photo courts, césure automatique (`html[lang="ru"]` dans `globals.css`). Contrôle visuel à 375, 768 et 1440 px.
+- **CGV** : `cgv-v3-ru.json` + `public/legal/no-limit-chauffeur-cgv-v3-2026-12-17-ru.pdf` (la version française fait foi, dit l’article 16). **Tarifs des tours** : `scripts/tours-rates/strings-ru.json` → `public/tours/rates/no-limit-chauffeur-private-tours-rates-ru.pdf` (« 1 450 € »).
+
 ## CGV d’une nouvelle langue (règle de Yann, 20/12/2026)
 
 Pour chaque langue ajoutée, les CGV de la partie de cette langue sont dans cette langue, et la version anglaise reste téléchargeable.

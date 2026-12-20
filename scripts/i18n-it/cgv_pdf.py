@@ -13,8 +13,8 @@ b64 = lambda p: base64.b64encode(p.read_bytes()).decode()
 logo = b64(repo / "public/logo-conciergerie.svg")
 
 # Per-language bits: the bold lead-in of article 2 and the opening sentence of article 1.
-ABROAD = {"it": "Servizi in Francia e all’estero", "es": "Servicios en Francia y en el extranjero", "pt": "Serviços na França e no exterior", "de": "Leistungen in Frankreich und im Ausland", "nl": "Diensten in Frankrijk en in het buitenland"}
-OPENING = {"it": "I servizi sono forniti da", "es": "Los servicios son prestados por", "pt": "Os serviços são prestados pela", "de": "Die Leistungen werden von der", "nl": "De diensten worden geleverd door"}
+ABROAD = {"it": "Servizi in Francia e all’estero", "es": "Servicios en Francia y en el extranjero", "pt": "Serviços na França e no exterior", "de": "Leistungen in Frankreich und im Ausland", "nl": "Diensten in Frankrijk en in het buitenland", "ru": "Услуги во Франции и за рубежом"}
+OPENING = {"it": "I servizi sono forniti da", "es": "Los servicios son prestados por", "pt": "Os serviços são prestados pela", "de": "Die Leistungen werden von der", "nl": "De diensten worden geleverd door", "ru": "Услуги оказывает"}
 LEAD = re.compile(r"^(\d+\.\d+\.\s[^.]+\.|" + re.escape(ABROAD[lang]) + r"\.)(\s|$)")
 
 def para(s):
@@ -54,7 +54,7 @@ header h1 {{ font-family: Noto; font-weight: 700; color: #fff; font-size: 20pt; 
 header .v {{ color: #e0a93c; font-size: 9.5pt; }}
 h2 {{ font-family: Noto; font-weight: 700; font-size: 13pt; margin: 18px 0 8px; padding-bottom: 4px; border-bottom: 1px solid #c3c3c3; break-after: avoid; }}
 p {{ margin: 0 0 8px; text-align: justify; }}
-html[lang="de"] p, html[lang="de"] td, html[lang="nl"] p, html[lang="nl"] td {{ hyphens: auto; }}
+html[lang="de"] p, html[lang="de"] td, html[lang="nl"] p, html[lang="nl"] td, html[lang="ru"] p, html[lang="ru"] td {{ hyphens: auto; }}
 strong {{ font-weight: 700; }}
 ul {{ margin: 0 0 8px; padding-left: 18px; list-style: none; }}
 li {{ position: relative; margin-bottom: 3px; }}
