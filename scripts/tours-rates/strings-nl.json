@@ -1,0 +1,54 @@
+{
+  "lang": "nl",
+  "number_locale": "nl-NL",
+  "euro_after": false,
+  "title": "Privétours",
+  "subtitle": "D-Day in Normandië · Wijnen van Frankrijk · Prijzen van 17 dec. 2026",
+  "intro": "Privé-dagtours met uw chauffeur en een luxevoertuig, in uw eigen tempo en volgens uw eigen route. Prijzen per voertuig (niet per persoon), <strong>vanafprijzen inclusief belastingen</strong>, voor de aangegeven route, duur en kilometers.",
+  "sections": {
+    "dday": "Landing in Normandië en D-Day-stranden",
+    "wine": "Wijnroutes"
+  },
+  "columns": [
+    "Tour",
+    "Vertrek",
+    "Duur",
+    "E-Klasse",
+    "V-Klasse",
+    "S-Klasse",
+    "Range Rover",
+    "Maybach"
+  ],
+  "hours": "{h} uur",
+  "tours": {
+    "normandy-dday-tours": ["D-Day-stranden", "Omaha Beach, Pointe du Hoc, Amerikaanse begraafplaats"],
+    "normandy-tours-from-paris": ["Normandië vanuit Parijs", "Hele dag langs de landingsstranden"],
+    "private-normandy-tours": ["Privétours Normandië", "Route op maat, helemaal naar uw wensen"],
+    "omaha-beach": ["Omaha Beach", "Omaha Beach, Pointe du Hoc, Colleville"],
+    "american-cemetery-normandy": ["Amerikaanse begraafplaats", "Amerikaanse begraafplaats, Colleville-sur-Mer"],
+    "utah-beach": ["Utah Beach", "Museum Utah Beach, Sainte-Mère-Église"],
+    "gold-beach": ["Gold Beach", "Arromanches, Longues-sur-Mer, Bayeux"],
+    "champagne": ["Champagne", "Reims, Épernay"],
+    "loire-valley": ["Loirevallei", "Kastelen en wijngaarden"],
+    "normandy": ["Normandië", "Pays d’Auge, cider en calvados"],
+    "burgundy": ["Bourgondië", "Côte de Nuits, Côte de Beaune"],
+    "bordeaux": ["Bordeaux", "Médoc, Saint-Émilion"],
+    "alsace": ["Elzas", "Elzasser wijnroute"],
+    "beaujolais": ["Beaujolais", "De 10 crus, Pierres Dorées"],
+    "rhone-valley": ["Rhônevallei", "Van de Côte-Rôtie tot Châteauneuf-du-Pape"],
+    "provence": ["Provence", "Rosédomeinen van de Provence"],
+    "languedoc": ["Languedoc", "Minervois, Pic Saint-Loup, Picpoul"]
+  },
+  "notes_left": [
+    ["Inbegrepen:", "privéchauffeur en voertuig voor de aangegeven duur, ophalen en terugbrengen op uw adres, brandstof en de aangegeven kilometers. Tours vanuit Parijs zijn all-in: tol inbegrepen."],
+    ["Niet inbegrepen:", "tol bij regionale tours, parkeerkosten, maaltijd van de chauffeur, museumtoegang, rondleidingen en proeverijen. Wij kunnen ze voor u boeken."],
+    ["Extra tijd:", "tegen het uurtarief van het voertuig per begonnen halfuur, na 15 minuten tolerantie. Extra kilometers: van {km_min} (E-Klasse) tot {km_max} (Maybach) per km."]
+  ],
+  "notes_right": [
+    ["Toeslagen:", "+20 % op zon- en feestdagen en in het hoogseizoen van de betreffende streek. Grote evenementen (bijv. de herdenkingen van 6 juni): op aanvraag."],
+    ["Vertrek:", "de tours ‘Parijs’ beginnen en eindigen op uw adres in Parijs. Regionale tours vertrekken in de aangegeven stad; een transfer vanuit Parijs, een station of een luchthaven kan worden toegevoegd."],
+    ["Boeking:", "alle tours zijn aan te passen en vallen onder onze algemene voorwaarden op nolimitchauffeur.com. Erkende gidsen op aanvraag."]
+  ],
+  "footer_left": "Privéchauffeur in Parijs sinds 2008",
+  "footer_right": "nolimitchauffeur.com · contact@nls.cab"
+}

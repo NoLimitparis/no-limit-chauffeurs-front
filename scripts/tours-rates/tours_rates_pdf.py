@@ -24,18 +24,18 @@ def group(n):
     # Same as the site: en-GB groups thousands ("1 450" in the PDFs), it-IT and es-ES do not below 10 000.
     if lang in ("it", "es") and n < 10000:
         return str(n)
-    if lang in ("pt", "de"):  # pt-BR and de-DE: "1.450"
+    if lang in ("pt", "de", "nl"):  # pt-BR, de-DE and nl-NL: "1.450"
         return f"{n:,}".replace(",", ".")
     return f"{n:,}".replace(",", "\u202f")
 
 def euro(n):
-    if lang == "pt":  # pt-BR writes the sign first: "€ 1.450"
+    if lang in ("pt", "nl"):  # pt-BR and nl-NL write the sign first: "€ 1.450"
         return f"€\u00a0{group(n)}"
     return f"{group(n)}\u00a0€" if s["euro_after"] else f"€{group(n)}"
 
 def cents(v):
     t = f"{v:.2f}"
-    if lang == "pt":  # "€ 2,50"
+    if lang in ("pt", "nl"):  # "€ 2,50"
         return f"€\u00a0{t.replace('.', ',')}"
     return f"{t.replace('.', ',')}\u00a0€" if s["euro_after"] else f"€{t}"
 

@@ -18,10 +18,10 @@ export function label(t, group, text) {
 // Languages that write the euro sign after the amount, with their number format.
 const AFTER = { fr: "fr-FR", it: "it-IT", es: "es-ES", de: "de-DE" };
 
-// Brazilian Portuguese writes the euro sign first, with Brazilian number format: "€ 1.450".
-const BEFORE = { pt: "pt-BR" };
+// Brazilian Portuguese and Dutch write the euro sign first, with Brazilian number format: "€ 1.450".
+const BEFORE = { pt: "pt-BR", nl: "nl-NL" };
 
-// "€1,450" in English, "1 450 €" in French, "1450 €" in Italian and Spanish, "1.450 €" in German, "€ 1.450" in Portuguese.
+// "€1,450" in English, "1 450 €" in French, "1450 €" in Italian and Spanish, "1.450 €" in German, "€ 1.450" in Portuguese and Dutch.
 export const euroFor = (locale) => (value) =>
   AFTER[locale]
     ? `${value.toLocaleString(AFTER[locale])} €`
@@ -29,7 +29,7 @@ export const euroFor = (locale) => (value) =>
       ? `€ ${value.toLocaleString(BEFORE[locale])}`
       : `€${value.toLocaleString("en-GB")}`;
 
-// Per-kilometre rates with cents: "€2.50" in English, "2,50 €" in French, Italian, Spanish and German, "€ 2,50" in Portuguese.
+// Per-kilometre rates with cents: "€2.50" in English, "2,50 €" in French, Italian, Spanish and German, "€ 2,50" in Portuguese and Dutch.
 export const euroCentsFor = (locale) => (value) =>
   AFTER[locale]
     ? `${value.toFixed(2).replace(".", ",")} €`
