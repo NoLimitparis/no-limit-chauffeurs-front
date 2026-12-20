@@ -39,7 +39,10 @@
         "item2": "Organizadores de eventos",
         "item3": "Agencias de viajes",
         "item4": "Conserjerías"
-      }
+      },
+      "alt_logo": "Logotipo de No Limit Chauffeur",
+      "alt_whatsapp": "Logotipo de WhatsApp",
+      "alt_menu": "Icono del menú"
     },
     "Hero": {
       "title": "Chófer privado de lujo en España",
