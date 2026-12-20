@@ -3079,6 +3079,7 @@
   "TourPricing": {
     "title_tour": "Prix du circuit",
     "title_overview": "Tarifs des circuits privés",
+    "card_from": "À partir de <strong>{price}</strong> par véhicule, TVA incluse",
     "lead": "À partir de <strong>{price}</strong> en Classe E, par véhicule, TVA incluse",
     "route": "Départ et retour : {departure} · environ {km} km aller-retour · environ {hours} heures",
     "fixed_notes": "Prix tout compris par véhicule, et non par personne : votre chauffeur privé pendant environ {hours} heures, le carburant, les péages et les {km} km de l’itinéraire. Si la journée se prolonge ou s’allonge, le temps supplémentaire est facturé au tarif horaire et les kilomètres supplémentaires à {rates} par km (Classe E / Classe V / Classe S / Range Rover / Maybach). Stationnement, repas du chauffeur, entrées et dégustations non compris.",
