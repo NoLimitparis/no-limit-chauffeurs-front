@@ -1,3 +1,4 @@
+import { seoValues } from "@/app/lib/pricing/seo";
 import { alternatesFor, ogBase } from "@/app/lib/i18n/alternates";
 import Image from "next/image";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
@@ -18,8 +19,9 @@ export const revalidate = 3600;
 export async function generateMetadata() {
   const t = await getTranslations("Airports.Sabadell");
   const locale = await getLocale();
-  const title = t("metadata.title");
-  const description = t("metadata.description");
+  const seo = seoValues(await getLocale());
+  const title = t("metadata.title", seo);
+  const description = t("metadata.description", seo);
   return {
     title,
     description,

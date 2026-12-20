@@ -27,7 +27,7 @@ const lowestTour = (slug) =>
 
 // French: "1 450 €"; Italian: "1450 €"; English: "€1,450".
 export function formatPrice(value, locale) {
-  return new Intl.NumberFormat({ fr: "fr-FR", it: "it-IT" }[locale] ?? "en-GB", {
+  return new Intl.NumberFormat({ fr: "fr-FR", it: "it-IT", es: "es-ES" }[locale] ?? "en-GB", {
     style: "currency",
     currency: "EUR",
     maximumFractionDigits: 0,
@@ -47,5 +47,13 @@ export function seoValues(locale) {
     malpensaFrom: formatPrice(lowestCity("italy", "Milan", 0), locale),
     fiumicinoFrom: formatPrice(lowestCity("italy", "Rome", 0), locale),
     italyHourlyFrom: formatPrice(lowestCity("italy", "Milan", 1), locale),
+    // Spanish pages (SEO report "Version espagnole"): Madrid = Barajas row, Barcelona = El Prat row,
+    // Marbella = Málaga airport row, Ibiza = airport ↔ Ibiza Town row.
+    madridFrom: formatPrice(lowestCity("spain", "Madrid", 0), locale),
+    barcelonaFrom: formatPrice(lowestCity("spain", "Barcelona", 0), locale),
+    marbellaFrom: formatPrice(lowestCity("spain", "Marbella", 0), locale),
+    ibizaFrom: formatPrice(lowestCity("spain", "Ibiza", 0), locale),
+    spainAirportFrom: formatPrice(Math.min(...["Madrid", "Barcelona", "Marbella", "Ibiza"].map((c) => lowestCity("spain", c, 0))), locale),
+    spainHourlyFrom: formatPrice(lowestCity("spain", "Madrid", 1), locale),
   };
 }

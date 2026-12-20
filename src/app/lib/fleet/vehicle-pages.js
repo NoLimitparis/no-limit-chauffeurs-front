@@ -27,6 +27,7 @@ const FALLBACK = {
   en: { interior: (n) => `${n}, interior`, main: (n) => `${n} with chauffeur, No Limit Chauffeur`, title: (n) => `${n} with Chauffeur in Paris | No Limit Chauffeur` },
   fr: { interior: (n) => `${n}, intérieur`, main: (n) => `${n} avec chauffeur, No Limit Chauffeur`, title: (n) => `${n} avec chauffeur à Paris | No Limit Chauffeur` },
   it: { interior: (n) => `${n}, interni`, main: (n) => `${n} con autista, No Limit Chauffeur`, title: (n) => `${n} con autista a Parigi | No Limit Chauffeur` },
+  es: { interior: (n) => `${n}, interior`, main: (n) => `${n} con chófer, No Limit Chauffeur`, title: (n) => `${n} con chófer en París | No Limit Chauffeur` },
 };
 
 // Strapi media alt texts are shared by all locales (written in English):
@@ -48,7 +49,16 @@ const italianAlt = (alt) =>
     .replace(/^(.+) in black, front view$/, "$1 nera, vista frontale")
     .replace(/^(.+) in black, rear view$/, "$1 nera, vista posteriore");
 
-const ALT = { fr: frenchAlt, it: italianAlt };
+// Same patterns for the Spanish pages.
+const spanishAlt = (alt) =>
+  alt
+    .replace(/\b([SEV])-Class\b/g, "Clase $1")
+    .replace(/^(.+) with chauffeur: rear seats in white leather$/, "$1 con chófer: asientos traseros de piel blanca")
+    .replace(/^(.+) interior: dashboard and front seats$/, "Interior del $1: salpicadero y asientos delanteros")
+    .replace(/^(.+) in black, front view$/, "$1 en negro, vista frontal")
+    .replace(/^(.+) in black, rear view$/, "$1 en negro, vista trasera");
+
+const ALT = { fr: frenchAlt, it: italianAlt, es: spanishAlt };
 
 function toPage(vehicle, locale = "en") {
   const fb = FALLBACK[locale] ?? FALLBACK.en;
