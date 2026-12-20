@@ -1,11 +1,12 @@
 "use client";
 
-import { useId, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { useLocale } from "next-intl";
 import { useSearchParams } from "next/navigation";
 import { Link, usePathname } from "@/i18n/nvavigation";
 import { routing } from "@/i18n/routing";
 import styles from "@/app/styles/navbar/language-switcher.module.css";
+import { montserrat400 as montserrat } from "@/app/fonts";
 
 // Drapeaux en SVG : les emojis drapeaux ne s'affichent pas sous Windows.
 const FLAGS = {
@@ -72,54 +73,51 @@ export default function LanguageSwitcher({ variant = "desktop", onNavigate }) {
   const isMobile = variant === "mobile";
   const [open, setOpen] = useState(false);
   const listId = useId();
+  const rootRef = useRef(null);
 
-  const list = (
-    <ul
-      id={isMobile ? listId : undefined}
-      hidden={isMobile && !open}
-      className={`${styles.switcher} ${isMobile ? styles.mobileList : ""}`}
-      aria-label={LABEL[locale] ?? LABEL.en}
-    >
-      {routing.locales.map((l) => (
-        <li key={l} className={l === locale ? styles.current : undefined}>
-          <Link
-            href={{ pathname, query }}
-            locale={l}
-            hrefLang={l}
-            lang={l}
-            title={NAMES[l]}
-            aria-label={NAMES[l]}
-            aria-current={l === locale ? "true" : undefined}
-            className={`${styles.flag} ${l === locale ? styles.active : ""}`}
-            onClick={() => {
-              setOpen(false);
-              onNavigate?.();
-            }}
-          >
-            {FLAGS[l]}
-            {isMobile && <span>{NAMES[l]}</span>}
-          </Link>
-        </li>
-      ))}
-    </ul>
-  );
+  // Desktop: close the list on a click outside it or on Escape.
+  useEffect(() => {
+    if (!open || isMobile) return;
+    const onPointer = (event) => {
+      if (!rootRef.current?.contains(event.target)) setOpen(false);
+    };
+    const onKey = (event) => {
+      if (event.key === "Escape") {
+        setOpen(false);
+        rootRef.current?.querySelector("button")?.focus();
+      }
+    };
+    document.addEventListener("pointerdown", onPointer);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("pointerdown", onPointer);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open, isMobile]);
 
-  if (!isMobile) return list;
-
-  // Mobile: one button with the current flag, which unfolds the list of every
-  // language, so the menu stays on one line however many languages we add.
+  // One button with the current flag, which unfolds the list of every
+  // language (flag + name), so the navbar keeps its room however many
+  // languages we add. Mobile: the list unfolds inside the menu.
+  // Desktop: the list drops down under the navbar.
   return (
-    <div className={styles.mobile}>
+    <div
+      ref={rootRef}
+      className={isMobile ? styles.mobile : `${styles.desktop} ${montserrat.className}`}
+      onBlur={(event) => {
+        if (!isMobile && !event.currentTarget.contains(event.relatedTarget)) setOpen(false);
+      }}
+    >
       <button
         type="button"
         className={styles.toggle}
         aria-expanded={open}
         aria-controls={listId}
         aria-label={LABEL[locale] ?? LABEL.en}
+        title={isMobile ? undefined : NAMES[locale]}
         onClick={() => setOpen(!open)}
       >
         {FLAGS[locale]}
-        <span lang={locale}>{NAMES[locale]}</span>
+        {isMobile && <span lang={locale}>{NAMES[locale]}</span>}
         <svg
           className={`${styles.chevron} ${open ? styles.chevronOpen : ""}`}
           width="14"
@@ -131,7 +129,32 @@ export default function LanguageSwitcher({ variant = "desktop", onNavigate }) {
           <path d="M1 1.5l6 6 6-6" stroke="#fff" strokeWidth="1.6" />
         </svg>
       </button>
-      {list}
+      <ul
+        id={listId}
+        hidden={!open}
+        className={isMobile ? styles.mobileList : styles.desktopList}
+        aria-label={LABEL[locale] ?? LABEL.en}
+      >
+        {routing.locales.map((l) => (
+          <li key={l}>
+            <Link
+              href={{ pathname, query }}
+              locale={l}
+              hrefLang={l}
+              lang={l}
+              aria-current={l === locale ? "true" : undefined}
+              className={`${styles.flag} ${l === locale ? styles.active : ""}`}
+              onClick={() => {
+                setOpen(false);
+                onNavigate?.();
+              }}
+            >
+              {FLAGS[l]}
+              <span>{NAMES[l]}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }
