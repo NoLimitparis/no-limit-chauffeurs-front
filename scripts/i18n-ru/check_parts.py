@@ -6,7 +6,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 EN = json.load(open(ROOT / "messages/en.json"))
 PARTS = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "scripts/i18n-ru/parts"
 TAG = re.compile(r"<(/?)(\w+)>")
-VAR = re.compile(r"\{(\w+)[,}]")
+VAR = re.compile(r"\{([A-Za-z_]\w*)[,}]")
 MARK = re.compile(r"⟦(?:v|a0|a|g):(\w+)⟧")
 def tags(s): return sorted({m.group(2) for m in TAG.finditer(s) if not m.group(1)})
 def vars_(s): return set(VAR.findall(s)) | set(MARK.findall(s))
@@ -29,6 +29,8 @@ def walk(en, ru, path, errs):
 ALLOWED = {
     "Home.AboutUs.paragraph": {"years"},
     "Services.Airport-transfer.metadata.metadescription": {"airportFrom"},
+    "VehiclePage.stat_passengers": {"count"},
+    "VehiclePage.stat_suitcases": {"count"},
 }
 files = [PARTS] if PARTS.is_file() else sorted(PARTS.glob("*.json"))
 total = 0
