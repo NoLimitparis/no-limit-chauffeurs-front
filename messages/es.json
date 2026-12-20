@@ -3089,8 +3089,9 @@
     "regional_notes": "Precios por vehículo, no por persona. Incluyen su chófer privado durante el día y {included} km ({hours} horas × 20 km incluidos por hora){extra}. Si el día se alarga en tiempo o distancia, el tiempo adicional se factura a la tarifa por horas y los kilómetros adicionales a {rates} por km (Clase E / Clase V / Clase S / Range Rover / Maybach). No incluye peajes, aparcamiento, comida del chófer, entradas ni catas.",
     "extra_km": ", más los {km} km adicionales del itinerario indicado",
     "overview_lead": "Precios desde para cada tour del Desembarco y ruta del vino, por vehículo e IVA incluido. Los tours desde París son todo incluido, peajes incluidos; los tours regionales incluyen 20 km por hora.",
-    "dl_en": "Descargar todas las tarifas de los tours (PDF, inglés)",
-    "dl_fr": "Descargar todas las tarifas de los tours (PDF, francés)"
+    "dl_es": "Descargar las tarifas de los tours (PDF, español)",
+    "dl_en": "Descargar las tarifas de los tours (PDF, inglés)",
+    "dl_fr": "Descargar las tarifas de los tours (PDF, francés)"
   },
   "Common": {
     "request_quote": "Solicite su presupuesto personalizado"

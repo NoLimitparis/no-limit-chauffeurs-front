@@ -21,8 +21,8 @@ DDAY = {"normandy-dday-tours", "normandy-tours-from-paris", "private-normandy-to
         "american-cemetery-normandy", "utah-beach", "gold-beach"}
 
 def group(n):
-    # Same as the site: en-GB groups thousands ("1 450" in the PDFs), it-IT does not below 10 000.
-    if lang == "it" and n < 10000:
+    # Same as the site: en-GB groups thousands ("1 450" in the PDFs), it-IT and es-ES do not below 10 000.
+    if lang in ("it", "es") and n < 10000:
         return str(n)
     return f"{n:,}".replace(",", "\u202f")
 
