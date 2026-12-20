@@ -1,0 +1,79 @@
+"""Render a CGV JSON (src/app/lib/legal/cgv-v3-<lang>.json) to a PDF in the style of the official V3 PDFs.
+Usage: python3 build_pdf.py <repo> <lang> <out.pdf> "<footer text>" "<header subtitle>"
+"""
+import base64, html, json, re, sys
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+repo, lang, out, footer, subtitle = sys.argv[1:6]
+repo = Path(repo)
+data = json.loads((repo / f"src/app/lib/legal/cgv-v3-{lang}.json").read_text())
+fonts = repo / "src/app/fonts"
+b64 = lambda p: base64.b64encode(p.read_bytes()).decode()
+logo = b64(repo / "public/logo-conciergerie.svg")
+
+LEAD = re.compile(r"^(\d+\.\d+\.\s[^.]+\.|Servizi in Francia e all’estero\.)(\s|$)")
+
+def para(s):
+    s = s.replace(" €", "\u00a0€").replace(" %", "\u00a0%")
+    e = html.escape(s)
+    if s.startswith("I servizi sono forniti da"):
+        e = e.replace("No Limit Paris SAS", "<strong>No Limit Paris SAS</strong>", 1).replace("«No Limit Chauffeur»", "<strong>«No Limit Chauffeur»</strong>")
+    m = LEAD.match(s)
+    if m:
+        lead = html.escape(m.group(1))
+        e = f"<strong>{lead}</strong>{html.escape(s[len(m.group(1)):])}"
+    return f"<p>{e}</p>"
+
+def block(b):
+    if isinstance(b, str):
+        return para(b)
+    if "list" in b:
+        return "<ul>" + "".join(f"<li>{html.escape(i)}</li>" for i in b["list"]) + "</ul>"
+    head = "".join(f"<th>{html.escape(h)}</th>" for h in b["headers"])
+    rows = "".join("<tr>" + "".join(f"<td>{html.escape(c)}</td>" for c in r) + "</tr>" for r in b["rows"])
+    return f'<table class="c{len(b["headers"])}"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table>'
+
+body = "".join(
+    f'<section><h2>{html.escape(s["title"])}</h2>' + "".join(block(b) for b in s["blocks"]) + "</section>"
+    for s in data["sections"]
+)
+
+doc = f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><style>
+@font-face {{ font-family: Montserrat; src: url(data:font/woff2;base64,{b64(fonts/'Montserrat.woff2')}) format('woff2'); font-weight: 100 900; }}
+@font-face {{ font-family: Noto; src: url(data:font/woff2;base64,{b64(fonts/'NotoSerifDisplay.woff2')}) format('woff2'); font-weight: 100 900; }}
+@page {{ size: A4; margin: 18mm 18mm 20mm 18mm; }}
+body {{ margin: 0; font-family: Montserrat; font-weight: 400; font-size: 9.6pt; line-height: 1.55; color: #1d1d1d; }}
+header {{ background: #000; border-radius: 3px; display: flex; align-items: center; padding: 22px 30px; margin-bottom: 18px; }}
+header img {{ width: 100px; margin-left: 12px; }}
+header .t {{ margin-left: auto; }}
+header h1 {{ font-family: Noto; font-weight: 700; color: #fff; font-size: 20pt; margin: 0 0 4px; white-space: nowrap; line-height: 1.15; }}
+header .v {{ color: #e0a93c; font-size: 9.5pt; }}
+h2 {{ font-family: Noto; font-weight: 700; font-size: 13pt; margin: 18px 0 8px; padding-bottom: 4px; border-bottom: 1px solid #c3c3c3; break-after: avoid; }}
+p {{ margin: 0 0 8px; text-align: justify; }}
+strong {{ font-weight: 700; }}
+ul {{ margin: 0 0 8px; padding-left: 18px; list-style: none; }}
+li {{ position: relative; margin-bottom: 3px; }}
+li::before {{ content: "•"; color: #e0a93c; position: absolute; left: -13px; }}
+table {{ width: 100%; border-collapse: collapse; margin: 4px 0 10px; font-size: 8.8pt; break-inside: avoid; }}
+th {{ background: #111; color: #e0a93c; font-weight: 500; text-align: left; padding: 6px 8px; }}
+td {{ padding: 6px 8px; border-bottom: 1px solid #e3e3e3; vertical-align: top; }}
+tbody tr:nth-child(odd) td {{ background: #faf7f0; }}
+table.c2 td:first-child {{ width: 28%; }}
+</style></head><body>
+<header><img src="data:image/svg+xml;base64,{logo}"><div class="t"><h1>{html.escape(data["title"][0].upper() + data["title"][1:])}</h1><div class="v">{html.escape(subtitle)}</div></div></header>
+{body}
+</body></html>"""
+
+Path(out).with_suffix(".html").write_text(doc)
+foot = f"""<div style="font-family: sans-serif; font-size: 6.5pt; color: #333; width: 100%; margin: 0 18mm; display: flex; justify-content: space-between;">
+<span>{html.escape(footer)}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>"""
+with sync_playwright() as p:
+    b = p.chromium.launch(executable_path="/usr/bin/google-chrome")
+    pg = b.new_page()
+    pg.set_content(doc, wait_until="networkidle")
+    pg.pdf(path=out, format="A4", print_background=True, display_header_footer=True,
+           header_template="<span></span>", footer_template=foot,
+           margin={"top": "18mm", "bottom": "20mm", "left": "18mm", "right": "18mm"})
+    b.close()
+print("ok", out)

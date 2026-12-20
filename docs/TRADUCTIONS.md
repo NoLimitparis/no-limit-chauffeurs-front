@@ -10,7 +10,7 @@ Guide pour ajouter ou maintenir une langue (français fait le 19/12/2026, italie
 | Langues actives | `src/i18n/routing.ts` (`locales`) et `src/app/sitemap.js` (`LOCALES`) |
 | Pays, villes, véhicules | Strapi : une variante par langue (locale) de chaque fiche |
 | Libellés de la page tarifs et des circuits (villes, aéroports, saisons…) | `messages/<langue>.json`, namespace `PricingData` (clé = texte anglais en slug, voir `src/app/lib/i18n/label.js`) |
-| CGV | `src/app/lib/legal/cgv-v3-<langue>.json` (texte juridique repris mot pour mot du PDF officiel, jamais retraduit) |
+| CGV | `src/app/lib/legal/cgv-v3-<langue>.json` : FR = original, mot pour mot du PDF officiel. Chaque nouvelle langue reçoit sa traduction de la version française + son PDF (voir « CGV d’une nouvelle langue ») |
 
 Règle : aucun texte visible écrit en dur dans un composant. Tout passe par `useTranslations` / `getTranslations`.
 
@@ -86,5 +86,14 @@ Cible : les Italiens qui cherchent un chauffeur en Italie (Milan, Rome, lac de C
 - **Variables Strapi** : `{cityName, select, Sardegna {in Sardegna} other {a {cityName}}}` et la forme avec article `{cityName, select, Sardegna {la Sardegna} other {{cityName}}}` ; pays « in {country} » (les 5 sont féminins) ; `{cityAdjective}` = « di Parigi », « del Lago di Como » ; `{localEvent}` à l’infinitif (jamais « ad {localEvent} ») ; `{cityAmbiance}` adjectifs au féminin après « l’atmosfera ». Nom Strapi « Como » (pas « Lago di Como »), « Monaco » pour la principauté.
 - **Adresses** : `/it/prezzi`, `/it/contatti`, `/it/transfer-aeroporto`, `/it/autista-privato`, `/it/ncc-di-lusso`, `/it/autista-a-disposizione`, `/it/auto-matrimonio-con-autista`, `/it/aeroporti/milano-malpensa`, `/it/aeroporti/roma-fiumicino`…, `/it/tour-sbarco-normandia/…`, `/it/tour-del-vino/…`, `/it/tour-in-francia`, `/it/professionisti/…`. Les aéroports gardent le nom de la ville (comme en français) au lieu de `/it/aeroporti/malpensa` du rapport.
 - **Pas encore fait** (demande du rapport) : adresses de villes du type `/it/ncc-milano` et `/it/flotta`. Les slugs Strapi étant communs à toutes les langues, il faudrait une réécriture d’adresses dédiée.
-- **CGV** : pas de texte officiel italien, la page affiche la version anglaise (`lang="en"`). PDF des tarifs : anglais et français seulement.
+- **CGV** : traduites en italien depuis la version française (`cgv-v3-it.json`, PDF `public/legal/no-limit-chauffeur-cgv-v3-2026-12-17-it.pdf`). Côté italien on télécharge le PDF italien et le PDF anglais. PDF des tarifs : anglais et français seulement.
 - **Strapi** : textes italiens des 5 pays, 22 villes et 6 véhicules dans `scripts/i18n-it/it_content.json`, avec les titres Google du rapport (Milan, Rome, Côme, Sardaigne, Italie).
+
+## CGV d’une nouvelle langue (règle de Yann, 20/12/2026)
+
+Pour chaque langue ajoutée, les CGV de la partie de cette langue sont dans cette langue, et la version anglaise reste téléchargeable.
+
+1. Traduire `src/app/lib/legal/cgv-v3-fr.json` (l’original) en `cgv-v3-<langue>.json`, même structure, avec en dernier paragraphe de l’article 16 la phrase « cette version est une traduction… en cas de discordance, la version française prévaut ».
+2. Faire le PDF dans le style des PDF officiels : `python3 scripts/i18n-it/cgv_pdf.py . <langue> public/legal/no-limit-chauffeur-cgv-v3-<date>-<langue>.pdf "<pied de page>" "<sous-titre de l’en-tête>"` (Playwright + Google Chrome). Relire le PDF page par page.
+3. Ajouter la langue dans `translations` de `src/app/lib/legal/cgv-version.json` (nom du fichier + `sha256sum`), et le JSON dans `byLocale` de la page CGV.
+4. Messages de la langue : `SalesTerms.download` / `ContactPage.cgv.download` = PDF de la langue, `download_original` = PDF anglais (ordre donné par `src/app/lib/legal/cgvDownloads.js`).
