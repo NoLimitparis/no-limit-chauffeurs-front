@@ -71,6 +71,7 @@ Tout est fusionné dans main (dernier commit du guide : bf7be49). Le déploiemen
 - Les cartes pays sous la section « sécurité » remontent de 300 px : la marge sous le texte est gérée par `.cardsBelow` dans `safety.module.css`.
 - Les textes alternatifs des photos Strapi sont communs à toutes les langues : traduits à la volée dans `src/app/lib/fleet/vehicle-pages.js`.
 - Sélecteur de langue : `src/app/components/layout/LanguageSwitcher.jsx` (drapeaux en SVG, lit `routing.locales`). Pour une nouvelle langue, ajouter son drapeau et son nom dans `FLAGS` et `NAMES`.
+- Formulaire de contact, champ téléphone : `src/app/components/contactPage/PhoneInput.jsx`. L'indicatif proposé d'abord suit la langue de la page (`LOCALE_COUNTRY` : fr → +33, it → +39, es → +34, pt → +55 Brésil, de → +49, nl → +31). Pour une nouvelle langue, y ajouter son pays.
 
 ## Italien (19/12/2026, rapport « Mission SEO – Version italienne »)
 
