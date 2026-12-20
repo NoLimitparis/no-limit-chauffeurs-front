@@ -3082,6 +3082,7 @@
   "TourPricing": {
     "title_tour": "Prezzi del tour",
     "title_overview": "Tariffe dei tour privati",
+    "card_from": "Da <strong>{price}</strong> per veicolo, IVA inclusa",
     "lead": "Da <strong>{price}</strong> in Classe E, per veicolo, IVA inclusa",
     "route": "Partenza e ritorno: {departure} · circa {km} km andata e ritorno · circa {hours} ore",
     "fixed_notes": "Prezzo tutto compreso per veicolo, non a persona: il vostro autista privato per circa {hours} ore, carburante, pedaggi autostradali e i {km} km dell’itinerario. Se la giornata si allunga nel tempo o nei chilometri, il tempo extra è fatturato alla tariffa oraria e i chilometri extra a {rates} al km (Classe E / Classe V / Classe S / Range Rover / Maybach). Parcheggi, pasto dell’autista, ingressi e degustazioni non sono inclusi.",

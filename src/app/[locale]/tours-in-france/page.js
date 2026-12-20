@@ -12,6 +12,8 @@ import styles from "@/app/components/tours/tours.module.css";
 import { getTraduction } from "@/app/lib/tours/copywriting-tours";
 import { getLocale, getTranslations } from "next-intl/server";
 import TourPricing from "@/app/components/tours/TourPricing";
+import { tourPrices } from "@/app/lib/pricing/tours";
+import { euroFor } from "@/app/lib/i18n/label";
 
 export const revalidate = 3600;
 
@@ -32,6 +34,13 @@ export async function generateMetadata() {
 export default async function ToursPage() {
   const t = await getTranslations("ToursOverview");
   const traduction = getTraduction(t);
+  const tp = await getTranslations("TourPricing");
+  const euro = euroFor(await getLocale());
+  // Starting price (E-Class) shown on each card, from the same grid as the tour pages.
+  const priceFor = (slug) => {
+    const tour = tourPrices(slug);
+    return tour ? tp.rich("card_from", { price: euro(tour.prices[0].price), strong: (c) => <strong>{c}</strong> }) : null;
+  };
   const jsonLd = await toursOverviewJsonLd();
 
   return (
@@ -46,14 +55,14 @@ export default async function ToursPage() {
             <DdayParagraph title={traduction.Wine.title} paragraph={traduction.Wine.paragraph}
               className={styles.categoryTitle} titleWidth={1040} />
             <div className={styles.grid}>
-              {traduction.Wine.cards.map((card) => <TourCard key={card.slug} {...card} />)}
+              {traduction.Wine.cards.map((card) => <TourCard key={card.slug} {...card} price={priceFor(card.slug)} />)}
             </div>
           </section>
           <section id="dday-tours" className={styles.category}>
             <DdayParagraph title={traduction.Dday.title} paragraph={traduction.Dday.paragraph}
               className={styles.categoryTitle} titleWidth={1040} />
             <div className={styles.grid}>
-              {traduction.Dday.cards.map((card) => <TourCard key={card.slug} {...card} />)}
+              {traduction.Dday.cards.map((card) => <TourCard key={card.slug} {...card} price={priceFor(card.slug)} />)}
             </div>
           </section>
         </div>
