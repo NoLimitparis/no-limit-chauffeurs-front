@@ -270,6 +270,8 @@
     }
   },
   "ContactPage": {
+    "prefill_title": "La vostra tariffa:",
+    "prefill_hourly": "Autista a disposizione a {city} · {vehicle} · {hours} h · {price} IVA inclusa · {km} km inclusi",
     "metadata": {
       "title": "Prenotate il vostro autista privato – No Limit Chauffeur",
       "description": "Richiedete un preventivo per autista privato, transfer aeroporto o autista a disposizione a Milano, Roma, Parigi e in Europa. Risposta rapida via e-mail o WhatsApp."
@@ -3097,5 +3099,23 @@
   },
   "Common": {
     "request_quote": "Richiedete un preventivo"
+  },
+  "HourlyCalculator": {
+    "title": "Calcolate la vostra tariffa",
+    "lead": "Autista a disposizione a {city}: scegliete l’auto e la durata, il prezzo appare subito.",
+    "step_vehicle": "1. La vostra auto",
+    "step_hours": "2. Durata",
+    "per_hour": "{rate} / ora",
+    "hours": "{hours} h",
+    "less": "Un’ora in meno",
+    "more": "Un’ora in più",
+    "minimum": "Minimo {hours} ore per questa auto",
+    "total_label": "Il vostro prezzo, IVA inclusa",
+    "summary": "{vehicle} con autista a {city}, per {hours} ore",
+    "included_km": "{km} km inclusi",
+    "extra_km": "Chilometro extra: {rate}",
+    "vat": "IVA {rate} inclusa, prezzo per auto e non a persona",
+    "cta": "Prenota a questa tariffa",
+    "notes": "I chilometri vengono rilevati dal contachilometri all’inizio e alla fine del servizio. Tempo extra: 15 minuti di tolleranza, poi addebito per ogni mezz’ora iniziata, a metà della tariffa oraria."
   }
 }

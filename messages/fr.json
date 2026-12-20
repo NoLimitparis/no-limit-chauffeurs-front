@@ -270,6 +270,8 @@
     }
   },
   "ContactPage": {
+    "prefill_title": "Votre tarif :",
+    "prefill_hourly": "Chauffeur à l’heure à {city} · {vehicle} · {hours} h · {price} TVA incluse · {km} km inclus",
     "metadata": {"title": "Contact et devis chauffeur privé | No Limit Chauffeur", "description": "Demandez votre devis personnalisé pour un chauffeur privé, un transfert aéroport ou une mise à disposition à Paris et en Europe. Réponse rapide par e-mail ou WhatsApp."},
     "title": "Nous contacter",
     "label_firstname": "Nom complet*",
@@ -3094,5 +3096,23 @@
   },
   "Common": {
     "request_quote": "Demander un devis sur mesure"
+  },
+  "HourlyCalculator": {
+    "title": "Calculez votre tarif",
+    "lead": "Chauffeur à l’heure à {city} : choisissez la voiture et la durée, votre prix s’affiche aussitôt.",
+    "step_vehicle": "1. Votre voiture",
+    "step_hours": "2. Durée",
+    "per_hour": "{rate} / heure",
+    "hours": "{hours} h",
+    "less": "Une heure de moins",
+    "more": "Une heure de plus",
+    "minimum": "Minimum {hours} heures pour cette voiture",
+    "total_label": "Votre prix, TVA incluse",
+    "summary": "{vehicle} avec chauffeur à {city}, pendant {hours} heures",
+    "included_km": "{km} km inclus",
+    "extra_km": "Kilomètre supplémentaire : {rate}",
+    "vat": "TVA {rate} incluse, prix par voiture et non par personne",
+    "cta": "Réserver à ce tarif",
+    "notes": "Le kilométrage est relevé au compteur au début et à la fin de la prestation. Dépassement : 15 minutes de tolérance, puis facturation par tranche de 30 minutes entamée, à la moitié du tarif horaire."
   }
 }

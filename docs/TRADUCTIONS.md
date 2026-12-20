@@ -170,3 +170,9 @@ Comme les CGV : sur chaque circuit et sur la page des tours, la partie d’une l
 3. Ajouter le fichier dans `TOURS_RATES_PDF` (`src/app/lib/pricing/tours.js`) ; l’ordre des liens est donné par `toursRatesDownloads`.
 4. Messages de la langue : `TourPricing.dl_<langue>` et `TourPricing.dl_en`.
 5. Quand les prix des tours changent : régénérer le PDF de chaque langue (les PDF anglais et français d’origine ont été faits à la main dans le même style).
+
+## Calculateur de prix « chauffeur à l’heure » (essai sur Paris, 20/12/2026)
+- Composant `src/app/components/pricing/HourlyCalculator.jsx`, calculs dans `src/app/lib/pricing/hourly.js` : prix = heures × tarif horaire de la grille (`rates.js`), km inclus = heures × 20. Aucun prix écrit à la main.
+- Placé juste sous la flotte et son bouton « Découvrir nos tarifs » (choix de Yann, 20/12). Affiché sur la page générale chauffeur à l’heure (tarifs de Paris) et sur la page ville listée dans `CALCULATOR_CITIES` (`src/app/[locale]/[country]/[city]/services/hourly-chauffeur/page.js`) : pour l’instant `city-paris`. Autre ville = ajouter une ligne (slug Strapi → nom de la ville dans `rates.js`).
+- Bouton « Réserver à ce tarif » → `/contact?service=hourly&city=Paris&vehicle=e-class&hours=10` : le formulaire se pré-remplit (service, véhicule, récapitulatif), le prix est recalculé depuis la grille.
+- Nouvelle langue : traduire l’espace de messages `HourlyCalculator` et les clés `ContactPage.prefill_title` / `ContactPage.prefill_hourly`.

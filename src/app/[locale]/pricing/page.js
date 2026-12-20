@@ -26,8 +26,7 @@ export async function generateMetadata() {
 }
 
 export default async function PricingPage() {
-  const locale = await getLocale();
-  const [jsonLd, heroImages] = await Promise.all([pricingJsonLd(), getCityHeroImages(locale)]);
+  const [jsonLd, heroImages] = await Promise.all([pricingJsonLd(), getCityHeroImages()]);
 
   return (
     <>

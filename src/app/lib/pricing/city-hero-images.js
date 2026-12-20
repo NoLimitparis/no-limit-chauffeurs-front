@@ -1,12 +1,15 @@
 // Hero images of the cities, from Strapi, keyed by normalized city name
-// ("Megève" → "megeve"). The pricing grid and Strapi use the same names.
+// ("Megève" → "megeve"). The pricing grid (rates.js) names cities in English,
+// so the names are always read from the English entries: a translated name
+// ("Genève", "Barcelone", "Côme"…) would never match and the city would show
+// no photo. The photo itself is the same in every language.
 export const cityKey = (name = "") =>
   name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim().toLowerCase();
 
-export async function getCityHeroImages(locale) {
+export async function getCityHeroImages() {
   const base = process.env.NEXT_PUBLIC_API_URL ?? "https://wise-treasure-6a6758646d.strapiapp.com";
   const query =
-    `locale=${locale}&fields[0]=nom_ville` +
+    "locale=en&fields[0]=nom_ville" +
     "&populate[image_hero][fields][0]=url&populate[image_hero][fields][1]=formats" +
     "&pagination[pageSize]=100";
   try {
