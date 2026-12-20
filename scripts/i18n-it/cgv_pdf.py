@@ -13,15 +13,15 @@ b64 = lambda p: base64.b64encode(p.read_bytes()).decode()
 logo = b64(repo / "public/logo-conciergerie.svg")
 
 # Per-language bits: the bold lead-in of article 2 and the opening sentence of article 1.
-ABROAD = {"it": "Servizi in Francia e all’estero", "es": "Servicios en Francia y en el extranjero"}
-OPENING = {"it": "I servizi sono forniti da", "es": "Los servicios son prestados por"}
+ABROAD = {"it": "Servizi in Francia e all’estero", "es": "Servicios en Francia y en el extranjero", "pt": "Serviços na França e no exterior"}
+OPENING = {"it": "I servizi sono forniti da", "es": "Los servicios son prestados por", "pt": "Os serviços são prestados pela"}
 LEAD = re.compile(r"^(\d+\.\d+\.\s[^.]+\.|" + re.escape(ABROAD[lang]) + r"\.)(\s|$)")
 
 def para(s):
     s = s.replace(" €", "\u00a0€").replace(" %", "\u00a0%")
     e = html.escape(s)
     if s.startswith(OPENING[lang]):
-        e = e.replace("No Limit Paris SAS", "<strong>No Limit Paris SAS</strong>", 1).replace("«No Limit Chauffeur»", "<strong>«No Limit Chauffeur»</strong>")
+        e = e.replace("No Limit Paris SAS", "<strong>No Limit Paris SAS</strong>", 1).replace("«No Limit Chauffeur»", "<strong>«No Limit Chauffeur»</strong>").replace("“No Limit Chauffeur”", "<strong>“No Limit Chauffeur”</strong>")
     m = LEAD.match(s)
     if m:
         lead = html.escape(m.group(1))

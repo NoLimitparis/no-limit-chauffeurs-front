@@ -11,6 +11,7 @@ import { privateTours } from "@/app/lib/tours/navigation";
 import DesktopServicesMenu from "./DesktopServicesMenu";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { Suspense } from "react";
+import { whatsappHref } from "@/app/lib/contact/whatsapp";
 
 export default function Navbar() {
   const t = useTranslations("Home.Navbar");
@@ -138,7 +139,7 @@ export default function Navbar() {
           <div className={styles.overlay}></div>
           <Link href={"/contact"}>{t("contact_button")}</Link>
         </div>
-        <Link href={"https://wa.link/capvtd"} target="_blank">
+        <Link href={whatsappHref(locale)} target="_blank">
           <Image
             src={"/navbar/whatsapp-green.svg"}
             width={45}

@@ -25,9 +25,9 @@ const lowestCity = (countryId, cityName, column) => {
 const lowestTour = (slug) =>
   Math.min(...tourPrices(slug).prices.map((p) => p.price));
 
-// French: "1 450 €"; Italian: "1450 €"; English: "€1,450".
+// French: "1 450 €"; Italian: "1450 €"; Portuguese (Brazil): "€ 1.450"; English: "€1,450".
 export function formatPrice(value, locale) {
-  return new Intl.NumberFormat({ fr: "fr-FR", it: "it-IT", es: "es-ES" }[locale] ?? "en-GB", {
+  return new Intl.NumberFormat({ fr: "fr-FR", it: "it-IT", es: "es-ES", pt: "pt-BR" }[locale] ?? "en-GB", {
     style: "currency",
     currency: "EUR",
     maximumFractionDigits: 0,

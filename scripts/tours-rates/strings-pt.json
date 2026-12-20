@@ -1,0 +1,42 @@
+{
+  "lang": "pt",
+  "number_locale": "pt-BR",
+  "euro_after": false,
+  "title": "Passeios privativos",
+  "subtitle": "Dia D na Normandia · Vinhos da França · Preços em 17 dez. 2026",
+  "intro": "Passeios privativos de um dia com o seu motorista e um carro de luxo, no seu ritmo e com o seu roteiro. Preços por veículo (não por pessoa), <strong>valores “a partir de”, impostos incluídos</strong>, para o roteiro, a duração e a quilometragem indicados.",
+  "sections": { "dday": "Desembarque na Normandia e praias do Dia D", "wine": "Rotas do vinho" },
+  "columns": ["Passeio", "Saída", "Duração", "Classe E", "Classe V", "Classe S", "Range Rover", "Maybach"],
+  "hours": "{h} h",
+  "tours": {
+    "normandy-dday-tours": ["Praias do Dia D", "Omaha Beach, Pointe du Hoc, cemitério americano"],
+    "normandy-tours-from-paris": ["Normandia saindo de Paris", "Dia inteiro nas praias do desembarque"],
+    "private-normandy-tours": ["Passeios privativos na Normandia", "Roteiro sob medida, do seu jeito"],
+    "omaha-beach": ["Omaha Beach", "Omaha Beach, Pointe du Hoc, Colleville"],
+    "american-cemetery-normandy": ["Cemitério americano", "Cemitério americano, Colleville-sur-Mer"],
+    "utah-beach": ["Utah Beach", "Museu do Desembarque de Utah Beach, Sainte-Mère-Église"],
+    "gold-beach": ["Gold Beach", "Arromanches, Longues-sur-Mer, Bayeux"],
+    "champagne": ["Champagne", "Reims, Épernay"],
+    "loire-valley": ["Vale do Loire", "Castelos e vinhedos"],
+    "normandy": ["Normandia", "Pays d’Auge, sidra e Calvados"],
+    "burgundy": ["Borgonha", "Côte de Nuits, Côte de Beaune"],
+    "bordeaux": ["Bordeaux", "Médoc, Saint-Émilion"],
+    "alsace": ["Alsácia", "Rota dos Vinhos da Alsácia"],
+    "beaujolais": ["Beaujolais", "Os 10 crus, Pierres Dorées"],
+    "rhone-valley": ["Vale do Ródano", "De Côte-Rôtie a Châteauneuf-du-Pape"],
+    "provence": ["Provence", "Propriedades de rosé da Provence"],
+    "languedoc": ["Languedoc", "Minervois, Pic Saint-Loup, Picpoul"]
+  },
+  "notes_left": [
+    ["Incluído:", "motorista particular e veículo pela duração indicada, busca e retorno no seu endereço, combustível e quilometragem indicada. Os passeios saindo de Paris são tudo incluído: pedágios incluídos."],
+    ["Não incluído:", "pedágios dos passeios regionais, estacionamento, refeição do motorista, ingressos de museus, visitas guiadas e degustações. Podemos reservá-los para você."],
+    ["Tempo adicional:", "cobrado pela tarifa por hora do veículo, por meia hora iniciada, após 15 minutos de tolerância. Quilômetros adicionais: de {km_min} (Classe E) a {km_max} (Maybach) por km."]
+  ],
+  "notes_right": [
+    ["Acréscimos:", "+20% aos domingos e feriados, e na alta temporada nas regiões em questão. Grandes eventos (ex.: comemorações de 6 de junho): sob orçamento."],
+    ["Saída:", "os passeios “Paris” saem do seu endereço em Paris e voltam a ele. Os passeios regionais saem da cidade indicada; é possível acrescentar um transfer a partir de Paris, de uma estação ou de um aeroporto."],
+    ["Reserva:", "todos os passeios são personalizáveis e seguem as nossas condições gerais de venda, disponíveis em nolimitchauffeur.com. Guias de turismo credenciados sob pedido."]
+  ],
+  "footer_left": "Motorista particular em Paris desde 2008",
+  "footer_right": "nolimitchauffeur.com · contact@nls.cab"
+}

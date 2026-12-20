@@ -42,11 +42,20 @@ const FLAGS = {
       <rect width="3" height="1" y="0.5" fill="#F1BF00" />
     </svg>
   ),
+  // Portuguese: the site's Portuguese is written for Brazil, so the flag is Brazil's.
+  pt: (
+    <svg viewBox="0 0 3 2" aria-hidden="true">
+      <rect width="3" height="2" fill="#009C3B" />
+      <path d="M1.5,0.17 L2.78,1 L1.5,1.83 L0.22,1 z" fill="#FFDF00" />
+      <circle cx="1.5" cy="1" r="0.5" fill="#002776" />
+      <path d="M1.03,0.86 Q1.55,0.74 1.98,1.1" stroke="#fff" strokeWidth="0.09" fill="none" />
+    </svg>
+  ),
 };
 
 // Nom de chaque langue écrit dans cette langue (convention des sélecteurs).
-const NAMES = { en: "English", fr: "Français", it: "Italiano", es: "Español" };
-const LABEL = { en: "Choose language", fr: "Choisir la langue", it: "Scegli la lingua", es: "Elegir idioma" };
+const NAMES = { en: "English", fr: "Français", it: "Italiano", es: "Español", pt: "Português" };
+const LABEL = { en: "Choose language", fr: "Choisir la langue", it: "Scegli la lingua", es: "Elegir idioma", pt: "Escolher idioma" };
 
 export default function LanguageSwitcher({ variant = "desktop", onNavigate }) {
   const locale = useLocale();
