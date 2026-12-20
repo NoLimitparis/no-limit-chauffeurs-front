@@ -308,8 +308,8 @@
     "cgv": {
       "accept": "He leído y acepto las Condiciones generales de venta.",
       "view": "Leer las condiciones de venta",
-      "download": "Descargar el PDF (inglés)",
-      "download_original": "Descargar el PDF original (francés)"
+      "download": "Descargar el PDF (español)",
+      "download_original": "Descargar el PDF (inglés)"
     },
     "Errors": {
       "required_date": "La fecha es obligatoria",
@@ -780,9 +780,9 @@
       "title": "Condiciones generales de venta | No Limit Chauffeur",
       "description": "Consulte las condiciones generales de venta de No Limit Chauffeur: versión 3 del 9 de diciembre de 2026, actualizada el 17 de diciembre de 2026."
     },
-    "download": "Descargar el PDF (inglés)",
-    "download_original": "Descargar el PDF original (francés)",
-    "translation": "Traducción al inglés"
+    "download": "Descargar el PDF (español)",
+    "download_original": "Descargar el PDF (inglés)",
+    "translation": "Traducción al español (en caso de discrepancia prevalece el texto original francés)"
   },
   "TermsAndConditions": {
     "metadata": {
@@ -3082,6 +3082,7 @@
   "TourPricing": {
     "title_tour": "Precios del tour",
     "title_overview": "Tarifas de los tours privados",
+    "card_from": "Desde <strong>{price}</strong> por vehículo, IVA incluido",
     "lead": "Desde <strong>{price}</strong> en Clase E, por vehículo, IVA incluido",
     "route": "Salida y regreso: {departure} · unos {km} km ida y vuelta · unas {hours} horas",
     "fixed_notes": "Precio todo incluido por vehículo, no por persona: su chófer privado durante unas {hours} horas, combustible, peajes y los {km} km del itinerario. Si el día se alarga en tiempo o distancia, el tiempo adicional se factura a la tarifa por horas y los kilómetros adicionales a {rates} por km (Clase E / Clase V / Clase S / Range Rover / Maybach). No incluye aparcamiento, comida del chófer, entradas ni catas.",

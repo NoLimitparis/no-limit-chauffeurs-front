@@ -1,0 +1,269 @@
+{
+  "title": "Condiciones generales de venta",
+  "version": "V3",
+  "effectiveDate": "2026-12-17",
+  "versionLabel": "Versión 3 · 9 de diciembre de 2026 · actualizada el 17 de diciembre de 2026",
+  "sections": [
+    {
+      "title": "Artículo 1 – Identificación del prestador",
+      "blocks": [
+        "Los servicios son prestados por No Limit Paris SAS, que opera con el nombre comercial «No Limit Chauffeur»:",
+        {
+          "headers": [
+            "Información",
+            "Detalle"
+          ],
+          "rows": [
+            [
+              "Forma y capital",
+              "Société par actions simplifiée (SAS, sociedad por acciones simplificada de derecho francés) con un capital social de 15.000 €"
+            ],
+            [
+              "Domicilio social",
+              "5 rue Guy de Maupassant, 75016 París, Francia"
+            ],
+            [
+              "RCS (Registro Mercantil)",
+              "Paris 848 231 726"
+            ],
+            [
+              "SIRET",
+              "848 231 726 00029"
+            ],
+            [
+              "Registro de operadores VTC (vehículo de turismo con conductor)",
+              "N.º EVTC075240533 (inscripción válida hasta el 6 de mayo de 2029)"
+            ],
+            [
+              "NIF-IVA intracomunitario",
+              "FR03848231726"
+            ],
+            [
+              "Seguro",
+              "Responsabilidad civil profesional: AXA France IARD, a través de Aon France, póliza n.º 10893885504/UBER226537"
+            ],
+            [
+              "Contacto",
+              "contact@nls.cab · WhatsApp +33 6 68 36 54 18 · nolimitchauffeur.com"
+            ]
+          ]
+        },
+        "En las presentes condiciones, No Limit Paris SAS se denomina «No Limit Chauffeur» y la persona que efectúa la reserva, «el Cliente». Las personas transportadas son «los Pasajeros»."
+      ]
+    },
+    {
+      "title": "Artículo 2 – Ámbito de aplicación",
+      "blocks": [
+        "Las presentes condiciones generales de venta (CGV) se aplican a toda reserva de transporte de personas con conductor realizada con No Limit Chauffeur, sea cual sea el canal de reserva. Se comunican al Cliente antes de su reserva, y la reserva implica su aceptación.",
+        "Para los servicios a disposición de larga duración, las bodas, los eventos y los Clientes profesionales con contrato marco, puede firmarse un contrato de servicio específico, que prevalece entonces sobre las presentes CGV. Las condiciones generales de compra del Cliente no se aplican, salvo acuerdo escrito de No Limit Chauffeur.",
+        "Servicios en Francia y en el extranjero. Las presentes CGV se aplican a todos los servicios reservados con No Limit Chauffeur, tanto en Francia como en el extranjero, incluso cuando los ejecuta un chófer colaborador (artículo 3). Al Cliente nunca se le aplican las tarifas o normas propias de un colaborador: solo dan fe el precio confirmado y las presentes CGV.",
+        "El chófer, sea empleado de No Limit Chauffeur o colaborador, no solicita ningún pago directamente al Cliente."
+      ]
+    },
+    {
+      "title": "Artículo 3 – Servicios",
+      "blocks": [
+        "No Limit Chauffeur ofrece, con vehículos de alta gama (categorías Berlina, Van y Prestige):",
+        {
+          "list": [
+            "el traslado a o desde aeropuerto, estación, hotel o cualquier dirección, a precio cerrado (artículo 6);",
+            "la puesta a disposición de un vehículo con chófer por horas, por media jornada o por jornada (artículo 7);",
+            "los servicios complementarios: recepción con cartel nominativo, ayuda con el equipaje, sillas infantiles, conserjería. Para la conserjería, No Limit Chauffeur reserva por cuenta del Cliente y no responde de la ejecución por parte del tercero correspondiente."
+          ]
+        },
+        "El modelo de vehículo indicado en el presupuesto es orientativo, salvo mención «modelo garantizado». En caso de avería o falta de disponibilidad, No Limit Chauffeur proporciona un vehículo de categoría equivalente o superior, sin coste adicional. Puede confiar un servicio a un operador VTC colaborador, inscrito y asegurado, y sigue siendo responsable de su correcta ejecución."
+      ]
+    },
+    {
+      "title": "Artículo 4 – Reserva",
+      "blocks": [
+        "4.1. Canales. Todo servicio requiere una reserva previa, conforme a la normativa francesa sobre VTC. La reserva puede hacerse 24 h/24 y 7 días/7 por correo electrónico a contact@nls.cab, por WhatsApp al +33 6 68 36 54 18 o en el sitio nolimitchauffeur.com, al menos 2 horas antes del inicio del servicio.",
+        "4.2. Información que debe facilitarse. El Cliente indica: fecha, hora y direcciones exactas; número de vuelo o de tren; número de Pasajeros y edad de los niños; número y tamaño del equipaje; nombre y teléfono del Pasajero principal; tipo de servicio. El precio se fija a partir de esta información, que queda bajo la responsabilidad del Cliente.",
+        "4.3. Confirmación. La reserva es firme cuando No Limit Chauffeur envía una confirmación escrita (orden de pedido) y recibe el pago previsto en el artículo 5.3. A más tardar la víspera, el Cliente recibe el nombre y el teléfono del chófer y la matrícula del vehículo. Un presupuesto es válido durante 15 días.",
+        "4.4. Sin derecho de desistimiento. Al tratarse de un servicio de transporte de pasajeros en una fecha determinada, el Cliente consumidor no dispone del derecho de desistimiento de 14 días (artículos L. 221-2 y L. 221-28 del Código de Consumo francés). Solo se aplican las condiciones de cancelación del artículo 9."
+      ]
+    },
+    {
+      "title": "Artículo 5 – Precio y pago",
+      "blocks": [
+        "5.1. Precio. Los precios se indican en euros, impuestos incluidos (IVA incluido). Salvo indicación contraria, incluyen el vehículo, el chófer, el combustible, los peajes y el seguro. Los suplementos previstos en los artículos 6 y 7 se facturan al final del servicio.",
+        "5.2. Recargos. Se aplica un recargo del 20 % a los servicios nocturnos (22 h – 6 h), los domingos y los días festivos, así como un 20 % en temporada alta, si se indica en el presupuesto. Estos recargos no son acumulables: un mismo servicio tiene un recargo máximo del 20 %.",
+        "5.3. Calendario de pagos.",
+        {
+          "list": [
+            "Traslado: pago íntegro al reservar.",
+            "Puesta a disposición: anticipo del 50 % al reservar y saldo a más tardar 48 horas antes del servicio. Si la reserva se realiza menos de 7 días antes, se abona la totalidad al reservar.",
+            "Suplementos (espera, exceso de horario, kilómetros, gastos adicionales del artículo 5.7): mediante factura de ajuste, pagadera en 8 días."
+          ]
+        },
+        "Las cantidades abonadas al reservar son un anticipo: se imputan a los gastos de cancelación del artículo 9, sin sumarse a ellos.",
+        "5.4. Medios de pago. Transferencia bancaria, tarjeta bancaria (enlace de pago seguro o terminal a bordo) o efectivo dentro de los límites legales franceses: 1.000 € para un Cliente con domicilio fiscal en Francia y 15.000 € para un particular con domicilio fiscal en el extranjero. Los pagos mediante enlace de pago están sujetos a unos gastos de gestión del 4 %, indicados en el presupuesto. No se factura ningún otro gasto en función del medio de pago.",
+        "5.5. Retraso en el pago. Para un Cliente profesional, toda cantidad impagada a su vencimiento devenga intereses de demora al tipo del BCE incrementado en 10 puntos, más una indemnización fija por gastos de cobro de 40 € (artículos L. 441-10 y D. 441-5 del Código de Comercio francés). Para un Cliente consumidor, los intereses al tipo legal se devengan tras un requerimiento de pago.",
+        "5.6. Tarjeta bancaria como garantía. No Limit Chauffeur puede pedir al Cliente, al reservar, que registre una tarjeta bancaria como garantía, en particular para una puesta a disposición o un Cliente residente fuera de Francia. La tarjeta la registra un proveedor de pago seguro; ni No Limit Chauffeur ni el chófer conservan su número. Sirve únicamente para abonar los suplementos previstos en las presentes CGV (espera, exceso de horario, kilómetros, limpieza, daños justificados). El Cliente recibe el detalle de las cantidades antes de su cargo, en las condiciones del artículo 6.8. Si el Cliente no desea facilitar una garantía, No Limit Chauffeur puede pedirle en su lugar que abone por adelantado una provisión para suplementos, cuyo excedente se le reembolsa.",
+        "5.7. Gastos adicionales. Los gastos efectuados durante el servicio a petición del Cliente o por su cuenta se añaden al precio: estacionamiento y aparcamientos de pago durante una puesta a disposición o en paradas solicitadas por el Cliente, gastos de acceso a un recinto o evento, ferri o lanzadera, peajes y tasas locales no previstos en el presupuesto, así como cualquier compra o adelanto de gastos solicitado por el Cliente (entradas de museo o espectáculo, compras corrientes, etc.). No Limit Chauffeur y sus chóferes pueden negarse a adelantar gastos. Se facturan a su coste real, sin recargo, previa presentación de justificante (tique o recibo), junto con el detalle de los suplementos (artículo 6.8). El estacionamiento necesario para la recepción con cartel en un traslado sigue incluido (artículo 6.6)."
+      ]
+    },
+    {
+      "title": "Artículo 6 – Traslado a o desde aeropuerto, estación y cualquier dirección",
+      "blocks": [
+        "6.1. Precio cerrado. El precio de un traslado es cerrado. No varía según el tráfico, salvo parada, desvío o cambio de dirección solicitado por el Cliente.",
+        "6.2. Seguimiento del vuelo o del tren. No Limit Chauffeur sigue la hora de llegada real del vuelo o del tren indicado por el Cliente y ajusta la hora de recogida sin coste. Si el número es erróneo o no se ha comunicado, la espera empieza a contar desde la hora reservada.",
+        "6.3. Espera incluida.",
+        {
+          "headers": [
+            "Lugar de recogida",
+            "Espera incluida"
+          ],
+          "rows": [
+            [
+              "Aeropuerto",
+              "60 minutos después del aterrizaje real"
+            ],
+            [
+              "Estación",
+              "30 minutos después de la llegada real del tren"
+            ],
+            [
+              "Cualquier otra dirección",
+              "15 minutos después de la hora acordada"
+            ]
+          ]
+        },
+        "Más allá, la espera se factura a 60 € IVA incluido por hora en Berlina y Van (Clase E, Clase V) y a 90 € IVA incluido por hora en Prestige (Clase S, Range Rover, Maybach), por fracción de 15 minutos iniciada.",
+        "La espera incluida empieza a la hora de aterrizaje o de llegada real, o a la hora de recogida reservada si esta es posterior. La llegada del chófer antes de esa hora nunca se factura. La duración del trayecto está incluida en el precio cerrado (artículo 6.1) y no constituye espera.",
+        "6.4. Pasajero no presentado (no-show). Si el Pasajero no se presenta al final de la espera incluida, el chófer le llama al menos dos veces, le escribe por WhatsApp y toma una foto fechada de su presencia en el punto de encuentro. Si no obtiene respuesta, puede marcharse. El servicio se abona entonces en su totalidad (artículo 9.2).",
+        "6.5. Vuelo cancelado o desviado. El Cliente avisa a No Limit Chauffeur en cuanto conoce la cancelación o el desvío de su vuelo. Si el chófer aún no ha salido hacia el aeropuerto, el servicio se aplaza sin coste, según disponibilidad. Si el chófer ya ha salido o está en el lugar, el servicio se abona en su totalidad, como un no-show (artículo 9.2).",
+        "6.6. Estacionamiento. La recepción con cartel nominativo y el estacionamiento en el aeropuerto o la estación necesario para esa recepción están incluidos en el precio del traslado.",
+        "6.7. Salida hacia un aeropuerto o una estación. El Cliente elige una hora de recogida que le permita llegar al menos 2 horas antes de un vuelo europeo y 3 horas antes de un vuelo internacional. No Limit Chauffeur no responde de un vuelo o un tren perdido por una hora de salida demasiado tardía elegida por el Cliente o por un retraso debido al tráfico. En caso de culpa del chófer, su responsabilidad frente a un Cliente profesional se limita al precio del servicio.",
+        "6.8. Justificación de los suplementos. Todo suplemento (espera, exceso de horario, parada, kilómetros) lo factura únicamente No Limit Chauffeur, sobre la base de elementos verificables: hora de aterrizaje real del vuelo, hora de llegada del chófer y hora de recogida con registro horario (mensaje de WhatsApp, foto). El detalle se envía al Cliente en las 48 horas siguientes al servicio. Un suplemento no justificado de este modo no es exigible."
+      ]
+    },
+    {
+      "title": "Artículo 7 – Puesta a disposición",
+      "blocks": [
+        "7.1. Duración. La puesta a disposición se factura por una duración mínima que depende de la categoría del vehículo. Esta duración figura en las tarifas publicadas en nolimitchauffeur.com y se recuerda en el presupuesto. Se cuenta desde la hora de recogida acordada hasta la última parada.",
+        "7.2. Exceso de horario. El final de la puesta a disposición es la hora de fin indicada en la orden de pedido. El Cliente dispone de un margen de 15 minutos, sin coste. Más allá, el tiempo adicional se factura por fracción de 30 minutos iniciada, a un precio que depende de la categoría del vehículo y de la ciudad: cada fracción cuesta la mitad de la tarifa por hora indicada en las tarifas (por ejemplo, en París, 45,00 € en Clase E y 155 € en Maybach), y el margen deja entonces de ser gratuito. En cuanto se supera el final previsto, el chófer informa al Cliente en el grupo de WhatsApp; el tiempo adicional se justifica en las condiciones del artículo 6.8.",
+        {
+          "headers": [
+            "Fin previsto",
+            "Fin real",
+            "Tiempo facturado de más"
+          ],
+          "rows": [
+            [
+              "19:00",
+              "19:15",
+              "Nada (margen)"
+            ],
+            [
+              "19:00",
+              "19:20",
+              "30 minutos"
+            ],
+            [
+              "19:00",
+              "19:45",
+              "1 hora (dos fracciones de 30 minutos)"
+            ],
+            [
+              "19:00",
+              "20:10",
+              "1 h 30 (tres fracciones de 30 minutos)"
+            ]
+          ]
+        },
+        "Una prolongación de más de una hora solo es posible si el chófer está disponible y los tiempos de conducción lo permiten. Si el servicio termina antes de lo previsto, se abona íntegramente el precio acordado.",
+        "7.3. Kilómetros. Cada hora reservada incluye 20 kilómetros, sea cual sea la categoría del vehículo. Más allá, cada kilómetro adicional se factura al precio de la categoría elegida. El precio del kilómetro adicional figura en las tarifas publicadas en nolimitchauffeur.com y se recoge en el presupuesto o la orden de pedido. Se aplican las tarifas vigentes el día de la reserva. El kilometraje se anota en el cuentakilómetros al inicio y al final del servicio y se comunica al Cliente en el grupo de WhatsApp.",
+        "7.4. Chófer. En una puesta a disposición de más de 6 horas, el chófer disfruta de una pausa para comer de 45 minutos. Conforme a la normativa, la jornada de trabajo de un chófer no supera las 10 horas. Para un servicio más largo, No Limit Chauffeur organiza el relevo por un segundo chófer, facturado según el presupuesto.",
+        "7.5. Fuera de Île-de-France. Para un servicio fuera de Île-de-France (región de París) o de varios días, el presupuesto precisa los gastos de comida, alojamiento y regreso en vacío del chófer."
+      ]
+    },
+    {
+      "title": "Artículo 8 – Modificaciones",
+      "blocks": [
+        "Toda modificación (horario, dirección, vehículo, número de Pasajeros) se solicita por escrito, si es posible con al menos 48 horas de antelación. Se acepta según disponibilidad y puede dar lugar a un nuevo precio. Durante el servicio, el chófer puede aceptar una parada, un desvío o una prolongación si son compatibles con la seguridad, los tiempos de conducción y sus servicios siguientes; se facturan según los artículos 6 y 7."
+      ]
+    },
+    {
+      "title": "Artículo 9 – Cancelación",
+      "blocks": [
+        "9.1. Cancelación por el Cliente. Toda cancelación se notifica por escrito (correo electrónico o WhatsApp). El plazo se calcula entre la recepción de la notificación y la hora de recogida prevista.",
+        {
+          "headers": [
+            "Plazo antes de la recogida",
+            "Gastos de cancelación",
+            "Reembolso al Cliente"
+          ],
+          "rows": [
+            [
+              "Más de 48 horas",
+              "Ninguno",
+              "100 % de las cantidades abonadas"
+            ],
+            [
+              "Entre 48 y 24 horas",
+              "50 % del precio",
+              "50 % del precio"
+            ],
+            [
+              "Menos de 24 horas",
+              "100 % del precio",
+              "Ninguno"
+            ]
+          ]
+        },
+        "Las cantidades ya abonadas se reembolsan en un plazo de 14 días, descontados los gastos anteriores. Para bodas, eventos y puestas a disposición de varios días, se aplica la escala del contrato de servicio específico.",
+        "9.2. No-show y cancelación en el lugar. Se abona íntegramente todo servicio cancelado cuando el chófer ya ha salido hacia el lugar de recogida, o no realizado en las condiciones del artículo 6.4.",
+        "9.3. Cancelación por No Limit Chauffeur. Si No Limit Chauffeur no puede prestar el servicio, salvo fuerza mayor o culpa del Cliente, propone primero un vehículo y un chófer de categoría equivalente o superior, sin coste adicional. En su defecto, reembolsa íntegramente las cantidades abonadas en un plazo de 14 días y abona al Cliente una indemnización igual a los gastos que este habría pagado si hubiera cancelado en la misma fecha."
+      ]
+    },
+    {
+      "title": "Artículo 10 – Equipaje y objetos",
+      "blocks": [
+        "El equipaje se carga en el maletero con la ayuda del chófer y queda bajo la custodia de los Pasajeros. El chófer puede rechazar un equipaje de peso o tamaño excesivo, o que comprometa la seguridad. Si el equipaje supera la capacidad del vehículo reservado, puede proponerse un vehículo adicional, a cargo del Cliente.",
+        "No Limit Chauffeur solo responde de la pérdida, el robo o el deterioro del equipaje y los objetos si se demuestra una culpa del chófer. Los objetos de valor deben permanecer con los Pasajeros. Los objetos olvidados se conservan 30 días; su envío se factura al Cliente."
+      ]
+    },
+    {
+      "title": "Artículo 11 – Comportamiento a bordo y daños",
+      "blocks": [
+        "Los Pasajeros llevan el cinturón de seguridad abrochado. Está prohibido fumar o vapear, consumir estupefacientes, transportar objetos peligrosos o ilícitos, poner en peligro la seguridad o insultar al chófer. El alcohol a bordo solo se admite con el acuerdo previo de No Limit Chauffeur. En caso de incumplimiento, el chófer puede negarse a realizar la recogida o detener el servicio en un lugar seguro, sin reembolso.",
+        "Los niños viajan en una silla adaptada, que debe solicitarse al reservar. Los animales se admiten previo acuerdo, en un transportín adecuado; los perros de asistencia se aceptan siempre.",
+        "Los daños y la suciedad causados por los Pasajeros se facturan al Cliente. No Limit Chauffeur encarga la limpieza y la reparación del vehículo a una empresa especializada. El Cliente paga el importe que factura esa empresa, sin recargo, previa presentación de su factura. No Limit Chauffeur envía al Cliente fotografías fechadas de los daños en las 24 horas siguientes al servicio. Si un daño inmoviliza el vehículo, el Cliente paga también los servicios perdidos durante la reparación, previa justificación."
+      ]
+    },
+    {
+      "title": "Artículo 12 – Responsabilidad y seguro",
+      "blocks": [
+        "No Limit Chauffeur tiene un seguro de responsabilidad civil de circulación y profesional para el transporte remunerado de personas. Tiene una obligación de seguridad respecto de los Pasajeros. En cuanto a la puntualidad y la duración de los trayectos, tiene una obligación de medios, ya que el tráfico no depende de ella.",
+        "Para un Cliente profesional, la responsabilidad de No Limit Chauffeur por un retraso o un incumplimiento se limita al precio del servicio y excluye los perjuicios indirectos (pérdida de explotación, billete u hotel de sustitución). Este límite no se aplica a los daños corporales ni a la culpa grave. Para un Cliente consumidor, ninguna cláusula limita los derechos que le reconoce la ley."
+      ]
+    },
+    {
+      "title": "Artículo 13 – Fuerza mayor",
+      "blocks": [
+        "Ninguna de las partes es responsable de un incumplimiento debido a un caso de fuerza mayor en el sentido del artículo 1218 del Código Civil francés: condiciones meteorológicas excepcionales, cierre de carreteras o aeropuertos por las autoridades, manifestaciones, atentados, epidemia con restricciones de desplazamiento o accidente del que No Limit Chauffeur no sea responsable. Si el servicio no puede aplazarse, las cantidades abonadas por la parte no ejecutada se reembolsan en un plazo de 14 días o, a elección del Cliente, se convierten en un bono válido durante 12 meses."
+      ]
+    },
+    {
+      "title": "Artículo 14 – Confidencialidad y datos personales",
+      "blocks": [
+        "Los chóferes están obligados a la más estricta discreción sobre la identidad de los Pasajeros, sus desplazamientos y sus conversaciones a bordo.",
+        "No Limit Chauffeur, responsable del tratamiento, recoge los datos del Cliente y de los Pasajeros (identidad, datos de contacto, horarios, direcciones, números de vuelo o de tren) para ejecutar y facturar el servicio. Solo se comunican al chófer, a los colaboradores del artículo 3 y a los proveedores técnicos. Se conservan 3 años después del último servicio, y 10 años en el caso de los documentos contables. Cualquier persona puede ejercer sus derechos de acceso, rectificación, supresión y oposición en contact@nls.cab y presentar una reclamación ante la CNIL (autoridad francesa de protección de datos)."
+      ]
+    },
+    {
+      "title": "Artículo 15 – Reclamaciones",
+      "blocks": [
+        "Toda reclamación se dirige por escrito, por correo electrónico a contact@nls.cab o por correo postal al domicilio social, preferiblemente en los 8 días siguientes al servicio, con los elementos pertinentes. No Limit Chauffeur responde en un plazo de 15 días."
+      ]
+    },
+    {
+      "title": "Artículo 16 – Ley aplicable y litigios",
+      "blocks": [
+        "Las presentes CGV se rigen por el derecho francés. Las partes buscarán en primer lugar una solución amistosa. En su defecto, todo litigio entre profesionales será competencia del Tribunal des activités économiques de París. El Cliente consumidor puede acudir al tribunal de su domicilio o a cualquier otro tribunal competente según la ley.",
+        "La presente versión española es una traducción de las «Conditions générales de vente — No Limit Chauffeur (V3)» en lengua francesa. En caso de discrepancia, prevalece la versión francesa."
+      ]
+    }
+  ]
+}

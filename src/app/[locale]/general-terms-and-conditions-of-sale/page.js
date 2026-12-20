@@ -5,6 +5,7 @@ import { salesTermsJsonLd } from "@/app/lib/structured-data/pages/legal";
 import termsEn from "@/app/lib/legal/cgv-v3-en.json";
 import termsFr from "@/app/lib/legal/cgv-v3-fr.json";
 import termsIt from "@/app/lib/legal/cgv-v3-it.json";
+import termsEs from "@/app/lib/legal/cgv-v3-es.json";
 import { cgvDownloads } from "@/app/lib/legal/cgvDownloads";
 import styles from "@/app/styles/terms-and-conditions/sales-terms.module.css";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -44,9 +45,9 @@ function TermsBlock({ block }) {
 export default async function SalesTermsPage() {
   const t = await getTranslations("SalesTerms");
   const locale = await getLocale();
-  // French: the original legal text. Translated locales (Italian…) show their own translation
+  // French: the original legal text. Translated locales (Italian, Spanish…) show their own translation
   // of the French text; any other locale shows the English translation.
-  const byLocale = { fr: termsFr, it: termsIt };
+  const byLocale = { fr: termsFr, it: termsIt, es: termsEs };
   const terms = byLocale[locale] || termsEn;
   const textLang = byLocale[locale] ? locale : "en";
   const [first, second] = cgvDownloads(locale);
