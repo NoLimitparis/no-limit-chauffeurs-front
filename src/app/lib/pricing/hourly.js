@@ -44,6 +44,7 @@ export function hourlyQuote(cityName, vehicleId, hours) {
     price: h * vehicle.rate,
     includedKm: h * INCLUDED_KM_PER_HOUR,
     vat: findCity(cityName).country.vat,
+    season: findCity(cityName).city.season,
   };
 }
 

@@ -310,6 +310,7 @@
   "ContactPage": {
     "prefill_title": "Your price:",
     "prefill_hourly": "Hourly chauffeur in {city} · {vehicle} · {hours} h · {price} VAT included · {km} km included",
+    "prefill_message": "Hello, I would like to book an hourly chauffeur in {city}: {vehicle}, for {hours} hours, at the price of {price} VAT included ({km} km included). Could you please contact me to confirm? Kind regards,",
     "metadata": {"title": "No Limit Chauffeurs | Request your personnalized quote", "description": "Request your personnalized quote"},
     "title": "Contact us",
     "label_firstname": "Fullname*",

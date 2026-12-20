@@ -273,6 +273,7 @@
   "ContactPage": {
     "prefill_title": "Seu preço:",
     "prefill_hourly": "Motorista à disposição em {city} · {vehicle} · {hours} h · {price} IVA incluído · {km} km incluídos",
+    "prefill_message": "Olá, gostaria de reservar um motorista à disposição em {city}: {vehicle}, por {hours} horas, pelo preço de {price} com IVA incluído ({km} km incluídos). Vocês poderiam entrar em contato comigo para confirmar? Atenciosamente,",
     "metadata": {
       "title": "Reserve seu motorista – No Limit Chauffeur",
       "description": "Peça seu orçamento de motorista particular em Paris, na Costa Azul, na Itália, na Espanha e em toda a Europa. Resposta rápida por e-mail ou WhatsApp."
