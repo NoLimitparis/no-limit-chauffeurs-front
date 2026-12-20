@@ -16,10 +16,8 @@ export function whatsappHref(locale) {
   return text ? `https://wa.me/${NUMBER}?text=${encodeURIComponent(text)}` : DEFAULT_LINK;
 }
 
-// Telegram button, shown next to WhatsApp on the Russian pages only: Telegram is the first messaging
-// app of Russian speakers (Russian SEO report, validated by Yann on 20/12/2026). It opens a chat with the
-// same number as WhatsApp; replace with "https://t.me/<username>" once the site has its own Telegram account.
-const TELEGRAM_LINK = `https://t.me/+${NUMBER}`;
+// Telegram button (Russian version): the site's Telegram account, given by Yann on 20/12/2026.
+const TELEGRAM_LINK = "https://t.me/No_Limit_chauffeur_11";
 const TELEGRAM_LOCALES = ["ru"];
 
 export function telegramHref(locale) {
