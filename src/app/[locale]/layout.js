@@ -28,6 +28,23 @@ export async function generateMetadata({ params }) {
   };
 }
 
+// Destinations for the navbar and the mobile menu. Fetched here on the server
+// and cached for an hour, so a visitor's page view no longer calls Strapi
+// from the browser (it used to cost two Strapi API requests per page view).
+async function getMenuCountries(locale) {
+  try {
+    const res = await fetch(
+      `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${locale}&fields[0]=nom_pays&fields[1]=slug`,
+      { next: { revalidate: 3600 } },
+    );
+    if (!res.ok) return [];
+    const data = await res.json();
+    return (data.data ?? []).map(({ id, nom_pays, slug }) => ({ id, nom_pays, slug }));
+  } catch {
+    return [];
+  }
+}
+
 export default async function LocaleLayout({ children, params }) {
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) {
@@ -35,14 +52,15 @@ export default async function LocaleLayout({ children, params }) {
   }
 
   const messages = await getMessages();
+  const countries = await getMenuCountries(locale);
 
   return (
     <NextIntlClientProvider locale={locale} messages={messages}>
       <header>
-        <Navbar />
+        <Navbar countries={countries} />
       </header>
       <MobileButton />
-      <MobileMenu />
+      <MobileMenu countries={countries} />
       <CookieBanner />
       <JsonLd data={graph(organizationNodes())} />
       {children}

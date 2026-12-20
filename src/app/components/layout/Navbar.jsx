@@ -6,35 +6,18 @@ import { montserrat400 as montserrat, roboto300 as roboto } from "@/app/fonts";
 import { Link } from "@/i18n/nvavigation";
 import { useLocale, useTranslations } from "next-intl";
 import { useMenu } from "@/app/contexts/MobileMenuContext";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { privateTours } from "@/app/lib/tours/navigation";
 import DesktopServicesMenu from "./DesktopServicesMenu";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { Suspense } from "react";
 import { telegramHref, whatsappHref } from "@/app/lib/contact/whatsapp";
 
-export default function Navbar() {
+export default function Navbar({ countries = [] }) {
   const t = useTranslations("Home.Navbar");
   const locale = useLocale();
   const { open, setOpen } = useMenu();
-  const [countries, setCountries] = useState([]);
   const [toursOpen, setToursOpen] = useState(false);
-
-  useEffect(() => {
-    const fetchCountries = async () => {
-      const res = await fetch(
-        `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${locale}`,
-        {
-          next: { revalidate: 3600 },
-        },
-      );
-
-      const data = await res.json();
-      setCountries(data.data);
-    };
-
-    fetchCountries();
-  }, [locale]);
 
   return (
     <nav className={`${styles.navbar}`}>
