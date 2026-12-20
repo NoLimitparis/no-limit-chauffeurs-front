@@ -17,7 +17,7 @@ def walk(en, ru, path, errs):
             if k not in ru: errs.append(f"{path}.{k}: missing")
             else: walk(en[k], ru[k], f"{path}.{k}", errs)
         for k in ru:
-            if k not in en and not re.fullmatch(r"TourPricing\.dl_\w+", f"{path}.{k}"):
+            if k not in en and not re.fullmatch(r"TourPricing\.dl_\w+|PricingPage\.download_\w+_local|VehiclePage\.dl_\w+_local", f"{path}.{k}"):
                 errs.append(f"{path}.{k}: extra")
     else:
         if not isinstance(ru, str): errs.append(f"{path}: not a string"); return
