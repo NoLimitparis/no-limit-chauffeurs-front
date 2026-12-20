@@ -20,6 +20,13 @@ html[lang="nl"] h4 {
   -webkit-hyphens: auto;
   overflow-wrap: break-word;
 }
+/* City and country names in hero titles (Parijs, Milaan…) are never cut:
+   they move to the next line instead. */
+html[lang="de"] h1 span,
+html[lang="nl"] h1 span {
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
 html[lang="de"] a,
 html[lang="nl"] a,
 html[lang="de"] button,

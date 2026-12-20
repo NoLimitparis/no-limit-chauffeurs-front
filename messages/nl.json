@@ -3092,9 +3092,9 @@
     "regional_notes": "Prijzen per voertuig, niet per persoon. Ze omvatten uw privéchauffeur voor de dag en {included} km ({hours} uur × 20 km per uur inbegrepen){extra}. Duurt de dag langer of gaat hij verder, dan wordt de extra tijd tegen het uurtarief en elke extra kilometer tegen {rates} per km berekend (E-Klasse / V-Klasse / S-Klasse / Range Rover / Maybach). Tol, parkeerkosten, maaltijden van de chauffeur, toegangsprijzen en wijnproeverijen zijn niet inbegrepen.",
     "extra_km": " plus de {km} extra km van de aangegeven route",
     "overview_lead": "Startprijzen van alle D-Day- en wijntours, per voertuig incl. btw. Tours vanuit Parijs hebben een vaste prijs inclusief tol; regionale tours omvatten 20 km per uur.",
-    "dl_en": "Prijzen van alle tours downloaden (pdf, Engels)",
-    "dl_fr": "Prijzen van alle tours downloaden (pdf, Frans)",
-    "dl_nl": "Prijzen van alle tours downloaden (pdf, Nederlands)"
+    "dl_en": "Alle tourprijzen (pdf, Engels)",
+    "dl_fr": "Alle tourprijzen (pdf, Frans)",
+    "dl_nl": "Alle tourprijzen (pdf, Nederlands)"
   },
   "Common": {
     "request_quote": "Persoonlijke offerte aanvragen"
