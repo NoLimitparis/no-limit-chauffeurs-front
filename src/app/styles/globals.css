@@ -10,10 +10,12 @@
 html[lang="de"] h1,
 html[lang="de"] h2,
 html[lang="de"] h3,
-html[lang="de"] h4,
-html[lang="de"] a,
-html[lang="de"] button {
+html[lang="de"] h4 {
   hyphens: auto;
   -webkit-hyphens: auto;
+  overflow-wrap: break-word;
+}
+html[lang="de"] a,
+html[lang="de"] button {
   overflow-wrap: break-word;
 }
