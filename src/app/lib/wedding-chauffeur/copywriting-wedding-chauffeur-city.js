@@ -25,7 +25,7 @@ export const getElements = (t, city) => ({
       cityName: city.nom_ville,
       iconicPlace: city.lieu_emblematique,
       citySlogan: city.slogan_ville,
-      cityAmbiance: city.amabiance_ville,
+      cityAmbiance: city.ambiance_ville,
     }),
   },
 
@@ -37,7 +37,7 @@ export const getElements = (t, city) => ({
       strong: (chunks) => <strong>{chunks}</strong>,
       cityName: city.nom_ville,
       iconicPlace: city.lieu_emblematique,
-      cityAmbiance: city.amabiance_ville,
+      cityAmbiance: city.ambiance_ville,
       country: city.country.nom_pays,
     }),
   },

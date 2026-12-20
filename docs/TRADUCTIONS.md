@@ -120,6 +120,22 @@ Cible (choix de Yann, 20/12) : les Brésiliens très aisés (millionnaires, mill
 - **Formulaire de contact** : indicatif +55 par défaut (`LOCALE_COUNTRY` de `PhoneInput.jsx`).
 - **Test local** : définir `NEXT_PUBLIC_API_URL` (adresse Strapi) dans `.env.local` (non versionné), sinon toutes les pages renvoient 500.
 
+## Allemand (20/12/2026, rapport « SEO allemand »)
+
+Cible (choix de Yann, 19/12) : les germanophones (Allemagne, Autriche, Suisse) qui voyagent dans tous les pays du site, la France d’abord, puis l’Italie, l’Espagne, la Suisse et Londres. Pas de clientèle d’affaires en Allemagne. Allemand standard (pas de suisse allemand), mots-clés suisses sur Zurich, Genève et Gstaad (« Limousinenservice », « Chauffeurdienst »).
+
+- **Préfixe `/de/`**, `lang="de"`, hreflang `de` + `de-DE`, `de-AT`, `de-CH` (`alternates.js`), `og:locale` `de_DE`. Drapeau allemand et « Deutsch » dans `LanguageSwitcher.jsx`.
+- **« Sie »** partout ; guillemets „…“ ; apostrophe typographique ’. Prix au format allemand : « 1.450 € », « 2,50 € » (`label.js`, `seo.js`).
+- **Mots-clés** : « Chauffeurservice », « Privatchauffeur », « Flughafentransfer », « Chauffeur stundenweise », « Limousinenservice ». À éviter : « VTC », « Taxi ». Noms allemands : Mailand, Rom, Florenz, Comer See, Sardinien, Genf, Zürich, Nizza. Les chauffeurs « sprechen fließend Englisch » : ne jamais écrire qu’ils parlent allemand.
+- **Mots longs** : grands titres sur photo courts (H1 ≤ 25 caractères : « Transfer Malpensa », « Weintour Elsass »), césure automatique (`hyphens: auto` sur `html[lang="de"]` dans `globals.css`), « E‑Klasse » insécable dans les pages véhicules. Contrôle visuel à 375, 768 et 1440 px obligatoire.
+- **Grammaire des variables Strapi (de)** : un `select` ICU donne « in der Schweiz », « auf Sardinien », « auf Ibiza », « am Comer See », sinon « in X » : clés = `nom_ville` / `nom_pays` de (« Sardinien », « Ibiza », « Como », « Schweiz »). `adjectif_pays` au génitif (« Frankreichs », « der Schweiz ») ; `adjectif_ville` « von Paris », « des Comer Sees », « Sardiniens » ; `slogan_ville` au nominatif avec article (après « – ») ; `ambiance_ville` adjectifs sans accord (après « das Flair des Ortes: ») ; `lieu_emblematique` et `evenement_local` avec article, et **toujours féminin, neutre ou pluriel** (nominatif = accusatif, ex. « die Champs-Élysées », « das Kolosseum », « die Paris Fashion Week ») car les phrases les mettent après « rund um » ou « wie ». Textes dans `scripts/i18n-de/de_content.json`, poussés le 20/12 avec `scripts/i18n-de/push_strapi.py` (jeton de Yann, jamais écrit dans un fichier).
+- **Adresses** : `/de/preise`, `/de/kontakt`, `/de/flughafentransfer`, `/de/chauffeur-paris`, `/de/limousinenservice`, `/de/chauffeur-stundenweise`, `/de/hochzeitsauto-mit-chauffeur`, `/de/flughaefen/…` (mailand-malpensa, rom-fiumicino, london-heathrow…), `/de/ausfluege/…` (D-Day), `/de/weintouren/…`, `/de/touren-in-frankreich`, `/de/partner/…`, `/de/impressum`, `/de/agb`, `/de/seitenuebersicht`.
+- **WhatsApp** : message pré-rempli en allemand (`src/app/lib/contact/whatsapp.js`).
+- **CGV** : `cgv-v3-de.json` + `public/legal/no-limit-chauffeur-cgv-v3-2026-12-17-de.pdf` (PDF allemand puis anglais). `cgv_pdf.py` coupe les mots allemands (`hyphens`).
+- **Tarifs des tours** : `scripts/tours-rates/strings-de.json` → `public/tours/rates/no-limit-chauffeur-private-tours-rates-de.pdf`.
+- **Formulaire de contact** : indicatif +49 par défaut (`LOCALE_COUNTRY` de `PhoneInput.jsx`).
+- **Contrôle de mise en page** : les adresses étant traduites, le scan compare chaque page EN à sa page DE d’après le `sitemap.xml` (alternates hreflang).
+
 ## CGV d’une nouvelle langue (règle de Yann, 20/12/2026)
 
 Pour chaque langue ajoutée, les CGV de la partie de cette langue sont dans cette langue, et la version anglaise reste téléchargeable.

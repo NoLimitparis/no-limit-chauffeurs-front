@@ -51,11 +51,18 @@ const FLAGS = {
       <path d="M1.03,0.86 Q1.55,0.74 1.98,1.1" stroke="#fff" strokeWidth="0.09" fill="none" />
     </svg>
   ),
+  de: (
+    <svg viewBox="0 0 5 3" aria-hidden="true">
+      <rect width="5" height="1" y="0" fill="#000" />
+      <rect width="5" height="1" y="1" fill="#DD0000" />
+      <rect width="5" height="1" y="2" fill="#FFCE00" />
+    </svg>
+  ),
 };
 
 // Nom de chaque langue écrit dans cette langue (convention des sélecteurs).
-const NAMES = { en: "English", fr: "Français", it: "Italiano", es: "Español", pt: "Português" };
-const LABEL = { en: "Choose language", fr: "Choisir la langue", it: "Scegli la lingua", es: "Elegir idioma", pt: "Escolher idioma" };
+const NAMES = { en: "English", fr: "Français", it: "Italiano", es: "Español", pt: "Português", de: "Deutsch" };
+const LABEL = { en: "Choose language", fr: "Choisir la langue", it: "Scegli la lingua", es: "Elegir idioma", pt: "Escolher idioma", de: "Sprache wählen" };
 
 export default function LanguageSwitcher({ variant = "desktop", onNavigate }) {
   const locale = useLocale();

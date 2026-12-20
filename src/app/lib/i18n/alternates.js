@@ -17,11 +17,13 @@ export function alternatesFor(canonical, locale) {
   const languages = Object.fromEntries(routing.locales.map((l) => [l, build(l)]));
   // Portuguese is written for Brazil: Google also gets the regional code pt-BR.
   if (languages.pt) languages["pt-BR"] = languages.pt;
+  // One German version for Germany, Austria and Switzerland (German SEO report, 19/12/2026).
+  if (languages.de) for (const region of ["de-DE", "de-AT", "de-CH"]) languages[region] = languages.de;
   languages["x-default"] = build(routing.defaultLocale);
   return { canonical: build(locale), languages };
 }
 
 // Open Graph: a page that sets its own `openGraph` replaces the layout's one
 // entirely, so it must repeat these fields (og:locale is it_IT on /it/ pages).
-export const ogLocale = (locale) => ({ fr: "fr_FR", it: "it_IT", es: "es_ES", pt: "pt_BR" }[locale] ?? "en_GB");
+export const ogLocale = (locale) => ({ fr: "fr_FR", it: "it_IT", es: "es_ES", pt: "pt_BR", de: "de_DE" }[locale] ?? "en_GB");
 export const ogBase = (locale) => ({ siteName: "No Limit Chauffeur", type: "website", locale: ogLocale(locale) });

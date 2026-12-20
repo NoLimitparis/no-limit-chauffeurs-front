@@ -24,7 +24,7 @@ def group(n):
     # Same as the site: en-GB groups thousands ("1 450" in the PDFs), it-IT and es-ES do not below 10 000.
     if lang in ("it", "es") and n < 10000:
         return str(n)
-    if lang == "pt":  # pt-BR: "1.450"
+    if lang in ("pt", "de"):  # pt-BR and de-DE: "1.450"
         return f"{n:,}".replace(",", ".")
     return f"{n:,}".replace(",", "\u202f")
 
