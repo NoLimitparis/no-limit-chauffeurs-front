@@ -86,7 +86,6 @@ export default async function HourlyChauffeurCityPage({ params }) {
           optionalTitle={elements.SubHero.title2}
           maxWidth={"750px"}
         />
-        {CALCULATOR_CITIES[city.slug] && <HourlyCalculator cityName={CALCULATOR_CITIES[city.slug]} />}
         <About
           title={elements.About.title}
           paragraph={elements.About.paragraph}
@@ -98,6 +97,7 @@ export default async function HourlyChauffeurCityPage({ params }) {
           optionalParagraph={elements.Safety.optionalParagraph}
         />
         <Fleet />
+        {CALCULATOR_CITIES[city.slug] && <HourlyCalculator cityName={CALCULATOR_CITIES[city.slug]} />}
         <section className={styles.complementaryContainer}>
           <ComplementaryCard
             image={"/arguments/icon-complementary-services.svg"}
