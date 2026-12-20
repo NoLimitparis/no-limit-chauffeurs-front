@@ -3089,8 +3089,8 @@
     "regional_notes": "Prezzi per veicolo, non a persona. Includono il vostro autista privato per la giornata e {included} km ({hours} ore × 20 km inclusi per ora){extra}. Se la giornata si allunga nel tempo o nei chilometri, il tempo extra è fatturato alla tariffa oraria e i chilometri extra a {rates} al km (Classe E / Classe V / Classe S / Range Rover / Maybach). Pedaggi, parcheggi, pasto dell’autista, ingressi e degustazioni non sono inclusi.",
     "extra_km": ", più i {km} km extra dell’itinerario indicato",
     "overview_lead": "Prezzi di partenza di ogni tour dello sbarco e tour del vino, per veicolo e IVA inclusa. I tour da Parigi sono tutto compreso, pedaggi inclusi; i tour regionali includono 20 km per ora.",
-    "dl_en": "Tariffe dei tour (PDF, inglese)",
-    "dl_fr": "Tariffe dei tour (PDF, francese)"
+    "dl_it": "Tariffe dei tour (PDF, italiano)",
+    "dl_en": "Tariffe dei tour (PDF, inglese)"
   },
   "Common": {
     "request_quote": "Richiedete un preventivo"
