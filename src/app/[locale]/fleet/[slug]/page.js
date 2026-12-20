@@ -20,8 +20,8 @@ import styles from "@/app/styles/fleet/vehicle-page.module.css";
 export const revalidate = 3600;
 
 
-// Keep "S-Class", "E-Class"… on one line (non-breaking hyphen).
-const keepTogether = (name) => name.replace(/-Class/g, "\u2011Class");
+// Keep "S-Class", "E-Class", "S-Klasse"… on one line (non-breaking hyphen).
+const keepTogether = (name) => name.replace(/-(Class|Klasse)/g, "\u2011$1");
 // "Mercedes-Benz S-Class" → "S-Class" for short headings.
 const shortName = (name) => name.replace(/^Mercedes-(Benz|Maybach) /, "");
 // "€120" in English, "120 €" in French.

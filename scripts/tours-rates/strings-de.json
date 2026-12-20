@@ -1,0 +1,123 @@
+{
+  "lang": "de",
+  "number_locale": "de-DE",
+  "euro_after": true,
+  "title": "Private Touren",
+  "subtitle": "D-Day in der Normandie · Weine Frankreichs · Preise vom 17. Dez. 2026",
+  "intro": "Private Tagestouren mit Ihrem Chauffeur und einem Luxusfahrzeug, in Ihrem Tempo und nach Ihrer Route. Preise pro Fahrzeug (nicht pro Person), <strong>Ab-Preise inklusive Steuern</strong>, für die angegebene Route, Dauer und Kilometerzahl.",
+  "sections": {
+    "dday": "Landung in der Normandie und D-Day-Strände",
+    "wine": "Weinstraßen"
+  },
+  "columns": [
+    "Tour",
+    "Abfahrt",
+    "Dauer",
+    "E-Klasse",
+    "V-Klasse",
+    "S-Klasse",
+    "Range Rover",
+    "Maybach"
+  ],
+  "hours": "{h} Std.",
+  "tours": {
+    "normandy-dday-tours": [
+      "D-Day-Strände",
+      "Omaha Beach, Pointe du Hoc, amerikanischer Friedhof"
+    ],
+    "normandy-tours-from-paris": [
+      "Normandie ab Paris",
+      "Ganzer Tag an den Landungsstränden"
+    ],
+    "private-normandy-tours": [
+      "Private Normandie-Touren",
+      "Route nach Maß, ganz nach Ihren Wünschen"
+    ],
+    "omaha-beach": [
+      "Omaha Beach",
+      "Omaha Beach, Pointe du Hoc, Colleville"
+    ],
+    "american-cemetery-normandy": [
+      "Amerikanischer Friedhof",
+      "Amerikanischer Friedhof, Colleville-sur-Mer"
+    ],
+    "utah-beach": [
+      "Utah Beach",
+      "Museum Utah Beach, Sainte-Mère-Église"
+    ],
+    "gold-beach": [
+      "Gold Beach",
+      "Arromanches, Longues-sur-Mer, Bayeux"
+    ],
+    "champagne": [
+      "Champagne",
+      "Reims, Épernay"
+    ],
+    "loire-valley": [
+      "Loiretal",
+      "Schlösser und Weinberge"
+    ],
+    "normandy": [
+      "Normandie",
+      "Pays d’Auge, Cidre und Calvados"
+    ],
+    "burgundy": [
+      "Burgund",
+      "Côte de Nuits, Côte de Beaune"
+    ],
+    "bordeaux": [
+      "Bordeaux",
+      "Médoc, Saint-Émilion"
+    ],
+    "alsace": [
+      "Elsass",
+      "Elsässer Weinstraße"
+    ],
+    "beaujolais": [
+      "Beaujolais",
+      "Die 10 Crus, Pierres Dorées"
+    ],
+    "rhone-valley": [
+      "Rhônetal",
+      "Von der Côte-Rôtie bis Châteauneuf-du-Pape"
+    ],
+    "provence": [
+      "Provence",
+      "Rosé-Weingüter der Provence"
+    ],
+    "languedoc": [
+      "Languedoc",
+      "Minervois, Pic Saint-Loup, Picpoul"
+    ]
+  },
+  "notes_left": [
+    [
+      "Inklusive:",
+      "Privatchauffeur und Fahrzeug für die angegebene Dauer, Abholung und Rückfahrt an Ihrer Adresse, Kraftstoff und angegebene Kilometer. Touren ab Paris sind all-inclusive: Maut inbegriffen."
+    ],
+    [
+      "Nicht inklusive:",
+      "Maut bei regionalen Touren, Parkgebühren, Mahlzeit des Chauffeurs, Museumseintritte, Führungen und Verkostungen. Wir können sie für Sie buchen."
+    ],
+    [
+      "Zusätzliche Zeit:",
+      "zum Stundensatz des Fahrzeugs je angefangene halbe Stunde, nach 15 Minuten Toleranz. Zusätzliche Kilometer: von {km_min} (E-Klasse) bis {km_max} (Maybach) pro km."
+    ]
+  ],
+  "notes_right": [
+    [
+      "Zuschläge:",
+      "+20 % an Sonn- und Feiertagen sowie in der Hochsaison der jeweiligen Region. Große Events (z. B. Gedenkfeiern zum 6. Juni): auf Anfrage."
+    ],
+    [
+      "Abfahrt:",
+      "Die Touren „Paris“ starten und enden an Ihrer Adresse in Paris. Regionale Touren starten in der angegebenen Stadt; ein Transfer ab Paris, einem Bahnhof oder einem Flughafen kann hinzugefügt werden."
+    ],
+    [
+      "Buchung:",
+      "Alle Touren sind individuell anpassbar und unterliegen unseren Allgemeinen Geschäftsbedingungen auf nolimitchauffeur.com. Zertifizierte Reiseführer auf Anfrage."
+    ]
+  ],
+  "footer_left": "Privatchauffeur in Paris seit 2008",
+  "footer_right": "nolimitchauffeur.com · contact@nls.cab"
+}
