@@ -4,7 +4,8 @@ import HeroTerms from "@/app/components/terms-and-conditions/HeroTerms";
 import { salesTermsJsonLd } from "@/app/lib/structured-data/pages/legal";
 import termsEn from "@/app/lib/legal/cgv-v3-en.json";
 import termsFr from "@/app/lib/legal/cgv-v3-fr.json";
-import cgv from "@/app/lib/legal/cgv-version.json";
+import termsIt from "@/app/lib/legal/cgv-v3-it.json";
+import { cgvDownloads } from "@/app/lib/legal/cgvDownloads";
 import styles from "@/app/styles/terms-and-conditions/sales-terms.module.css";
 import { getLocale, getTranslations } from "next-intl/server";
 import { montserrat400_700 as montserrat, notoSerifDisplay600Italic as noto } from "@/app/fonts";
@@ -43,20 +44,24 @@ function TermsBlock({ block }) {
 export default async function SalesTermsPage() {
   const t = await getTranslations("SalesTerms");
   const locale = await getLocale();
-  // French: the original legal text; other locales: the English translation.
-  const terms = locale === "fr" ? termsFr : termsEn;
+  // French: the original legal text. Translated locales (Italian…) show their own translation
+  // of the French text; any other locale shows the English translation.
+  const byLocale = { fr: termsFr, it: termsIt };
+  const terms = byLocale[locale] || termsEn;
+  const textLang = byLocale[locale] ? locale : "en";
+  const [first, second] = cgvDownloads(locale);
   const jsonLd = await salesTermsJsonLd();
   return (
     <>
       <JsonLd data={jsonLd} />
       <main>
         <HeroTerms title={terms.title} />
-        <article className={`${styles.article} ${montserrat.className}`} lang={locale === "fr" ? "fr" : "en"}>
+        <article className={`${styles.article} ${montserrat.className}`} lang={textLang}>
           <div className={styles.intro}>
             <p>{terms.versionLabel} · {t("translation")}</p>
             <div className={styles.downloads}>
-              <a className={styles.download} href={`/legal/${cgv.filename}`} download>{t("download")}</a>
-              <a className={styles.download} href={`/legal/${cgv.originalFilename}`} download>{t("download_original")}</a>
+              <a className={styles.download} href={`/legal/${first}`} download>{t("download")}</a>
+              <a className={styles.download} href={`/legal/${second}`} download>{t("download_original")}</a>
             </div>
           </div>
           {terms.sections.map((section) => (
@@ -66,8 +71,8 @@ export default async function SalesTermsPage() {
             </section>
           ))}
           <div className={styles.downloads}>
-            <a className={styles.download} href={`/legal/${cgv.filename}`} download>{t("download")}</a>
-            <a className={styles.download} href={`/legal/${cgv.originalFilename}`} download>{t("download_original")}</a>
+            <a className={styles.download} href={`/legal/${first}`} download>{t("download")}</a>
+            <a className={styles.download} href={`/legal/${second}`} download>{t("download_original")}</a>
           </div>
         </article>
       </main>

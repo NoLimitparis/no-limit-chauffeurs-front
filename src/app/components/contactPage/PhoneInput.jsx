@@ -32,6 +32,33 @@ const MAIN_COUNTRY = {
 };
 const FALLBACK_COUNTRY = "FR";
 
+// Country shown first for each language of the site: an Italian page
+// opens on +39, a French page on +33… Add each new language here.
+// English has none: it follows the browser (en-GB → +44, en-US → +1), else France.
+const LOCALE_COUNTRY = {
+  fr: "FR",
+  it: "IT",
+  es: "ES",
+  pt: "BR", // Portuguese pages are written for Brazilian visitors.
+  de: "DE",
+  nl: "NL",
+};
+
+// The country the phone field opens on.
+// 1. The browser speaks the page's language with a region (it-CH, de-AT, pt-PT, nl-BE…): that region.
+// 2. Otherwise the page's language decides (/it/ → Italy), whatever the browser's language.
+// 3. English pages: the browser's region, else France.
+const startCountry = (locale, browserLanguage) => {
+  const [lang, region] = (browserLanguage ?? "").split("-");
+  const browserRegion = region?.toUpperCase();
+  const known = (code) => code && getCountries().includes(code);
+  const sameLanguage = lang?.toLowerCase() === locale;
+  if (LOCALE_COUNTRY[locale]) {
+    return sameLanguage && known(browserRegion) ? browserRegion : LOCALE_COUNTRY[locale];
+  }
+  return known(browserRegion) ? browserRegion : FALLBACK_COUNTRY;
+};
+
 const flagUrl = (country) =>
   `https://flagcdn.com/w40/${country.toLowerCase()}.webp`;
 
@@ -44,7 +71,8 @@ export default function PhoneInput({ label, phone, setPhone, dial, setDial }) {
   const inputId = useId();
   const listId = useId();
 
-  const [country, setCountry] = useState(FALLBACK_COUNTRY);
+  // The page's language gives the first flag straight away, before the browser is read.
+  const [country, setCountry] = useState(LOCALE_COUNTRY[locale] ?? FALLBACK_COUNTRY);
   const [value, setValue] = useState("");
   const [open, setOpen] = useState(false);
   const [search, setSearch] = useState("");
@@ -78,10 +106,9 @@ export default function PhoneInput({ label, phone, setPhone, dial, setDial }) {
     countries.find((c) => c.code === country) ??
     countries.find((c) => c.code === FALLBACK_COUNTRY);
 
-  // First guess at the visitor's country from the browser's language (en-GB → GB).
+  // First guess at the visitor's country: the page's language, refined by the browser's.
   useEffect(() => {
-    const region = navigator.language?.split("-")[1]?.toUpperCase();
-    const guess = getCountries().includes(region) ? region : FALLBACK_COUNTRY;
+    const guess = startCountry(locale, navigator.language);
     setCountry(guess);
     setDial("+" + getCountryCallingCode(guess));
     // eslint-disable-next-line react-hooks/exhaustive-deps

@@ -14,7 +14,7 @@ export function TourLink({ href, children, anchor = false }) {
   );
 }
 
-export default function TourCard({ title, paragraph, cta, image, href }) {
+export default function TourCard({ title, paragraph, cta, image, href, price }) {
   return (
     <article className={`${styles.card} ${montserrat.className}`}>
       <Link href={href} className={styles.cardImage}>
@@ -23,6 +23,7 @@ export default function TourCard({ title, paragraph, cta, image, href }) {
       </Link>
       <span className={styles.separator} aria-hidden="true" />
       <p>{paragraph}</p>
+      {price && <p className={styles.price}>{price}</p>}
       <TourLink href={href}>{cta}</TourLink>
     </article>
   );

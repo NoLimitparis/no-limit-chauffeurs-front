@@ -1,7 +1,7 @@
 "use client";
 
 import styles from "@/app/styles/contactPage/contact-form.module.css";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { notoSerifDisplay700 as noto, montserrat400 as montserrat } from "@/app/fonts";
 import Input from "./Input";
 import DateInput from "./DateInput";
@@ -13,9 +13,11 @@ import BookingSelect from "./BookingSelect";
 import { startOfDay, format } from "date-fns";
 import { Link } from "@/i18n/nvavigation";
 import cgv from "@/app/lib/legal/cgv-version.json";
+import { cgvDownloads } from "@/app/lib/legal/cgvDownloads";
 
 export default function ContactForm({ vehicles }) {
   const t = useTranslations("ContactPage");
+  const [cgvFirst, cgvSecond] = cgvDownloads(useLocale());
   const { setIsOpenPopUp } = usePopUp();
   const serviceOptions = [
     { value: "Airport transfer", label: t("service_options.airport_transfer") },
@@ -251,10 +253,10 @@ export default function ContactForm({ vehicles }) {
               <Link href="/general-terms-and-conditions-of-sale" target="_blank" rel="noopener noreferrer">
                 {t("cgv.view")}
               </Link>
-              <a className={styles.cgvDownload} href={`/legal/${cgv.filename}`} download>
+              <a className={styles.cgvDownload} href={`/legal/${cgvFirst}`} download>
                 {t("cgv.download")}
               </a>
-              <a className={styles.cgvDownload} href={`/legal/${cgv.originalFilename}`} download lang="en">
+              <a className={styles.cgvDownload} href={`/legal/${cgvSecond}`} download>
                 {t("cgv.download_original")}
               </a>
             </div>

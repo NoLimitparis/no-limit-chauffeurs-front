@@ -3265,6 +3265,7 @@
   "TourPricing": {
     "title_tour": "Tour prices",
     "title_overview": "Private tour rates",
+    "card_from": "From <strong>{price}</strong> per vehicle, VAT included",
     "lead": "From <strong>{price}</strong> in E-Class, per vehicle, VAT included",
     "route": "Departure and return: {departure} · about {km} km round trip · about {hours} hours",
     "fixed_notes": "All-inclusive price per vehicle, not per person: your private chauffeur for about {hours} hours, fuel, motorway tolls and the {km} km of the itinerary. If the day runs longer or further, extra time is charged at the hourly rate and extra kilometres at {rates} per km (E-Class / V-Class / S-Class / Range Rover / Maybach). Parking, the chauffeur's meal, entries and tastings are not included.",

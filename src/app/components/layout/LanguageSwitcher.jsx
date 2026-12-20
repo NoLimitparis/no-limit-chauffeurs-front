@@ -1,5 +1,6 @@
 "use client";
 
+import { useId, useState } from "react";
 import { useLocale } from "next-intl";
 import { useSearchParams } from "next/navigation";
 import { Link, usePathname } from "@/i18n/nvavigation";
@@ -52,10 +53,15 @@ export default function LanguageSwitcher({ variant = "desktop", onNavigate }) {
   const pathname = usePathname();
   const searchParams = useSearchParams();
   const query = Object.fromEntries(searchParams?.entries() ?? []);
+  const isMobile = variant === "mobile";
+  const [open, setOpen] = useState(false);
+  const listId = useId();
 
-  return (
+  const list = (
     <ul
-      className={`${styles.switcher} ${variant === "mobile" ? styles.mobile : ""}`}
+      id={isMobile ? listId : undefined}
+      hidden={isMobile && !open}
+      className={`${styles.switcher} ${isMobile ? styles.mobileList : ""}`}
       aria-label={LABEL[locale] ?? LABEL.en}
     >
       {routing.locales.map((l) => (
@@ -69,13 +75,47 @@ export default function LanguageSwitcher({ variant = "desktop", onNavigate }) {
             aria-label={NAMES[l]}
             aria-current={l === locale ? "true" : undefined}
             className={`${styles.flag} ${l === locale ? styles.active : ""}`}
-            onClick={onNavigate}
+            onClick={() => {
+              setOpen(false);
+              onNavigate?.();
+            }}
           >
             {FLAGS[l]}
-            {variant === "mobile" && <span>{NAMES[l]}</span>}
+            {isMobile && <span>{NAMES[l]}</span>}
           </Link>
         </li>
       ))}
     </ul>
+  );
+
+  if (!isMobile) return list;
+
+  // Mobile: one button with the current flag, which unfolds the list of every
+  // language, so the menu stays on one line however many languages we add.
+  return (
+    <div className={styles.mobile}>
+      <button
+        type="button"
+        className={styles.toggle}
+        aria-expanded={open}
+        aria-controls={listId}
+        aria-label={LABEL[locale] ?? LABEL.en}
+        onClick={() => setOpen(!open)}
+      >
+        {FLAGS[locale]}
+        <span lang={locale}>{NAMES[locale]}</span>
+        <svg
+          className={`${styles.chevron} ${open ? styles.chevronOpen : ""}`}
+          width="14"
+          height="9"
+          viewBox="0 0 14 9"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path d="M1 1.5l6 6 6-6" stroke="#fff" strokeWidth="1.6" />
+        </svg>
+      </button>
+      {list}
+    </div>
   );
 }
