@@ -366,8 +366,10 @@
     "downloads_title": "Unsere Preislisten herunterladen",
     "download_full": "Vollständige Preisliste (PDF, Englisch)",
     "download_full_fr": "Vollständige Preisliste (PDF, Französisch)",
+    "download_full_local": "Vollständige Preisliste (PDF, Deutsch)",
     "download_alps": "Winterpreise Alpen – Courchevel & Megève (PDF, Englisch)",
     "download_alps_fr": "Winterpreise Alpen – Courchevel & Megève (PDF, Französisch)",
+    "download_alps_local": "Winterpreise Alpen – Courchevel & Megève (PDF, Deutsch)",
     "notes": "Startpreise pro Fahrzeug inkl. örtlicher MwSt. Bei Stundenbuchung kommen Verpflegung des Fahrers und Parkgebühren hinzu. Hochsaison: +20 % je nach Ziel. Großereignisse auf Anfrage. Zahlung in CHF in der Schweiz auf Anfrage möglich."
   },
   "PricesPage": {
@@ -2975,8 +2977,10 @@
     "glance_note": "Preise für Paris. Weitere Städte und Länder auf unserer <link>Preisseite</link>.",
     "dl_full_en": "Vollständige Preisliste (PDF, Englisch)",
     "dl_full_fr": "Vollständige Preisliste (PDF, Französisch)",
+    "dl_full_local": "Vollständige Preisliste (PDF, Deutsch)",
     "dl_alps_en": "Winterpreise Alpen (PDF, Englisch)",
     "dl_alps_fr": "Winterpreise Alpen (PDF, Französisch)",
+    "dl_alps_local": "Winterpreise Alpen (PDF, Deutsch)",
     "steps_title": "Buchung in drei Schritten",
     "step1_title": "Anfrage senden",
     "step1_text": "Daten, Adressen und Anzahl der Fahrgäste, per Formular oder WhatsApp.",

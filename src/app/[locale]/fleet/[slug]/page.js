@@ -2,6 +2,7 @@ import { alternatesFor, ogBase } from "@/app/lib/i18n/alternates";
 import { notFound, permanentRedirect } from "next/navigation";
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
+import { rateCardDownloads } from "@/app/lib/pricing/rate-cards";
 import { whatsappHref } from "@/app/lib/contact/whatsapp";
 import { montserrat300_400_500 as montserrat, notoSerifDisplay700Italic as noto } from "@/app/fonts";
 import { Link } from "@/i18n/nvavigation";
@@ -205,10 +206,9 @@ export default async function VehiclePage({ params }) {
               {t.rich("glance_note", { link: (chunks) => <Link href="/pricing">{chunks}</Link> })}
             </p>
             <div className={styles.downloads}>
-              <a href="/pricing/no-limit-chauffeur-rate-card-en.pdf" download>{t("dl_full_en")}</a>
-              <a href="/pricing/no-limit-chauffeur-rate-card.pdf" download>{t("dl_full_fr")}</a>
-              <a href="/pricing/no-limit-chauffeur-rate-card-alps-winter-en.pdf" download>{t("dl_alps_en")}</a>
-              <a href="/pricing/no-limit-chauffeur-rate-card-alps-winter.pdf" download>{t("dl_alps_fr")}</a>
+              {rateCardDownloads(locale).map(([, key, href]) => (
+                <a key={href} href={href} download>{t(key)}</a>
+              ))}
             </div>
           </div>
         </section>

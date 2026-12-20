@@ -1,10 +1,12 @@
 import styles from "@/app/styles/pricing/pricing-quote.module.css";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
+import { rateCardDownloads } from "@/app/lib/pricing/rate-cards";
 import { notoSerifDisplay700Italic as noto, montserrat300_500 as montserrat } from "@/app/fonts";
 import { Link } from "@/i18n/nvavigation";
 
 export default async function PricingQuote() {
   const t = await getTranslations("PricingPage");
+  const locale = await getLocale();
 
   return (
     <section className={`${styles.quote} ${montserrat.className}`}>
@@ -16,18 +18,11 @@ export default async function PricingQuote() {
       <div className={styles.downloads}>
         <h3>{t("downloads_title")}</h3>
         <div className={styles.downloadButtons}>
-          <a className={styles.download} href="/pricing/no-limit-chauffeur-rate-card-en.pdf" download>
-            {t("download_full")}
-          </a>
-          <a className={styles.download} href="/pricing/no-limit-chauffeur-rate-card.pdf" download>
-            {t("download_full_fr")}
-          </a>
-          <a className={styles.download} href="/pricing/no-limit-chauffeur-rate-card-alps-winter-en.pdf" download>
-            {t("download_alps")}
-          </a>
-          <a className={styles.download} href="/pricing/no-limit-chauffeur-rate-card-alps-winter.pdf" download>
-            {t("download_alps_fr")}
-          </a>
+          {rateCardDownloads(locale).map(([key, , href]) => (
+            <a key={href} className={styles.download} href={href} download>
+              {t(key)}
+            </a>
+          ))}
         </div>
       </div>
       <p className={styles.notes}>{t("notes")}</p>

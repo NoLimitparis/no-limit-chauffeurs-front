@@ -366,8 +366,10 @@
     "downloads_title": "Baixe nossas tabelas de preços",
     "download_full": "Tabela completa (PDF, inglês)",
     "download_full_fr": "Tabela completa (PDF, francês)",
+    "download_full_local": "Tabela completa (PDF, português)",
     "download_alps": "Tabela de inverno nos Alpes – Courchevel e Megève (PDF, inglês)",
     "download_alps_fr": "Tabela de inverno nos Alpes – Courchevel e Megève (PDF, francês)",
+    "download_alps_local": "Tabela de inverno nos Alpes – Courchevel e Megève (PDF, português)",
     "notes": "Preços de partida por veículo, com o IVA local incluído. No serviço por hora, refeições do motorista e estacionamento são cobrados à parte. Alta temporada: +20% conforme o destino. Grandes eventos sob orçamento. Pagamento em francos suíços possível sob consulta na Suíça."
   },
   "PricesPage": {
@@ -2975,8 +2977,10 @@
     "glance_note": "Preços para Paris. Outras cidades e países na nossa <link>página de preços</link>.",
     "dl_full_en": "Tabela completa (PDF, inglês)",
     "dl_full_fr": "Tabela completa (PDF, francês)",
+    "dl_full_local": "Tabela completa (PDF, português)",
     "dl_alps_en": "Tabela de inverno nos Alpes (PDF, inglês)",
     "dl_alps_fr": "Tabela de inverno nos Alpes (PDF, francês)",
+    "dl_alps_local": "Tabela de inverno nos Alpes (PDF, português)",
     "steps_title": "Reserve em três passos",
     "step1_title": "Envie seu pedido",
     "step1_text": "Datas, endereços e número de passageiros, pelo formulário ou pelo WhatsApp.",
