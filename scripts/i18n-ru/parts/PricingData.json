@@ -1,0 +1,89 @@
+{
+ "names": {
+  "barcelona": "Барселона",
+  "bordeaux": "Бордо",
+  "cannes": "Канны",
+  "courchevel": "Куршевель",
+  "florence": "Флоренция",
+  "france": "Франция",
+  "geneva": "Женева",
+  "gstaad": "Гштаад",
+  "ibiza": "Ибица",
+  "italy": "Италия",
+  "la-maddalena": "Маддалена",
+  "lake-como": "Озеро Комо",
+  "london": "Лондон",
+  "madrid": "Мадрид",
+  "marbella": "Марбелья",
+  "megeve": "Межев",
+  "milan": "Милан",
+  "monaco": "Монако",
+  "paris": "Париж",
+  "portofino": "Портофино",
+  "rome": "Рим",
+  "saint-tropez": "Сен-Тропе",
+  "sardinia": "Сардиния",
+  "spain": "Испания",
+  "switzerland": "Швейцария",
+  "united-kingdom": "Великобритания",
+  "zurich": "Цюрих",
+  "e-class": "E-класс",
+  "v-class": "V-класс",
+  "s-class": "S-класс",
+  "range-rover": "Range Rover",
+  "maybach": "Maybach"
+ },
+ "routes": {
+  "airport-ibiza-town": "Аэропорт ↔ город Ибица",
+  "barajas-airport": "Аэропорт Барахас",
+  "cdg-orly-le-bourget": "Шарль-де-Голль / Орли / Ле Бурже",
+  "chambery-airport": "Аэропорт Шамбери",
+  "el-prat-airport": "Аэропорт Эль-Прат",
+  "fiumicino": "Фьюмичино",
+  "florence-airport": "Аэропорт Флоренции",
+  "geneva-airport": "Аэропорт Женевы",
+  "genoa-airport": "Аэропорт Генуи",
+  "heathrow-london-city-central-london": "Хитроу / London City ↔ центр Лондона",
+  "malpensa": "Мальпенса",
+  "malpensa-como": "Мальпенса ↔ Комо",
+  "malaga-airport": "Аэропорт Малаги",
+  "merignac-saint-jean-station": "Мериньяк / вокзал Сен-Жан",
+  "nice-airport": "Аэропорт Ниццы",
+  "olbia-palau-port": "Ольбия ↔ порт Палау",
+  "olbia-porto-cervo": "Ольбия ↔ Порто-Черво",
+  "toulon-hyeres-airport": "Аэропорт Тулон-Йер",
+  "zurich-airport": "Аэропорт Цюриха"
+ },
+ "season": {
+  "june-to-september-20": "с июня по сентябрь, +20%.",
+  "mid-december-to-march-20": "с середины декабря по март, +20%.",
+  "20-december-to-5-january-and-february-20": "с 20 декабря по 5 января и в феврале, +20%."
+ },
+ "events": {
+  "cannes-film-festival-mipim-mipcom-and-cannes-lions": "Каннский кинофестиваль, MIPIM, MIPCOM и Cannes Lions.",
+  "fashion-week-and-design-week": "Неделя моды и Неделя дизайна.",
+  "formula-1-grand-prix-and-monaco-yacht-show": "Гран-при «Формулы-1» и Monaco Yacht Show.",
+  "mobile-world-congress-and-formula-1": "Mobile World Congress и «Формула-1»."
+ },
+ "details": {
+  "2-to-3-passengers-2-to-3-suitcases": "2–3 пассажира, 2–3 чемодана",
+  "mercedes-2-to-3-passengers-2-to-3-suitcases": "Mercedes · 2–3 пассажира, 2–3 чемодана",
+  "mercedes-2-to-3-passengers-up-to-3-suitcases": "Mercedes · 2–3 пассажира, до 3 чемоданов",
+  "mercedes-3-to-7-passengers-2-to-6-suitcases": "Mercedes · 3–7 пассажиров, 2–6 чемоданов"
+ },
+ "vat": {
+  "10": "10%",
+  "20": "20%",
+  "8-1": "8,1%"
+ },
+ "departure": {
+  "paris": "Париж",
+  "beaune-or-dijon": "Бон или Дижон",
+  "bordeaux": "Бордо",
+  "colmar-or-strasbourg": "Кольмар или Страсбург",
+  "lyon": "Лион",
+  "lyon-or-avignon": "Лион или Авиньон",
+  "aix-en-provence-or-avignon": "Экс-ан-Прованс или Авиньон",
+  "montpellier": "Монпелье"
+ }
+}

@@ -66,11 +66,19 @@ const FLAGS = {
       <rect width="9" height="2" y="4" fill="#21468B" />
     </svg>
   ),
+  // Russian: a neutral "RU" badge, not the Russian flag. The Russian version speaks to every
+  // Russian speaker (Kazakhstan, Israel, the Baltics, Ukraine…), with no political sign (Yann, 20/12/2026).
+  ru: (
+    <svg viewBox="0 0 30 20" aria-hidden="true">
+      <rect width="30" height="20" fill="#1c1c1c" />
+      <text x="15" y="14.5" textAnchor="middle" fontSize="11" fontWeight="700" fontFamily="Arial, sans-serif" fill="#fff" letterSpacing="0.5">RU</text>
+    </svg>
+  ),
 };
 
 // Nom de chaque langue écrit dans cette langue (convention des sélecteurs).
-const NAMES = { en: "English", fr: "Français", it: "Italiano", es: "Español", pt: "Português", de: "Deutsch", nl: "Nederlands" };
-const LABEL = { en: "Choose language", fr: "Choisir la langue", it: "Scegli la lingua", es: "Elegir idioma", pt: "Escolher idioma", de: "Sprache wählen", nl: "Taal kiezen" };
+const NAMES = { en: "English", fr: "Français", it: "Italiano", es: "Español", pt: "Português", de: "Deutsch", nl: "Nederlands", ru: "Русский" };
+const LABEL = { en: "Choose language", fr: "Choisir la langue", it: "Scegli la lingua", es: "Elegir idioma", pt: "Escolher idioma", de: "Sprache wählen", nl: "Taal kiezen", ru: "Выбрать язык" };
 
 export default function LanguageSwitcher({ variant = "desktop", onNavigate }) {
   const locale = useLocale();

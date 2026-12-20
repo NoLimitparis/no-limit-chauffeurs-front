@@ -5,17 +5,21 @@
   scroll-behavior: smooth;
 }
 
-/* German and Dutch pages: long compound words (Flughafentransfer, Luchthaventransfer,
+/* German, Dutch and Russian pages: long compound words (Flughafentransfer, Luchthaventransfer,
    Chauffeursdienst…) are hyphenated instead of overflowing photos, cards and buttons
    (German and Dutch SEO reports). */
 html[lang="de"] h1,
 html[lang="nl"] h1,
+html[lang="ru"] h1,
 html[lang="de"] h2,
 html[lang="nl"] h2,
+html[lang="ru"] h2,
 html[lang="de"] h3,
 html[lang="nl"] h3,
+html[lang="ru"] h3,
 html[lang="de"] h4,
-html[lang="nl"] h4 {
+html[lang="nl"] h4,
+html[lang="ru"] h4 {
   hyphens: auto;
   -webkit-hyphens: auto;
   overflow-wrap: break-word;
@@ -23,13 +27,16 @@ html[lang="nl"] h4 {
 /* City and country names in hero titles (Parijs, Milaan…) are never cut:
    they move to the next line instead. */
 html[lang="de"] h1 span,
-html[lang="nl"] h1 span {
+html[lang="nl"] h1 span,
+html[lang="ru"] h1 span {
   hyphens: manual;
   -webkit-hyphens: manual;
 }
 html[lang="de"] a,
 html[lang="nl"] a,
+html[lang="ru"] a,
 html[lang="de"] button,
-html[lang="nl"] button {
+html[lang="nl"] button,
+html[lang="ru"] button {
   overflow-wrap: break-word;
 }

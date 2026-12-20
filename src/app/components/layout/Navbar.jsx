@@ -11,7 +11,7 @@ import { privateTours } from "@/app/lib/tours/navigation";
 import DesktopServicesMenu from "./DesktopServicesMenu";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { Suspense } from "react";
-import { whatsappHref } from "@/app/lib/contact/whatsapp";
+import { telegramHref, whatsappHref } from "@/app/lib/contact/whatsapp";
 
 export default function Navbar() {
   const t = useTranslations("Home.Navbar");
@@ -147,6 +147,11 @@ export default function Navbar() {
             alt={t("alt_whatsapp")}
           />
         </Link>
+        {telegramHref(locale) && (
+          <Link href={telegramHref(locale)} target="_blank">
+            <Image src={"/navbar/telegram.svg"} width={45} height={45} alt={t("alt_telegram")} />
+          </Link>
+        )}
       </div>
     </nav>
   );

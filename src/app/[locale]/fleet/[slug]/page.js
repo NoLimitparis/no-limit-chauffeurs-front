@@ -113,8 +113,8 @@ export default async function VehiclePage({ params }) {
               {page.tagline && <p className={styles.tagline}>{page.tagline}</p>}
               <Image className={styles.sep} src="/separator.svg" width={118} height={1} alt="" />
               <div className={styles.stats}>
-                {page.seats != null && <Stat value={page.seats} label={t("stat_passengers")} />}
-                {page.luggage != null && <Stat value={page.luggage} label={t("stat_suitcases")} />}
+                {page.seats != null && <Stat value={page.seats} label={t("stat_passengers", { count: page.seats })} />}
+                {page.luggage != null && <Stat value={page.luggage} label={t("stat_suitcases", { count: page.luggage })} />}
                 <Stat value={1} label={t("stat_chauffeur")} />
               </div>
               <div className={styles.ctas}>
