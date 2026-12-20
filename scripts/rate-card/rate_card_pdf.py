@@ -41,15 +41,17 @@ route = lambda text: lookup("routes", text)
 
 
 def group(n):
-    # Same grouping as the tours rate cards: it/es none below 10 000, pt/de "1.125", en/fr "1 125".
+    # Same grouping as the tours rate cards: it/es none below 10 000, pt/de/nl "1.125", en/fr "1 125".
     if lang in ("it", "es") and n < 10000:
         return str(n)
-    if lang in ("pt", "de"):
+    if lang in ("pt", "de", "nl"):
         return f"{n:,}".replace(",", ".")
     return f"{n:,}".replace(",", "\u202f")
 
 
 def euro(n, suffix=""):
+    if lang == "nl":  # Dutch: "€ 1.125", "€ 90/u" (uur)
+        return f"€\u00a0{group(n)}{suffix.replace('/h', '/u')}"
     if lang == "pt":  # pt-BR: "€ 1.125", "€ 90/h"
         return f"€\u00a0{group(n)}{suffix}"
     return f"{group(n)}\u00a0€{suffix}"
@@ -57,7 +59,7 @@ def euro(n, suffix=""):
 
 def cents(v):
     t = f"{v:.2f}".replace(".", ",")
-    return f"€\u00a0{t}" if lang == "pt" else f"{t}\u00a0€"
+    return f"€\u00a0{t}" if lang in ("pt", "nl") else f"{t}\u00a0€"
 
 
 def heading(n, text):

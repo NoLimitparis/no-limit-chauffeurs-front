@@ -191,3 +191,5 @@ Chaque autre langue propose l'anglais + sa propre version, générée au même s
 3. Ajouter la langue à `TRANSLATED` dans `src/app/lib/pricing/rate-cards.js`, et les clés `PricingPage.download_full_local`,
    `download_alps_local`, `VehiclePage.dl_full_local`, `dl_alps_local` dans `messages/<langue>.json`.
 4. Si les prix changent dans `rates.js` ou `alps.json`, regénérer les PDF de toutes les langues (et refaire EN/FR d'origine).
+
+Néerlandais (20/12/2026) : `strings-nl.json`, montants au format « € 1.125 », « € 90/u » (heure = « uur ») comme le portugais pour l’ordre du signe €.
