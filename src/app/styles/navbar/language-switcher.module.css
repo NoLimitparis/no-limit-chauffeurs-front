@@ -35,14 +35,110 @@
   box-shadow: 0 0 0 2px #fff;
 }
 
+/* Mobile: a button with the current flag opens the list of every language. */
 .mobile {
-  gap: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
   font-size: 18px;
+}
+
+.toggle {
+  all: unset;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  color: #fff;
+  cursor: pointer;
+
+  svg:first-child {
+    width: 30px;
+    height: 20px;
+    border-radius: 3px;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.4);
+    flex-shrink: 0;
+  }
+}
+
+/* A global button:hover style (black fill, white border) sticks after a tap on phones. */
+.toggle:hover,
+.toggle:focus,
+.toggle:active {
+  background: transparent;
+  border: none;
+}
+
+.toggle:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.chevron {
+  margin-left: 2px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.mobileList {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  width: 100%;
+  max-width: 260px;
+  margin-top: 10px;
+  padding: 6px 0;
+  border-top: 1px solid #ffffff33;
+  border-bottom: 1px solid #ffffff33;
+  animation: unfold 0.25s ease-out;
+
+  /* Flags line up in a column, and the column sits in the middle of the menu. */
+  li {
+    display: flex;
+    justify-content: center;
+  }
+
+  .flag {
+    min-height: 44px;
+    width: 160px;
+  }
+
+  .active {
+    font-weight: bold;
+  }
+}
+
+.mobileList[hidden] {
+  display: none;
+}
+
+@keyframes unfold {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chevron,
+  .mobileList {
+    transition: none;
+    animation: none;
+  }
 }
 
 /* Barre étroite : on ne garde que le drapeau de l'autre langue pour ne pas faire passer le menu sur 2 lignes. */
 @media screen and (max-width: 1500px) {
-  .switcher:not(.mobile) .current {
+  .switcher:not(.mobileList) .current {
     display: none;
   }
 }
