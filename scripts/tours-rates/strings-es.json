@@ -1,0 +1,42 @@
+{
+  "lang": "es",
+  "number_locale": "es-ES",
+  "euro_after": true,
+  "title": "Tours privados",
+  "subtitle": "Desembarco de Normandía · Vinos de Francia · Tarifas a 17 dic. 2026",
+  "intro": "Tours privados de un día con su chófer y un vehículo de lujo, a su ritmo y según su programa. Precios por vehículo (no por persona), <strong>tarifas «desde», IVA incluido</strong>, para el itinerario, la duración y el kilometraje indicados.",
+  "sections": { "dday": "Desembarco de Normandía y playas del Día D", "wine": "Rutas del vino" },
+  "columns": ["Tour", "Salida", "Duración", "Clase E", "Clase V", "Clase S", "Range Rover", "Maybach"],
+  "hours": "{h} h",
+  "tours": {
+    "normandy-dday-tours": ["Desembarco de Normandía", "Omaha Beach, Pointe du Hoc, cementerio americano"],
+    "normandy-tours-from-paris": ["Normandía desde París", "Día completo en las playas del Desembarco"],
+    "private-normandy-tours": ["Tours privados por Normandía", "Itinerario a medida según sus deseos"],
+    "omaha-beach": ["Omaha Beach", "Omaha Beach, Pointe du Hoc, Colleville"],
+    "american-cemetery-normandy": ["Cementerio americano", "Cementerio americano, Colleville-sur-Mer"],
+    "utah-beach": ["Utah Beach", "Museo del Desembarco de Utah Beach, Sainte-Mère-Église"],
+    "gold-beach": ["Gold Beach", "Arromanches, Longues-sur-Mer, Bayeux"],
+    "champagne": ["Champagne", "Reims, Épernay"],
+    "loire-valley": ["Valle del Loira", "Castillos y viñedos"],
+    "normandy": ["Normandía", "Pays d’Auge, sidra y calvados"],
+    "burgundy": ["Borgoña", "Côte de Nuits, Côte de Beaune"],
+    "bordeaux": ["Burdeos", "Médoc, Saint-Émilion"],
+    "alsace": ["Alsacia", "Ruta de los vinos de Alsacia"],
+    "beaujolais": ["Beaujolais", "Los 10 crus, Pierres Dorées"],
+    "rhone-valley": ["Valle del Ródano", "De Côte-Rôtie a Châteauneuf-du-Pape"],
+    "provence": ["Provenza", "Fincas de rosado de Provenza"],
+    "languedoc": ["Languedoc", "Minervois, Pic Saint-Loup, Picpoul"]
+  },
+  "notes_left": [
+    ["Incluido:", "chófer privado y vehículo durante la duración indicada, recogida y regreso a su dirección, combustible y kilometraje indicado. Los tours con salida desde París son todo incluido: peajes incluidos."],
+    ["No incluido:", "peajes de los tours regionales, aparcamiento, comida del chófer, entradas a museos, visitas guiadas y catas. Podemos reservarlos por usted."],
+    ["Tiempo adicional:", "facturado a la tarifa por horas del vehículo, por cada media hora iniciada, tras 15 minutos de margen. Kilómetros adicionales: de {km_min} (Clase E) a {km_max} (Maybach) por km."]
+  ],
+  "notes_right": [
+    ["Recargos:", "+20 % los domingos y festivos, y en temporada alta en las regiones afectadas. Grandes eventos (p. ej., conmemoraciones del 6 de junio): bajo presupuesto."],
+    ["Salida:", "los tours «París» salen de su dirección en París y regresan a ella. Los tours regionales salen de la ciudad indicada; puede añadirse un traslado desde París, una estación o un aeropuerto."],
+    ["Reserva:", "todos los tours son personalizables y están sujetos a nuestras condiciones generales de venta, disponibles en nolimitchauffeur.com. Guías turísticos oficiales bajo petición."]
+  ],
+  "footer_left": "Chófer privado en París desde 2008",
+  "footer_right": "nolimitchauffeur.com · contact@nls.cab"
+}

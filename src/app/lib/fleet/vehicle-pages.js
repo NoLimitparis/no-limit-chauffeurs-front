@@ -27,17 +27,23 @@ const FALLBACK = {
   en: { interior: (n) => `${n}, interior`, main: (n) => `${n} with chauffeur, No Limit Chauffeur`, title: (n) => `${n} with Chauffeur in Paris | No Limit Chauffeur` },
   fr: { interior: (n) => `${n}, intérieur`, main: (n) => `${n} avec chauffeur, No Limit Chauffeur`, title: (n) => `${n} avec chauffeur à Paris | No Limit Chauffeur` },
   it: { interior: (n) => `${n}, interni`, main: (n) => `${n} con autista, No Limit Chauffeur`, title: (n) => `${n} con autista a Parigi | No Limit Chauffeur` },
+  es: { interior: (n) => `${n}, interior`, main: (n) => `${n} con chófer, No Limit Chauffeur`, title: (n) => `${n} con chófer en París | No Limit Chauffeur` },
 };
 
 // Strapi media alt texts are shared by all locales (written in English):
-// translate the usual patterns for the French and Italian pages.
+// translate the usual patterns for the French, Italian and Spanish pages.
 const frenchAlt = (alt) =>
   alt
     .replace(/\b([SEV])-Class\b/g, "Classe $1")
     .replace(/^(.+) with chauffeur: rear seats in white leather$/, "$1 avec chauffeur : sièges arrière en cuir blanc")
     .replace(/^(.+) interior: dashboard and front seats$/, "Intérieur $1 : tableau de bord et sièges avant")
     .replace(/^(.+) in black, front view$/, "$1, carrosserie noire, vue de face")
-    .replace(/^(.+) in black, rear view$/, "$1, carrosserie noire, vue arrière");
+    .replace(/^(.+) in black, rear view$/, "$1, carrosserie noire, vue arrière")
+    .replace(/^(.+) with chauffeur: face-to-face lounge in white leather$/, "$1 avec chauffeur : salon face à face en cuir blanc")
+    .replace(/^(.+) interior: six white leather seats$/, "Intérieur $1 : six sièges en cuir blanc")
+    .replace(/^(.+) 20 seats: black leather passenger cabin$/, "$1 20 places : cabine passagers en cuir noir")
+    .replace(/^(.+) interior: black leather seats and ambient lighting$/, "Intérieur $1 : sièges en cuir noir et éclairage d’ambiance")
+    .replace(/^(.+) with chauffeur: aisle and black leather seats$/, "$1 avec chauffeur : allée centrale et sièges en cuir noir");
 
 // Same patterns for the Italian pages.
 const italianAlt = (alt) =>
@@ -46,9 +52,28 @@ const italianAlt = (alt) =>
     .replace(/^(.+) with chauffeur: rear seats in white leather$/, "$1 con autista: sedili posteriori in pelle bianca")
     .replace(/^(.+) interior: dashboard and front seats$/, "Interni $1: plancia e sedili anteriori")
     .replace(/^(.+) in black, front view$/, "$1 nera, vista frontale")
-    .replace(/^(.+) in black, rear view$/, "$1 nera, vista posteriore");
+    .replace(/^(.+) in black, rear view$/, "$1 nera, vista posteriore")
+    .replace(/^(.+) with chauffeur: face-to-face lounge in white leather$/, "$1 con autista: salotto vis-à-vis in pelle bianca")
+    .replace(/^(.+) interior: six white leather seats$/, "Interni $1: sei sedili in pelle bianca")
+    .replace(/^(.+) 20 seats: black leather passenger cabin$/, "$1 20 posti: cabina passeggeri in pelle nera")
+    .replace(/^(.+) interior: black leather seats and ambient lighting$/, "Interni $1: sedili in pelle nera e luci d’ambiente")
+    .replace(/^(.+) with chauffeur: aisle and black leather seats$/, "$1 con autista: corridoio e sedili in pelle nera");
 
-const ALT = { fr: frenchAlt, it: italianAlt };
+// Same patterns for the Spanish pages.
+const spanishAlt = (alt) =>
+  alt
+    .replace(/\b([SEV])-Class\b/g, "Clase $1")
+    .replace(/^(.+) with chauffeur: rear seats in white leather$/, "$1 con chófer: asientos traseros de piel blanca")
+    .replace(/^(.+) interior: dashboard and front seats$/, "Interior del $1: salpicadero y asientos delanteros")
+    .replace(/^(.+) in black, front view$/, "$1 en negro, vista frontal")
+    .replace(/^(.+) in black, rear view$/, "$1 en negro, vista trasera")
+    .replace(/^(.+) with chauffeur: face-to-face lounge in white leather$/, "$1 con chófer: salón cara a cara de piel blanca")
+    .replace(/^(.+) interior: six white leather seats$/, "Interior del $1: seis asientos de piel blanca")
+    .replace(/^(.+) 20 seats: black leather passenger cabin$/, "$1 de 20 plazas: cabina de pasajeros de piel negra")
+    .replace(/^(.+) interior: black leather seats and ambient lighting$/, "Interior del $1: asientos de piel negra e iluminación ambiental")
+    .replace(/^(.+) with chauffeur: aisle and black leather seats$/, "$1 con chófer: pasillo y asientos de piel negra");
+
+const ALT = { fr: frenchAlt, it: italianAlt, es: spanishAlt };
 
 function toPage(vehicle, locale = "en") {
   const fb = FALLBACK[locale] ?? FALLBACK.en;

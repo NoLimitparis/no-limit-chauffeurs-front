@@ -87,8 +87,23 @@ Cible : les Italiens qui cherchent un chauffeur en Italie (Milan, Rome, lac de C
 - **Variables Strapi** : `{cityName, select, Sardegna {in Sardegna} other {a {cityName}}}` et la forme avec article `{cityName, select, Sardegna {la Sardegna} other {{cityName}}}` ; pays « in {country} » (les 5 sont féminins) ; `{cityAdjective}` = « di Parigi », « del Lago di Como » ; `{localEvent}` à l’infinitif (jamais « ad {localEvent} ») ; `{cityAmbiance}` adjectifs au féminin après « l’atmosfera ». Nom Strapi « Como » (pas « Lago di Como »), « Monaco » pour la principauté.
 - **Adresses** : `/it/prezzi`, `/it/contatti`, `/it/transfer-aeroporto`, `/it/autista-privato`, `/it/ncc-di-lusso`, `/it/autista-a-disposizione`, `/it/auto-matrimonio-con-autista`, `/it/aeroporti/milano-malpensa`, `/it/aeroporti/roma-fiumicino`…, `/it/tour-sbarco-normandia/…`, `/it/tour-del-vino/…`, `/it/tour-in-francia`, `/it/professionisti/…`. Les aéroports gardent le nom de la ville (comme en français) au lieu de `/it/aeroporti/malpensa` du rapport.
 - **Pas encore fait** (demande du rapport) : adresses de villes du type `/it/ncc-milano` et `/it/flotta`. Les slugs Strapi étant communs à toutes les langues, il faudrait une réécriture d’adresses dédiée.
-- **CGV** : traduites en italien depuis la version française (`cgv-v3-it.json`, PDF `public/legal/no-limit-chauffeur-cgv-v3-2026-12-17-it.pdf`). Côté italien on télécharge le PDF italien et le PDF anglais. PDF des tarifs : anglais et français seulement.
+- **CGV** : traduites en italien depuis la version française (`cgv-v3-it.json`, PDF `public/legal/no-limit-chauffeur-cgv-v3-2026-12-17-it.pdf`). Côté italien on télécharge le PDF italien et le PDF anglais.
+- **Tarifs des tours** : PDF italien `public/tours/rates/no-limit-chauffeur-private-tours-rates-it.pdf` (voir « Tarifs des tours d’une nouvelle langue ») ; côté italien on télécharge le PDF italien et le PDF anglais. Grille tarifaire générale (`/public/pricing`, page prix et pages véhicules) : encore anglais et français seulement.
 - **Strapi** : textes italiens des 5 pays, 22 villes et 6 véhicules dans `scripts/i18n-it/it_content.json`, avec les titres Google du rapport (Milan, Rome, Côme, Sardaigne, Italie).
+
+## Espagnol (20/12/2026, rapport « Mission SEO – Version espagnole »)
+
+Cible (choix de Yann, 20/12) : les gens aisés qui veulent un chauffeur **en Espagne** (Madrid, Barcelone, Marbella/Málaga, Ibiza : les villes du site). Paris et la France viennent ensuite (circuits, aéroports parisiens).
+
+- **Vouvoiement « usted »** partout (su, le, descubra, contáctenos).
+- **Mots-clés** : « chófer privado », « traslado aeropuerto », « coche con conductor », « VTC de lujo » (jamais « limusina »), « chófer por horas ». Les chauffeurs « hablan inglés » / « multilingües » : ne jamais écrire qu’ils parlent espagnol.
+- **Prix des meta** : variables calculées depuis la grille (`src/app/lib/pricing/seo.js`) : `{madridFrom}`, `{barcelonaFrom}`, `{marbellaFrom}`, `{ibizaFrom}`, `{spainAirportFrom}`, `{spainHourlyFrom}`. Les pages aéroport El Prat et Sabadell passent maintenant `seoValues` à leurs meta (`{barcelonaFrom}`). Une variable n’est utilisable que si la page la passe (voir « Variables venant de Strapi »).
+- **Variables Strapi (es)** : `nom_ville` nom seul ; `adjectif_ville` « de Madrid » ; `adjectif_pays` « de España » ; `ambiance_ville` adjectifs au masculin (après « el ambiente ») ; `slogan_ville` avec article (après « en ») ; `lieu_emblematique` avec article ; `evenement_local` à l’infinitif. Textes dans `scripts/i18n-es/es_content.json` (5 pays, 22 villes, 6 véhicules), poussés le 20/12 avec `scripts/i18n-es/push_strapi.py` (jeton fourni par Yann, jamais écrit dans un fichier).
+- **Adresses** : `/es/precios`, `/es/contacto`, `/es/traslado-aeropuerto`, `/es/chofer-privado`, `/es/vtc-de-lujo`, `/es/chofer-por-horas`, `/es/coche-boda-con-chofer`, `/es/aeropuertos/barcelona-el-prat`, `/es/aeropuertos/paris-charles-de-gaulle`…, `/es/tour-desembarco-normandia/…`, `/es/rutas-del-vino/…`, `/es/tours-en-francia`, `/es/profesionales/…`, `/es/condiciones-generales-de-venta`.
+- **CGV** : `cgv-v3-es.json` + PDF `public/legal/no-limit-chauffeur-cgv-v3-2026-12-17-es.pdf` ; on télécharge le PDF espagnol puis l’anglais. `scripts/i18n-it/cgv_pdf.py` gère maintenant `it` et `es` (dictionnaires ABROAD/OPENING : ajouter la langue suivante).
+- **Tarifs des tours** : `scripts/tours-rates/strings-es.json` → `public/tours/rates/no-limit-chauffeur-private-tours-rates-es.pdf`.
+- **Formulaire de contact** : indicatif +34 par défaut (`LOCALE_COUNTRY` de `PhoneInput.jsx`).
+- **Test local** : le serveur `standalone` renvoie en boucle des 307 sur les adresses traduites (toutes langues, FR compris) ; utiliser `npx next dev` pour contrôler les pages.
 
 ## CGV d’une nouvelle langue (règle de Yann, 20/12/2026)
 
@@ -98,3 +113,13 @@ Pour chaque langue ajoutée, les CGV de la partie de cette langue sont dans cett
 2. Faire le PDF dans le style des PDF officiels : `python3 scripts/i18n-it/cgv_pdf.py . <langue> public/legal/no-limit-chauffeur-cgv-v3-<date>-<langue>.pdf "<pied de page>" "<sous-titre de l’en-tête>"` (Playwright + Google Chrome). Relire le PDF page par page.
 3. Ajouter la langue dans `translations` de `src/app/lib/legal/cgv-version.json` (nom du fichier + `sha256sum`), et le JSON dans `byLocale` de la page CGV.
 4. Messages de la langue : `SalesTerms.download` / `ContactPage.cgv.download` = PDF de la langue, `download_original` = PDF anglais (ordre donné par `src/app/lib/legal/cgvDownloads.js`).
+
+## Tarifs des tours d’une nouvelle langue (règle de Yann, 20/12/2026)
+
+Comme les CGV : sur chaque circuit et sur la page des tours, la partie d’une langue propose le PDF des tarifs des tours dans cette langue, puis le PDF anglais. Les pages anglaises et françaises gardent anglais + français.
+
+1. Traduire `scripts/tours-rates/strings-it.json` en `strings-<langue>.json` (titre, sous-titre, colonnes, noms et sous-titres des circuits, notes, pied de page). Les villes de départ viennent de `PricingData.departure` des messages de la langue ; les prix sont calculés depuis `src/app/lib/pricing/tours.js` (rien à recopier à la main). Format des prix : comme sur le site (`euroFor` dans `src/app/lib/i18n/label.js`).
+2. `python3 scripts/tours-rates/tours_rates_pdf.py . <langue>` (Google Chrome headless) → `public/tours/rates/no-limit-chauffeur-private-tours-rates-<langue>.pdf`. Vérifier qu’il tient sur UNE page et que rien ne déborde.
+3. Ajouter le fichier dans `TOURS_RATES_PDF` (`src/app/lib/pricing/tours.js`) ; l’ordre des liens est donné par `toursRatesDownloads`.
+4. Messages de la langue : `TourPricing.dl_<langue>` et `TourPricing.dl_en`.
+5. Quand les prix des tours changent : régénérer le PDF de chaque langue (les PDF anglais et français d’origine ont été faits à la main dans le même style).

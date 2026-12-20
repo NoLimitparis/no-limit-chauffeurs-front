@@ -1,7 +1,7 @@
 import styles from "./tour-pricing.module.css";
 import { useLocale, useTranslations } from "next-intl";
 import { montserrat300_400_500 as montserrat, notoSerifDisplay400_700 as noto } from "@/app/fonts";
-import { tourPrices, TOURS_RATES_PDF } from "@/app/lib/pricing/tours";
+import { tourPrices, toursRatesDownloads } from "@/app/lib/pricing/tours";
 import { EXTRA_KILOMETRE_RATES } from "@/app/lib/pricing/rates";
 import { label, euroFor, euroCentsFor } from "@/app/lib/i18n/label";
 
@@ -51,12 +51,11 @@ export default function TourPricing({ slug }) {
       {!tour && <p className={styles.lead}>{t("overview_lead")}</p>}
 
       <div className={styles.downloads}>
-        <a className={styles.download} href={TOURS_RATES_PDF.en} download>
-          {t("dl_en")}
-        </a>
-        <a className={styles.download} href={TOURS_RATES_PDF.fr} download>
-          {t("dl_fr")}
-        </a>
+        {toursRatesDownloads(locale).map(([lang, href]) => (
+          <a key={lang} className={styles.download} href={href} download>
+            {t(`dl_${lang}`)}
+          </a>
+        ))}
       </div>
     </section>
   );

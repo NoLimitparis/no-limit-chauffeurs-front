@@ -43,7 +43,7 @@ export default function Navbar() {
             src={"/logo-conciergerie.svg"}
             width={120}
             height={53}
-            alt="No Limit Chauffeurs logo"
+            alt={t("alt_logo")}
           />
         </Link>
         <ul className={montserrat.className}>
@@ -128,7 +128,7 @@ export default function Navbar() {
         src={!open ? "/navbar/burger-menu.svg" : "/navbar/cross.svg"}
         width={45}
         height={32}
-        alt="Burger menu icon"
+        alt={t("alt_menu")}
       />
       <div className={styles.contactContainer}>
         <Suspense fallback={null}>
@@ -143,7 +143,7 @@ export default function Navbar() {
             src={"/navbar/whatsapp-green.svg"}
             width={45}
             height={45}
-            alt="WhatsApp logo"
+            alt={t("alt_whatsapp")}
           />
         </Link>
       </div>

@@ -44,7 +44,7 @@ export default async function Services({ variant, finalData }) {
             src={"/separator.svg"}
             width={118}
             height={1}
-            alt="separator"
+            alt=""
           />
           <p className={montserrat.className}>
             {variant === "country"

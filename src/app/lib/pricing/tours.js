@@ -6,10 +6,24 @@
 // Keep in sync with the downloadable PDFs in /public/tours/rates.
 import { COUNTRIES, VEHICLES, EXTRA_KILOMETRE_RATES, INCLUDED_KM_PER_HOUR } from "./rates";
 
+// One PDF per language (built with scripts/tours-rates/tours_rates_pdf.py, see docs/TRADUCTIONS.md).
 export const TOURS_RATES_PDF = {
   en: "/tours/rates/no-limit-chauffeur-private-tours-rates-en.pdf",
   fr: "/tours/rates/no-limit-chauffeur-private-tours-rates-fr.pdf",
+  it: "/tours/rates/no-limit-chauffeur-private-tours-rates-it.pdf",
+  es: "/tours/rates/no-limit-chauffeur-private-tours-rates-es.pdf",
 };
+
+// The two tour rate PDFs offered for download, as [language, href] pairs, the
+// label of each being TourPricing.dl_<language>. Same rule as the CGV:
+// - English and French pages: English, then French.
+// - Any other language with its own PDF: that language, then English.
+export function toursRatesDownloads(locale) {
+  if (locale !== "en" && locale !== "fr" && TOURS_RATES_PDF[locale]) {
+    return [[locale, TOURS_RATES_PDF[locale]], ["en", TOURS_RATES_PDF.en]];
+  }
+  return [["en", TOURS_RATES_PDF.en], ["fr", TOURS_RATES_PDF.fr]];
+}
 
 export const TOURS = {
   "normandy-dday-tours": { name: "Normandy D-Day Tours", departure: "Paris", hours: 13, km: 650, fixed: [1450, 1790, 2290, 2990, 4790] },

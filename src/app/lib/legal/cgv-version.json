@@ -10,6 +10,10 @@
     "it": {
       "filename": "no-limit-chauffeur-cgv-v3-2026-12-17-it.pdf",
       "sha256": "a1ee3b3e6e1d747b9cae74620e877013dba20d5e5951f1f9cc1af613ce6d31b5"
+    },
+    "es": {
+      "filename": "no-limit-chauffeur-cgv-v3-2026-12-17-es.pdf",
+      "sha256": "8e0e77a245a29c792aa5abc80f460c19188b177361626f31223130399f5f3a01"
     }
   }
 }

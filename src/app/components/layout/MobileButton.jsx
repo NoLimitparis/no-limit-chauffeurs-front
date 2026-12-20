@@ -19,7 +19,7 @@ export default async function MobileButton() {
             src={"/navbar/whatsapp-green.svg"}
             width={45}
             height={45}
-            alt="WhatsApp logo"
+            alt={t("alt_whatsapp")}
           />
         </Link>
       </div>
