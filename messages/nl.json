@@ -1,4 +1,10 @@
 {
+  "404": {
+    "code": "404",
+    "message": "Fout",
+    "information": "De pagina die u zoekt, is niet gevonden.",
+    "alt": "Officieel logo van No Limit Chauffeur"
+  },
   "Home": {
     "metadata": {
       "metadescription": "Privéchauffeur in Parijs, aan de Côte d’Azur, in Italië en Spanje sinds 2008. Luchthaventransfer, chauffeur per uur, Mercedes S-Klasse. Snel een offerte.",
@@ -243,12 +249,6 @@
       }
     }
   },
-  "404": {
-    "code": "404",
-    "message": "Fout",
-    "information": "De pagina die u zoekt, is niet gevonden.",
-    "alt": "Officieel logo van No Limit Chauffeur"
-  },
   "Country": {
     "HeroCountry": {
       "title": "Chauffeur",
@@ -270,6 +270,8 @@
     }
   },
   "ContactPage": {
+    "prefill_title": "Uw prijs:",
+    "prefill_hourly": "Chauffeur per uur in {city} · {vehicle} · {hours} uur · {price} incl. btw · {km} km inbegrepen",
     "metadata": {
       "title": "Privéchauffeur boeken – No Limit Chauffeur",
       "description": "Vraag uw persoonlijke offerte aan: luchthaventransfer, chauffeur per uur, bruiloft of privétour in Parijs en heel Europa. Antwoord per e-mail of WhatsApp."
@@ -3098,5 +3100,23 @@
   },
   "Common": {
     "request_quote": "Persoonlijke offerte aanvragen"
+  },
+  "HourlyCalculator": {
+    "title": "Bereken uw prijs",
+    "lead": "Chauffeur per uur in {city}: kies uw auto en hoelang u hem nodig hebt, en uw prijs verschijnt meteen.",
+    "step_vehicle": "1. Uw auto",
+    "step_hours": "2. Duur",
+    "per_hour": "{rate} / uur",
+    "hours": "{hours} uur",
+    "less": "Een uur minder",
+    "more": "Een uur meer",
+    "minimum": "Minimaal {hours} uur voor deze auto",
+    "total_label": "Uw prijs, incl. btw",
+    "summary": "{vehicle} met chauffeur in {city}, voor {hours} uur",
+    "included_km": "{km} km inbegrepen",
+    "extra_km": "Extra kilometer: {rate}",
+    "vat": "Incl. {rate} btw, prijs per auto, niet per persoon",
+    "cta": "Boeken tegen deze prijs",
+    "notes": "De kilometers worden aan het begin en einde van de rit op de kilometerteller afgelezen. Extra tijd: 15 minuten gratis, daarna per begonnen 30 minuten tegen het halve uurtarief."
   }
 }
