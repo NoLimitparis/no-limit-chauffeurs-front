@@ -22,6 +22,7 @@ export const generateMetadata = async ({ params }) => {
 
   const res = await fetch(
     `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${locale}&populate=*`,
+    { next: { revalidate: 3600 } },
   );
 
   const data = await res.json();
@@ -53,6 +54,7 @@ export default async function PrivateChauffeurServiceCityPage({ params }) {
 
   const res = await fetch(
     `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${locale}&populate=*`,
+    { next: { revalidate: 3600 } },
   );
 
   const data = await res.json();

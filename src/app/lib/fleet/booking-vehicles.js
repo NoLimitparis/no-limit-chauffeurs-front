@@ -18,7 +18,7 @@ export async function getBookingVehicleOptions(locale) {
         "pagination[pageSize]": "100",
       });
       const res = await fetch(`${apiUrl}/api/vehicles?${query}`, {
-        cache: "no-store",
+        next: { revalidate: 3600 },
         signal: AbortSignal.timeout(6000),
       });
       if (!res.ok) throw new Error(`Fleet API returned ${res.status}`);

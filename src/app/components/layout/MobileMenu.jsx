@@ -75,13 +75,12 @@ function Dropdown({ id, label, items, openId, setOpenId, onNavigate, nested = fa
   );
 }
 
-export default function MobileMenu() {
+export default function MobileMenu({ countries = [] }) {
   const t = useTranslations("Home.Navbar");
   const locale = useLocale();
   const airportT = useTranslations("Airports");
   const { open, setOpen } = useMenu();
   const [openId, setOpenId] = useState(null);
-  const [countries, setCountries] = useState([]);
   const [wasOpen, setWasOpen] = useState(open);
 
   // Fold every dropdown when the menu closes.
@@ -99,23 +98,6 @@ export default function MobileMenu() {
       document.body.style.overflow = "visible";
     }
   }, [open]);
-
-  // Same list of destinations as the desktop navbar.
-  useEffect(() => {
-    const fetchCountries = async () => {
-      try {
-        const res = await fetch(
-          `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${locale}`,
-        );
-        const data = await res.json();
-        setCountries(data.data ?? []);
-      } catch {
-        setCountries([]);
-      }
-    };
-
-    fetchCountries();
-  }, [locale]);
 
   const close = () => setOpen(false);
 

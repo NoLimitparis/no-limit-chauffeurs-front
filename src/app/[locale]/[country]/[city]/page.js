@@ -44,6 +44,7 @@ export default async function CityPage({ params }) {
 
   const res = await fetch(
     `${process.env.NEXT_PUBLIC_API_URL}/api/cities?locale=${locale}&filters[country][slug][$eq]=${country}&filters[slug][$eq]=${city}&populate=*`,
+    { next: { revalidate: 3600 } },
   );
 
   const data = await res.json();

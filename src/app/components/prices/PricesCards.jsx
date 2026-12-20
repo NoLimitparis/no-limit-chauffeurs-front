@@ -7,6 +7,7 @@ export default async function PricesCards() {
 
   const res = await fetch(
     `${process.env.NEXT_PUBLIC_API_URL}/api/vehicles?populate=*&locale=${locale}`,
+    { next: { revalidate: 3600 } },
   );
 
   const data = await res.json();
