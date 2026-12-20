@@ -1,8 +1,8 @@
 {
   "Home": {
     "metadata": {
-      "metadescription": "NCC di lusso a Milano, Roma, Lago di Como e Costa Smeralda. Transfer aeroporto, autista a disposizione, Mercedes Classe S. Preventivo rapido.",
-      "metatitle": "Autista privato di lusso a Milano e Roma"
+      "metadescription": "NCC di lusso a Parigi, in Costa Azzurra, nelle Alpi, a Milano, Roma e sul Lago di Como. Transfer aeroporto, autista a disposizione, tour in Francia.",
+      "metatitle": "Autista privato di lusso a Parigi, Milano e Roma"
     },
     "Cookies": {
       "cookie_consent_text": "Utilizziamo <strong>cookie</strong> necessari al corretto funzionamento del sito. Gli altri cookie sono utilizzati solo con il vostro consenso.",
@@ -42,7 +42,7 @@
       }
     },
     "Hero": {
-      "title": "Autista privato di lusso in Italia",
+      "title": "Autista privato a Parigi e in Italia",
       "subtitle": "Il lusso del viaggio, pensato per voi"
     },
     "Partners": {
@@ -327,8 +327,8 @@
     }
   },
   "PricingPage": {
-    "metatitle": "Prezzi NCC e autista privato in Italia e in Europa",
-    "metadescription": "Prezzi IVA inclusa dei transfer aeroporto e del servizio a ore a Milano, Roma, Firenze, Como e in Sardegna, ma anche a Parigi, in Costa Azzurra, Svizzera e Londra.",
+    "metatitle": "Prezzi autista privato a Parigi, in Francia e in Italia",
+    "metadescription": "Prezzi IVA inclusa di transfer aeroporto e servizio a ore a Parigi, in Costa Azzurra, nelle Alpi, a Milano, Roma, Como, in Sardegna, Svizzera e Londra.",
     "title": "I nostri prezzi",
     "subtitle": "tariffe chiare in tutta Europa",
     "intro": "Prezzi di partenza per veicolo, IVA inclusa. Scegliete la destinazione per vedere le tariffe dei transfer aeroportuali e del servizio a ore.",
@@ -377,8 +377,8 @@
   "Services": {
     "Airport-transfer": {
       "metadata": {
-        "metatitle": "Transfer aeroporto Malpensa e Fiumicino con autista",
-        "metadescription": "Accoglienza con cartello, monitoraggio del volo, 60 minuti di attesa inclusi. Fiumicino da {fiumicinoFrom}, Malpensa da {malpensaFrom}, IVA inclusa.",
+        "metatitle": "Transfer aeroporto Parigi, Nizza, Malpensa e Fiumicino",
+        "metadescription": "Accoglienza con cartello, monitoraggio del volo, 60 minuti di attesa inclusi. Parigi CDG da {airportFrom}, Fiumicino da {fiumicinoFrom}, IVA inclusa.",
         "metatitle_city": "Transfer aeroporto {cityName} con autista privato",
         "metadescription_city": "Con No Limit Chauffeur raggiungere l’aeroporto o rientrare {cityName, select, Sardegna {in Sardegna} other {a {cityName}}} è un viaggio in pieno comfort. Prenotate oggi il vostro transfer privato, in totale serenità."
       },
@@ -455,8 +455,8 @@
     },
     "Private-chauffeur": {
       "metadata": {
-        "metatitle": "Autista privato – No Limit Chauffeur",
-        "metadescription": "Prenotate il vostro autista privato con No Limit Chauffeur: servizio NCC discreto, confortevole e flessibile per affari, visite in città o qualsiasi tragitto.",
+        "metatitle": "Autista privato a Parigi, in Francia e in Italia",
+        "metadescription": "Autista privato per i vostri viaggi a Parigi, in Costa Azzurra, nelle Alpi e in Italia: servizio NCC discreto e flessibile, autisti che parlano inglese.",
         "metatitle_city": "Autista privato {cityName} – No Limit Chauffeur",
         "metadescription_city": "Scoprite {cityName, select, Sardegna {la Sardegna} other {{cityName}}} con No Limit Chauffeur, il vostro servizio di autista privato: comfort, discrezione e flessibilità per ogni tragitto, dagli impegni di lavoro al tempo libero."
       },
@@ -579,8 +579,8 @@
     },
     "Hourly_Chauffeur": {
       "metadata": {
-        "metatitle": "Autista a disposizione a Milano e Roma",
-        "metadescription": "Un autista e la sua auto a ore o a giornata, per riunioni, shopping o eventi. Da {italyHourlyFrom}/ora IVA inclusa, {includedKm} km inclusi per ora.",
+        "metatitle": "Autista a disposizione a Parigi, Milano e Roma",
+        "metadescription": "Autista e auto a ore o a giornata per shopping, riunioni o eventi. Parigi da {hourlyFrom}/ora, Milano da {italyHourlyFrom}/ora, IVA inclusa.",
         "metatitle_city": "Autista a disposizione {cityName} – NCC a ore",
         "metadescription_city": "Un autista e un’auto di lusso a vostra disposizione {cityName, select, Sardegna {in Sardegna} other {a {cityName}}}, a ore o a giornata. Ideale per affari, tempo libero o esigenze VIP."
       },
@@ -1254,7 +1254,7 @@
     },
     "Burgundy": {
       "metadata": {
-        "title": "Tour del vino in Borgogna con autista privato",
+        "title": "Tour del vino in Borgogna da Parigi con autista",
         "description": "Tour enologico in Borgogna con autista: tenute Grand Cru, degustazioni private e pieno comfort dalla Côte de Nuits alla Côte de Beaune."
       },
       "Hero": {
@@ -1291,7 +1291,7 @@
     },
     "Champagne": {
       "metadata": {
-        "title": "Tour dello Champagne con autista privato",
+        "title": "Tour dello Champagne da Parigi con autista privato",
         "description": "Tour dello Champagne da Parigi con autista privato: degustazioni VIP nelle grandi Maisons, cantine di Reims ed Épernay e tavole stellate. Da {champagneFrom} IVA inclusa."
       },
       "Hero": {
@@ -1369,8 +1369,8 @@
     },
     "LoireValley": {
       "metadata": {
-        "title": "Tour del vino nella Valle della Loira con autista privato",
-        "description": "Tour enologico nella Valle della Loira con autista: castelli rinascimentali, degustazioni di Sancerre e Vouvray e pieno comfort lungo le strade del vino."
+        "title": "Tour della Loira: castelli e vini con autista privato",
+        "description": "Tour della Loira con autista, anche da Parigi: castelli rinascimentali, degustazioni di Sancerre e Vouvray, pieno comfort lungo le strade del vino."
       },
       "Hero": {
         "title": "Tour del vino nella Valle della Loira con autista privato e auto di lusso",
@@ -2824,8 +2824,8 @@
   },
   "ToursOverview": {
     "metadata": {
-      "title": "Tour in Francia con autista: vino e sbarco in Normandia",
-      "description": "Regioni vinicole francesi e spiagge dello sbarco in Normandia con un autista privato. Scoprite i nostri tour del vino e tour storici su misura."
+      "title": "Tour in Francia con autista: Champagne, vino e Normandia",
+      "description": "Tour privati da Parigi con autista: Champagne, castelli della Loira, Borgogna e spiagge dello sbarco in Normandia. Itinerari su misura, auto di lusso."
     },
     "Hero": {
       "title": "Tour del vino e dello sbarco in Francia",

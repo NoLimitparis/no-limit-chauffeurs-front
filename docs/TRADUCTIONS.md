@@ -76,6 +76,8 @@ Tout est fusionné dans main (dernier commit du guide : bf7be49). Le déploiemen
 
 Cible : les Italiens qui cherchent un chauffeur en Italie (Milan, Rome, lac de Côme, Sardaigne, Florence, Portofino) et ceux qui voyagent en France, Suisse, Espagne, Angleterre.
 
+**Règle de Yann pour toutes les langues** : la cible, ce sont les gens qui ont les moyens de se payer un chauffeur, où qu’ils voyagent. En italien, cela veut dire aussi les Italiens aisés qui viennent à Paris, sur la Côte d’Azur, dans les Alpes et en circuit en France. Les titres Google italiens nomment donc Paris et la France à côté de Milan et Rome : « NCC Parigi », « autista privato Parigi », « transfer aeroporto Parigi / Nizza », « Montecarlo » (nom que les Italiens cherchent pour Monaco), « tour dello Champagne da Parigi », « castelli della Loira ».
+
 - **Vouvoiement collectif « voi »** partout (vostro, vi, scoprite, contattateci).
 - **Mots-clés** : « NCC » (= VTC de luxe / limousine), « autista privato », « transfer aeroporto » dans les titres, meta et adresses ; « trasferimento » dans le corps du texte. Services : Transfer aeroporto, Autista a disposizione, Autista privato, NCC di lusso, Auto per matrimonio.
 - **Les chauffeurs « parlano inglese »** : ne jamais écrire qu’ils parlent italien.
