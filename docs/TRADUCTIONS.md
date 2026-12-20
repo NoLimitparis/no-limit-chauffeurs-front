@@ -160,3 +160,18 @@ Comme les CGV : sur chaque circuit et sur la page des tours, la partie d’une l
 - Placé juste sous la flotte et son bouton « Découvrir nos tarifs » (choix de Yann, 20/12). Affiché sur la page générale chauffeur à l’heure (tarifs de Paris) et sur la page ville listée dans `CALCULATOR_CITIES` (`src/app/[locale]/[country]/[city]/services/hourly-chauffeur/page.js`) : pour l’instant `city-paris`. Autre ville = ajouter une ligne (slug Strapi → nom de la ville dans `rates.js`).
 - Bouton « Réserver à ce tarif » → `/contact?service=hourly&city=Paris&vehicle=e-class&hours=10` : le formulaire se pré-remplit (service, véhicule, récapitulatif), le prix est recalculé depuis la grille.
 - Nouvelle langue : traduire l’espace de messages `HourlyCalculator` et les clés `ContactPage.prefill_title` / `ContactPage.prefill_hourly`.
+
+## Grille tarifaire (PDF) d'une nouvelle langue
+
+La page tarifs et les pages véhicules proposent la grille complète (4 pages) et la grille Alpes hiver (1 page).
+EN et FR gardent les PDF d'origine (`public/pricing/no-limit-chauffeur-rate-card*.pdf`, faits dans un outil de design).
+Chaque autre langue propose l'anglais + sa propre version, générée au même style :
+
+1. Copier `scripts/rate-card/strings-it.json` en `strings-<langue>.json` et traduire tous les textes
+   (les prix ne sont pas dans ce fichier : grille de la ville = `src/app/lib/pricing/rates.js`, Alpes = `scripts/rate-card/alps.json`).
+   Les noms de villes, de pays et de trajets viennent de `messages/<langue>.json` (`PricingData`) : le script s'arrête si l'un manque.
+2. `python3 scripts/rate-card/rate_card_pdf.py . <langue>` (Google Chrome requis) → `public/pricing/no-limit-chauffeur-rate-card-<langue>.pdf`
+   et `...-alps-winter-<langue>.pdf`. Vérifier que rien ne déborde (4 pages + 1 page).
+3. Ajouter la langue à `TRANSLATED` dans `src/app/lib/pricing/rate-cards.js`, et les clés `PricingPage.download_full_local`,
+   `download_alps_local`, `VehiclePage.dl_full_local`, `dl_alps_local` dans `messages/<langue>.json`.
+4. Si les prix changent dans `rates.js` ou `alps.json`, regénérer les PDF de toutes les langues (et refaire EN/FR d'origine).

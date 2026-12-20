@@ -1,0 +1,19 @@
+{
+  "_comment": "Alps winter prices (V-Class, S-Class, Range Rover), VAT included, from the EN/FR Alps rate card of 9 December 2026. Route labels and distances are in strings-<lang>.json under the same keys.",
+  "courchevel": [
+    ["paris-courchevel", [2640, 3520, 3850]],
+    ["saint-tropez-courchevel", [1980, 2530, 2750]],
+    ["lyon-courchevel", [650, 825, 1045]],
+    ["geneva-courchevel", [685, 870, 1090]],
+    ["chambery-courchevel", [420, 530, 685]],
+    ["moutiers-courchevel", [180, 220, 310]],
+    ["resort-courchevel", [110, 145, 220]]
+  ],
+  "megeve": [
+    ["geneva-megeve", [345, 440, 575]],
+    ["lyon-megeve", [585, 750, 950]],
+    ["sallanches-megeve", [110, 145, 220]],
+    ["resort-megeve", [110, 145, 220]]
+  ],
+  "hourly": [[135, 4], [165, 4], [245, 6]]
+}
