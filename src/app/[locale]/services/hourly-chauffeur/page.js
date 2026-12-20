@@ -13,6 +13,7 @@ import styles from "@/app/styles/services-page/hourly-chauffeur.module.css";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
 import { notoSerifDisplay600ItalicPreload as noto } from "@/app/fonts/heading";
 import Argument from "@/app/components/services-page/Argument";
+import HourlyCalculator from "@/app/components/pricing/HourlyCalculator";
 
 export const revalidate = 3600;
 
@@ -62,6 +63,8 @@ export default async function HourlyChauffeurPage() {
           optionalParagraph={elements.Safety.optionalParagraph}
         />
         <Fleet />
+        {/* Price calculator with Paris rates, right under the fleet and its "See our prices" button (Yann, 20/12/2026). */}
+        <HourlyCalculator cityName="Paris" />
         <section className={styles.complementaryContainer}>
           <ComplementaryCard
             image={"/arguments/icon-complementary-services.svg"}
