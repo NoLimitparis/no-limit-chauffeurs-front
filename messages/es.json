@@ -273,6 +273,7 @@
   "ContactPage": {
     "prefill_title": "Su tarifa:",
     "prefill_hourly": "Chófer por horas en {city} · {vehicle} · {hours} h · {price} IVA incluido · {km} km incluidos",
+    "prefill_message": "Buenos días, quisiera reservar un chófer por horas en {city}: {vehicle}, durante {hours} horas, a la tarifa de {price} IVA incluido ({km} km incluidos). ¿Podrían ponerse en contacto conmigo para confirmar? Atentamente,",
     "metadata": {
       "title": "No Limit Chauffeur | Solicite su presupuesto personalizado",
       "description": "Solicite su presupuesto personalizado de chófer privado en Madrid, Barcelona, Marbella, Ibiza y toda Europa. Respuesta rápida por correo o WhatsApp."

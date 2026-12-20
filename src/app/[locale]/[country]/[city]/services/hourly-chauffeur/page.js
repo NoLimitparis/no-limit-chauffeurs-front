@@ -16,8 +16,16 @@ import Argument from "@/app/components/services-page/Argument";
 import HourlyCalculator from "@/app/components/pricing/HourlyCalculator";
 
 // Cities whose hourly page shows the price calculator (Strapi slug → city name in rates.js).
-// Trial on Paris first (Yann, 20/12/2026).
-const CALCULATOR_CITIES = { "city-paris": "Paris" };
+// Paris first, then every French city of the price grid (Yann, 20/12/2026).
+const CALCULATOR_CITIES = {
+  "city-paris": "Paris",
+  "city-cannes": "Cannes",
+  "city-monaco": "Monaco",
+  "city-saint-tropez": "Saint-Tropez",
+  "city-bordeaux": "Bordeaux",
+  "city-courchevel": "Courchevel",
+  "city-megeve": "Megève",
+};
 
 export const revalidate = 3600;
 

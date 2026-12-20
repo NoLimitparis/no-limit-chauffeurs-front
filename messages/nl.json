@@ -273,6 +273,7 @@
   "ContactPage": {
     "prefill_title": "Uw prijs:",
     "prefill_hourly": "Chauffeur per uur in {city} · {vehicle} · {hours} uur · {price} incl. btw · {km} km inbegrepen",
+    "prefill_message": "Goedendag, ik wil graag een chauffeur per uur in {city} boeken: {vehicle}, voor {hours} uur, tegen de prijs van {price} incl. btw ({km} km inbegrepen). Wilt u contact met mij opnemen om te bevestigen? Met vriendelijke groet,",
     "metadata": {
       "title": "Privéchauffeur boeken – No Limit Chauffeur",
       "description": "Vraag uw persoonlijke offerte aan: luchthaventransfer, chauffeur per uur, bruiloft of privétour in Parijs en heel Europa. Antwoord per e-mail of WhatsApp."

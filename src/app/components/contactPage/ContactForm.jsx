@@ -60,16 +60,18 @@ export default function ContactForm({ vehicles }) {
     if (params.get("service") !== "hourly") return;
     const quote = hourlyQuote(params.get("city"), params.get("vehicle"), params.get("hours"));
     if (!quote) return;
-    const summary = t("prefill_hourly", {
+    const values = {
       city: label(td, "names", params.get("city")),
       vehicle: label(td, "names", quote.vehicle.name),
       hours: quote.hours,
       price: euroFor(locale)(quote.price),
       km: quote.includedKm,
-    });
+    };
+    // Short recap above the form; a polite message, ready to send, in "Additional details".
+    const summary = t("prefill_hourly", values);
     setServiceType("Hourly chauffeur service");
     setVehicleType(matchBookingVehicle(vehicles, quote.vehicle.id));
-    setDetails(summary);
+    setDetails(t("prefill_message", values));
     setQuoteSummary(summary);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);

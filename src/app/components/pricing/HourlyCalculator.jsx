@@ -13,6 +13,7 @@ import { label, euroFor, euroCentsFor } from "@/app/lib/i18n/label";
 export default function HourlyCalculator({ cityName, defaultHours = 4 }) {
   const t = useTranslations("HourlyCalculator");
   const td = useTranslations("PricingData");
+  const tp = useTranslations("PricingPage");
   const locale = useLocale();
   const euro = euroFor(locale);
   const euroCents = euroCentsFor(locale);
@@ -107,6 +108,11 @@ export default function HourlyCalculator({ cityName, defaultHours = 4 }) {
             <li>{t("included_km", { km: quote.includedKm })}</li>
             <li>{t("extra_km", { rate: euroCents(vehicle.extraKmRate) })}</li>
             <li>{t("vat", { rate: label(td, "vat", quote.vat) })}</li>
+            {quote.season && (
+              <li>
+                {tp("high_season")} {label(td, "season", quote.season)}
+              </li>
+            )}
           </ul>
           <Link
             className={styles.cta}

@@ -273,6 +273,7 @@
   "ContactPage": {
     "prefill_title": "Votre tarif :",
     "prefill_hourly": "Chauffeur à l’heure à {city} · {vehicle} · {hours} h · {price} TVA incluse · {km} km inclus",
+    "prefill_message": "Bonjour, je souhaite réserver un chauffeur à l’heure à {city} : {vehicle}, pendant {hours} heures, au tarif de {price} TVA incluse ({km} km inclus). Merci de me recontacter pour confirmer. Cordialement,",
     "metadata": {"title": "Contact et devis chauffeur privé | No Limit Chauffeur", "description": "Demandez votre devis personnalisé pour un chauffeur privé, un transfert aéroport ou une mise à disposition à Paris et en Europe. Réponse rapide par e-mail ou WhatsApp."},
     "title": "Nous contacter",
     "label_firstname": "Nom complet*",
