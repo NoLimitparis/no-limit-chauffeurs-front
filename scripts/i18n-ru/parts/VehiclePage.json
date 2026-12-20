@@ -49,5 +49,7 @@
  "next_photo": "Следующее фото",
  "photo_alt_interior": "{name}, салон",
  "photo_alt_main": "{name} с водителем, No Limit Chauffeur",
- "card_label": "Подробнее: {name}"
+ "card_label": "Подробнее: {name}",
+ "dl_full_local": "Полный прайс-лист (PDF, русский)",
+ "dl_alps_local": "Зимние тарифы в Альпах (PDF, русский)"
 }

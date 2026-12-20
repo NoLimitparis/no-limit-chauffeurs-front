@@ -52,6 +52,8 @@ def group(n):
 def euro(n, suffix=""):
     if lang == "nl":  # Dutch: "€ 1.125", "€ 90/u" (uur)
         return f"€\u00a0{group(n)}{suffix.replace('/h', '/u')}"
+    if lang == "ru":  # Russian: "1 125 €", "90 €/ч" (час)
+        return f"{group(n)}\u00a0€{suffix.replace('/h', '/ч')}"
     if lang == "pt":  # pt-BR: "€ 1.125", "€ 90/h"
         return f"€\u00a0{group(n)}{suffix}"
     return f"{group(n)}\u00a0€{suffix}"
