@@ -308,8 +308,8 @@
     "cgv": {
       "accept": "Ho letto e accetto le Condizioni generali di vendita.",
       "view": "Leggi le condizioni di vendita",
-      "download": "Scarica il PDF (inglese)",
-      "download_original": "Scarica il PDF originale (francese)"
+      "download": "Scarica il PDF (italiano)",
+      "download_original": "Scarica il PDF (inglese)"
     },
     "Errors": {
       "required_date": "La data è obbligatoria",
@@ -780,9 +780,9 @@
       "title": "Condizioni generali di vendita | No Limit Chauffeur",
       "description": "Leggete le Condizioni generali di vendita di No Limit Chauffeur: versione 3 del 9 dicembre 2026, aggiornata il 17 dicembre 2026."
     },
-    "download": "Scarica il PDF (inglese)",
-    "download_original": "Scarica il PDF originale (francese)",
-    "translation": "Traduzione inglese (testo originale in francese)"
+    "download": "Scarica il PDF (italiano)",
+    "download_original": "Scarica il PDF (inglese)",
+    "translation": "Traduzione italiana (in caso di discordanza prevale il testo originale francese)"
   },
   "TermsAndConditions": {
     "metadata": {
