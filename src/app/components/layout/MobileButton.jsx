@@ -1,7 +1,8 @@
 import styles from "@/app/styles/navbar/mobile-button.module.css";
 import { Link } from "@/i18n/nvavigation";
 import { getLocale, getTranslations } from "next-intl/server";
-import { telegramHref, whatsappHref } from "@/app/lib/contact/whatsapp";
+import { hasWeChat, telegramHref, whatsappHref } from "@/app/lib/contact/whatsapp";
+import WeChatButton from "./WeChatButton";
 import Image from "next/image";
 import { roboto300 as roboto } from "@/app/fonts";
 
@@ -16,6 +17,7 @@ export default async function MobileButton() {
           <div className={styles.overlay}></div>
           <Link href={"/contact"}>{t("contact_button_mobile")}</Link>
         </div>
+        {hasWeChat(locale) && <WeChatButton />}
         <Link href={whatsappHref(locale)} target="_blank">
           <Image
             src={"/navbar/whatsapp-green.svg"}

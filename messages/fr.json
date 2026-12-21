@@ -43,6 +43,16 @@
         "item2": "Organisateurs d’événements",
         "item3": "Agences de voyage",
         "item4": "Conciergeries"
+      },
+      "wechat": {
+        "alt": "Logo WeChat",
+        "title": "Ajoutez-nous sur WeChat",
+        "id_label": "ID WeChat",
+        "copy": "Copier l’ID WeChat",
+        "copied": "Copié",
+        "hint": "Ouvrez WeChat, touchez « Ajouter des contacts » et collez l’ID.",
+        "close": "Fermer",
+        "alt_qr": "Code QR de notre compte WeChat"
       }
     },
     "Hero": {

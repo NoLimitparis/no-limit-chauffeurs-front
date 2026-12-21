@@ -43,7 +43,17 @@
       "alt_logo": "Logotipo de No Limit Chauffeur",
       "alt_whatsapp": "Logotipo de WhatsApp",
       "alt_telegram": "Logotipo de Telegram",
-      "alt_menu": "Icono del menú"
+      "alt_menu": "Icono del menú",
+      "wechat": {
+        "alt": "WeChat logo",
+        "title": "Add us on WeChat",
+        "id_label": "WeChat ID",
+        "copy": "Copy the WeChat ID",
+        "copied": "Copied",
+        "hint": "Open WeChat, tap “Add contacts” and paste the ID.",
+        "close": "Close",
+        "alt_qr": "QR code of our WeChat account"
+      }
     },
     "Hero": {
       "title": "Chófer privado de lujo en España",

@@ -1,0 +1,81 @@
+.trigger {
+  all: unset;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: #000000b3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.panel {
+  position: relative;
+  background: #141414;
+  color: #fff;
+  border: 1px solid #ffc151;
+  border-radius: 24px;
+  padding: 32px 28px 26px;
+  width: 100%;
+  max-width: 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.close {
+  all: unset;
+  cursor: pointer;
+  position: absolute;
+  top: 10px;
+  right: 18px;
+  font-size: 28px;
+  line-height: 1;
+}
+
+.title {
+  font-size: 20px;
+}
+
+.qr {
+  background: #fff;
+  border-radius: 8px;
+  padding: 6px;
+}
+
+.label {
+  color: #b8b8b8;
+  font-size: 14px;
+}
+
+.id {
+  font-size: 18px;
+  letter-spacing: 0.02em;
+  word-break: break-all;
+  user-select: all;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+}
+
+.copy {
+  all: unset;
+  cursor: pointer;
+  border: 1px solid #fff;
+  border-radius: 30px;
+  padding: 9px 24px;
+  word-break: keep-all;
+}
+
+.hint {
+  color: #b8b8b8;
+  font-size: 13px;
+  line-height: 1.5;
+}

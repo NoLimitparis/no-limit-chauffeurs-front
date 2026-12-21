@@ -21,6 +21,16 @@ export function whatsappHref(locale) {
 const TELEGRAM_LINK = "https://t.me/No_Limit_chauffeur_11";
 const TELEGRAM_LOCALES = ["ru"];
 
+// WeChat (Chinese version): account "No Limit Chauffeur" created by Yann on 21/12/2026, on the client phone number.
+// The button opens a panel with this ID to copy. WECHAT_QR: path of the QR code image under /public once Yann sends it.
+export const WECHAT_ID = "wxid_x9yo1qj46pre12";
+export const WECHAT_QR = null;
+const WECHAT_LOCALES = ["zh"];
+
+export function hasWeChat(locale) {
+  return WECHAT_LOCALES.includes(locale);
+}
+
 export function telegramHref(locale) {
   return TELEGRAM_LOCALES.includes(locale) ? TELEGRAM_LINK : null;
 }
