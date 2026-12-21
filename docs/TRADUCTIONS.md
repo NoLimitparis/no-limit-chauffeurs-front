@@ -165,6 +165,13 @@ Cible (rapport validé par Yann le 20/12) : les russophones très aisés où qu�
 - **Mots longs** : H1 sur photo courts, césure automatique (`html[lang="ru"]` dans `globals.css`). Contrôle visuel à 375, 768 et 1440 px.
 - **CGV** : `cgv-v3-ru.json` + `public/legal/no-limit-chauffeur-cgv-v3-2026-12-17-ru.pdf` (la version française fait foi, dit l’article 16). **Tarifs des tours** : `scripts/tours-rates/strings-ru.json` → `public/tours/rates/no-limit-chauffeur-private-tours-rates-ru.pdf` (« 1 450 € »).
 
+### Russe : Kazakhstan et pays voisins (21/12/2026)
+
+Yann (21/12) : la version /ru/ doit aussi parler au Kazakhstan et aux pays russophones voisins (Ouzbékistan, Azerbaïdjan, Kirghizistan, Arménie, Géorgie, Biélorussie, Tadjikistan, Moldavie). Pas de version kazakhe ni azérie : ces visiteurs cherchent en russe.
+
+- **Accueil /ru/** : section « Гостям из Казахстана, Узбекистана, Азербайджана… » (`src/app/components/region-welcome/RegionWelcome.jsx`), textes dans `src/app/lib/region/region-welcome.js` (une entrée par langue ; une langue sans entrée n’affiche rien). Aucun vol direct n’est promis.
+- **Téléphone** (`PhoneInput.jsx`) : `FEATURED_COUNTRIES.ru` place la Russie et ses voisins en tête de la liste ; `TIMEZONE_COUNTRY` choisit le pays d’après le fuseau horaire du visiteur (Almaty → +7 Kazakhstan, Bakou → +994, Tachkent → +998), après la région du navigateur. Pour la future version turque : ajouter `tr: ["TR", "AZ", …]`.
+
 ## Chinois simplifié (21/12/2026, rapport « SEO chinois »)
 
 Cible (rapport validé par Yann le 21/12) : les clients chinois très aisés qui voyagent en Europe, Paris et la France d’abord, puis tous les pays du site. Rapport : https://claude.ai/artifact/AhUbTkvrzMzHmc6oZdELcE

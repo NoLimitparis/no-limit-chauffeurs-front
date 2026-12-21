@@ -13,6 +13,7 @@ import Arguments from "../components/arguments/Arguments";
 import Contact from "../components/contact/Contact";
 import JsonLd from "../components/JsonLd/JsonLd";
 import { homeJsonLd } from "../lib/structured-data/pages/home";
+import RegionWelcome from "../components/region-welcome/RegionWelcome";
 import ProfessionnalsServicesContainer from "../components/professionnals/ProfessionnalsServicesContainer";
 
 export const revalidate = 3600;
@@ -43,6 +44,7 @@ export default async function Home() {
         <AboutUs />
         <Safety />
         <CountryCards />
+        <RegionWelcome />
         <Why />
         <Fleet />
         <Arguments />
