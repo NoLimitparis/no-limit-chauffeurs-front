@@ -1,3 +1,4 @@
+import { cityVariables } from "@/app/lib/i18n/place-variables";
 import styles from "@/app/styles/professionnals/professionnals-services-container.module.css";
 import { getTranslations } from "next-intl/server";
 import { montserrat400 as montserrat, notoSerifDisplay600 as noto } from "@/app/fonts";
@@ -18,34 +19,25 @@ export default async function ProfessionnalsServicesContainer({
   let paragraphConciergeries;
 
   if (variant === "city") {
-    paragraphWedding = tCards.rich("description_wedding_planners_city", {
-      cityName: finalData.nom_ville,
-    });
+    paragraphWedding = tCards.rich("description_wedding_planners_city", cityVariables(finalData));
   } else {
     paragraphWedding = tCards("description_wedding_planners");
   }
 
   if (variant === "city") {
-    paragraphEvent = tCards.rich("description_event_organizers_city", {
-      cityName: finalData.nom_ville,
-    });
+    paragraphEvent = tCards.rich("description_event_organizers_city", cityVariables(finalData));
   } else {
     paragraphEvent = tCards("description_event_organizers");
   }
 
   if (variant === "city") {
-    paragraphTravel = tCards.rich("description_travel_agencies_city", {
-      cityAdjective: finalData.adjectif_ville,
-      country: finalData.country.nom_pays,
-    });
+    paragraphTravel = tCards.rich("description_travel_agencies_city", cityVariables(finalData));
   } else {
     paragraphTravel = tCards("description_travel_agencies");
   }
 
   if (variant === "city") {
-    paragraphConciergeries = tCards.rich("description_conciergeries_city", {
-      cityName: finalData.nom_ville,
-    });
+    paragraphConciergeries = tCards.rich("description_conciergeries_city", cityVariables(finalData));
   } else {
     paragraphConciergeries = tCards("description_conciergeries");
   }

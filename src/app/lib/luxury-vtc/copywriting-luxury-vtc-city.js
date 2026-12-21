@@ -1,16 +1,13 @@
+import { cityVariables } from "@/app/lib/i18n/place-variables";
 import { Link } from "@/i18n/nvavigation";
 
 export const getElements = (city, t) => ({
   Hero: {
-    title: t.rich("Hero.title_service_city", {
-      cityName: city.nom_ville,
-    }),
+    title: t.rich("Hero.title_service_city", cityVariables(city)),
   },
 
   subHero: {
-    title: t("Hero.title_paragraph_city", {
-      cityName: city.nom_ville,
-    }),
+    title: t("Hero.title_paragraph_city", cityVariables(city)),
     paragraph: t.rich("Hero.paragraph_city", {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
@@ -36,9 +33,7 @@ export const getElements = (city, t) => ({
         </Link>
       ),
 
-      cityName: city.nom_ville,
-      cityAmbiance: city.ambiance_ville,
-      iconicPlace: city.lieu_emblematique,
+      ...cityVariables(city),
     }),
   },
   About: {
@@ -47,30 +42,21 @@ export const getElements = (city, t) => ({
       strong: (chunks) => <strong>{chunks}</strong>,
       br: () => <br />,
       link: (chunks) => <Link href={"/"}>{chunks}</Link>,
-      cityName: city.nom_ville,
-      iconicPlace: city.lieu_emblematique,
-      cityAmbiance: city.ambiance_ville,
-      localEvent: city.evenement_local,
-      country: city.country.nom_pays,
+      ...cityVariables(city),
     }),
   },
 
   Safety: {
-    title: t("Safety.title_city", {
-      cityName: city.nom_ville,
-    }),
+    title: t("Safety.title_city", cityVariables(city)),
     paragraph: t.rich("Safety.paragraph_city", {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
-      cityName: city.nom_ville,
-      cityAdjective: city.adjectif_ville,
+      ...cityVariables(city),
     }),
   },
   Complementary: {
     Limousine: {
-      title: t.rich("Complementary.title_limousine_services_city", {
-        cityName: city.nom_ville,
-      }),
+      title: t.rich("Complementary.title_limousine_services_city", cityVariables(city)),
       paragraph: t.rich("Complementary.paragraph_limousine_services_city", {
         br: () => <br />,
         strong: (chunks) => <strong>{chunks}</strong>,
@@ -81,8 +67,7 @@ export const getElements = (city, t) => ({
             {chunks}
           </Link>
         ),
-        cityName: city.nom_ville,
-        cityAmbiance: city.ambiance_ville,
+        ...cityVariables(city),
       }),
       alt: t("Complementary.alt_limousine_icon"),
     },
@@ -99,9 +84,7 @@ export const getElements = (city, t) => ({
             {chunks}
           </Link>
         ),
-        cityName: city.nom_ville,
-        iconicPlace: city.lieu_emblematique,
-        cityAmbiance: city.ambiance_ville,
+        ...cityVariables(city),
       }),
       alt: t("Complementary.alt_complementary_icon"),
     },
@@ -109,9 +92,7 @@ export const getElements = (city, t) => ({
 
   HowToBook: {
     Limousine: {
-      title: t.rich("HowToBook.title_limousine_city", {
-        cityName: city.nom_ville,
-      }),
+      title: t.rich("HowToBook.title_limousine_city", cityVariables(city)),
       paragraph: t.rich("HowToBook.paragraph_limousine_city", {
         br: () => <br />,
         strong: (chunks) => <strong>{chunks}</strong>,
@@ -122,21 +103,17 @@ export const getElements = (city, t) => ({
             {chunks}
           </Link>
         ),
-        cityName: city.nom_ville,
-        cityAmbiance: city.ambiance_ville,
-        iconicPlace: city.lieu_emblematique,
+        ...cityVariables(city),
       }),
       alt: t("HowToBook.alt_limousine"),
     },
 
     HowTo: {
-      title: t.rich("HowToBook.title_howto_city", {
-        cityName: city.nom_ville,
-      }),
+      title: t.rich("HowToBook.title_howto_city", cityVariables(city)),
       paragraph: t.rich("HowToBook.paragraph_howto_city", {
         br: () => <br />,
         strong: (chunks) => <strong>{chunks}</strong>,
-        cityName: city.nom_ville,
+        ...cityVariables(city),
       }),
       alt: t("HowToBook.alt_howto"),
       button: t("HowToBook.button_howto"),
@@ -145,40 +122,23 @@ export const getElements = (city, t) => ({
 
   Faq: {
     Question1: {
-      title: t.rich("Faq.Question1.title_city", {
-        cityName: city.nom_ville,
-      }),
-      paragraph: t.rich("Faq.Question1.paragraph_city", {
-        iconicPlace: city.lieu_emblematique,
-        cityName: city.nom_ville,
-      }),
+      title: t.rich("Faq.Question1.title_city", cityVariables(city)),
+      paragraph: t.rich("Faq.Question1.paragraph_city", cityVariables(city)),
     },
 
     Question2: {
-      title: t.rich("Faq.Question2.title_city", {
-        cityName: city.nom_ville,
-      }),
-      paragraph: t.rich("Faq.Question2.paragraph_city", {
-        cityName: city.nom_ville,
-      }),
+      title: t.rich("Faq.Question2.title_city", cityVariables(city)),
+      paragraph: t.rich("Faq.Question2.paragraph_city", cityVariables(city)),
     },
 
     Question3: {
-      title: t.rich("Faq.Question3.title_city", {
-        cityName: city.nom_ville,
-      }),
-      paragraph: t.rich("Faq.Question3.paragraph_city", {
-        cityName: city.nom_ville,
-      }),
+      title: t.rich("Faq.Question3.title_city", cityVariables(city)),
+      paragraph: t.rich("Faq.Question3.paragraph_city", cityVariables(city)),
     },
 
     Question4: {
-      title: t.rich("Faq.Question4.title_city", {
-        cityName: city.nom_ville,
-      }),
-      paragraph: t.rich("Faq.Question4.paragraph_city", {
-        cityName: city.nom_ville,
-      }),
+      title: t.rich("Faq.Question4.title_city", cityVariables(city)),
+      paragraph: t.rich("Faq.Question4.paragraph_city", cityVariables(city)),
     },
   },
 });

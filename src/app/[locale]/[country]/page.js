@@ -1,7 +1,6 @@
 import { alternatesFor } from "@/app/lib/i18n/alternates";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { countryJsonLd } from "@/app/lib/structured-data/pages/places";
-import { notFound } from "next/navigation";
 import { getLocale } from "next-intl/server";
 import HeroCountry from "@/app/components/hero/HeroCountry";
 import Services from "@/app/components/services/Services";
@@ -12,7 +11,7 @@ import Fleet from "@/app/components/fleet/Fleet";
 import Arguments from "@/app/components/arguments/Arguments";
 import Contact from "@/app/components/contact/Contact";
 import CityCountryCards from "@/app/components/safety/CityCountryCards";
-import { strapiLocale } from "@/app/lib/i18n/strapi-locale";
+import { getCountry } from "@/app/lib/i18n/places";
 
 export const revalidate = 3600;
 
@@ -20,12 +19,7 @@ export const generateMetadata = async ({ params }) => {
   const { country } = await params;
   const locale = await getLocale();
 
-  const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${strapiLocale(locale)}&filters[slug][$eq]=${country}`,
-    { next: { revalidate: 3600 } },
-  );
-  const data = await res.json();
-  const finalData = data.data?.[0];
+  const finalData = await getCountry(locale, country);
 
   return {
     title: finalData.meta_title,
@@ -41,18 +35,7 @@ export default async function CountryPage({ params }) {
   const { country } = await params;
   const locale = await getLocale();
 
-  const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${strapiLocale(locale)}&filters[slug][$eq]=${country}&populate=*`,
-    { next: { revalidate: 3600 } },
-  );
-
-  const data = await res.json();
-
-  const finalData = data.data?.[0];
-
-  if (!finalData) {
-    notFound();
-  }
+  const finalData = await getCountry(locale, country);
   const jsonLd = countryJsonLd(finalData);
 
   return (

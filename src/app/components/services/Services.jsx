@@ -1,3 +1,4 @@
+import { cityVariables, countryVariables } from "@/app/lib/i18n/place-variables";
 import styles from "@/app/styles/services/services.module.css";
 import { getTranslations } from "next-intl/server";
 import { montserrat400_700 as montserrat, notoSerifDisplay400_700 as noto } from "@/app/fonts";
@@ -29,12 +30,9 @@ export default async function Services({ variant, finalData }) {
           <h2 className={noto.className}>
             <i>
               {variant === "country"
-                ? t("title_country", { country: finalData.nom_pays })
+                ? t("title_country", countryVariables(finalData))
                 : variant === "city"
-                  ? t("title_city", {
-                      cityName: finalData.nom_ville,
-                      citySlogan: finalData.slogan_ville,
-                    })
+                  ? t("title_city", cityVariables(finalData))
                   : variant === "pricing"
                     ? t("title_pricing")
                     : t("title")}
@@ -48,9 +46,9 @@ export default async function Services({ variant, finalData }) {
           />
           <p className={montserrat.className}>
             {variant === "country"
-              ? t("subtitle_country", { country: finalData.nom_pays })
+              ? t("subtitle_country", countryVariables(finalData))
               : variant === "city"
-                ? t("subtitle_city", { cityName: finalData.nom_ville })
+                ? t("subtitle_city", cityVariables(finalData))
                 : variant === "pricing"
                   ? t("subtitle_pricing")
                   : t("subtitle")}
@@ -65,13 +63,9 @@ export default async function Services({ variant, finalData }) {
             title={tCards("AirportTransfer.title")}
             description={
               variant === "country"
-                ? tCards("AirportTransfer.description_country", {
-                    country: finalData.nom_pays,
-                  })
+                ? tCards("AirportTransfer.description_country", countryVariables(finalData))
                 : variant === "city"
-                  ? tCards("AirportTransfer.description_city", {
-                      cityName: finalData.nom_ville,
-                    })
+                  ? tCards("AirportTransfer.description_city", cityVariables(finalData))
                   : variant === "pricing"
                     ? tCards("AirportTransfer.description_pricing", prices)
                     : tCards("AirportTransfer.description")
@@ -92,13 +86,9 @@ export default async function Services({ variant, finalData }) {
             title={tCards("HourlyChauffeurService.title")}
             description={
               variant === "country"
-                ? tCards("HourlyChauffeurService.description_country", {
-                    countryAdjective: finalData.adjectif_pays,
-                  })
+                ? tCards("HourlyChauffeurService.description_country", countryVariables(finalData))
                 : variant === "city"
-                  ? tCards("HourlyChauffeurService.description_city", {
-                      cityName: finalData.nom_ville,
-                    })
+                  ? tCards("HourlyChauffeurService.description_city", cityVariables(finalData))
                   : variant === "pricing"
                     ? tCards("HourlyChauffeurService.description_pricing", prices)
                     : tCards("HourlyChauffeurService.description")
@@ -119,13 +109,9 @@ export default async function Services({ variant, finalData }) {
             title={tCards("PrivateChauffeur.title")}
             description={
               variant === "country"
-                ? tCards("PrivateChauffeur.description_country", {
-                    countryAdjective: finalData.adjectif_pays,
-                  })
+                ? tCards("PrivateChauffeur.description_country", countryVariables(finalData))
                 : variant === "city"
-                  ? tCards("PrivateChauffeur.description_city", {
-                      cityName: finalData.nom_ville,
-                    })
+                  ? tCards("PrivateChauffeur.description_city", cityVariables(finalData))
                   : variant === "pricing"
                     ? tCards("PrivateChauffeur.description_pricing", prices)
                     : tCards("PrivateChauffeur.description")
@@ -146,14 +132,9 @@ export default async function Services({ variant, finalData }) {
             title={tCards("LuxuryVtcService.title")}
             description={
               variant === "country"
-                ? tCards("LuxuryVtcService.description_country", {
-                    countryAdjective: finalData.adjectif_pays,
-                    country: finalData.nom_pays,
-                  })
+                ? tCards("LuxuryVtcService.description_country", countryVariables(finalData))
                 : variant === "city"
-                  ? tCards("LuxuryVtcService.description_city", {
-                      cityName: finalData.nom_ville,
-                    })
+                  ? tCards("LuxuryVtcService.description_city", cityVariables(finalData))
                   : variant === "pricing"
                     ? tCards("LuxuryVtcService.description_pricing", prices)
                     : tCards("LuxuryVtcService.description")
@@ -174,13 +155,9 @@ export default async function Services({ variant, finalData }) {
             title={tCards("WeddingChauffeur.title")}
             description={
               variant === "country"
-                ? tCards("WeddingChauffeur.description_country", {
-                    countryAdjective: finalData.adjectif_pays,
-                  })
+                ? tCards("WeddingChauffeur.description_country", countryVariables(finalData))
                 : variant === "city"
-                  ? tCards("WeddingChauffeur.description_city", {
-                      cityName: finalData.nom_ville,
-                    })
+                  ? tCards("WeddingChauffeur.description_city", cityVariables(finalData))
                   : variant === "pricing"
                     ? tCards("WeddingChauffeur.description_pricing", prices)
                     : tCards("WeddingChauffeur.description")

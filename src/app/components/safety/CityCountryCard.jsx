@@ -1,3 +1,4 @@
+import { cityVariables } from "@/app/lib/i18n/place-variables";
 import styles from "@/app/styles/safety/city-country-card.module.css";
 import { notoSerifDisplay700 as noto, montserrat400_600 as montserrat } from "@/app/fonts";
 import { Link } from "@/i18n/nvavigation";
@@ -28,10 +29,10 @@ export default async function CityCountryCard({ city, country }) {
         <div className={styles.button}>
           <div className={styles.buttonOverlay}></div>
           <Link
-            href={`${country}/${city.slug}`}
+            href={`/${country}/${city.slug}`}
             className={montserrat.className}
           >
-            {t("button_text", { cityName: city.nom_ville })}
+            {t("button_text", cityVariables(city))}
           </Link>
         </div>
       </div>

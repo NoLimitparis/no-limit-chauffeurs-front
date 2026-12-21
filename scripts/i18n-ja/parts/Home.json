@@ -93,7 +93,7 @@
    "description_city": "時間制ハイヤーで{cityName}を自由に移動。商談、ショッピング、イベントの間も専属の運転手が待機します。",
    "alt": "時計のマークの時間制ハイヤーのアイコン",
    "button_cta": "時間制ハイヤー",
-   "button_cta_city": "{city}の時間制ハイヤー"
+   "button_cta_city": "{cityName}の時間制ハイヤー"
   },
   "PrivateChauffeur": {
    "title": "専属運転手",
@@ -103,7 +103,7 @@
    "description_city": "専属運転手付きハイヤーで{cityName}を快適に。出張、日々の移動、特別な日に最適です。",
    "alt": "帽子と眼鏡の運転手を描いた専属運転手のアイコン",
    "button_cta": "専属運転手サービス",
-   "button_cta_city": "{city}の専属運転手"
+   "button_cta_city": "{cityName}の専属運転手"
   },
   "LuxuryVtcService": {
    "title": "高級ハイヤー",
@@ -113,7 +113,7 @@
    "description_city": "高級ハイヤーで{cityName}を自在に移動。上質な車両とプロの運転手がお迎えします。",
    "alt": "高級車と星を描いた高級ハイヤーのアイコン",
    "button_cta": "高級ハイヤー",
-   "button_cta_city": "{city}の高級ハイヤー"
+   "button_cta_city": "{cityName}の高級ハイヤー"
   },
   "WeddingChauffeur": {
    "title": "ウェディングハイヤー",
@@ -133,9 +133,9 @@
   "paragraph_country": "<link>No Limit Chauffeur</link>がご提供するのは、単なる移動ではなく、{country}各地でのひとつの体験です。<br></br><br></br>本当の<strong>{countryAdjective}らしい贅沢は細部に宿る</strong>と私たちは考えます。お出迎え、移動、そしておもてなしのすべてに。<br></br><br></br>{country}へのご旅行がビジネスでも観光でも、すべての移動を、時間、快適さ、プライバシーが調和した<strong>お客様だけの体験</strong>に変えることが私たちの使命です。<br></br><br></br>運転手は単なるドライバーではなく、訓練を受けた<strong>最高のサービスに身を捧げるプロフェッショナル</strong>です。英語に堪能で、あらゆるご要望に細やかに気を配り、{country}の洗練と魅力を映したサービスをお届けします。<br></br><br></br>活気ある都市から美しい景色まで、{country}での移動を目的地そのものと同じく洗練された穏やかなものにします。"
  },
  "Safety": {
-  "title": "警護訓練を受けた<br/>運転手が安全をお守りします",
-  "title_city": "{cityName}での安全は、<br/>警護訓練を受けた運転手が",
-  "title_country": "{country}での安全は、<br/>警護訓練を受けた運転手が",
+  "title": "警護訓練を受けた<br></br>運転手が安全をお守りします",
+  "title_city": "{cityName}での安全は、<br></br>警護訓練を受けた運転手が",
+  "title_country": "{country}での安全は、<br></br>警護訓練を受けた運転手が",
   "paragraph": "運転手は<strong>要人警護のための運転</strong>の専門訓練を修了し、防衛運転と予測運転の技術を身につけ、どんな状況でも確実に対応します。<br></br><br></br>ストレス管理や予期せぬ状況への対応訓練も受けており、<strong>安全への意識とプロの運転手ならではの落ち着いた</strong>正確さを兼ね備えています。<br></br><br></br>この専門性が、穏やかでプライベートな、安心の移動をお約束し、心からくつろいでご移動いただけます。",
   "paragraph_city": "<strong>{cityName}</strong>での移動中のお客様の安全は、私たちの最優先事項です。<br></br><br></br>運転手は<strong>要人警護のための運転の専門訓練</strong>を修了し、防衛運転と予測運転の技術を身につけ、{cityName}のどんな状況でも確実に対応します。<br></br><br></br>ストレス管理や予期せぬ状況への対応訓練も受けており、<strong>{cityAdjective}の運転手</strong>は安全への意識とベテランならではの落ち着いた正確さを兼ね備えています。<br></br><br></br>この専門性が、穏やかでプライベートな、安心の移動をお約束し、{cityName}のどこでも心からくつろいでご移動いただけます。",
   "paragraph_country": "<strong>{country}</strong>での移動中のお客様の安全は、私たちの最優先事項です。<br></br><br></br>運転手は<strong>要人警護のための運転の専門訓練</strong>を修了し、防衛運転と予測運転の技術を身につけ、{country}のどんな状況でも確実に対応します。<br></br><br></br>ストレス管理や予期せぬ状況への対応訓練も受けており、<strong>{countryAdjective}の運転手</strong>は安全への意識とベテランならではの落ち着いた正確さを兼ね備えています。<br></br><br></br>この専門性が、穏やかでプライベートな、安心の移動をお約束し、{country}のどこでも心からくつろいでご移動いただけます。",

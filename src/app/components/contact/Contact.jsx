@@ -1,3 +1,4 @@
+import { cityVariables, countryVariables } from "@/app/lib/i18n/place-variables";
 import styles from "@/app/styles/contact/contact.module.css";
 import { notoSerifDisplay600 as noto, montserrat400_600_700 as montserrat } from "@/app/fonts";
 import { getTranslations } from "next-intl/server";
@@ -11,15 +12,13 @@ export default async function Contact({ variant, finalData }) {
     paragraph = t.rich("description_country", {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
-      country: finalData.nom_pays,
-      countryAdjective: finalData.adjectif_pays,
+      ...countryVariables(finalData),
     });
   } else if (variant === "city") {
     paragraph = t.rich("description_city", {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
-      cityName: finalData.nom_ville,
-      cityAdjective: finalData.adjectif_pays,
+      ...cityVariables(finalData),
     });
   } else {
     paragraph = t.rich("description", {
@@ -34,9 +33,9 @@ export default async function Contact({ variant, finalData }) {
         <h2 className={noto.className}>
           <i>
             {variant === "country"
-              ? t("title_country", { country: finalData.nom_pays })
+              ? t("title_country", countryVariables(finalData))
               : variant === "city"
-                ? t("title_city", { cityName: finalData.nom_ville })
+                ? t("title_city", cityVariables(finalData))
                 : t("title")}
           </i>
         </h2>

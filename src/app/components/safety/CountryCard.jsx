@@ -1,3 +1,4 @@
+import { countryVariables } from "@/app/lib/i18n/place-variables";
 import { getTranslations } from "next-intl/server";
 import styles from "@/app/styles/safety/country-card.module.css";
 import { notoSerifDisplay700 as noto, montserrat400_600 as montserrat } from "@/app/fonts";
@@ -23,7 +24,7 @@ export default async function CountryCard({ country }) {
         <div className={`${styles.button} ${montserrat.className}`}>
           <div className={styles.buttonOverlay}></div>
           <Link href={`/${country.slug}`}>
-            {t("button_text", { country: country.nom_pays })}
+            {t("button_text", countryVariables(country))}
           </Link>
         </div>
       </div>

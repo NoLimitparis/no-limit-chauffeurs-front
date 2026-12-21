@@ -94,7 +94,7 @@
         "description_city": "Move freely around {cityName} with our hourly chauffeur service. A dedicated driver stays at your disposal for meetings, shopping or events.",
         "alt": "Hourly chauffeur service icon with a clock symbol",
         "button_cta": "Hourly chauffeur service",
-        "button_cta_city": "Hourly chauffeur service in {city}"
+        "button_cta_city": "Hourly chauffeur service in {cityName}"
       },
       "PrivateChauffeur": {
         "title": "Private chauffeur",
@@ -104,7 +104,7 @@
         "description_city": "Discover {cityName} in comfort with our private chauffeur service. Ideal for business trips, daily rides or private occasions.",
         "alt": "Private chauffeur icon showing a driver with a cap and glasses",
         "button_cta": "Private chauffeur service",
-        "button_cta_city": "Private chauffeur city in {city}"
+        "button_cta_city": "Private chauffeur city in {cityName}"
       },
       "LuxuryVtcService": {
         "title": "Limousine service",
@@ -114,7 +114,7 @@
         "description_city": "Enjoy on-demand rides across {cityName} with our limousine service, offering premium vehicles and professional chauffeurs.",
         "alt": "Limousine service icon with a premium car and stars",
         "button_cta": "Limousine service",
-        "button_cta_city": "Limousine service in {city}"
+        "button_cta_city": "Limousine service in {cityName}"
       },
       "WeddingChauffeur": {
         "title": "Wedding chauffeur",
@@ -134,9 +134,9 @@
       "paragraph_country": "<link>At No Limit Chauffeur</link>, we offer more than just a ride: we craft experiences across {country}.<br></br><br></br>We believe true <strong>{countryAdjective} luxury lies in the details</strong>: in the way you are welcomed, driven and cared for.<br></br><br></br>Whether you’re travelling in {country} for business or leisure, our mission is to transform every trip into <strong>a tailored experience</strong>, where time, comfort and discretion come together seamlessly.<br></br><br></br>Our chauffeurs are more than drivers, they are trained <strong>professionals devoted to excellence.</strong> Fluent in English and attentive to every request, they deliver a personalised service that reflects the sophistication and spirit of {country}.<br></br><br></br>From its vibrant cities to its scenic landscapes, we ensure your journeys in {country} are as refined and serene as your destination itself."
     },
     "Safety": {
-      "title": "Your safety, handled by a <br/>security-trained chauffeur",
-      "title_city": "Your safety in {cityName}, handled <br/>by a security-trained chauffeur",
-      "title_country": "Your safety in {country}, handled <br/>by a security-trained chauffeur",
+      "title": "Your safety, handled by a <br></br>security-trained chauffeur",
+      "title_city": "Your safety in {cityName}, handled <br></br>by a security-trained chauffeur",
+      "title_country": "Your safety in {country}, handled <br></br>by a security-trained chauffeur",
       "paragraph": "Our chauffeurs have completed specialised training in <strong>executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation.<br></br><br></br>Trained to manage stress and adapt to unexpected conditions, they <strong>combine security awareness with the calm</strong> precision of a professional chauffeur.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind.",
       "paragraph_city": "Your safety during your journeys in <strong>{cityName}</strong> is our highest priority.<br></br><br></br>Our chauffeurs have completed <strong>specialised training in executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation in {cityName}.<br></br><br></br>Trained to manage stress and adapt to unexpected conditions, our <strong>{cityAdjective} chauffeurs</strong> combine security awareness with the calm precision of seasoned professionals.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind throughout {cityName}.",
       "paragraph_country": "Your safety during your journeys in <strong>{country}</strong> is our highest priority.<br></br><br></br>Our chauffeurs have completed <strong>specialised training in executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation in {country}.<br></br><br></br>Trained to manage stress and adapt to unexpected conditions, our <strong>{countryAdjective} chauffeurs</strong> combine security awareness with the calm precision of seasoned professionals.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind throughout {country}.",

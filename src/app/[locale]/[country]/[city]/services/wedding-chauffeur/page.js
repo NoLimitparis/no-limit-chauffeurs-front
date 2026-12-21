@@ -1,5 +1,5 @@
+import { cityVariables } from "@/app/lib/i18n/place-variables";
 import { alternatesFor } from "@/app/lib/i18n/alternates";
-import { notFound } from "next/navigation";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { cityServiceJsonLd } from "@/app/lib/structured-data/pages/services";
 import Fleet from "@/app/components/fleet/Fleet";
@@ -13,7 +13,7 @@ import { getElements } from "@/app/lib/wedding-chauffeur/copywriting-wedding-cha
 import { getLocale, getTranslations } from "next-intl/server";
 import styles from "@/app/styles/services-page/wedding-chauffeur.module.css";
 import { notoSerifDisplay600ItalicPreload as noto } from "@/app/fonts/heading";
-import { strapiLocale } from "@/app/lib/i18n/strapi-locale";
+import { getCity } from "@/app/lib/i18n/places";
 
 export const revalidate = 3600;
 
@@ -22,21 +22,12 @@ export const generateMetadata = async ({ params }) => {
   const p = await params;
   const t = await getTranslations("Services.Wedding-chauffeur.metadata");
 
-  const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${strapiLocale(locale)}&populate=*`,
-    { next: { revalidate: 3600 } },
-  );
-  const data = await res.json();
-  const city = data.data[0];
+  const city = await getCity(locale, p.country, p.city);
 
   return {
-    title: t.rich("metatitle_city", {
-      cityName: city.nom_ville,
-    }),
+    title: t("metatitle_city", cityVariables(city)),
 
-    description: t.rich("metadescription_city", {
-      cityName: city.nom_ville,
-    }),
+    description: t("metadescription_city", cityVariables(city)),
 
     alternates: {
       ...alternatesFor(`${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/${city.country.slug}/${city.slug}/services/wedding-chauffeur`, locale),
@@ -51,18 +42,7 @@ export default async function WeddingChauffeurCityPage({ params }) {
 
   const p = await params;
 
-  const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${strapiLocale(locale)}&populate=*`,
-    { next: { revalidate: 3600 } },
-  );
-
-  const data = await res.json();
-
-  const city = data.data[0];
-
-  if (!city) {
-    notFound();
-  }
+  const city = await getCity(locale, p.country, p.city);
 
   const elements = getElements(t, city);
   const jsonLd = await cityServiceJsonLd("wedding-chauffeur", city);

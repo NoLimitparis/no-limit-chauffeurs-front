@@ -94,7 +94,7 @@
         "description_city": "Muévase libremente por {cityName} con nuestro servicio de chófer por horas. Un chófer dedicado queda a su disposición para reuniones, compras o eventos.",
         "alt": "Icono del servicio de chófer por horas con un reloj",
         "button_cta": "Chófer por horas",
-        "button_cta_city": "Chófer por horas en {city}"
+        "button_cta_city": "Chófer por horas en {cityName}"
       },
       "PrivateChauffeur": {
         "title": "Chófer privado",
@@ -104,7 +104,7 @@
         "description_city": "Descubra {cityName} con comodidad gracias a nuestro servicio de chófer privado. Ideal para viajes de negocios, trayectos diarios u ocasiones privadas.",
         "alt": "Icono de chófer privado con gorra y gafas",
         "button_cta": "Chófer privado",
-        "button_cta_city": "Chófer privado en {city}"
+        "button_cta_city": "Chófer privado en {cityName}"
       },
       "LuxuryVtcService": {
         "title": "VTC de lujo",
@@ -114,7 +114,7 @@
         "description_city": "Disfrute de trayectos bajo demanda en {cityName} con nuestro VTC de lujo: coches premium y chóferes profesionales.",
         "alt": "Icono del VTC de lujo con un coche premium y estrellas",
         "button_cta": "VTC de lujo",
-        "button_cta_city": "VTC de lujo en {city}"
+        "button_cta_city": "VTC de lujo en {cityName}"
       },
       "WeddingChauffeur": {
         "title": "Coche de boda con chófer",
@@ -134,9 +134,9 @@
       "paragraph_country": "<link>En No Limit Chauffeur</link> ofrecemos mucho más que un trayecto: creamos experiencias en toda {country}.<br></br><br></br>Creemos que el verdadero <strong>lujo {countryAdjective} está en los detalles</strong>: en la forma de recibirle, de conducir y de cuidar de usted.<br></br><br></br>Tanto si viaja a {country} por negocios como por placer, nuestra misión es convertir cada viaje en <strong>una experiencia a medida</strong>, donde tiempo, comodidad y discreción se unen con naturalidad.<br></br><br></br>Nuestros chóferes son mucho más que conductores: son <strong>profesionales entregados a la excelencia.</strong> Hablan inglés y atienden cada petición para ofrecer un servicio personalizado que refleja la sofisticación y el espíritu de {country}.<br></br><br></br>De sus ciudades llenas de vida a sus paisajes, sus trayectos en {country} serán tan refinados y serenos como su destino."
     },
     "Safety": {
-      "title": "Su seguridad, en manos de un <br/>chófer formado en seguridad",
-      "title_city": "Su seguridad en {cityName}, en manos <br/>de un chófer formado en seguridad",
-      "title_country": "Su seguridad en {country}, en manos <br/>de un chófer formado en seguridad",
+      "title": "Su seguridad, en manos de un <br></br>chófer formado en seguridad",
+      "title_city": "Su seguridad en {cityName}, en manos <br></br>de un chófer formado en seguridad",
+      "title_country": "Su seguridad en {country}, en manos <br></br>de un chófer formado en seguridad",
       "paragraph": "Nuestros chóferes han completado una formación específica en <strong>conducción de protección de personalidades</strong> y dominan las técnicas de conducción defensiva y preventiva para mantener el control total en cualquier situación.<br></br><br></br>Formados para gestionar el estrés y adaptarse a los imprevistos, <strong>unen la atención a la seguridad con la calma</strong> y la precisión de un chófer profesional.<br></br><br></br>Esta experiencia garantiza un viaje fluido, discreto y tranquilizador, para que viaje con total confianza y serenidad.",
       "paragraph_city": "Su seguridad durante sus trayectos en <strong>{cityName}</strong> es nuestra máxima prioridad.<br></br><br></br>Nuestros chóferes han completado una <strong>formación específica en conducción de protección de personalidades</strong> y dominan las técnicas de conducción defensiva y preventiva para mantener el control total en cualquier situación en {cityName}.<br></br><br></br>Formados para gestionar el estrés y adaptarse a los imprevistos, <strong>nuestros chóferes</strong> unen la atención a la seguridad con la calma y la precisión de los profesionales experimentados.<br></br><br></br>Esta experiencia garantiza un viaje fluido, discreto y tranquilizador, para que se desplace con total confianza y serenidad por {cityName}.",
       "paragraph_country": "Su seguridad durante sus trayectos en <strong>{country}</strong> es nuestra máxima prioridad.<br></br><br></br>Nuestros chóferes han completado una <strong>formación específica en conducción de protección de personalidades</strong> y dominan las técnicas de conducción defensiva y preventiva para mantener el control total en cualquier situación en {country}.<br></br><br></br>Formados para gestionar el estrés y adaptarse a los imprevistos, <strong>nuestros chóferes</strong> unen la atención a la seguridad con la calma y la precisión de los profesionales experimentados.<br></br><br></br>Esta experiencia garantiza un viaje fluido, discreto y tranquilizador, para que se desplace con total confianza y serenidad por toda {country}.",

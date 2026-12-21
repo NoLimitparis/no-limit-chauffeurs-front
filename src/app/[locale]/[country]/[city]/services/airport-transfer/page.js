@@ -1,3 +1,4 @@
+import { cityVariables } from "@/app/lib/i18n/place-variables";
 import { alternatesFor } from "@/app/lib/i18n/alternates";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { cityServiceJsonLd } from "@/app/lib/structured-data/pages/services";
@@ -9,11 +10,10 @@ import SafetyService from "@/app/components/services-page/SafetyService";
 import SubHero from "@/app/components/services-page/SubHero";
 import { getTranslations } from "next-intl/server";
 import { getLocale } from "next-intl/server";
-import { notFound } from "next/navigation";
 import styles from "@/app/styles/services-page/airport-transfer.module.css";
 import { getElements } from "@/app/lib/airport-transfer/copywriting-airport-transfer-city";
 import Argument from "@/app/components/services-page/Argument";
-import { strapiLocale } from "@/app/lib/i18n/strapi-locale";
+import { getCity } from "@/app/lib/i18n/places";
 
 export const revalidate = 3600;
 
@@ -23,23 +23,12 @@ export const generateMetadata = async ({ params }) => {
 
   const p = await params;
 
-  const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${strapiLocale(locale)}&populate=*`,
-    { next: { revalidate: 3600 } },
-  );
-
-  const data = await res.json();
-
-  const city = data.data[0];
+  const city = await getCity(locale, p.country, p.city);
 
   return {
-    title: t.rich("metadata.metatitle_city", {
-      cityName: city.nom_ville,
-    }),
+    title: t("metadata.metatitle_city", cityVariables(city)),
 
-    description: t.rich("metadata.metadescription_city", {
-      cityName: city.nom_ville,
-    }),
+    description: t("metadata.metadescription_city", cityVariables(city)),
 
     alternates: {
       ...alternatesFor(`${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/${city.country.slug}/${city.slug}/services/airport-transfer`, locale),
@@ -53,18 +42,7 @@ export default async function AirportTransferCityPage({ params }) {
 
   const p = await params;
 
-  const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${strapiLocale(locale)}&populate=*`,
-    { next: { revalidate: 3600 } },
-  );
-
-  const data = await res.json();
-
-  const city = data.data[0];
-
-  if (!city) {
-    notFound();
-  }
+  const city = await getCity(locale, p.country, p.city);
 
   const elements = getElements(t, city);
   const jsonLd = await cityServiceJsonLd("airport-transfer", city);

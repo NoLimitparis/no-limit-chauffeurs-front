@@ -1,9 +1,10 @@
+import { cityVariables } from "@/app/lib/i18n/place-variables";
 import styles from "@/app/styles/hero/hero-city.module.css";
 import { Link } from "@/i18n/nvavigation";
 import { getTranslations } from "next-intl/server";
 import { notoSerifDisplay600Italic as noto, montserrat400 as montserrat, roboto300 as roboto } from "@/app/fonts";
 
-export default async function HeroCountry({ finalData }) {
+export default async function HeroCity({ finalData }) {
   const t = await getTranslations("City.HeroCity");
   return (
     <section
@@ -20,7 +21,7 @@ export default async function HeroCountry({ finalData }) {
               message; the others keep "title + city". */}
           {t.has("title_city") ? (
             t.rich("title_city", {
-              cityName: finalData.nom_ville,
+              ...cityVariables(finalData),
               city: (chunks) => <span className={roboto.className}>{chunks}</span>,
             })
           ) : (
@@ -39,7 +40,7 @@ export default async function HeroCountry({ finalData }) {
       </div>
       <div className={styles.subTitle}>
         <h2 className={noto.className}>
-          {t("subtitle1", { cityName: finalData.nom_ville })}{" "}
+          {t("subtitle1", cityVariables(finalData))}{" "}
           <span className={montserrat.className}>{t("subtitle2")}</span>
         </h2>
       </div>

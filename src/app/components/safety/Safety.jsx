@@ -1,3 +1,4 @@
+import { cityVariables, countryVariables } from "@/app/lib/i18n/place-variables";
 import { getTranslations } from "next-intl/server";
 import styles from "@/app/styles/safety/safety.module.css";
 import { montserrat400_700 as montserrat, notoSerifDisplay600 as noto } from "@/app/fonts";
@@ -14,21 +15,19 @@ export default async function Safety({ variant, finalData }) {
     paragraph = t.rich("paragraph_country", {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
-      country: finalData.nom_pays,
-      countryAdjective: finalData.adjectif_pays,
+      ...countryVariables(finalData),
     });
 
     paragraph2 = t.rich("paragraph2_country", {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
-      country: finalData.nom_pays,
+      ...countryVariables(finalData),
     });
   } else if (variant === "city") {
     paragraph = t.rich("paragraph_city", {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
-      cityName: finalData.nom_ville,
-      cityAdjective: finalData.adjectif_ville,
+      ...cityVariables(finalData),
     });
 
     paragraph2 = t.rich("paragraph2_city", {
@@ -37,7 +36,7 @@ export default async function Safety({ variant, finalData }) {
       link: (chunks) => (
         <Link href={`/${finalData.country.slug}`}>{chunks}</Link>
       ),
-      country: finalData.country.nom_pays,
+      ...cityVariables(finalData),
     });
   } else {
     paragraph = t.rich("paragraph", {
@@ -58,21 +57,13 @@ export default async function Safety({ variant, finalData }) {
     >
       <div className={styles.titleParagraph}>
         <h2 className={noto.className}>
-          <i
-            dangerouslySetInnerHTML={
-              variant === "country"
-                ? {
-                    __html: t("title_country", { country: finalData.nom_pays }),
-                  }
-                : variant === "city"
-                  ? {
-                      __html: t("title_city", {
-                        cityName: finalData.nom_ville,
-                      }),
-                    }
-                  : { __html: t("title") }
-            }
-          />
+          <i>
+            {variant === "country"
+              ? t.rich("title_country", { ...countryVariables(finalData), br: () => <br /> })
+              : variant === "city"
+                ? t.rich("title_city", { ...cityVariables(finalData), br: () => <br /> })
+                : t.rich("title", { br: () => <br /> })}
+          </i>
         </h2>
         <div className={styles.separator}></div>
         <p className={montserrat.className}>{paragraph}</p>
@@ -81,9 +72,9 @@ export default async function Safety({ variant, finalData }) {
         <h3 className={noto.className}>
           <i>
             {variant === "country"
-              ? t("title2_country", { country: finalData.nom_pays })
+              ? t("title2_country", countryVariables(finalData))
               : variant === "city"
-                ? t("title2_city", { country: finalData.country.nom_pays })
+                ? t("title2_city", cityVariables(finalData))
                 : t("title2")}
           </i>
         </h3>

@@ -1,3 +1,4 @@
+import { cityVariables, countryVariables } from "@/app/lib/i18n/place-variables";
 import { getTranslations } from "next-intl/server";
 import styles from "@/app/styles/arguments/arguments.module.css";
 import Arguement from "./Arguement";
@@ -12,8 +13,7 @@ export default async function Arguments({ variant, finalData }) {
     paragraphPricing = t.rich("paragraph_pricing_country", {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
-      country: finalData.nom_pays,
-      countryAdjective: finalData.adjectif_pays,
+      ...countryVariables(finalData),
     });
 
     paragraphComplementary = t.rich(
@@ -21,23 +21,20 @@ export default async function Arguments({ variant, finalData }) {
       {
         br: () => <br />,
         strong: (chunks) => <strong>{chunks}</strong>,
-        country: finalData.nom_pays,
-        countryAdjective: finalData.adjectif_pays,
+        ...countryVariables(finalData),
       }
     );
   } else if (variant === "city") {
-    paragraphPricing = t.rich("paragraph_pricing_country", {
+    paragraphPricing = t.rich("paragraph_pricing_city", {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
-      cityName: finalData.nom_ville,
-      country: finalData.country.nom_pays,
+      ...cityVariables(finalData),
     });
 
     paragraphComplementary = t.rich("paragraph_complementary_services_city", {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
-      cityName: finalData.nom_ville,
-      cityAdjective: finalData.adjectif_ville,
+      ...cityVariables(finalData),
     });
   } else {
     paragraphComplementary = t.rich("paragraph_complementary_services", {

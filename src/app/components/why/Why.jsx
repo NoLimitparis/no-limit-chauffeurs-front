@@ -1,3 +1,4 @@
+import { cityVariables, countryVariables } from "@/app/lib/i18n/place-variables";
 import styles from "@/app/styles/why/why.module.css";
 import { Link } from "@/i18n/nvavigation";
 import { getTranslations } from "next-intl/server";
@@ -11,14 +12,13 @@ export default async function Why({ variant, finalData }) {
     paragraph = t.rich("paragraph_country", {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
-      countryAdjective: finalData.adjectif_pays,
-      country: finalData.nom_pays,
+      ...countryVariables(finalData),
     });
   } else if (variant === "city") {
     paragraph = t.rich("paragraph_city", {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
-      cityName: finalData.nom_ville,
+      ...cityVariables(finalData),
     });
   } else {
     paragraph = t.rich("paragraph", {

@@ -1,3 +1,4 @@
+import { cityVariables, countryVariables } from "@/app/lib/i18n/place-variables";
 import styles from "@/app/styles/about/aboutus.module.css";
 import { montserrat400_700 as montserrat, notoSerifDisplay700 as noto } from "@/app/fonts";
 import { Link } from "@/i18n/nvavigation";
@@ -13,20 +14,14 @@ export default async function AboutUs({ variant, finalData }) {
       link: (chunks) => <Link href={"/"}>{chunks}</Link>,
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
-      country: finalData.nom_pays,
-      countryAdjective: finalData.adjectif_pays,
+      ...countryVariables(finalData),
     });
   } else if (variant === "city") {
     paragraph = t.rich("paragraph_city", {
       link: (chunks) => <Link href={"/"}>{chunks}</Link>,
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
-      cityName: finalData.nom_ville,
-      citySlogan: finalData.slogan_ville,
-      cityAdjective: finalData.adjectif_ville,
-      localEvent: finalData.evenement_local,
-      cityAmbiance: finalData.ambiance_ville,
-      iconicPlace: finalData.lieu_emblematique,
+      ...cityVariables(finalData),
     });
   } else {
     paragraph = t.rich("paragraph", {

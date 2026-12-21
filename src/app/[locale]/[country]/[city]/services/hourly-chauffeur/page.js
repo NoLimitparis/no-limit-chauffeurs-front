@@ -1,5 +1,5 @@
+import { cityVariables } from "@/app/lib/i18n/place-variables";
 import { alternatesFor } from "@/app/lib/i18n/alternates";
-import { notFound } from "next/navigation";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { cityServiceJsonLd } from "@/app/lib/structured-data/pages/services";
 import Fleet from "@/app/components/fleet/Fleet";
@@ -14,7 +14,7 @@ import ComplementaryCard from "@/app/components/services-page/ComplementaryCard"
 import { notoSerifDisplay600ItalicPreload as noto } from "@/app/fonts/heading";
 import Argument from "@/app/components/services-page/Argument";
 import HourlyCalculator from "@/app/components/pricing/HourlyCalculator";
-import { strapiLocale } from "@/app/lib/i18n/strapi-locale";
+import { getCity } from "@/app/lib/i18n/places";
 
 // Cities whose hourly page shows the price calculator (Strapi slug → city name in rates.js).
 // Paris first, then every French city of the price grid (Yann, 20/12/2026).
@@ -36,23 +36,12 @@ export const generateMetadata = async ({ params }) => {
 
   const p = await params;
 
-  const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${strapiLocale(locale)}&populate=*`,
-    { next: { revalidate: 3600 } },
-  );
-
-  const data = await res.json();
-
-  const city = data.data[0];
+  const city = await getCity(locale, p.country, p.city);
 
   return {
-    title: t.rich("metadata.metatitle_city", {
-      cityName: city.nom_ville,
-    }),
+    title: t("metadata.metatitle_city", cityVariables(city)),
 
-    description: t.rich("metadata.metadescription_city", {
-      cityName: city.nom_ville,
-    }),
+    description: t("metadata.metadescription_city", cityVariables(city)),
     alternates: {
       ...alternatesFor(`${process.env.NEXT_PUBLIC_BASE_URL}/${locale}/${city.country.slug}/${city.slug}/services/hourly-chauffeur`, locale),
     },
@@ -66,18 +55,7 @@ export default async function HourlyChauffeurCityPage({ params }) {
 
   const p = await params;
 
-  const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${strapiLocale(locale)}&populate=*`,
-    { next: { revalidate: 3600 } },
-  );
-
-  const data = await res.json();
-
-  const city = data.data[0];
-
-  if (!city) {
-    notFound();
-  }
+  const city = await getCity(locale, p.country, p.city);
 
   const elements = getElements(t, city);
   const jsonLd = await cityServiceJsonLd("hourly-chauffeur", city);

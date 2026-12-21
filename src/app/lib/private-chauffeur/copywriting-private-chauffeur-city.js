@@ -1,21 +1,16 @@
+import { cityVariables } from "@/app/lib/i18n/place-variables";
 import { Link } from "@/i18n/nvavigation";
 
 export const getElements = (t, city, locale) => ({
   Hero: {
-    title: t.rich("Hero.title_service_city", {
-      cityName: city.nom_ville,
-    }),
+    title: t.rich("Hero.title_service_city", cityVariables(city)),
   },
 
   subHero: {
-    title: t.rich("Hero.title_paragraph_city", {
-      cityAdjective: city.adjectif_ville,
-    }),
+    title: t.rich("Hero.title_paragraph_city", cityVariables(city)),
 
     paragraph: t.rich("Hero.paragraph_city", {
-      cityName: city.nom_ville,
-      citySlogan: city.slogan_ville,
-      cityAdjective: city.adjectif_ville,
+      ...cityVariables(city),
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
       link1: (chunks) => (
@@ -39,28 +34,18 @@ export const getElements = (t, city, locale) => ({
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
       link: (chunks) => <Link href={"/"}>{chunks}</Link>,
-      cityName: city.nom_ville,
-      citySlogan: city.slogan_ville,
-      cityAdjective: city.adjectif_ville,
-      localEvent: city.evenement_local,
-      cityAmbiance: city.ambiance_ville,
-      iconicPlace: city.lieu_emblematique,
+      ...cityVariables(city),
     }),
   },
 
   SafetyService: {
-    title: t.rich("Safety.title_city", {
-      cityName: city.nom_ville,
-    }),
+    title: t.rich("Safety.title_city", cityVariables(city)),
     paragraph: t.rich("Safety.paragraph_city", {
       strong: (chunks) => <strong>{chunks}</strong>,
       br: () => <br />,
-      cityName: city.nom_ville,
-      cityAdjective: city.adjectif_ville,
+      ...cityVariables(city),
     }),
-    optionalTitle: t.rich("Safety.optional_title_city", {
-      cityName: city.nom_ville,
-    }),
+    optionalTitle: t.rich("Safety.optional_title_city", cityVariables(city)),
     optionalParagraph: t.rich("Safety.optional_paragraph_city", {
       link1: (chunks) => (
         <Link
@@ -78,8 +63,7 @@ export const getElements = (t, city, locale) => ({
       ),
       strong: (chunks) => <strong>{chunks}</strong>,
       br: () => <br />,
-      cityName: city.nom_ville,
-      cityAdjective: city.adjectif_ville,
+      ...cityVariables(city),
     }),
   },
 

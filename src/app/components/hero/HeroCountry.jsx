@@ -1,3 +1,4 @@
+import { countryVariables } from "@/app/lib/i18n/place-variables";
 import styles from "@/app/styles/hero/hero-country.module.css";
 import { Link } from "@/i18n/nvavigation";
 import { getTranslations } from "next-intl/server";
@@ -28,7 +29,7 @@ export default async function HeroCountry({ variant, finalData }) {
       </div>
       <div className={styles.subTitle}>
         <h2 className={noto.className}>
-          {t("subtitle1", { country: finalData.nom_pays })}{" "}
+          {t("subtitle1", countryVariables(finalData))}{" "}
           <span className={montserrat.className}>{t("subtitle2")}</span>
         </h2>
       </div>

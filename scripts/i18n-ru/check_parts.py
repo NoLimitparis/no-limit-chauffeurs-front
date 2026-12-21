@@ -1,15 +1,22 @@
 """Compare a Russian part file (or all) with messages/en.json:
-same keys, same rich-text tags, and no variable that the English string lacks
-(the page code only passes the variables the English text needs)."""
+same keys, same rich-text tags and compatible variables. Localized grammatical
+place forms are provided by the shared Strapi place-variable mapping."""
 import json, re, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 EN = json.load(open(ROOT / "messages/en.json"))
 PARTS = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "scripts/i18n-ru/parts"
 TAG = re.compile(r"<(/?)(\w+)>")
 VAR = re.compile(r"\{([A-Za-z_]\w*)[,}]")
-MARK = re.compile(r"⟦(?:v|a0|a|g):(\w+)⟧")
+PLACE_ALIASES = {
+    "cityLocation": "cityName", "cityLocationPrefix": "cityName",
+    "cityLocationName": "cityName", "cityLocationCapitalized": "cityName",
+    "cityDestination": "cityName", "cityObject": "cityName",
+    "cityGenitive": "cityName", "cityThrough": "cityName",
+    "cityThroughout": "cityName", "cityOrigin": "cityName",
+    "countryLocation": "country", "countryGenitive": "country",
+}
 def tags(s): return sorted({m.group(2) for m in TAG.finditer(s) if not m.group(1)})
-def vars_(s): return set(VAR.findall(s)) | set(MARK.findall(s))
+def vars_(s): return {PLACE_ALIASES.get(v, v) for v in VAR.findall(s)}
 def walk(en, ru, path, errs):
     if isinstance(en, dict):
         if not isinstance(ru, dict): errs.append(f"{path}: not an object"); return
