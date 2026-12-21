@@ -32,6 +32,22 @@ html[lang="ko"] {
 html[lang="ko"] * {
   font-style: normal !important;
 }
+/* Japanese pages: same rules as Chinese (strict line breaks, no italics, buttons on one line).
+   The site fonts have no Japanese characters: with lang="ja" the browser uses the Japanese system
+   font (Hiragino, Yu Gothic, Meiryo), with Japanese glyph shapes, and downloads nothing (Japanese SEO report). */
+html[lang="ja"] {
+  line-break: strict;
+  /* Titles use the italic Noto Serif Display: Japanese has no italics, so the browser must not
+     slant the Japanese characters (Latin words keep the real italic font). */
+  font-synthesis-style: none;
+}
+html[lang="ja"] button {
+  word-break: keep-all;
+}
+html[lang="ja"] em,
+html[lang="ja"] i {
+  font-style: normal;
+}
 
 /* German, Dutch and Russian pages: long compound words (Flughafentransfer, Luchthaventransfer,
    Chauffeursdienst…) are hyphenated instead of overflowing photos, cards and buttons

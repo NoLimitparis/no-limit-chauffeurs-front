@@ -16,8 +16,19 @@ export default async function HeroCountry({ finalData }) {
     >
       <div className={styles.title}>
         <h1 className={noto.className}>
-          {t("title")}{" "}
-          <span className={roboto.className}>{finalData.nom_ville}</span>
+          {/* Languages that put the city first ("パリのハイヤー") give a whole title_city
+              message; the others keep "title + city". */}
+          {t.has("title_city") ? (
+            t.rich("title_city", {
+              cityName: finalData.nom_ville,
+              city: (chunks) => <span className={roboto.className}>{chunks}</span>,
+            })
+          ) : (
+            <>
+              {t("title")}{" "}
+              <span className={roboto.className}>{finalData.nom_ville}</span>
+            </>
+          )}
         </h1>
         <div className={styles.button}>
           <div className={styles.overlay}></div>

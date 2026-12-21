@@ -1,0 +1,65 @@
+{
+ "prefill_title": "料金：",
+ "prefill_hourly": "{city}の時間制ハイヤー・{vehicle}・{hours}時間・{price}（税込）・{km}km込み",
+ "prefill_message": "こんにちは。{city}で時間制ハイヤーを予約したいです：{vehicle}、{hours}時間、料金{price}（税込、{km}km込み）。確認のためご連絡いただけますか。よろしくお願いいたします。",
+ "prefill_tour": "{kind, select, wine {ワインツアー} other {貸切ツアー}}「{tour}」・{vehicle}・{departure}発・{price}（税込）",
+ "prefill_tour_message": "こんにちは。{departure}発の{kind, select, wine {貸切ワインツアー} other {貸切ツアー}}「{tour}」を予約したいです：{vehicle}、料金{price}（税込）。確認のためご連絡いただけますか。よろしくお願いいたします。",
+ "metadata": {
+  "title": "No Limit Chauffeur｜お見積もり依頼",
+  "description": "お客様に合わせたお見積もりをご依頼ください"
+ },
+ "title": "お問い合わせ",
+ "label_firstname": "お名前*",
+ "label_phone": "電話番号*",
+ "label_email": "メールアドレス*",
+ "label_departure_date": "お迎えの日付*",
+ "label_pickup_time": "お迎えの時間*",
+ "label_pickup_location": "お迎えの場所*",
+ "label_destination": "目的地",
+ "label_destination_required": "目的地*",
+ "label_train_flight_number": "列車番号または便名",
+ "label_train_flight_number_required": "列車番号または便名*",
+ "label_passengers": "人数*",
+ "label_luggage": "お荷物の数",
+ "label_service_type": "サービスの種類*",
+ "service_placeholder": "サービスを選択",
+ "service_options": {
+  "airport_transfer": "空港・駅の送迎",
+  "hourly_chauffeur": "時間制ハイヤー",
+  "private_chauffeur": "専属運転手（貸切ハイヤー）",
+  "wedding_chauffeur": "ウェディングハイヤー"
+ },
+ "label_vehicle_type": "車種*",
+ "vehicle_placeholder": "車種を選択",
+ "vehicle_unavailable": "現在、車両を表示できません。ページを再読み込みしてください。",
+ "label_additional_details": "その他のご要望",
+ "WhatsApp": "またはWhatsAppで",
+ "button_wa": "WhatsAppで問い合わせる",
+ "button_send": "送信",
+ "button_loading": "送信中…",
+ "alt_icon_dropdown_phone": "ドロップダウンメニューを開く下向き矢印のアイコン",
+ "phone_select_country": "国番号：{country} {dial}。国を変更",
+ "phone_search": "国名または番号で検索",
+ "phone_no_result": "該当する国がありません",
+ "phone_invalid": "電話番号をご確認ください。",
+ "cgv": {
+  "accept": "販売条件を読み、同意します。",
+  "view": "販売条件を読む",
+  "download": "PDFをダウンロード（日本語）",
+  "download_original": "PDFをダウンロード（英語）"
+ },
+ "Errors": {
+  "required_date": "日付を入力してください",
+  "required_time": "お迎えの時間を入力してください。",
+  "required_transfer": "空港・駅の送迎では、便名または列車番号と目的地を入力してください。",
+  "required_cgv": "送信前に販売条件に同意してください。",
+  "required_service": "サービスを選択してください。",
+  "required_vehicle": "車種を選択してください。",
+  "submit_failed": "送信できませんでした。入力内容をご確認のうえ、もう一度お試しください。販売条件が更新された場合は、ページを再読み込みして最新版に同意してください。"
+ },
+ "PopUp": {
+  "text": "お問い合わせありがとうございます。メッセージを送信しました。",
+  "alt": "封筒のアイコン",
+  "cta": "閉じる"
+ }
+}

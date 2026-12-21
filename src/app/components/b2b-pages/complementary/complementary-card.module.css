@@ -4,6 +4,14 @@
   gap: 30px;
   align-items: center;
   text-align: center;
+  box-sizing: border-box;
+  max-width: 100%;
+
+  /* The 330 px icon made the card wider than a 375 px phone (all languages). */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
 
   h2 {
     font-size: 45px;

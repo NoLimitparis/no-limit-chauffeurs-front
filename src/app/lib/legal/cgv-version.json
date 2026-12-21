@@ -38,6 +38,10 @@
     "ko": {
       "filename": "no-limit-chauffeur-cgv-v3-2026-12-17-ko.pdf",
       "sha256": "22c188ef3346f40c4ed1403f0e29f2886fd52e7f8c1502e4df324da828257205"
+    },
+    "ja": {
+      "filename": "no-limit-chauffeur-cgv-v3-2026-12-17-ja.pdf",
+      "sha256": "781bd51dcc280cbb5d18a2041d173e94a9930f2bdf4c03a53715d24ea8f50036"
     }
   }
 }

@@ -101,11 +101,18 @@ const FLAGS = {
       <g fill="#000000"><g transform="translate(7.72 5.15) rotate(-56.31)"><rect x="-2.5" y="-1.665" width="5" height="0.83" /><rect x="-2.5" y="-0.415" width="5" height="0.83" /><rect x="-2.5" y="0.835" width="5" height="0.83" /></g><g transform="translate(22.28 14.85) rotate(-56.31)"><rect x="-2.5" y="-1.665" width="2.29" height="0.83" /><rect x="0.21" y="-1.665" width="2.29" height="0.83" /><rect x="-2.5" y="-0.415" width="2.29" height="0.83" /><rect x="0.21" y="-0.415" width="2.29" height="0.83" /><rect x="-2.5" y="0.835" width="2.29" height="0.83" /><rect x="0.21" y="0.835" width="2.29" height="0.83" /></g><g transform="translate(22.28 5.15) rotate(56.31)"><rect x="-2.5" y="-1.665" width="2.29" height="0.83" /><rect x="0.21" y="-1.665" width="2.29" height="0.83" /><rect x="-2.5" y="-0.415" width="5" height="0.83" /><rect x="-2.5" y="0.835" width="2.29" height="0.83" /><rect x="0.21" y="0.835" width="2.29" height="0.83" /></g><g transform="translate(7.72 14.85) rotate(56.31)"><rect x="-2.5" y="-1.665" width="5" height="0.83" /><rect x="-2.5" y="-0.415" width="2.29" height="0.83" /><rect x="0.21" y="-0.415" width="2.29" height="0.83" /><rect x="-2.5" y="0.835" width="5" height="0.83" /></g></g>
     </svg>
   ),
+  // Japanese: flag of Japan (Hinomaru).
+  ja: (
+    <svg viewBox="0 0 30 20" aria-hidden="true">
+      <rect width="30" height="20" fill="#FFFFFF" />
+      <circle cx="15" cy="10" r="6" fill="#BC002D" />
+    </svg>
+  ),
 };
 
 // Nom de chaque langue écrit dans cette langue (convention des sélecteurs).
-const NAMES = { en: "English", "en-in": "English (India)", fr: "Français", it: "Italiano", es: "Español", pt: "Português", de: "Deutsch", nl: "Nederlands", ru: "Русский", zh: "中文", ko: "한국어" };
-const LABEL = { en: "Choose language", "en-in": "Choose language", fr: "Choisir la langue", it: "Scegli la lingua", es: "Elegir idioma", pt: "Escolher idioma", de: "Sprache wählen", nl: "Taal kiezen", ru: "Выбрать язык", zh: "选择语言", ko: "언어 선택" };
+const NAMES = { en: "English", "en-in": "English (India)", fr: "Français", it: "Italiano", es: "Español", pt: "Português", de: "Deutsch", nl: "Nederlands", ru: "Русский", zh: "中文", ko: "한국어", ja: "日本語" };
+const LABEL = { en: "Choose language", "en-in": "Choose language", fr: "Choisir la langue", it: "Scegli la lingua", es: "Elegir idioma", pt: "Escolher idioma", de: "Sprache wählen", nl: "Taal kiezen", ru: "Выбрать язык", zh: "选择语言", ko: "언어 선택", ja: "言語を選択" };
 
 export default function LanguageSwitcher({ variant = "desktop", onNavigate }) {
   const locale = useLocale();
