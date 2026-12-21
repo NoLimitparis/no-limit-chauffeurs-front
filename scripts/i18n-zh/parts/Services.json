@@ -1,0 +1,387 @@
+{
+ "Airport-transfer": {
+  "metadata": {
+   "metatitle": "机场接送 · 豪华专车与私人司机",
+   "metadescription": "No Limit Chauffeur 提供高端机场接送服务：豪华车辆、专业司机，准时、舒适、省心，往返机场无忧。",
+   "metatitle_city": "{cityName}机场接送 · 豪华专车与私人司机",
+   "metadescription_city": "往返{cityName}机场，No Limit Chauffeur 是最舒适的出行方式。立即预订私人接送机，安心抵达。"
+  },
+  "Hero": {
+   "title_service": "机场接送服务",
+   "title_service_city": "{cityName}机场接送",
+   "title_paragraph": "从落地到目的地，一路从容的机场接送",
+   "title_paragraph_city": "{cityName}机场接送，从落地到目的地一路从容",
+   "paragraph": "从飞机落地的那一刻起，<strong>机场接送就应当轻松无忧。</strong>在 No Limit Chauffeur，每一个细节都被用心、精准地安排。专业司机确保您的舒适与准时，航班动态监控服务会在航班延误时自动调整接机时间。无论您独自出行还是携家人同行，都能<strong>享受省心的接机服务</strong>，专注于真正重要的事。<br></br><br></br>从抵达到目的地，我们的使命是提供可靠的出行服务，延续 No Limit Chauffeur 每一段旅程的卓越标准。<br></br><br></br>欢迎了解我们的<strong>私人司机服务</strong>，抵达后的市内接送或按需用车的理想之选。",
+   "paragraph_city": "从飞机落地的那一刻起，<strong>前往{cityName}的接送就应当轻松无忧。</strong>在 No Limit Chauffeur，每一个细节都被用心、精准地安排。专业司机确保您的舒适与准时，实时航班监控系统会在航班延误时自动调整接机时间。<br></br><br></br>无论您独自出行、携家人同行还是商务出差，都能<strong>享受省心的接机服务</strong>，专注于真正重要的事。<br></br><br></br>从抵达到目的地，我们的使命是提供可靠的出行服务，延续 No Limit Chauffeur 每一段旅程的卓越标准。<br></br><br></br>到达{cityName}后，还可以选择我们的<strong>{cityName}私人司机服务</strong>，市内接送或在{cityName}及周边按需用车，一路优雅从容。"
+  },
+  "About": {
+   "title": "与 No Limit Chauffeur 一起，出行无界限",
+   "paragraph": "在 <strong>No Limit Chauffeur</strong>，我们提供的不只是一次乘车，而是一段精心打造的体验。<br></br><br></br>我们相信，<strong>奢华在于细节</strong>：在于您如何被迎接、被接送、被照顾。<br></br><br></br>无论商务还是休闲，我们的使命是让每一段旅程都成为<strong>量身定制的体验</strong>，让时间、舒适与私密完美融合。<br></br><br></br>我们的司机不只是<strong>专车司机</strong>，更是<strong>追求卓越的专业人士</strong>。他们英语流利，用心对待每一个需求，从头到尾提供精致、个性化的服务。<br></br><br></br>从巴黎到欧洲最负盛名的目的地，我们让每一公里都像目的地本身一样精致、安心。",
+   "paragraph_city": "在 <link>No Limit Chauffeur</link>，我们提供的不只是接送，而是在{cityName}——{citySlogan}——的一段体验。<br></br><br></br>我们相信，真正的{cityAdjective}优雅在于细节：在于您如何被迎接、被接送、被照顾。<br></br><br></br>无论您来{cityName}是为了{localEvent}、商务会议还是休闲度假，<strong>每一段旅程都是量身定制的体验</strong>，舒适、私密与准时兼备。<br></br><br></br>我们的司机不只是司机，更是<strong>训练有素、英语流利的专业人士</strong>，细心体察您的需求，带您感受{cityName}{cityAmbiance}。<br></br><br></br>从<strong>{iconicPlace}</strong>到只有本地人才知道的小街，我们让您的出行尽显{cityName}的精致与从容。"
+  },
+  "Safety": {
+   "title": "您的安全，由受过安保培训的司机守护",
+   "title_city": "在{cityName}，您的安全由受过安保培训的司机守护",
+   "paragraph": "我们的司机完成了<strong>要人保护驾驶</strong>专业培训，掌握防御性与预判性驾驶技术，在任何情况下都能完全掌控局面。<br></br><br></br>他们受过压力管理和应对突发状况的训练，<strong>兼具安全意识与专业司机的冷静精准</strong>。<br></br><br></br>这份专业让旅程平稳、私密、令人安心，让您完全放心地出行。",
+   "paragraph_city": "您在<strong>{cityName}</strong>出行期间的安全，是我们的首要任务。<br></br><br></br>我们的司机完成了<strong>要人保护驾驶专业培训</strong>，掌握防御性与预判性驾驶技术，在{cityName}的任何情况下都能完全掌控局面。<br></br><br></br>他们受过压力管理和应对突发状况的训练，我们的<strong>{cityAdjective}司机</strong>兼具安全意识与资深专业人士的冷静精准。<br></br><br></br>这份专业让旅程平稳、私密、令人安心，让您在{cityName}各处都能完全放心地出行。"
+  },
+  "Europe": {
+   "title": "我们在全欧洲提供机场接送服务",
+   "paragraph": "无论您前往欧洲何处，我们的机场接送服务都保证<strong>同样的舒适、可靠与私密</strong>。无论您抵达<strong>法国、西班牙、意大利、英国还是瑞士</strong>，每一次接送都由熟悉当地机场和路线的专业司机负责。<br></br><br></br>我们提供<strong>门到门接送</strong>、航班监控和全程协助，即使行程有变也能顺利抵达。从巴黎私人接送机到米兰按需用车，您都可以享受<strong>固定价格、灵活预订</strong>和真正<strong>省心的出行体验</strong>。",
+   "paragraph_city": "除了{cityName}机场接送，No Limit Chauffeur 还为您提供<strong>专属高端增值服务，让您的{cityAdjective}之旅更加完美</strong>。<br></br><br></br>无论是特别日子的<link1><strong>{cityName}婚礼用车</strong></link1>，还是<link2><strong>{cityName}按小时包车</strong></link2>，每项服务都延续我们品牌一贯的舒适、私密与可靠。",
+   "alt": "欧洲地图图标"
+  },
+  "Complementary_premium_services": {
+   "title": "高端增值服务",
+   "paragraph": "除了机场接送，No Limit Chauffeur 还为您提供<strong>专属高端增值服务，让旅程更加完美</strong>。无论是特别日子的<strong>婚礼用车</strong>，还是<strong>按小时包车</strong>，每项服务都延续我们品牌一贯的舒适、私密与可靠。",
+   "paragraph_city": "除了{cityName}机场接送，No Limit Chauffeur 还为您提供<strong>专属高端增值服务，让您的{cityAdjective}之旅更加完美</strong>。<br></br><br></br>无论是特别日子的<link1><strong>{cityName}婚礼用车</strong></link1>，还是<link2><strong>{cityName}按小时包车</strong></link2>，每项服务都延续我们品牌一贯的舒适、私密与可靠。",
+   "alt": "高端增值服务图标",
+   "Arguments": {
+    "meet_greet_service": {
+     "title": "举牌接机服务",
+     "paragraph": "举牌接机让旅程从一开始就轻松从容。<strong>您的私人司机会在到达大厅直接迎接您</strong>，帮您提行李并陪同您前往车辆。",
+     "paragraph_city": "举牌接机让您在{citySlogan}的旅程从一开始就轻松从容。<strong>您的私人司机会在到达大厅直接迎接您</strong>，帮您提行李并陪同您前往车辆。"
+    },
+    "flight_monitoring": {
+     "title": "航班动态监控",
+     "paragraph": "航班监控服务<strong>确保司机随时掌握航班延误或提前到达的信息</strong>。接机时间自动调整，无论发生什么，您的私人接送机都能准时进行。",
+     "paragraph_city": "航班监控系统<strong>确保您在{cityName}的司机随时掌握航班延误或提前到达的信息</strong>。接机时间自动调整，无论发生什么，您的私人接送机都能准时进行。"
+    },
+    "bodyguard": {
+     "title": "保镖与贴身护卫",
+     "paragraph": "如果您希望获得更多安全保障或私密性，我们可以安排<strong>专业贴身护卫全程陪同</strong>您的接送或私人活动。他们受过 VIP 与要人保护训练，以完全的低调与专业守护您的安全。",
+     "paragraph_city": "如果您在{cityName}希望获得更多安全保障或私密性，我们可以安排<strong>专业贴身护卫全程陪同</strong>您的接送或私人活动。他们受过 VIP 与要人保护训练，以完全的低调与专业守护您的安全。"
+    }
+   }
+  },
+  "Pre-book": {
+   "pricing": {
+    "title": "透明、量身定制的价格",
+    "paragraph": "我们的价格<strong>体现每一段旅程的定制属性</strong>。我们提供参考价格帮助您规划预算，但<strong>每项服务都独一无二</strong>，取决于距离、时长、车型、地点及其他需求，因此每份报价都根据您的具体需求量身定制。<br></br><br></br>我们坚持<strong>清晰透明的沟通</strong>。<strong>没有任何隐藏费用</strong>，只有与您应得的舒适、私密和关怀相匹配的高端服务。<br></br><br></br>如有任何需求，欢迎通过报价表单或 WhatsApp 联系我们。我们的团队<strong>会尽快回复</strong>，为您提供个性化方案。",
+    "paragraph_city": "我们的价格<strong>体现每一段旅程的定制属性</strong>。我们提供参考价格帮助您规划预算，但<strong>每项服务都独一无二</strong>，取决于距离、时长、车型、地点及其他需求，因此每份报价都根据您的具体需求量身定制。<br></br><br></br>我们坚持<strong>清晰透明的沟通</strong>。没有任何隐藏费用，只有与您应得的舒适、私密和关怀相匹配的高端服务。关于{cityName}行程的任何需求，欢迎通过报价表单或 WhatsApp 联系我们。我们的团队<strong>会尽快回复</strong>，为您提供个性化方案。",
+    "alt_icon_pricing": "透明定制价格图标"
+   },
+   "why-pre-book": {
+    "title": "为什么要提前预订机场接送？",
+    "title_city": "为什么要提前预订{cityName}机场接送？",
+    "paragraph": "提前预订机场接送，<strong>让旅程从一开始就顺利可靠</strong>。无需排长队等出租车，也不必临时比价，专业司机会准时等候，帮您提行李，直接送您到目的地。固定价格接送，没有意外费用，从上车到下车全程安心。<br></br><br></br>提前预订还能让您<strong>优先选择豪华车型</strong>，享受灵活的预订政策和客户支持。对于常旅客，提前预订优惠和优先排期让预订成为<strong>高效舒适出行的最佳方式</strong>。",
+    "paragraph_city": "提前预订{cityName}机场接送，<strong>让旅程从一开始就顺利可靠</strong>。无需排长队等出租车，也不必临时比价，专业司机会准时等候，帮您提行李，直接送您到目的地。固定价格接送，没有意外费用，从上车到下车全程安心。<br></br><br></br>提前预订还能让您<strong>优先选择豪华车型</strong>，享受灵活的预订政策和客户支持。对于常来{cityName}的旅客，提前预订优惠和优先排期让预订成为<strong>高效舒适出行的最佳方式</strong>。",
+    "alt_icon_booking": "电脑屏幕中飞机图标"
+   }
+  },
+  "Cta": {
+   "title": "如何预订机场接送？",
+   "title_city": "如何预订{cityName}机场接送？",
+   "paragraph": "在 No Limit Chauffeur 预订机场接送非常简单。只需<strong>在表单中填写行程信息</strong>（路线、车型和接机时间），<strong>我们的团队会尽快确认您的预订</strong>。<br></br><br></br>如有紧急需求，也可以<strong>直接通过 WhatsApp 联系我们</strong>。",
+   "paragraph_city": "在 No Limit Chauffeur 预订{cityName}机场接送非常简单。只需<strong>在表单中填写行程信息</strong>（路线、车型和接机时间），<strong>我们的团队会尽快确认您的预订</strong>。<br></br><br></br>如有紧急需求，也可以<strong>直接通过 WhatsApp 联系我们</strong>。",
+   "cta": "获取专属报价"
+  }
+ },
+ "Private-chauffeur": {
+  "metadata": {
+   "metatitle": "私人司机 · 豪华专车与专职司机服务",
+   "metadescription": "通过 No Limit Chauffeur 预订私人司机。商务出行、城市观光或任何需要贴心服务的行程，私密、舒适、灵活。",
+   "metatitle_city": "{cityName}私人司机 · 豪华专车与专职司机",
+   "metadescription_city": "与 No Limit Chauffeur 一起探索{cityName}。私人司机服务舒适、私密、灵活，商务会议、休闲出行皆宜。"
+  },
+  "Hero": {
+   "title_service": "专业私人司机服务",
+   "title_service_city": "{cityName}专业私人司机",
+   "title_paragraph": "卓越的私人司机服务",
+   "title_paragraph_city": "卓越的{cityAdjective}私人司机服务",
+   "paragraph": "<strong>私人司机服务</strong>不只是便捷的出行方式，更是专业与舒适的象征。每个细节都很重要：从专车的品质，到豪华专车司机的精准与礼貌。我们的<strong>多语言司机按最高标准培训</strong>礼仪与安全，每一次出行都平稳优雅。无论是<link1>机场接送服务</link1>还是个性化行程，每一次乘车都围绕您的日程和偏好安排。<br></br><br></br>我们的专业司机服务兼具<strong>舒适、私密与可靠</strong>，短时用车与长途出行皆可。灵活预订、高端豪华车队、熟悉每条路线的资深司机，让您自由安排。从企业活动到专属接送，No Limit Chauffeur 为您带来精致的<link2>豪华专车体验</link2>，一个优雅、安全、安心兼备的定制出行方案。",
+   "paragraph_city": "在{cityName}，<strong>私人司机服务</strong>不只是便捷的出行方式，更是专业与舒适的象征。每个细节都很重要：从专车的品质，到豪华专车司机的精准与礼貌。我们的<strong>多语言司机按最高标准培训</strong>礼仪与安全，每一次出行都平稳优雅。无论是<link1>{cityName}机场接送</link1>还是个性化行程，您在{cityName}的每一次乘车都围绕您的日程和偏好安排。<br></br><br></br>我们专业的<strong>{cityAdjective}</strong>司机服务兼具<strong>舒适、私密与可靠</strong>，短时用车与长途出行皆可。灵活预订、高端豪华车队、熟悉{citySlogan}每条路线的资深司机，让您自由安排。从企业活动到专属接送，No Limit Chauffeur 为您带来精致的<link2>{cityName}豪华专车体验</link2>，一个优雅、安全、安心兼备的定制出行方案。"
+  },
+  "About": {
+   "title": "与 No Limit Chauffeur 一起，出行无界限",
+   "paragraph": "在 <strong>No Limit Chauffeur</strong>，我们提供的不只是一次乘车，而是一段精心打造的体验。<br></br><br></br>我们相信，<strong>奢华在于细节</strong>：在于您如何被迎接、被接送、被照顾。<br></br><br></br>无论商务还是休闲，我们的使命是让每一段旅程都成为<strong>量身定制的体验</strong>，让时间、舒适与私密完美融合。<br></br><br></br>我们的司机不只是<strong>专车司机</strong>，更是<strong>追求卓越的专业人士</strong>。他们英语流利，用心对待每一个需求，从头到尾提供精致、个性化的服务。<br></br><br></br>从巴黎到欧洲最负盛名的目的地，我们让每一公里都像目的地本身一样精致、安心。",
+   "paragraph_city": "在 <link>No Limit Chauffeur</link>，我们提供的不只是接送，而是在{cityName}——{citySlogan}——的一段体验。<br></br><br></br>我们相信，真正的{cityAdjective}优雅在于细节：在于您如何被迎接、被接送、被照顾。<br></br><br></br>无论您来{cityName}是为了{localEvent}、商务会议还是休闲度假，<strong>每一段旅程都是量身定制的体验</strong>，舒适、私密与准时兼备。<br></br><br></br>我们的司机不只是司机，更是<strong>训练有素、英语流利的专业人士</strong>，细心体察您的需求，带您感受{cityName}{cityAmbiance}。<br></br><br></br>从<strong>{iconicPlace}</strong>到只有本地人才知道的小街，我们让您的出行尽显{cityName}的精致与从容。"
+  },
+  "Safety": {
+   "title": "您的安全，由受过安保培训的司机守护",
+   "title_city": "在{cityName}，您的安全由受过安保培训的司机守护",
+   "paragraph": "我们的司机完成了<strong>要人保护驾驶</strong>专业培训，掌握防御性与预判性驾驶技术，在任何情况下都能完全掌控局面。<br></br><br></br>他们受过压力管理和应对突发状况的训练，<strong>兼具安全意识与专业司机的冷静精准</strong>。<br></br><br></br>这份专业让旅程平稳、私密、令人安心，让您完全放心地出行。",
+   "paragraph_city": "您在<strong>{cityName}</strong>出行期间的安全，是我们的首要任务。<br></br><br></br>我们的司机完成了<strong>要人保护驾驶专业培训</strong>，掌握防御性与预判性驾驶技术，在{cityName}的任何情况下都能完全掌控局面。<br></br><br></br>他们受过压力管理和应对突发状况的训练，我们的<strong>{cityAdjective}司机</strong>兼具安全意识与资深专业人士的冷静精准。<br></br><br></br>这份专业让旅程平稳、私密、令人安心，让您在{cityName}各处都能完全放心地出行。",
+   "optional_title": "为商务与休闲旅客量身定制",
+   "optional_title_city": "在{cityName}，为商务与休闲旅客量身定制",
+   "optional_paragraph": "No Limit Chauffeur 的每一项私人司机服务都会配合您的生活方式，无论您是商务出差还是休闲度假。我们的专业司机<strong>提供个性化出行服务</strong>，满足您的具体需求：从会议和活动的<link1>灵活按小时包车</link1>，到长途出行或欧洲各地的私人游览。多语言司机熟悉当地又低调专业，每段旅程都顺畅进行，全程关注您的舒适与日程。<br></br><br></br>在您最难忘的时刻，我们的豪华专车司机确保每个细节完美。我们的<link2>婚礼用车服务</link2>提供优雅的专车、分秒不差的安排和您期待的精致。从企业活动到私人庆典，No Limit Chauffeur 为您打造兼顾格调、效率与安心的定制出行体验。",
+   "optional_paragraph_city": "{cityName}的每一项私人司机服务都会配合您的生活方式，无论您是商务出差还是休闲度假。我们专业的<strong>{cityAdjective}</strong>司机<strong>提供个性化出行服务</strong>，满足您的具体需求：从会议和活动的<link1>{cityName}灵活按小时包车</link1>，到长途出行或私人游览。<strong>多语言司机</strong>了解{cityAdjective}文化又低调专业，每段旅程都顺畅进行，全程关注您的舒适与日程。<br></br><br></br>在您最难忘的时刻，我们的豪华专车司机确保每个细节完美。我们的<link2>{cityName}婚礼用车服务</link2>提供优雅的专车、分秒不差的安排和您期待的精致。从企业活动到私人庆典，No Limit Chauffeur 为您打造兼顾格调、效率与安心的定制出行体验。"
+  },
+  "Destinations": {
+   "title": "我们在欧洲的<br></br>服务目的地",
+   "paragraph": "No Limit Chauffeur 的私人司机服务覆盖欧洲最受欢迎的目的地，<strong>无论您去哪里，都享有同样的舒适、私密与专业</strong>。从<link1>法国</link1>到<link2>西班牙</link2>、<link3>意大利</link3>、<link4>英国</link4>和<link5>瑞士</link5>，每一段旅程都是根据您的需求和偏好量身定制的专属体验。<br></br><br></br>在每个国家，我们的多语言司机都为休闲与商务旅客提供准时、可靠的接送。无论您去哪里，No Limit Chauffeur 都确保<strong>旅程顺畅无忧</strong>，值得信赖，优雅安心。",
+   "alt": "欧洲地图图标"
+  },
+  "Complementary": {
+   "title": "高端<br></br>增值服务",
+   "paragraph": "除了私人司机服务，我们还提供更多选项，让您的旅程更加顺畅。从<strong>机场接送协助</strong>到<strong>低调的安保服务</strong>，每个细节都用心处理，确保全程舒适安全。<br></br><br></br>我们的<strong>举牌接机服务</strong>在机场、火车站或酒店热情迎接您。专人<strong>协助您搬运行李、办理出行手续</strong>，让您从抵达的第一刻起就顺利从容。<br></br><br></br>对于需要额外安全保障的客户，我们<strong>训练有素的保镖</strong>以完全保密和专业的方式提供低调的出行服务。他们守护您的隐私，同时保持豪华专车应有的从容与舒适。",
+   "alt": "高端增值服务图标"
+  },
+  "Booking": {
+   "title": "如何预订私人司机？",
+   "paragraph": "无论您正在规划行程还是准备确认私人司机服务，<strong>我们的团队随时为您效劳</strong>。<br></br><br></br>请通过下方表单告诉我们您的行程信息和偏好，以便我们<strong>为您打造量身定制的出行体验</strong>。<br></br><br></br>我们的团队会尽快给您个性化回复，提供灵活的预订选项和契合您日程的专业司机服务。<br></br><br></br>如有紧急需求，请<strong>直接通过 WhatsApp 联系我们</strong>，立即安排您的豪华出行。",
+   "alt_icon_booking": "电脑屏幕显示预订页面图标"
+  }
+ },
+ "LuxuryVtc": {
+  "metadata": {
+   "metatitle": "豪华专车服务 · 高端座驾与私人司机",
+   "metadescription": "No Limit Chauffeur 精致豪华专车服务：高端车辆与专业司机，适用于企业活动、晚宴和高管出行。",
+   "metatitle_city": "{cityName}豪华专车服务 · 高端座驾与私人司机",
+   "metadescription_city": "{cityName}精致豪华专车服务：豪华车辆、专业司机，商务、活动或 VIP 出行一路舒适顺畅。"
+  },
+  "Hero": {
+   "title_service": "豪华专车服务",
+   "title_service_city": "{cityName}豪华专车",
+   "title_paragraph": "豪华专车服务包含哪些内容",
+   "title_paragraph_city": "{cityName}豪华专车服务包含哪些内容",
+   "paragraph": "我们的豪华专车服务提供完整的高端出行方案，兼顾舒适与效率。<br></br><br></br>每段行程都包括<strong>一辆配专职司机的豪华车</strong>、一位按高端服务标准培训的<strong>专业司机</strong>，以及全程个性化协助。无论您需要顺畅的<link1>机场接送</link1>、<link2>按小时专属司机</link2>，还是商务或休闲的<link3>私人司机服务</link3>，一切都根据您的日程和期望量身安排。<br></br><br></br>依托<strong>豪华车队</strong>、实时调度和灵活的预订方式，我们的豪华专车服务以同样的私密与卓越，满足商务出行、特别活动和日常接送。从上车到下车，每个细节都用心处理，带来顺畅的 <strong>VIP 出行</strong>体验。",
+   "paragraph_city": "我们的豪华专车服务<strong>契合{cityName}的节奏与期待</strong>，带来舒适、私密、运营卓越的高端出行体验。<br></br><br></br>每段行程都包括一辆配专职司机的豪华车、一位按高端服务标准培训的专业司机，以及从上车到下车<strong>全程个性化的贴心服务</strong>，让您在{cityName}的时光轻松自如。无论您需要顺畅的<link1>{cityName}机场接送</link1>、随日程变化随叫随到的司机，还是商务或休闲的<link2>{cityName}私人司机服务</link2>，每项服务都根据您的需求精心定制。依托<strong>豪华车队</strong>、实时调度和灵活的预订方式，我们的豪华专车服务自然适配商务出行、特别活动或在{iconicPlace}一带的日常出行，始终体现{cityName}{cityAmbiance}。每个细节都精准用心，让您享受始终如一、围绕您的优先事项展开的 VIP 旅程。"
+  },
+  "About": {
+   "title": "与 No Limit Chauffeur 一起，出行无界限",
+   "paragraph": "在 <link><strong>No Limit Chauffeur</strong></link>，我们提供的不只是一次乘车，而是一段精心打造的体验。<br></br><br></br>我们相信，<strong>奢华在于细节</strong>：在于您如何被迎接、被接送、被照顾。<br></br><br></br>无论商务还是休闲，我们的使命是让每一段旅程都成为<strong>量身定制的体验</strong>，让时间、舒适与私密完美融合。<br></br><br></br>我们的司机不只是司机，更是<strong>追求卓越的专业人士</strong>。他们英语流利，用心对待每一个需求，从头到尾提供精致、个性化的服务。<br></br><br></br>从巴黎到欧洲最负盛名的目的地，我们让每一公里都像目的地本身一样精致、安心。",
+   "paragraph_city": "在 <link><strong>No Limit Chauffeur</strong></link>，我们在{cityName}提供的不只是交通，而是围绕您的时间、舒适和期望打造的体验。真正的奢华体现在细节中：迎接的品质、每一程的平稳，以及旅途中每一刻的用心。<br></br><br></br>无论您来{cityName}是为了商务、休闲，还是{localEvent}这样的特别场合，<strong>每一次乘车都是量身定制的体验</strong>，私密与高效自然融合。<br></br><br></br>我们的司机不只是司机，而是资深专业人士，<strong>英语流利、细致周到</strong>，体现这座城市{cityAmbiance}。从{iconicPlace}周边的街道，到前往{country}各地及周边地区的旅程，每一公里都延续 No Limit Chauffeur 一贯的精致、从容与安心。"
+  },
+  "Safety": {
+   "title": "您的安全，由受过安保培训的司机守护",
+   "title_city": "在{cityName}，您的安全由受过安保培训的司机守护",
+   "paragraph": "我们的司机完成了<strong>要人保护驾驶</strong>专业培训，掌握防御性与预判性驾驶技术，在任何情况下都能完全掌控局面。<br></br><br></br>他们受过压力管理和应对突发状况的训练，<strong>兼具安全意识与专业司机的冷静精准</strong>。<br></br><br></br>这份专业让旅程平稳、私密、令人安心，让您完全放心地出行。",
+   "paragraph_city": "您在{cityName}出行期间的安全，是我们的首要任务。<br></br><br></br>我们的司机完成了<strong>要人保护驾驶专业培训</strong>，掌握防御性与预判性驾驶技术，在{cityName}的任何情况下都能完全掌控局面。<br></br><br></br>他们受过压力管理和应对突发状况的训练，我们的{cityAdjective}司机兼具安全意识与资深专业人士的冷静精准。<br></br><br></br>这份专业让旅程平稳、私密、令人安心，让您在{cityName}各处都能完全放心地出行。"
+  },
+  "Complementary": {
+   "title_limousine_services": "我们提供的豪华专车服务",
+   "title_limousine_services_city": "我们在{cityName}提供的豪华专车服务",
+   "alt_limousine_icon": "司机站在豪华轿车旁的图标",
+   "paragraph_limousine_services": "我们的<strong>豪华专车服务</strong>涵盖各类高端出行需求，结合<strong>豪华车辆</strong>、训练有素的司机和完全<strong>个性化的服务</strong>。无论您需要顺畅的<strong>接送</strong>、低调的<strong>商务专车</strong>，还是优雅的<strong>活动用车</strong>，每项服务都兼顾舒适、私密与效率。<br></br><br></br>我们以<strong>配专职司机的车辆</strong>支持企业日程、特别活动和休闲旅行，短途出行和欧洲长途旅行皆可。<br></br><br></br>凭借<strong>7×24 小时服务</strong>、实时调度和<strong>豪华车队</strong>，我们确保每一次接送都达到最高的可靠性和服务标准。",
+   "paragraph_limousine_services_city": "我们的豪华专车服务覆盖{cityName}高端出行的方方面面，<strong>契合追求舒适、私密与精准的国际客户的节奏与标准</strong>。从点对点接送，到低调的商务专车，再到高规格活动的精致用车，每段旅程都提供<link>{cityName}专车司机服务</link>应有的关注与个性化。<br></br><br></br>我们的服务自然<strong>适配企业日程、私人安排和休闲旅行</strong>，配专职司机的车辆既适合市内短途，也适合欧洲长途旅程，始终体现{cityName}<strong>{cityAmbiance}</strong>。",
+   "title_complementary": "高端增值服务",
+   "alt_complementary_icon": "高端增值服务图标",
+   "paragraph_complementary": "您可以为<strong>豪华专车服务</strong>添加多项高端选项，让旅途中的每一刻都轻松从容。我们在机场、火车站和酒店提供<strong>举牌接机</strong>服务，从抵达到上车顺畅衔接，协助行李、引导与协调。希望更加省心的客户，可以依靠我们的<strong>私人礼宾服务</strong>，打理出行细节，让所有<strong>接送</strong>都轻松无忧。<br></br><br></br>对于需要更高安全保障的客户，我们训练有素的安保人员提供完全保密的<strong>低调出行服务</strong>，与您的<strong>专职司机</strong>车辆无缝配合。这些增值服务适用于商务出行、私人活动或特殊场合（例如我们专门的<link>婚礼用车服务</link>，确保您在重要的日子分秒不差、安心无忧）。<br></br><br></br>每个选项都契合我们<strong>豪华出行方案</strong>的高标准，全面提升您的出行体验。",
+   "paragraph_complementary_city": "为了让您在{cityName}的出行更上一层楼，豪华专车服务可搭配<strong>多项高端选项</strong>，确保旅程每个阶段都轻松自如。从在机场、火车站或酒店的专业举牌接机，到顺畅的协调和行李服务，每一次衔接都精准低调，为您在{iconicPlace}一带的精致体验定下基调。<br></br><br></br>对于看重舒适与简便的客户，我们的<strong>私人礼宾服务</strong>可打理出行细节并实时调整安排，让您专注于自己的日程。<br></br><br></br>如需更高安全保障，<strong>低调且训练有素的安保人员</strong>与您的司机默契配合，提供符合最高高管标准的保密出行。<br></br><br></br>这些增值服务同样适合商务出行、私人安排或婚礼等非凡时刻，我们的<link>{cityName}婚礼用车服务</link>确保您在最重要的日子分秒不差、完全安心，始终体现{cityName}{cityAmbiance}。"
+  },
+  "HowToBook": {
+   "title_limousine": "为什么选择我们的豪华专车服务？",
+   "title_limousine_city": "为什么选择我们的{cityName}豪华专车？",
+   "paragraph_limousine": "选择我们的<strong>豪华专车服务</strong>，意味着享受远超普通交通的舒适、可靠与专业。您乘坐的是<strong>豪华车辆</strong>，由<strong>专业司机</strong>驾驶，他们受过培训，提供低调、平稳、个性化的体验。<br></br><br></br>从实时调度到量身定制的接送方案，每个细节都遵循同样的高标准。<br></br><br></br>我们的车队具备<strong>行政专车</strong>的精致，以客户为中心的服务确保<strong>舒适出行</strong>、<strong>便捷预订</strong>和全程安心。<br></br><br></br>凭借<strong>7×24 小时服务</strong>、<strong>私人礼宾服务</strong>，以及深受商务和休闲客户信赖的出行经验，我们的豪华专车服务为您在城市中或欧洲各地出行提供高端、可靠、优雅的选择。",
+   "paragraph_limousine_city": "选择我们的{cityName}豪华专车服务，意味着<strong>选择远超常规交通标准的舒适、可靠与专业</strong>，完全符合国际客户的期待。<br></br><br></br>您乘坐精致的豪华车辆，由经验丰富的司机驾驶，无论穿行于主要商务区还是往返{iconicPlace}，都能享受低调、流畅、真正个性化的体验。从实时调度到精心安排的接送，旅程的每个环节都<strong>精准管理</strong>，确保您的日程顺畅无阻。<br></br><br></br>我们的行政车队搭配以客户为中心的服务，预订便捷、舒适如一、全程安心；而<link>{cityName}按小时包车</link>等灵活方案，让您在计划变化时依然完全自由。<br></br><br></br>在<strong>专属私人礼宾的支持下</strong>，我们的豪华专车服务为您在{cityName}市内或欧洲各地出行提供优雅可靠的方式，始终体现这座城市{cityAmbiance}。",
+   "title_howto": "如何预订豪华专车？",
+   "title_howto_city": "如何预订{cityName}豪华专车？",
+   "paragraph_howto": "无论您已确定日程还是仍在规划行程，预订<strong>豪华专车服务</strong>都快捷简单。<br></br><br></br>请通过下方表单告诉我们您的行程、偏好车型和任何特别需求，帮助我们打造<strong>完全符合您需求的定制出行体验</strong>。<br></br><br></br>我们的团队会尽快回复个性化方案，包括清晰的价格和符合您计划的预订选项。<br></br><br></br>如需即时协助，直接通过 WhatsApp 联系我们，我们会立即为您安排<strong>配专职司机的豪华专车</strong>。",
+   "paragraph_howto_city": "无论行程已完全确定还是仍在规划中，预订{cityName}豪华专车都顺畅简单。通过下方表单<strong>告诉我们您的行程信息、偏好车型和具体期望</strong>，我们的团队即可打造与您的日程和您在{cityName}期待的标准完全契合的出行体验。<br></br><br></br>您将<strong>很快收到个性化方案</strong>，价格透明、预订灵活，让您放心确认。如有紧急需求或临时调整，我们的团队可通过 WhatsApp 随时为您安排<strong>配专职司机的豪华专车</strong>，从第一次联系起就顺畅高效。",
+   "button_howto": "获取专属报价",
+   "alt_limousine": "豪华轿车与问号图标",
+   "alt_howto": "电脑屏幕中豪华轿车图标"
+  },
+  "Faq": {
+   "title": "常见问题",
+   "Question1": {
+    "title": "有哪些车型可选？",
+    "title_city": "{cityName}有哪些车型可选？",
+    "paragraph": "我们的豪华专车服务提供精选豪华车型，从行政轿车到高端 SUV，以及适合 VIP 出行的顶级车型。每辆车都符合严格的品质与舒适标准，确保旅程平稳优雅。您可以根据出行需求、活动或商务要求选择最合适的车型。",
+    "paragraph_city": "我们的{cityName}豪华专车服务提供精心挑选的豪华车队，从行政轿车到高端 SUV，以及专为 VIP 出行打造的顶级车型。每辆车都按严格的舒适、优雅和性能标准挑选，确保您在{iconicPlace}及更远的地方一路平稳精致。"
+   },
+   "Question2": {
+    "title": "是否包含专业司机？",
+    "title_city": "{cityName}的服务是否包含专业司机？",
+    "paragraph": "是的！每笔预订都包含专职司机服务，司机经验丰富、低调专业，并有完整保险。司机确保您安全舒适地出行，同时配合您的日程和偏好。",
+    "paragraph_city": "每笔预订都包含专职司机服务，司机经验丰富、低调专业、有完整保险，并且非常熟悉{cityName}。司机会顺畅配合您的日程和偏好，确保旅程每个阶段都安全、舒适、流畅。"
+   },
+   "Question3": {
+    "title": "需要提前多久预订？",
+    "title_city": "在{cityName}需要提前多久预订？",
+    "paragraph": "我们建议尽早预订豪华专车，以确保您心仪的车型和司机，尤其是在旺季或大型活动期间。不过，只要条件允许，我们也会处理临时需求。我们的团队提供 7×24 小时服务，支持您的出行计划。",
+    "paragraph_city": "为确保您心仪的车型和司机，建议尽早预订{cityName}豪华专车，尤其是在出行旺季或举办大型活动期间。当然，我们的团队灵活响应，只要条件允许，也会处理临时需求。"
+   },
+   "Question4": {
+    "title": "可以为活动或婚礼预订吗？",
+    "title_city": "可以在{cityName}为活动或婚礼预订豪华专车吗？",
+    "paragraph": "当然可以。我们的豪华专车服务非常适合特别活动、企业活动和婚礼用车。我们根据您这一天的风格与时间安排定制每个细节，确保可靠、舒适、优雅抵达。无论是宾客、VIP 还是新人，我们都提供优雅的活动用车方案。",
+    "paragraph_city": "我们的豪华专车服务非常适合在{cityName}举办的活动、企业活动和婚礼，这些场合对时间、低调和形象都要求极高。每个细节都根据您场合的节奏和重要性量身定制，确保优雅抵达，全天衔接顺畅。"
+   }
+  }
+ },
+ "Hourly_Chauffeur": {
+  "metadata": {
+   "metatitle": "按小时包车 · 豪华专车与私人司机",
+   "metadescription": "通过 No Limit Chauffeur 按小时包车。豪华车辆随时待命，商务约见、购物或 VIP 出行皆宜。",
+   "metatitle_city": "{cityName}按小时包车 · 豪华专车与私人司机",
+   "metadescription_city": "{cityName}按小时包车服务，灵活的豪华出行，商务、休闲或 VIP 需求皆宜。"
+  },
+  "Hero": {
+   "title": "按小时包车服务",
+   "title_city": "{cityName}按小时包车",
+   "title_paragraph1": "什么是按小时包车服务？",
+   "title_paragraph1_city": "什么是{cityName}按小时包车服务？",
+   "paragraph1": "按小时包车让您灵活拥有一位<strong>按小时计费的专业司机</strong>，随您的日程前往任何地方。这项服务非常适合商务会议、私人活动、<strong>多站点城市游览</strong>，或注重时间与舒适的休闲一天。灵活按小时预订，配专职司机的车辆全程待命，您可以随意调整计划，无需担心延误或后勤安排。<br></br><br></br>每段行程都是个性化的专车服务，结合<strong>豪华出行、准时可靠的服务</strong>和对当地的深入了解。无论是<strong>机场接送、商务出行还是特别场合</strong>，多语言司机都能为您顺畅协调。价格透明、无隐藏费用，按小时包车让您全程安心。",
+   "paragraph1_city": "我们的<strong>按小时包车服务契合{cityName}的节奏，让一位专业司机</strong>完全听候您的安排，随日程变化灵活调整。无论您是往返于商务会议之间、参加{localEvent}，还是在{iconicPlace}一带享受精致的城市时光，司机始终待命，让每一次衔接顺畅自如，不受时间和后勤的束缚。<br></br><br></br>这种灵活方式非常适合看重低调、精准与舒适的客户，同时享有对当地的深入了解，以及高端<link1>{cityName}专车司机服务</link1>应有的含蓄优雅。每段行程都是专属定制的体验：豪华车辆、准时且会多种语言的司机，以及对这座城市{cityAmbiance}的深刻理解。<br></br><br></br>从顺畅的<link2>{cityName}机场接送</link2>到私人安排或特别场合，一切协调清晰透明，让您在{cityName}期间全程安心。",
+   "title_paragraph2": "按小时包车的优势",
+   "paragraph2": "选择<strong>按小时包车</strong>，意味着您掌控旅程的每一刻，同时享受随叫随到的<strong>豪华专车服务</strong>。有了<strong>按小时计费的专业司机</strong>，您可以在约见、参观和私人事务之间自由往来，不必操心时间、停车或后勤。服务即时配合您的节奏：<strong>等候时间已包含在内</strong>，<strong>临时更改行程也能顺利处理</strong>，让您整天真正安心。<br></br><br></br>另一大优势是您享有的舒适与可靠。按小时计价清晰可预期、无隐藏费用，<strong>豪华车队</strong>适合商务与休闲。我们的<strong>多语言司机</strong>提供本地建议、低调协助和出色的准时，让每段旅程高效省心。<strong>按小时用车</strong>带来普通交通无法比拟的灵活与便利。",
+   "paragraph2_city": "选择{cityName}按小时包车，让您<strong>完全掌控自己的时间</strong>，同时享受在您需要时随时可用的高端<link><strong>{cityName}豪华专车服务</strong></link>。<br></br><br></br>有一位<strong>按小时听候安排的专业司机</strong>，您可以在会议、私人约见和个人事务之间轻松往来，无需担心交通、停车或时间限制。服务自然配合您的节奏，等候时间已包含在内，临时更改行程也能顺利处理，确保全天舒适不间断。<br></br><br></br>除了灵活，您还享有可预期的按小时价格、无隐藏费用，以及适合商务与休闲的豪华车队。多语言司机熟悉当地，深谙这座城市{cityAmbiance}，<strong>让您在{cityName}的每段旅程都高效、低调、令人安心</strong>，带来普通交通无法提供的便利与从容。"
+  },
+  "About": {
+   "title": "与 No Limit Chauffeur 一起，出行无界限",
+   "paragraph": "在 <strong>No Limit Chauffeur</strong>，我们提供的不只是一次乘车，而是一段精心打造的体验。<br></br><br></br>我们相信，<strong>奢华在于细节</strong>：在于您如何被迎接、被接送、被照顾。<br></br><br></br>无论商务还是休闲，我们的使命是让每一段旅程都成为<strong>量身定制的体验</strong>，让时间、舒适与私密完美融合。<br></br><br></br>我们的司机不只是司机，更是<strong>追求卓越的专业人士</strong>。他们英语流利，用心对待每一个需求，从头到尾提供精致、个性化的服务。<br></br><br></br>从巴黎到欧洲最负盛名的目的地，我们让每一公里都像目的地本身一样精致、安心。",
+   "paragraph_city": "在 <link><strong>No Limit Chauffeur</strong></link>，我们在{cityName}提供的不只是交通，而是围绕您的时间、舒适和期望打造的体验。真正的奢华体现在细节中：迎接的品质、每一程的平稳，以及旅途中每一刻的用心。<br></br><br></br>无论您来{cityName}是为了商务、休闲，还是{localEvent}这样的特别场合，<strong>每一次乘车都是量身定制的体验</strong>，私密与高效自然融合。<br></br><br></br>我们的司机不只是司机，而是资深专业人士，<strong>英语流利、细致周到</strong>，体现这座城市{cityAmbiance}。从{iconicPlace}周边的街道，到前往{country}各地的旅程，每一公里都延续 No Limit Chauffeur 一贯的精致、从容与安心。"
+  },
+  "Safety": {
+   "title": "您的安全，由受过安保培训的司机守护",
+   "title_city": "在{cityName}，您的安全由受过安保培训的司机守护",
+   "paragraph": "我们的司机完成了<strong>要人保护驾驶</strong>专业培训，掌握防御性与预判性驾驶技术，在任何情况下都能完全掌控局面。<br></br><br></br>他们受过压力管理和应对突发状况的训练，<strong>兼具安全意识与专业司机的冷静精准</strong>。<br></br><br></br>这份专业让旅程平稳、私密、令人安心，让您完全放心地出行。",
+   "paragraph_city": "您在<strong>{cityName}</strong>出行期间的安全，是我们的首要任务。<br></br><br></br>我们的司机完成了<strong>要人保护驾驶专业培训</strong>，掌握防御性与预判性驾驶技术，在{cityName}的任何情况下都能完全掌控局面。<br></br><br></br>他们受过压力管理和应对突发状况的训练，我们的<strong>{cityAdjective}司机</strong>兼具安全意识与资深专业人士的冷静精准。<br></br><br></br>这份专业让旅程平稳、私密、令人安心，让您在{cityName}各处都能完全放心地出行。",
+   "optional_title": "按小时包车如何运作？",
+   "optional_paragraph": "我们的<strong>按小时包车服务</strong>以灵活和简单为核心：您选择需要的小时数，一位<link><strong>私人司机</strong></link>在整个时段内听候您的安排。您的<strong>按小时专业司机</strong>会准时驾驶我们<strong>豪华车队</strong>中的一辆高端车辆抵达，按您的行程出发。<br></br><br></br><strong>等候时间已包含在内</strong>，您可以按自己的节奏行动，毫无压力。您可以随时调整日程，我们的司机会处理<strong>临时的行程变更</strong>，确保各站之间<strong>衔接顺畅</strong>。<br></br><br></br>凭借<strong>透明的价格</strong>、<strong>可预期的按小时费率</strong>和<strong>无隐藏费用</strong>，您享有完全<strong>按需随叫随到</strong>的专车服务，以舒适、低调和高效支持您的一天。",
+   "optional_title_city": "{cityName}按小时包车如何运作？",
+   "optional_paragraph_city": "我们的{cityName}按小时包车服务以灵活与轻松为核心，您只需<strong>确定所需的小时数</strong>，一位专属的<link>{cityName}{cityAdjective}私人司机</link>便在整个服务期间完全听候您的安排。<br></br><br></br>司机会准时驾驶豪华车队中的一辆高端车辆抵达，<strong>按您的行程出发</strong>，自然配合您一天的节奏。等候时间已包含在内，无论是往返于会议、约见，还是在<strong>{iconicPlace}</strong>附近休闲，您都可以按自己的节奏行动、随时调整计划。<br></br><br></br>临时变更也能顺利处理，毫无干扰与压力。凭借<strong>透明的价格、可预期的按小时费率和无隐藏费用</strong>，这项按需服务让您以精致的方式体验{cityName}，兼具低调、高效以及高端专车应有的从容自信。"
+  },
+  "Complementary": {
+   "title": "高端增值服务",
+   "paragraph": "除了专车司机服务，<strong>我们还提供专属选项</strong>，全面提升您的出行体验。<br></br><br></br>从个性化的机场协助到低调的贴身护卫，<strong>每个细节都可以安排</strong>，让您全程安心。<br></br><br></br>我们的<strong>专业接待人员会亲自迎接您</strong>，在机场、火车站或酒店门口协助行李和各项手续，让您顺利抵达。<br></br><br></br>如需更高安全保障，我们的<strong>保镖提供低调专业的保护</strong>。每位护卫都严格保密，在保障安全的同时丝毫不影响您的舒适与隐私。",
+   "paragraph_city": "为了进一步提升您在{cityName}的体验，我们提供<strong>多项高端增值服务</strong>，以同样的用心与低调支持您的旅程。<br></br><br></br>从抵达时的顺畅协助到量身定制的安保方案，<strong>每个细节都妥善安排</strong>，确保您在{cityAdjective}的整个停留期间舒适、安全、安心。<br></br><br></br>我们在机场、火车站或酒店提供<strong>专业举牌接机服务</strong>，专人协助行李和抵达手续，让您从第一刻起就轻松开启旅程。<br></br><br></br>对于需要更高安全保障的客户，我们的<strong>专业保镖提供低调保护</strong>，与您的出行同步进行，守护您的隐私，同时保留{cityName}真正豪华专车体验应有的从容与精致。",
+   "alt": "高端增值服务图标"
+  },
+  "WhoIs": {
+   "title": "按小时包车适合哪些人？",
+   "Argument1": {
+    "title": "商务旅客",
+    "paragraph": "对于日程紧凑的专业人士，按小时包车提供一位配合会议、临时变更和多站点行程的私人司机。服务准时可靠，让您的日程顺利进行。",
+    "paragraph_city": "对于在{cityName}的商务旅客，按小时包车以精准与灵活支持繁忙的日程。专属司机顺畅配合会议、多站点行程和临时变更，确保准时抵达、全天衔接顺畅，让您专注于最重要的事。"
+   },
+   "Argument2": {
+    "title": "VIP 贵宾与代表团",
+    "paragraph": "高端客户享有低调的协助、顶级的舒适，以及配专车和专职司机的豪华出行服务。我们会多种语言的司机确保活动、接送和正式访问协调顺畅。",
+    "paragraph_city": "VIP 贵宾和代表团享有低调的协助、顶级的舒适，以及符合高规格期待的协调安排。配备专属车辆和经验丰富、会多种语言的司机，您在{cityName}的活动、正式访问和私人安排都能保密、高效、从容地进行。"
+   },
+   "Argument3": {
+    "title": "高端游客",
+    "paragraph": "追求精致体验的旅客可以包一位按小时计费的专业司机游览城市，非常适合观光或专属的豪华行程。行程灵活，加上本地建议，让每次出游轻松愉快。",
+    "paragraph_city": "希望以精致方式探索{cityName}的高端游客，可以自由享用按小时计费的专业司机，非常适合观光、文化参观或在{iconicPlace}附近的专属体验。灵活的行程与本地经验，让每次出游都自然展开，与这座城市{cityAmbiance}相得益彰。"
+   },
+   "Argument4": {
+    "title": "购物与私人事务",
+    "paragraph": "无论是约见、购物还是日常出行，我们都提供一位听候安排的司机，等候时间已包含在内。乘坐舒适的车辆自由往来，享受省心、按需定制的专车服务。"
+   }
+  },
+  "howTo": {
+   "title": "如何预订按小时包车？",
+   "title_city": "如何预订{cityName}按小时包车？",
+   "paragraph": "预订<strong>按小时包车</strong>简单快捷。<br></br><br></br>只需通过下方表单告诉我们您的日程、偏好的上车地点和所需小时数，帮助我们打造完全契合您一天安排的<strong>个性化专车服务</strong>。<br></br><br></br>您将很快收到量身定制的回复，包括清晰的价格、<strong>灵活的按小时预订</strong>，以及从我们的豪华车队中选择车型。<br></br><br></br>如需紧急协助或临时用车，可以立即通过 WhatsApp 联系我们，我们的团队会为您安排<strong>按小时的专业司机</strong>，立即组织您的行程。",
+   "paragraph_city": "预订<strong>{cityName}按小时包车</strong>轻松高效。<br></br><br></br>只需<strong>告诉我们您的日程、偏好的上车地点和所需小时数</strong>，我们的团队就能为您打造与您一天安排完全契合的专车体验。<br></br><br></br>您将很快收到个性化回复，列明清晰的价格、灵活的按小时选项以及可选的豪华车型，从一开始就完全透明。<br></br><br></br>如有紧急需求或<strong>临时用车，可直接通过 WhatsApp 联系</strong>，我们会迅速安排专业司机并立即组织行程，让您在{cityName}出行自信、舒适、全程安心。",
+   "button": "获取专属报价",
+   "alt": "电脑屏幕与背景中豪华轿车图标"
+  },
+  "Faq": {
+   "title": "常见问题",
+   "Question1": {
+    "title": "最短预订时长是多少？",
+    "paragraph": "按小时包车的最短时长为：E级 2 小时（V级或S级 4 小时，揽胜或迈巴赫 6 小时），确保一位司机全程专属为您服务。这一固定时长让我们能为商务需求、活动甚至<link>婚礼用车服务</link>提供顺畅可靠的服务。"
+   },
+   "Question2": {
+    "title": "服务期间可以更改行程吗？",
+    "paragraph": "可以！您来决定，司机来执行。只要与服务时长和整体可行性相符，您可以随时调整行程、增加停靠点或更改计划。除非变更大幅改变时间或距离，否则没有额外条件。"
+   },
+   "Question3": {
+    "title": "可以实时延长预订吗？",
+    "paragraph": "可以，您可以随时延长预订。只要司机可以继续服务，额外的小时数会直接计入最终账单。您可以先预订 2 小时，需要多久就用多久。您的舒适与灵活永远第一。"
+   }
+  }
+ },
+ "Wedding-chauffeur": {
+  "metadata": {
+   "metatitle": "婚礼用车 · 豪华婚车与私人司机",
+   "metadescription": "No Limit Chauffeur 让您在婚礼当天优雅抵达。优雅车辆、贴心司机、无缝协调，成就难忘的庆典。",
+   "metatitle_city": "{cityName}婚礼用车 · 豪华婚车与私人司机",
+   "metadescription_city": "优雅的婚礼专车服务，让您的{cityName}婚礼难忘。豪华车辆、贴心司机，为您的重要日子无缝协调。"
+  },
+  "Hero": {
+   "title": "婚礼用车服务",
+   "title_city": "{cityName}婚礼用车",
+   "title_paragraph": "婚礼用车服务包含哪些内容？",
+   "title_paragraph_city": "{cityName}婚礼用车服务包含哪些内容",
+   "paragraph": "我们的<strong>婚礼用车服务</strong>为您最重要的日子提供精致、省心的出行方案。<br></br><br></br>每笔预订都包括一辆配专职司机的豪华车、一位按高端服务标准培训的资深司机，以及从仪式到婚宴全程个性化的协调。<br></br><br></br>无论您需要优雅的新娘婚车、为宾客安排的<link>按小时包车</link>，还是顺畅的婚纱拍摄和目的地接送，每个细节都根据您的日程和期望量身定制。<br></br><br></br>依托尊贵车队、实时后勤协调和灵活的预订方式，我们的婚礼用车服务以同样的低调与用心，适配小型仪式、盛大庆典和目的地婚礼。<br></br><br></br>从新人抵达到最后一位宾客离开，每一刻都妥善安排，确保顺畅优雅。",
+   "paragraph_city": "我们的婚礼用车服务契合{cityName}——{citySlogan}——的节奏与期待，为您的重要日子带来舒适、低调、协调完美的优雅出行体验。<br></br><br></br>每笔预订都包括一辆配专职司机的豪华车、一位按高端服务标准培训的资深司机，以及从仪式到婚宴全程个性化的支持。无论您需要优雅的新娘婚车、为宾客安排的<link>{cityName}按小时包车</link>，还是顺畅的婚纱拍摄和目的地接送，每项服务都根据您的日程精心定制，体现{cityName}{cityAmbiance}。<br></br><br></br>依托尊贵车队、实时协调和灵活的预订方式，我们的{cityName}婚礼用车服务自然适配小型仪式、盛大庆典或目的地婚礼。从新人在{iconicPlace}附近抵达，到最后一位宾客离开，每一刻都精准用心。"
+  },
+  "About": {
+   "title": "与 No Limit Chauffeur 一起，出行无界限",
+   "paragraph": "在 <link><strong>No Limit Chauffeur</strong></link>，我们提供的不只是婚礼当天的交通，而是难忘的体验。<br></br><br></br>我们相信，豪华婚车的价值在于细节：在于您在重要的日子里如何被迎接、被接送、被照顾。<br></br><br></br>无论您需要优雅的新娘接送协调，还是宾客接驳服务，我们的使命是让每一段旅程都成为量身定制的体验，让舒适、时间与私密完美融合。<br></br><br></br>我们经验丰富的婚礼司机不只是司机，更是<strong>追求卓越的专业人士</strong>。他们英语流利，用心对待每一个需求，从仪式到庆典提供精致、个性化的婚礼用车服务。<br></br><br></br>从巴黎婚车服务到欧洲最负盛名的目的地，我们让每一公里都像婚礼当天一样优雅、安心。",
+   "paragraph_city": "在 <link>No Limit Chauffeur</link>，我们在{cityName}提供的不只是婚礼当天的交通，而是围绕您的庆典打造的难忘体验。<br></br><br></br>真正的奢华体现在细节中：迎接的品质、每一程的平稳，以及旅途中每一刻的用心。无论您在{cityName}的婚礼是温馨小聚还是盛大庆典，每一次乘车都是量身定制的体验，舒适、时间与私密自然融合。<br></br><br></br>我们经验丰富的婚礼司机不只是司机，而是资深专业人士，英语流利、细致周到，体现{cityName}{cityAmbiance}。从{iconicPlace}周边的街道，到前往{country}各地乃至更远的旅程，每一公里都延续同样的精致、从容与安心。"
+  },
+  "Safety": {
+   "title": "您的安全，由受过安保培训的司机守护",
+   "title_city": "在{cityName}，您的安全由受过安保培训的司机守护",
+   "paragraph_city": "您在{cityName}婚礼当天的安全，是我们的首要任务。<br></br><br></br>我们的司机完成了要人保护驾驶专业培训，掌握防御性与预判性驾驶技术，在任何情况下都能完全掌控局面。<br></br><br></br>他们受过压力管理和应对突发状况的训练，兼具安全意识与完美婚礼用车所需的冷静精准。这份专业让旅程平稳、低调、令人安心，让新人和宾客在{cityName}各处都能完全放心地出行。",
+   "paragraph": "我们的司机完成了<strong>要人保护驾驶</strong>专业培训，掌握防御性与预判性驾驶技术，在任何情况下都能完全掌控局面。<br></br><br></br>他们受过压力管理和应对突发状况的训练，兼具安全意识与完美婚礼用车安排所需的冷静精准。<br></br><br></br>这份专业让旅程平稳、低调、令人安心，让新人和宾客完全放心、安心地出行。"
+  },
+  "Options": {
+   "title": "量身定制的婚礼用车方案",
+   "title_city": "{cityName}量身定制的婚礼用车方案",
+   "paragraph": "每场婚礼都独一无二，您的用车也应如此。无论您筹划的是温馨的小型仪式，还是跨越多个场地的盛大庆典，我们的婚车套餐都会配合您的日程、场地和构想。<br></br><br></br>从新人的专职司机婚车，到为宾客提供的全天接驳服务，我们处理婚礼当天用车的每一个细节。",
+   "paragraph_city": "每场婚礼都独一无二，您在{cityName}的用车也应如此。无论您筹划的是温馨的小型仪式，还是跨越多个场地的盛大{cityAdjective}庆典，我们的婚车套餐都会配合您的日程、{iconicPlace}附近的场地和您的构想。<br></br><br></br>从新人的专职司机婚车，到为宾客提供的全天接驳服务，我们处理您在{cityName}婚礼当天用车的每一个细节。",
+   "alt_icon_wedding": "婚戒与爱心图标",
+   "BridalCar": {
+    "title": "配司机的新娘婚车",
+    "paragraph": "您的登场值得被铭记。我们为新人安排的私人司机确保您优雅顺利地抵达仪式现场，并以新婚夫妇的身份从容离开。<br></br><br></br>从豪华车队中挑选您的座驾，加上鲜花装饰或车内香槟服务，尽情享受每一刻。司机负责仪式当天的用车安排，您只需专注于最重要的事。",
+    "paragraph_city": "您的登场值得被铭记。我们为新人安排的<link>{cityName}私人司机</link>确保您优雅顺利地抵达{cityName}的仪式现场，并以新婚夫妇的身份从容离开。<br></br><br></br>从豪华车队中挑选您的座驾，加上鲜花装饰或香槟服务，尽情享受每一刻。司机负责仪式当天的用车安排，您只需专注于最重要的事。"
+   },
+   "ShuttleService": {
+    "title": "宾客接驳服务",
+    "paragraph": "轻松协调宾客的抵达与离开。我们的婚礼当天接驳服务在仪式、婚宴、酒店、<link>机场接送</link>以及其间任何场地之间接送您的宾客。<br></br><br></br>车型从行政轿车到宽敞的奔驰 V级任您选择，每位宾客都能舒适出行、准时抵达。",
+    "paragraph_city": "轻松协调宾客的抵达与离开。我们的婚礼当天接驳服务在仪式、婚宴、酒店和<link>{cityName}机场接送</link>之间接送您的宾客。<br></br><br></br>车型从行政轿车到宽敞的奔驰 V级任您选择，每位宾客都能在{cityName}舒适出行。"
+   },
+   "PhotoShoot": {
+    "title": "婚纱拍摄与目的地接送",
+    "paragraph": "捕捉最美的瞬间，无需看表。我们的婚纱拍摄用车让您和摄影师完全自由：风景绕行、黄金时刻取景、临时停车。<br></br><br></br>计划目的地婚礼？我们的婚礼专车服务覆盖欧洲最负盛名的地点。从巴黎婚车到蔚蓝海岸，您的特别活动用车都同样细致周到。",
+    "paragraph_city": "在{cityName}捕捉最美的瞬间，无需看表。我们的婚纱拍摄用车让您和摄影师完全自由：在{iconicPlace}附近绕行取景、黄金时刻拍摄、临时停车。<br></br><br></br>计划目的地婚礼？我们的<link>婚礼用车服务</link>覆盖{country}各地和欧洲最负盛名的地点。"
+   }
+  },
+  "Why": {
+   "Premium_addons": {
+    "title": "让婚礼难忘的高端附加服务",
+    "title_city": "让{cityName}婚礼难忘的高端附加服务",
+    "paragraph": "用精致的点睛之笔，让婚礼当天更加难忘。我们的婚车装饰服务根据您的主题，添加优雅的花艺、丝带和个性化元素。无论您乘坐的是流线型轿车还是经典婚车，每个细节都体现庆典的风格。<br></br><br></br>坐进车里，先深呼吸。冰镇香槟已在水晶杯中等候，迎接你们作为新婚夫妇的第一次干杯。司机载着你们从仪式前往婚宴，享受这段安静、亲密的二人时光——庆典开始前的私人庆祝。<br></br><br></br>这些附加服务让优雅的婚车变得真正专属于您。用心对待的小细节，带来大不同。",
+    "paragraph_city": "用精致的点睛之笔，让{cityName}婚礼当天更加难忘。我们的婚车装饰服务根据您的主题，添加优雅的花艺、丝带和个性化元素。无论您乘坐的是流线型轿车还是尊贵 SUV，每个细节都体现您{cityAdjective}庆典的风格。<br></br><br></br>坐进车里，先深呼吸。冰镇香槟已在水晶杯中等候，迎接你们作为新婚夫妇的第一次干杯。司机载着你们穿过{cityName}从仪式前往婚宴，享受这段安静、亲密的二人时光——庆典开始前的私人庆祝。<br></br><br></br>这些附加服务让优雅的婚车变得真正专属于您。用心对待的小细节，带来大不同。",
+    "alt_icon_pricing": "透明定制价格图标"
+   },
+   "WhyChoose": {
+    "title": "为什么选择我们的婚礼用车服务？",
+    "title_city": "为什么选择我们的{cityName}婚礼用车？",
+    "paragraph": "选择我们的婚礼用车服务，意味着享受远超普通交通的优雅、可靠与专业。您乘坐的是豪华车辆，由经验丰富的司机驾驶，他们受过培训，在您的重要日子里提供低调、平稳、个性化的体验。<br></br><br></br>从实时协调到为新人和宾客量身定制的接送方案，每个细节都遵循同样的高标准。有一位全心为您庆典服务的<link>私人司机</link>，一切都不会出错。<br></br><br></br>我们的高端婚车车队包括梅赛德斯-奔驰和路虎揽胜等尊贵品牌，配得上您的庆典。灵活的预订方式、覆盖欧洲的目的地婚礼用车，以及深受信赖的以客户为中心的专属出行服务，让您全程安心。",
+    "paragraph_city": "选择我们的{cityName}婚礼用车服务，意味着享受自然超越普通交通的优雅、可靠与专业，完全符合追求{cityAdjective}庆典的新人的期待。<br></br><br></br>您乘坐的是豪华车辆，由经验丰富的司机驾驶，他们受过培训，在您的重要日子里提供低调、平稳、个性化的体验。从实时协调到在{cityName}各处为新人和宾客量身定制的接送方案，每个细节都精准管理。<br></br><br></br>我们的高端婚车车队包括梅赛德斯-奔驰和路虎揽胜等尊贵品牌。",
+    "alt": "豪华轿车与司机图标"
+   }
+  },
+  "HowTo": {
+   "title": "如何预订婚礼用车？",
+   "paragraph": "无论您的婚礼计划已经确定还是仍在筹备，预订婚车都快捷简单。<br></br><br></br>请通过下方表单告诉我们婚礼日期、偏好车型和任何特别需求，包括时间安排、场地、需要接送的宾客人数，以及鲜花装饰或香槟服务等细节。这帮助我们为您的庆典打造量身定制的豪华出行方案。<br></br><br></br>我们的团队会尽快回复个性化方案，包括清晰的价格和符合您构想的灵活预订选项。计划目的地婚礼或需要即时协助？直接通过 WhatsApp 联系我们，我们会立即为您安排专属婚车。",
+   "button_text": "获取专属报价",
+   "title_city": "如何预订{cityName}婚礼用车？",
+   "paragraph_city": "无论您的计划已经确定还是仍在筹备，预订{cityName}婚车都顺畅简单。<br></br><br></br>请通过表单告诉我们婚礼日期、偏好车型和任何特别需求，包括时间安排、{iconicPlace}附近的场地、需要接送的宾客人数，以及鲜花装饰或香槟服务等细节。这帮助我们为您的{cityAdjective}庆典打造量身定制的豪华出行方案。<br></br><br></br>我们的团队会尽快回复个性化方案，包括清晰的价格和符合您构想的灵活预订选项。<br></br><br></br>计划目的地婚礼或需要即时协助？直接通过 WhatsApp 联系我们，我们会立即为您在{cityName}安排专属婚车。",
+   "alt": "电脑屏幕与背景中豪华轿车图标"
+  },
+  "Faq": {
+   "title": "常见问题",
+   "Question1": {
+    "title": "婚礼有哪些车型可选？",
+    "title_city": "{cityName}婚礼有哪些车型可选？",
+    "paragraph": "我们的高端车队包括梅赛德斯-奔驰 E级和S级轿车、适合团体的宽敞 V级、尊贵的梅赛德斯-迈巴赫，以及精致的路虎揽胜。想租复古婚车？我们的车队以现代豪华车型为主，但也可以通过可信赖的合作伙伴帮您寻找复古和经典车型，包括保时捷双门轿跑或敞篷车。",
+    "paragraph_city": "我们在{cityName}的高端车队包括梅赛德斯-奔驰 E级和S级轿车、适合团体的宽敞 V级、尊贵的梅赛德斯-迈巴赫，以及精致的路虎揽胜。想租复古婚车？我们的车队以现代豪华车型为主，但可以通过可信赖的{cityAdjective}合作伙伴帮您寻找复古和经典车型。"
+   },
+   "Question2": {
+    "title": "婚礼用车需要提前多久预订？",
+    "title_city": "在{cityName}办婚礼，用车需要提前多久预订？",
+    "paragraph": "我们建议至少提前两到三个月预订，尤其是婚礼旺季或目的地婚礼。尽早预订可确保您心仪的车型，也让我们有时间协调所有细节。<br></br>临时需求？也欢迎联系我们，我们会尽力满足。",
+    "paragraph_city": "我们建议至少提前两到三个月预订，尤其是在婚礼旺季，或{cityName}举办{localEvent}等大型活动期间。尽早预订可确保您心仪的车型，也让我们有时间协调所有细节。临时需求？也欢迎联系我们，我们会尽力满足。"
+   },
+   "Question3": {
+    "title": "可以同时接送新人和宾客吗？",
+    "title_city": "在{cityName}可以同时接送新人和宾客吗？",
+    "paragraph": "当然可以。除了新娘婚车，我们还为整个婚礼团队提供接驳方案。通过我们的<link>豪华专车服务</link>，您可以预订多辆车，协调宾客在仪式、婚宴和住处之间的接送。我们的团队负责全部后勤，确保全天抵达与离开都顺利进行。",
+    "paragraph_city": "当然可以。除了新娘婚车，我们还为您在{cityName}的整个婚礼团队提供接驳方案。通过<link>我们的{cityAdjective}豪华专车服务</link>，您可以预订多辆车，协调宾客在仪式、婚宴和住处之间的接送。我们的团队负责全部后勤，确保全天抵达与离开都顺利进行。"
+   },
+   "Question4": {
+    "title": "服务是否包含婚车装饰？",
+    "paragraph": "婚车装饰作为高端附加服务提供。您可以选择优雅的花艺、丝带和契合婚礼主题的个性化装饰。预订时告诉我们您的偏好，我们会提前准备好一切。还可以提供车内香槟服务，让体验更加完美。"
+   }
+  }
+ }
+}
