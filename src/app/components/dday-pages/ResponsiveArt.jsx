@@ -24,7 +24,9 @@ function Layers({ images, priority }) {
     ? [{ file: images, style: { objectFit: "cover" } }]
     : Array.isArray(images) ? images : [images];
   return layers.map(({ file, style }, i) => (
-    <Art key={`${file}-${i}`} file={file} className={styles.layer} style={style} priority={priority} />
+    // The key must not look like an address: Google read "/dday/x.png-0" from the
+    // page data and listed it as a 404.
+    <Art key={`layer-${i}`} file={file} className={styles.layer} style={style} priority={priority} />
   ));
 }
 
