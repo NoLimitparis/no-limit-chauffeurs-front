@@ -17,8 +17,8 @@ b64 = lambda p: base64.b64encode(p.read_bytes()).decode()
 logo = b64(repo / "public/logo-conciergerie.svg")
 
 # Per-language bits: the bold lead-in of article 2 and the opening sentence of article 1.
-ABROAD = {"it": "Servizi in Francia e all’estero", "es": "Servicios en Francia y en el extranjero", "pt": "Serviços na França e no exterior", "de": "Leistungen in Frankreich und im Ausland", "nl": "Diensten in Frankrijk en in het buitenland", "ru": "Услуги во Франции и за рубежом", "zh": "法国境内及境外服务", "ko": "프랑스 및 해외 서비스", "ja": "フランス国内および国外でのサービス"}
-OPENING = {"it": "I servizi sono forniti da", "es": "Los servicios son prestados por", "pt": "Os serviços são prestados pela", "de": "Die Leistungen werden von der", "nl": "De diensten worden geleverd door", "ru": "Услуги оказывает", "zh": "本服务由", "ko": "서비스는 상호", "ja": "本サービスは、"}
+ABROAD = {"it": "Servizi in Francia e all’estero", "es": "Servicios en Francia y en el extranjero", "pt": "Serviços na França e no exterior", "de": "Leistungen in Frankreich und im Ausland", "nl": "Diensten in Frankrijk en in het buitenland", "ru": "Услуги во Франции и за рубежом", "zh": "法国境内及境外服务", "ko": "프랑스 및 해외 서비스", "ja": "フランス国内および国外でのサービス", "tr": "Fransa’da ve yurt dışında hizmetler"}
+OPENING = {"it": "I servizi sono forniti da", "es": "Los servicios son prestados por", "pt": "Os serviços são prestados pela", "de": "Die Leistungen werden von der", "nl": "De diensten worden geleverd door", "ru": "Услуги оказывает", "zh": "本服务由", "ko": "서비스는 상호", "ja": "本サービスは、", "tr": "Hizmetler,"}
 # Chinese and Japanese end the bold lead-in with "。" and put no space after it.
 LEAD = (re.compile(r"^(\d+\.\d+\.\s[^.。]+。|" + re.escape(ABROAD[lang]) + r"。)") if lang in ("zh", "ja")
         else re.compile(r"^(\d+\.\d+\.\s[^.]+\.|" + re.escape(ABROAD[lang]) + r"\.)(\s|$)"))

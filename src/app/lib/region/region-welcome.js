@@ -3,6 +3,7 @@
 // other Russian-speaking neighbours of Russia (Uzbekistan, Azerbaijan, Kyrgyzstan,
 // Armenia, Georgia, Belarus, Tajikistan, Moldova). The text names their cities so
 // that searches from Almaty, Tashkent or Baku find the page.
+// Turkish (Yann, 21/12/2026): the /tr/ pages also speak to Azerbaijan (Baku), where Turkish is widely read.
 // A language without an entry shows nothing. No direct flight is promised: routes
 // change, so the text says "direct or via Istanbul, Dubai…".
 export const REGION_WELCOME = {
@@ -34,6 +35,37 @@ export const REGION_WELCOME = {
       {
         q: "Можно ли заказать русскоговорящего водителя?",
         a: "Да, укажите это при бронировании, и мы подберём водителя, который говорит по-русски.",
+      },
+    ],
+  },
+  tr: {
+    title: "Bakü'den ve Türkiye'den gelen misafirlerimize",
+    paragraphs: [
+      "İstanbul, Ankara, İzmir, Bodrum ve Bakü'den gelen misafirlerimizi Paris, Nice, Cenevre, Milano, Roma, Madrid, Barselona ve Londra havalimanlarında karşılıyoruz.",
+      "İster direkt uçuşla ister aktarmalı gelin, şoförünüz uçuşunuzu takip eder ve sizi varış salonunda adınızın yazılı olduğu bir tabelayla bekler.",
+      "Bize WhatsApp üzerinden her ülkenin numarasıyla yazabilirsiniz: +90, +994 veya başka bir kod. Fiyatlarımız sabittir, euro cinsindendir, KDV dahildir ve yolculuktan önce bellidir.",
+    ],
+    routesTitle: "Misafirlerimizin en sevdiği güzergâhlar",
+    routes: [
+      { trip: "Nice Havalimanı → Monako, Cannes, Saint-Tropez", note: "30 dakikadan itibaren" },
+      { trip: "Cenevre Havalimanı → Courchevel, Megève", note: "yaklaşık 2–3 saat" },
+      { trip: "Charles de Gaulle Havalimanı → Paris merkezi", note: "yaklaşık 45 dakika" },
+      { trip: "Malpensa Havalimanı → Milano, Como Gölü", note: "yaklaşık 1 saat" },
+      { trip: "Paris → Şampanya, Normandiya, Loire şatoları", note: "tam gün" },
+    ],
+    faqTitle: "Sık sorulan sorular",
+    faq: [
+      {
+        q: "Azerbaycan veya Türkiye numarasıyla yazabilir miyim?",
+        a: "Evet. WhatsApp her ülkenin numarasıyla çalışır; sitedeki formda da kendi ülke kodunuzu seçebilirsiniz.",
+      },
+      {
+        q: "Aktarmalı bir uçuşu da karşılıyor musunuz?",
+        a: "Evet. Son uçuşunuzun numarasını gönderin: şoförünüz uçuşu takip eder ve rötar olsa bile sizi bekler.",
+      },
+      {
+        q: "Şoförler hangi dili konuşuyor?",
+        a: "Şoförlerimiz akıcı İngilizce konuşur. Ekibimiz WhatsApp'ta yazdığınız her talebi özenle yanıtlar.",
       },
     ],
   },

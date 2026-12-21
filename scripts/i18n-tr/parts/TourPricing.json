@@ -1,0 +1,16 @@
+{
+  "title_tour": "Tur fiyatları",
+  "title_overview": "Özel tur fiyatları",
+  "card_from": "Araç başına, KDV dahil <strong>{price}</strong> başlayan fiyatlarla",
+  "lead": "E-Serisi ile araç başına, KDV dahil <strong>{price}</strong> başlayan fiyatlarla",
+  "route": "Kalkış ve dönüş: {departure} · gidiş-dönüş yaklaşık {km} km · yaklaşık {hours} saat",
+  "fixed_notes": "Fiyat her şey dahil olup kişi başı değil araç başıdır: yaklaşık {hours} saat boyunca özel şoförünüz, yakıt, otoyol geçiş ücretleri ve güzergâhın {km} km'si. Gün daha uzun sürerse veya daha uzağa gidilirse, ek süre saatlik ücretten, ek kilometreler km başına {rates} üzerinden ücretlendirilir (E-Serisi / V-Serisi / S-Serisi / Range Rover / Maybach). Otopark, şoförün yemeği, giriş ücretleri ve tadımlar dahil değildir.",
+  "regional_notes": "Fiyatlar kişi başı değil araç başıdır. Gün boyunca özel şoförünüzü ve {included} km'yi ({hours} saat × saat başına dahil 20 km){extra} kapsar. Gün daha uzun sürerse veya daha uzağa gidilirse, ek süre saatlik ücretten, ek kilometreler km başına {rates} üzerinden ücretlendirilir (E-Serisi / V-Serisi / S-Serisi / Range Rover / Maybach). Geçiş ücretleri, otopark, şoförün yemeği, giriş ücretleri ve tadımlar dahil değildir.",
+  "extra_km": ", ayrıca gösterilen güzergâhın {km} ek km'si",
+  "overview_lead": "Tüm D-Day ve şarap turları için araç başına, KDV dahil başlangıç fiyatları. Paris çıkışlı turlar geçiş ücretleri dahil her şey dahildir; bölgesel turlarda saat başına 20 km dahildir.",
+  "dl_en": "Tüm tur fiyatlarını indirin (PDF, İngilizce)",
+  "dl_fr": "Tüm tur fiyatlarını indirin (PDF, Fransızca)",
+  "dl_tr": "Tüm tur fiyatlarını indirin (PDF, Türkçe)",
+  "book": "Rezervasyon",
+  "book_hint": "Bu turu o fiyata ayırtmak için bir araca tıklayın."
+}

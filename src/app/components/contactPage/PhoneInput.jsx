@@ -47,6 +47,7 @@ const LOCALE_COUNTRY = {
   ko: "KR", // +82 (Korean SEO report, 21/12/2026).
   "en-in": "IN", // +91 (Indian SEO report, 20/12/2026).
   ja: "JP", // +81 (Japanese SEO report, 21/12/2026).
+  tr: "TR", // +90; Azerbaijan (+994) comes second (Turkish SEO report, 21/12/2026).
 };
 
 // Countries listed first in the phone list, in this order, for a language read
@@ -54,6 +55,8 @@ const LOCALE_COUNTRY = {
 // many visitors of /ru/ live (Yann, 21/12/2026). Add a language here when it is.
 const FEATURED_COUNTRIES = {
   ru: ["RU", "KZ", "UZ", "AZ", "KG", "AM", "GE", "BY", "TJ", "MD", "TM"],
+  // Turkish: Turkey and Azerbaijan, where Turkish is widely read (Turkish SEO report, 21/12/2026).
+  tr: ["TR", "AZ"],
 };
 
 // Time zone → country, for the featured countries: a visitor of /ru/ in Almaty

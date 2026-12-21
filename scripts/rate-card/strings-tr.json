@@ -1,0 +1,186 @@
+{
+  "title": "Fiyat listesi",
+  "subtitle": "Tüm vergiler dahil başlangıç fiyatları, araç başına · 17 Aralık 2026 itibarıyla geçerlidir",
+  "intro": "Her hücrede: ana havalimanından veya gardan transfer, ardından saatlik şoförlü araç fiyatı. Her şehrin altında altın renkte: trafiksiz yaklaşık transfer mesafesi ve süresi. Çizgi, aracın o şehirde sunulmadığını gösterir. Uzun yolculuklar, etkinlikler ve özel talepler: talep üzerine.",
+  "country_heading": "{country} (KDV {vat})",
+  "col_city": "Şehir",
+  "city_suffix": {
+    "sardinia": " — Costa Smeralda"
+  },
+  "distances": {
+    "paris": "CDG 25–30 km · 45 dk–1 sa · Orly 20 km · 35 dk",
+    "monaco": "31 km · 35–45 dk",
+    "cannes": "27 km · 35–40 dk",
+    "saint-tropez": "52 km · 1 sa",
+    "bordeaux": "12 km · 20–30 dk",
+    "courchevel": "110 km · 1 sa 20–1 sa 30",
+    "megeve": "85 km · 1 sa 15",
+    "geneva": "5 km · 15 dk",
+    "zurich": "12 km · 20 dk",
+    "gstaad": "130 km · 2 sa 10",
+    "madrid": "15 km · 25–30 dk",
+    "barcelona": "15 km · 25–30 dk",
+    "marbella": "50 km · 40–50 dk",
+    "ibiza": "8 km · 15 dk",
+    "milan": "50 km · 50 dk",
+    "rome": "30–35 km · 40–45 dk",
+    "florence": "6 km · 15–20 dk",
+    "lake-como": "50 km · 45–50 dk",
+    "portofino": "45 km · 50 dk",
+    "sardinia": "30 km · 35–45 dk",
+    "la-maddalena": "43 km · 45–50 dk",
+    "london": "25–30 km · 45 dk–1 sa"
+  },
+  "london_note": "Londra’da saatlik şoförlü araç için asgari süre E-Serisi, V-Serisi ve S-Serisi’nde 4 saat, Range Rover ve Maybach’ta 5 saattir. Gatwick, Stansted ve Luton: talep üzerine. Şehir merkezi giriş ücreti (Congestion Charge) dahildir. Talep üzerine sterlin ile ödeme mümkündür.",
+  "hourly_title": "Saatlik şoför: asgari süre ve kilometre",
+  "hourly_cols": [
+    "Araç",
+    "Asgari süre",
+    "Dahil kilometre",
+    "Ek kilometre"
+  ],
+  "hours": "{h} saat",
+  "km_included": "saat başı 20 km",
+  "extra_km": "{p}, vergiler dahil",
+  "hourly_note": "Londra’daki asgari süre: bkz. bölüm 5. Örnek: 4 saatlik bir rezervasyon 80 km içerir. Kilometre, hizmetin başında ve sonunda sayaçtan okunur. Ek süre: 15 dakika ücretsiz, ardından başlayan her 30 dakika için ücretlendirilir (genel satış koşulları, madde 7.2).",
+  "season_title": "Yüksek sezon ve etkinlikler",
+  "season_intro": "Yüksek sezonda bölgedeki tüm fiyatlara %20 artış uygulanır. Büyük etkinlikler: talep üzerine.",
+  "season_cols": [
+    "Destinasyon",
+    "Yüksek sezon (+%20)",
+    "Talep üzerine"
+  ],
+  "season_rows": [
+    [
+      "Monako",
+      "haziran–eylül",
+      "Formula 1 Grand Prix, Monaco Yacht Show"
+    ],
+    [
+      "Cannes",
+      "haziran–eylül",
+      "Cannes Film Festivali, MIPIM, MIPCOM, Cannes Lions"
+    ],
+    [
+      "Saint-Tropez",
+      "haziran–eylül",
+      "—"
+    ],
+    [
+      "Courchevel, Megève",
+      "aralık ortası–mart",
+      "—"
+    ],
+    [
+      "Gstaad",
+      "20 aralık–5 ocak ve şubat",
+      "—"
+    ],
+    [
+      "Marbella, İbiza",
+      "haziran–eylül",
+      "—"
+    ],
+    [
+      "Como Gölü, Portofino, Sardinya, La Maddalena",
+      "haziran–eylül",
+      "—"
+    ],
+    [
+      "Barselona",
+      "—",
+      "Mobile World Congress, Formula 1"
+    ],
+    [
+      "Milano",
+      "—",
+      "Moda Haftası, Tasarım Haftası"
+    ],
+    [
+      "Londra",
+      "—",
+      "Wimbledon, Royal Ascot, Moda Haftası"
+    ],
+    [
+      "Paris, Bordeaux, Cenevre, Zürih, Madrid, Roma, Floransa",
+      "—",
+      "Büyük etkinlikler, kişiye özel teklif"
+    ]
+  ],
+  "include_title": "Fiyatlarımıza dahil olanlar",
+  "include": [
+    "Havalimanı transferleri isimli tabelayla karşılama, park, uçuş takibi ve gerçek inişten sonra 60 dakika beklemeyi içerir. Sonrasında bekleme, başlayan her 15 dakika için, E-Serisi ve V-Serisi’nde vergiler dahil 60 €/saat, S-Serisi, Range Rover ve Maybach’ta vergiler dahil 90 €/saat olarak ücretlendirilir. Gece (22.00–06.00), pazar günleri ve resmî tatillerde %20 artış uygulanır; bu artış yüksek sezon artışıyla birleştirilmez. Saatlik şoförlü araç saat başına ücretlendirilir; şoförün yemekleri ve park ücretleri ayrıca faturalandırılır. İsviçre’de talep üzerine frank ile ödeme mümkündür.",
+    "Tüm hizmetlerimiz, nolimitchauffeur.com sitesinde yayımlanan genel satış koşullarımıza tabidir."
+  ],
+  "footer": "No Limit Chauffeur · Fiyat listesi",
+  "alps": {
+    "title": "Alpler · Kış",
+    "subtitle": "Courchevel · Megève · Vergiler dahil fiyatlar (%10), araç başına · 9 Aralık 2026 itibarıyla geçerlidir",
+    "intro": "Havalimanlarından, garlardan ve kayak merkezleri arasında sabit fiyatlı transferler ile saatlik şoförlü araç. Dağda kışa tam hazırlıklı V-Serisi, S-Serisi ve Range Rover sunuyoruz.",
+    "courchevel_title": "Courchevel ve Üç Vadi (Méribel, Val Thorens)",
+    "megeve_title": "Megève ve Mont Blanc bölgesi (Saint-Gervais)",
+    "col_route": "Güzergâh",
+    "col_distance": "Mesafe · süre",
+    "routes": {
+      "paris-courchevel": [
+        "Paris ↔ Courchevel",
+        "615 km · 6 sa 30–7 sa"
+      ],
+      "saint-tropez-courchevel": [
+        "Saint-Tropez ↔ Courchevel",
+        "550 km · 5 sa 30–6 sa"
+      ],
+      "lyon-courchevel": [
+        "Lyon Havalimanı ↔ Courchevel",
+        "180 km · 2–2 sa 30"
+      ],
+      "geneva-courchevel": [
+        "Cenevre Havalimanı ↔ Courchevel",
+        "150 km · 2 sa 15–2 sa 45"
+      ],
+      "chambery-courchevel": [
+        "Chambéry Havalimanı ↔ Courchevel",
+        "110 km · 1 sa 20–1 sa 30"
+      ],
+      "moutiers-courchevel": [
+        "Moûtiers Garı ↔ Courchevel",
+        "25 km · 30 dk"
+      ],
+      "resort-courchevel": [
+        "Kayak merkezi içi transfer (Courchevel, Méribel)",
+        ""
+      ],
+      "geneva-megeve": [
+        "Cenevre Havalimanı ↔ Megève",
+        "85 km · 1 sa 15"
+      ],
+      "lyon-megeve": [
+        "Lyon Havalimanı ↔ Megève",
+        "175 km · 2–2 sa 15"
+      ],
+      "sallanches-megeve": [
+        "Sallanches Garı ↔ Megève",
+        "12 km · 20 dk"
+      ],
+      "resort-megeve": [
+        "Kayak merkezi içi transfer (Megève, Saint-Gervais)",
+        ""
+      ]
+    },
+    "hourly": "Saatlik şoför",
+    "hourly_sub": "saat başı",
+    "min": "en az {h} saat",
+    "include_title": "Fiyatlarımıza dahil olanlar",
+    "include": [
+      "Kışa hazır araçlar: dört çeker, kış lastikleri, araçta zincir.",
+      "Kayaklar ve tatil bagajları, aracın kapasitesi dahilinde fiyata dahildir.",
+      "İsimli tabelayla karşılama, uçuş takibi ve gerçek inişten sonra 60 dakika bekleme. Sonrasında, başlayan her 15 dakika için V-Serisi’nde 60 €/saat, S-Serisi ve Range Rover’da 90 €/saat.",
+      "Saatlik şoför: saat başı 20 km dahildir; sonrasında kilometre başına 3,00 € (V-Serisi), 3,50 € (S-Serisi) veya 5,00 € (Range Rover).",
+      "Yüksek sezon (aralık ortası–mart): +%20. Gece, pazar günleri ve resmî tatillerde %20 artış; bu artışlar birleştirilmez.",
+      "Diğer kayak merkezleri (Val d’Isère, Tignes, Chamonix…) ve Maybach: talep üzerine."
+    ],
+    "gap_before": 4,
+    "terms": "Tüm hizmetlerimiz, nolimitchauffeur.com sitesinde yayımlanan genel satış koşullarımıza tabidir.",
+    "footer": "No Limit Chauffeur · Alpler kış fiyatları"
+  }
+}

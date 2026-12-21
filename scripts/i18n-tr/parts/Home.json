@@ -1,0 +1,255 @@
+{
+  "metadata": {
+    "metadescription": "Paris, Fransız Rivierası, Monako, Courchevel, İsviçre, İtalya, İspanya ve Londra'da özel şoför. VIP havalimanı transferi, Mercedes S-Serisi ve Maybach.",
+    "metatitle": "Paris'te Özel Şoför ve VIP Transfer | No Limit Chauffeur"
+  },
+  "Cookies": {
+    "cookie_consent_text": "Sitenin düzgün çalışması için gerekli olan <strong>çerezleri</strong> kullanıyoruz. Diğer çerezler yalnızca onayınızla kullanılır.",
+    "cookie_accept_all": "Tümünü kabul et",
+    "cookie_decline_all": "Tümünü reddet"
+  },
+  "Navbar": {
+    "menu_item1": "Hizmetlerimiz",
+    "menu_item2": "Profesyoneller için",
+    "menu_item3": "Özel turlarımız",
+    "menu_item4": "Destinasyonlarımız",
+    "contact_button": "Bize ulaşın",
+    "contact_button_mobile": "Bize ulaşın",
+    "mobile_menu_label": "Ana menü",
+    "alt_logo": "No Limit Chauffeur logosu",
+    "alt_whatsapp": "WhatsApp logosu",
+    "alt_telegram": "Telegram logosu",
+    "alt_menu": "Menü simgesi",
+    "Dropdown_services": {
+      "item1": "Havalimanı transferi",
+      "item2": "Saatlik şoför hizmeti",
+      "item3": "Özel şoför",
+      "item4": "Şoförlü lüks araç",
+      "item5": "Şoförlü gelin arabası"
+    },
+    "Dropdown_airports": {
+      "overview": "Tüm havalimanı transferleri",
+      "france": "Fransa",
+      "italy": "İtalya",
+      "spain": "İspanya",
+      "united_kingdom": "Birleşik Krallık"
+    },
+    "Dropdown_tours": {
+      "france": "Fransa'da özel turlar"
+    },
+    "Dropdown_professionals": {
+      "item1": "Düğün organizatörleri",
+      "item2": "Etkinlik organizatörleri",
+      "item3": "Seyahat acenteleri",
+      "item4": "Konsiyerj hizmetleri"
+    },
+    "wechat": {
+      "alt": "WeChat logosu",
+      "title": "Bizi WeChat'te ekleyin",
+      "id_label": "WeChat kimliği",
+      "copy": "WeChat kimliğini kopyala",
+      "copied": "Kopyalandı",
+      "hint": "WeChat'i açın, “Kişi ekle”ye dokunun ve kimliği yapıştırın.",
+      "close": "Kapat",
+      "alt_qr": "WeChat hesabımızın QR kodu"
+    }
+  },
+  "Hero": {
+    "title": "Özel şoför hizmeti",
+    "subtitle": "size özel lüks ulaşım"
+  },
+  "Partners": {
+    "title": "İş ortaklarımız",
+    "pause": "İş ortağı logolarının kaymasını durdur",
+    "play": "İş ortağı logolarının kaymasını sürdür"
+  },
+  "Services": {
+    "title": "Hizmetlerimiz",
+    "title_pricing": "Şoför hizmetlerimiz ve fiyatlarımız",
+    "subtitle_pricing": "Bu sayfadaki tüm fiyatlar, profesyonel bir şoför ve lüks bir araç için araç başına, KDV dahil başlangıç fiyatlarıdır. Paris, Fransız Rivierası, Alpler, İsviçre, İspanya ve İtalya'daki havalimanı transferi ve saatlik şoför fiyatlarını karşılaştırın, ardından yolculuğunuza en uygun hizmeti bulmak için her birini inceleyin.",
+    "subtitle": "No Limit Chauffeur'de her yolculuk konforunuz, gizliliğiniz ve zamanınız düşünülerek hazırlanır. Her hizmetimiz mükemmelliğe olan bağlılığımızı yansıtır: lüks araçlar, profesyonel şoförler ve seyahatinizin her aşamasında size özel ilgi.",
+    "title_city": "{cityName} bölgesine hoş geldiniz: {citySlogan}",
+    "subtitle_city": "No Limit Chauffeur ile {cityName} bölgesindeki her yolculuğunuz konforunuza, gizliliğinize ve zamanınıza göre planlanır. İş, tatil ya da özel bir etkinlik için gelin; hizmetlerimiz lüks araçları, profesyonel şoförleri ve size özel ilgiyi bir araya getirir. Her transfer sorunsuz ve stressiz geçer.",
+    "title_country": "Hizmetlerimiz: {country}",
+    "subtitle_country": "No Limit Chauffeur ile {country} genelindeki her yolculuğunuz konforunuza, gizliliğinize ve zamanınıza göre planlanır. İş, tatil ya da özel bir etkinlik için gelin; hizmetlerimiz lüks araçları, profesyonel şoförleri ve size özel ilgiyi bir araya getirir. Her transfer sorunsuz ve stressiz geçer."
+  },
+  "ServicesCards": {
+    "label_button": "Daha fazla bilgi:",
+    "AirportTransfer": {
+      "title": "Havalimanı transferi",
+      "description_pricing": "Varış noktasına göre {airportFrom} başlayan, KDV dahil sabit havalimanı transferi fiyatları. Karşılama, isim tabelası ve otopark ücreti dahildir. Paris CDG ve Orly'den Nice, Cenevre, Milano Malpensa veya Madrid-Barajas'a kadar, özel havalimanı transferinizin toplam fiyatını rezervasyondan önce bilirsiniz.",
+      "description": "Profesyonel şoförlerimizle sorunsuz havalimanı transferlerinin keyfini çıkarın: varıştan varış noktanıza kadar dakiklik, konfor ve size özel yardım.",
+      "description_country": "{country} genelinde sorunsuz havalimanı transferlerinin keyfini çıkarın: profesyonel şoförlerimiz varıştan varış noktanıza kadar dakiklik, konfor ve size özel yardım sağlar.",
+      "description_city": "{cityName} bölgesinde rahat havalimanı transferlerinin keyfini çıkarın: profesyonel şoförlerimiz varıştan varış noktanıza kadar konfor, dakiklik ve size özel yardım sağlar.",
+      "alt": "Uçak ve transfer okları gösteren havalimanı transferi simgesi",
+      "button_cta": "Havalimanı transferi hizmetimiz",
+      "button_cta_city": "{cityName} havalimanı transferi hizmetimiz"
+    },
+    "HourlyChauffeurService": {
+      "title": "Saatlik şoför hizmeti",
+      "description_pricing": "Varış noktasına göre {hourlyFrom} başlayan, KDV dahil fiyatlarla saatlik şoför kiralayın. Londra dışında en az süre E-Serisi için 2 saat, V-Serisi ve S-Serisi için 4 saat, Range Rover ve Maybach için 6 saattir. Londra'da en az süre E-Serisi, V-Serisi ve S-Serisi için 4 saat, Range Rover ve Maybach için 5 saattir. Toplantılar, alışveriş veya bir gezi günü için idealdir.",
+      "description": "Size özel bir şoför emrinizde olsun: esneklik, gizlilik ve üstün hizmetle sizi her yere götürmeye hazır.",
+      "description_country": "{countryAdjective} şehirleri arasında rahatça seyahat edin: zarafet, mahremiyet ve konfor, programınıza göre şekillenen seçkin bir yolculukta buluşur.",
+      "description_city": "Saatlik şoför hizmetimizle {cityName} bölgesinde özgürce dolaşın. Size özel bir şoför toplantılar, alışveriş veya etkinlikler için emrinizde bekler.",
+      "alt": "Saat sembollü saatlik şoför hizmeti simgesi",
+      "button_cta": "Saatlik şoför hizmetimiz",
+      "button_cta_city": "{city} saatlik şoför hizmetimiz"
+    },
+    "PrivateChauffeur": {
+      "title": "Özel şoför",
+      "description_pricing": "İş seyahatleri, günlük yolculuklar veya özel etkinlikler için aynı açık fiyatlarla özel şoför kiralayın: varış noktasına göre KDV dahil {airportFrom} başlayan havalimanı transferleri ve {hourlyFrom} başlayan saatlik hizmet. Paris–Courchevel gibi uzun mesafeli yolculuklar için size özel bir teklif göndeririz.",
+      "description": "Günlük yolculuklarınız, iş seyahatleriniz veya özel etkinlikleriniz için emrinizdeki kişisel bir şoförün konforunu, tam bir huzur içinde yaşayın.",
+      "description_country": "İş seyahatleri, özel etkinlikler veya günlük yolculuklar için ideal: {countryAdjective} genelinde kişisel bir şoförün konforunu tam bir huzur içinde yaşayın.",
+      "description_city": "Özel şoför hizmetimizle {cityName} bölgesini konfor içinde keşfedin. İş seyahatleri, günlük yolculuklar veya özel anlar için idealdir.",
+      "alt": "Şapkalı ve gözlüklü bir şoför gösteren özel şoför simgesi",
+      "button_cta": "Özel şoför hizmetimiz",
+      "button_cta_city": "{city} özel şoför hizmetimiz"
+    },
+    "LuxuryVtcService": {
+      "title": "Şoförlü lüks araç",
+      "description_pricing": "Profesyonel bir şoförle Mercedes S-Serisi, Range Rover veya Mercedes-Maybach ile yolculuk edin. Varış noktasına göre KDV dahil fiyatlar S-Serisi transferi için {sClassFrom}, Range Rover için {rangeRoverFrom}, Maybach için {maybachFrom} itibarıyla başlar.",
+      "description": "Lüks araçların ve profesyonel şoförlerin ayrıcalığıyla, istediğiniz an yolculuk etmenin özgürlüğünü yaşayın.",
+      "description_country": "{country} genelinde istediğiniz an yolculuk etmenin özgürlüğünü, lüks araçlarımızın ve profesyonel şoförlerimizin ayrıcalığıyla yaşayın.",
+      "description_city": "Şoförlü lüks araç hizmetimizle {cityName} bölgesinin her yerine istediğiniz an gidin: üst segment araçlar ve profesyonel şoförler.",
+      "alt": "Lüks bir araç ve yıldızlar gösteren şoförlü lüks araç simgesi",
+      "button_cta": "Şoförlü lüks araç hizmetimiz",
+      "button_cta_city": "{city} şoförlü lüks araç hizmetimiz"
+    },
+    "WeddingChauffeur": {
+      "title": "Şoförlü gelin arabası",
+      "description_pricing": "Düğün ulaşımınızı net bir bütçeyle planlayın: varış noktasına göre saati KDV dahil {hourlyFrom} başlayan saatlik şoför fiyatlarımızla, Mercedes S-Serisi, V-Serisi veya Maybach. Bize düğün gününüzü anlatın, size özel şoförlü gelin arabası teklifimizi gönderelim.",
+      "description": "Profesyonel bir şoförle en özel gününüzü unutulmaz kılın: sizin ve misafirleriniz için zarif, dakik ve stressiz ulaşım.",
+      "description_country": "{countryAdjective} genelindeki düğününüzü unutulmaz kılın: profesyonel şoförümüz zarif girişler, kusursuz zamanlama ve büyük gününüz için huzurlu yolculuklar sağlar.",
+      "description_city": "{cityName} bölgesindeki düğününüzü unutulmaz kılın. Şoförlü gelin arabası hizmetimiz zarafet, kusursuz zamanlama ve gönül rahatlığı sağlar.",
+      "alt": "Alyanslar ve kalp gösteren şoförlü gelin arabası simgesi",
+      "button_cta": "Şoförlü gelin arabası hizmetimiz",
+      "button_cta_city": "{cityName} şoförlü gelin arabası hizmetimiz"
+    }
+  },
+  "AboutUs": {
+    "title": "No Limit Chauffeur ile <br></br> sınırsız seyahat edin",
+    "paragraph": "<link>No Limit Chauffeur</link> olarak size sadece bir yolculuk değil, bir deneyim sunuyoruz.<br></br><br></br>Bize göre <strong>lüks, ayrıntılarda gizlidir</strong>: sizi nasıl karşıladığımızda, nasıl yolculuk ettirdiğimizde ve size nasıl özen gösterdiğimizde.<br></br><br></br>İster iş ister tatil için seyahat edin, ister İstanbul'dan ister Bakü'den gelin, amacımız her yolculuğu zamanın, konforun ve gizliliğin kusursuzca buluştuğu <strong>size özel bir deneyime</strong> dönüştürmektir.<br></br><br></br>Şoförlerimiz sıradan sürücüler değil, <strong>mükemmelliğe kendini adamış profesyonellerdir</strong>. Akıcı İngilizce konuşur, her isteğinizle ilgilenir ve baştan sona seçkin, kişisel bir hizmet sunarlar.<br></br><br></br>Paris'ten Avrupa'nın en prestijli destinasyonlarına kadar, her kilometrenin varış noktanız kadar zarif ve huzurlu geçmesini sağlıyoruz.",
+    "paragraph_city": "<link>No Limit Chauffeur</link> olarak {cityName} bölgesinde size sadece bir transfer değil, bir deneyim sunuyoruz: {citySlogan}.<br></br><br></br>Bize göre gerçek {cityAdjective} zarafeti ayrıntılarda gizlidir: sizi nasıl karşıladığımızda, nasıl yolculuk ettirdiğimizde ve size nasıl özen gösterdiğimizde.<br></br><br></br>{cityName} bölgesine {localEvent} gibi bir etkinlik, iş toplantıları ya da tatil için gelin, her yolculuk konforun, gizliliğin ve dakikliğin buluştuğu size özel bir deneyime dönüşür.<br></br><br></br>Şoförlerimiz sıradan sürücüler değil; akıcı İngilizce konuşan, ihtiyaçlarınıza özen gösteren eğitimli profesyonellerdir ve {cityName} bölgesinin ruhunu ({cityAmbiance}) en iyi şekilde yansıtırlar.<br></br><br></br><strong>{iconicPlace}</strong> gibi simge mekânlardan yalnızca yerel halkın bildiği sokaklara kadar, yolculuğunuzun {cityName} bölgesinin zarafetini ve huzurunu yansıtmasını sağlıyoruz.",
+    "paragraph_country": "<link>No Limit Chauffeur</link> olarak size sadece bir yolculuk değil, {country} genelinde bir deneyim sunuyoruz.<br></br><br></br>Bize göre gerçek <strong>{countryAdjective} lüksü ayrıntılarda gizlidir</strong>: sizi nasıl karşıladığımızda, nasıl yolculuk ettirdiğimizde ve size nasıl özen gösterdiğimizde.<br></br><br></br>{country} genelinde ister iş ister tatil için seyahat edin, amacımız her yolculuğu zamanın, konforun ve gizliliğin kusursuzca buluştuğu <strong>size özel bir deneyime</strong> dönüştürmektir.<br></br><br></br>Şoförlerimiz sıradan sürücüler değil, eğitimli ve <strong>mükemmelliğe kendini adamış profesyonellerdir.</strong> Akıcı İngilizce konuşur, her isteğinizle ilgilenir ve {country} ruhunu yansıtan kişisel bir hizmet sunarlar.<br></br><br></br>Canlı şehirlerinden muhteşem manzaralarına kadar, {country} genelindeki yolculuklarınızın varış noktanız kadar zarif ve huzurlu geçmesini sağlıyoruz."
+  },
+  "Safety": {
+    "title": "Güvenliğiniz, güvenlik eğitimli <br/>bir şoförün elinde",
+    "title_city": "{cityName} bölgesinde güvenliğiniz, <br/>güvenlik eğitimli bir şoförün elinde",
+    "title_country": "{country} genelinde güvenliğiniz, <br/>güvenlik eğitimli bir şoförün elinde",
+    "paragraph": "Şoförlerimiz <strong>yakın koruma sürüşü</strong> alanında özel eğitim almıştır. Savunmacı ve öngörülü sürüş tekniklerine hâkim olarak her durumda tam kontrolü sağlarlar.<br></br><br></br>Stresi yönetmek ve beklenmedik koşullara uyum sağlamak üzere eğitilen şoförlerimiz, <strong>güvenlik bilincini</strong> profesyonel bir şoförün <strong>sakin</strong> titizliğiyle birleştirir.<br></br><br></br>Bu uzmanlık; akıcı, gizli ve güven veren bir deneyim sunar. Böylece tam bir güven ve huzur içinde seyahat edersiniz.",
+    "paragraph_city": "<strong>{cityName}</strong> bölgesindeki yolculuklarınızda güvenliğiniz en büyük önceliğimizdir.<br></br><br></br>Şoförlerimiz <strong>yakın koruma sürüşü alanında özel eğitim</strong> almıştır. Savunmacı ve öngörülü sürüş tekniklerine hâkim olarak {cityName} bölgesinde her durumda tam kontrolü sağlarlar.<br></br><br></br>Stresi yönetmek ve beklenmedik koşullara uyum sağlamak üzere eğitilen <strong>{cityAdjective} şoförlerimiz</strong>, güvenlik bilincini deneyimli profesyonellerin sakin titizliğiyle birleştirir.<br></br><br></br>Bu uzmanlık; akıcı, gizli ve güven veren bir deneyim sunar. Böylece {cityName} genelinde tam bir güven ve huzur içinde seyahat edersiniz.",
+    "paragraph_country": "<strong>{country}</strong> genelindeki yolculuklarınızda güvenliğiniz en büyük önceliğimizdir.<br></br><br></br>Şoförlerimiz <strong>yakın koruma sürüşü alanında özel eğitim</strong> almıştır. Savunmacı ve öngörülü sürüş tekniklerine hâkim olarak {country} genelinde her durumda tam kontrolü sağlarlar.<br></br><br></br>Stresi yönetmek ve beklenmedik koşullara uyum sağlamak üzere eğitilen <strong>{countryAdjective} şoförlerimiz</strong>, güvenlik bilincini deneyimli profesyonellerin sakin titizliğiyle birleştirir.<br></br><br></br>Bu uzmanlık; akıcı, gizli ve güven veren bir deneyim sunar. Böylece {country} genelinde tam bir güven ve huzur içinde seyahat edersiniz.",
+    "title2": "Avrupa'daki destinasyonlarımız",
+    "title2_city": "{country} genelindeki diğer destinasyonlarımız",
+    "title2_country": "{country} genelinde yanınızdayız",
+    "paragraph2": "No Limit Chauffeur, Avrupa'nın en prestijli destinasyonlarında aynı konfor, gizlilik ve mükemmellik standardıyla yanınızdadır.",
+    "paragraph2_city": "<strong><link>{country}</link></strong> genelindeki şoför hizmetimizle, nereye giderseniz gidin <strong>aynı yüksek konfor, gizlilik ve mükemmellik standardını</strong> sunuyoruz.<br></br><br></br>Havalimanları, lüks oteller, iş merkezleri, büyük tren garları, simge mekânlar ve prestijli etkinlikler: her yolculuk No Limit Chauffeur'ü tanımlayan seçkin deneyimi yansıtır.<br></br><br></br>Şoför hizmetlerimizi şu şehirlerde keşfedin:",
+    "paragraph2_country": "No Limit Chauffeur, <strong>{country}</strong> genelindeki en prestijli destinasyonlarda aynı konfor, gizlilik ve mükemmellik standardıyla yanınızdadır."
+  },
+  "Country_Cards": {
+    "label_button": "Daha fazla bilgi:",
+    "button_text": "{country} şoför hizmetimiz"
+  },
+  "Why": {
+    "title": "Neden No Limit Chauffeur?",
+    "paragraph": "<strong>No Limit Chauffeur</strong> ile yaptığınız her yolculuğun arkasında sizi dinleyen, ihtiyaçlarınızı önceden düşünen ve size uyum sağlayan bir ekip vardır.<br></br><br></br>Rezervasyondan varışa kadar <strong>deneyiminizin her yönünü size göre düzenliyoruz</strong>: tercih ettiğiniz araç, alış noktası, özel istekler ve araç içi konfor.<br></br><br></br>Şoförlerimiz <strong>nezaket, gizlilik ve profesyonellik</strong> değerlerimizi temsil eder. Her biri, titizlik ve içten bir özenle tanımlanan bir hizmet sunmak için özenle seçilir ve eğitilir.<br></br><br></br>No Limit Chauffeur'de sadece ulaşım sunmuyoruz; insani bir bağ kuruyor, her yolculukta <strong>konfor, mahremiyet ve huzur sağlıyoruz</strong>.",
+    "button_text": "Size özel teklifinizi isteyin",
+    "paragraph_city": "{cityName} bölgesinde No Limit Chauffeur ile yaptığınız her yolculuğun arkasında sizi dinleyen, ihtiyaçlarınızı önceden düşünen ve size uyum sağlayan bir ekip vardır.<br></br><br></br>Rezervasyondan varışa kadar <strong>deneyiminizin her ayrıntısını size göre düzenliyoruz</strong>: tercih ettiğiniz araç, alış noktası, özel istekler ve araç içi konfor.<br></br><br></br>{cityName} şoförlerimiz <strong>nezaket, gizlilik ve profesyonellik</strong> değerlerimizi temsil eder. Her biri titizlik, güvenilirlik ve içten bir özenle tanımlanan bir hizmet sunmak için özenle seçilir ve eğitilir.<br></br><br></br>No Limit Chauffeur olarak {cityName} bölgesinde sadece ulaşım sunmuyoruz; insani bir bağ kuruyor, her yolculukta <strong>konfor, mahremiyet ve huzur sağlıyoruz</strong>.",
+    "paragraph_country": "{country} genelinde No Limit Chauffeur ile yaptığınız her yolculuğun arkasında sizi dinleyen, ihtiyaçlarınızı önceden düşünen ve size uyum sağlayan bir ekip vardır.<br></br><br></br>Rezervasyondan varışa kadar <strong>deneyiminizin her ayrıntısını size göre düzenliyoruz</strong>: tercih ettiğiniz araç, alış noktası, özel istekler ve araç içi konfor.<br></br><br></br>{countryAdjective} şoförlerimiz <strong>nezaket, gizlilik ve profesyonellik</strong> değerlerimizi temsil eder. Her biri titizlik, güvenilirlik ve içten bir özenle tanımlanan bir hizmet sunmak için özenle seçilir ve eğitilir.<br></br><br></br>No Limit Chauffeur olarak {country} genelinde sadece ulaşım sunmuyoruz; insani bir bağ kuruyor, her yolculukta <strong>konfor, mahremiyet ve huzur sağlıyoruz</strong>."
+  },
+  "Fleet": {
+    "title": "Lüks araç filomuz",
+    "pricing_button": "Fiyatlarımızı keşfedin",
+    "alt_icon_places": "Bir yolcuyu temsil eden simge",
+    "alt_icon_bagages": "Bir bavulu temsil eden simge"
+  },
+  "Arguments": {
+    "title_complementary_services": "Ek premium hizmetler",
+    "title_pricing": "Şeffaf ve size özel fiyatlar",
+    "paragraph_complementary_services": "Şoför hizmetlerimizin yanı sıra, seyahat deneyiminizi bir üst seviyeye taşımak için <strong>ayrıcalıklı seçenekler sunuyoruz</strong>.<br></br><br></br>Havalimanında kişisel karşılamadan gizli yakın korumaya kadar, yolculuğunuz boyunca tam bir huzur için <strong>her ayrıntı ayarlanabilir</strong>.<br></br><br></br><strong>Profesyonel karşılama görevlimiz sizi</strong> havalimanında, tren garında veya otel girişinde <strong>bizzat karşılar</strong>; bagaj ve işlemlerde yardımcı olarak sorunsuz bir varış sağlar.<br></br><br></br>Daha yüksek güvenlik isterseniz, <strong>koruma görevlilerimiz gizli ve profesyonel bir koruma sağlar</strong>. Her görevli en yüksek gizlilikle çalışır; konforunuzdan ve mahremiyetinizden ödün vermeden güvenliğinizi sağlar.",
+    "paragraph_pricing": "Fiyatlarımız <strong>her yolculuğun size özel niteliğini yansıtır.</strong> Bütçenizi planlamanıza yardımcı olacak genel bilgiler sunsak da <strong>her hizmet benzersizdir</strong>: mesafe, süre, araç sınıfı, konum ve ek isteklere göre şekillenir. Bu nedenle her teklif ihtiyaçlarınıza göre hazırlanır.<br></br><br></br><strong>Açık ve şeffaf iletişime</strong> inanıyoruz. <strong>Gizli ücret yoktur</strong>; yalnızca hak ettiğiniz konfor, mahremiyet ve ilgi düzeyine göre ayarlanmış premium bir hizmet vardır.<br></br><br></br>Her türlü talebiniz için teklif formumuzdan veya WhatsApp üzerinden bize ulaşabilirsiniz. Ekibimiz size özel bir teklifle <strong>kısa sürede yanıt verir</strong>.",
+    "paragraph_complementary_services_city": "{cityName} bölgesindeki şoför hizmetlerimizin yanı sıra, seyahat deneyiminizi bir üst seviyeye taşımak için <strong>ayrıcalıklı seçenekler</strong> sunuyoruz.<br></br><br></br>Havalimanında kişisel karşılamadan gizli yakın korumaya kadar, {cityAdjective} yolculuğunuz boyunca tam bir huzur için <strong>her ayrıntı ayarlanabilir</strong>.<br></br><br></br><strong>Profesyonel karşılama görevlimiz sizi</strong> havalimanında, tren garında veya otel girişinde <strong>bizzat karşılar</strong>; bagaj ve işlemlerde yardımcı olarak sorunsuz bir varış sağlar.<br></br><br></br>Daha yüksek güvenlik isterseniz, <strong>koruma görevlilerimiz gizli ve profesyonel bir koruma sağlar.</strong> Her görevli en yüksek gizlilikle çalışır; konforunuzdan ve mahremiyetinizden ödün vermeden güvenliğinizi sağlar.",
+    "paragraph_pricing_city": "Fiyatlarımız <strong>her yolculuğun size özel niteliğini yansıtır.</strong> Bütçenizi planlamanıza yardımcı olacak genel bilgiler sunsak da <strong>her hizmet benzersizdir</strong>: mesafe, süre, araç sınıfı, konum ve ek isteklere göre şekillenir. Bu nedenle her teklif ihtiyaçlarınıza göre hazırlanır.<br></br><br></br><strong>Açık ve şeffaf iletişime</strong> inanıyoruz. Gizli ücret yoktur; yalnızca hak ettiğiniz konfor, mahremiyet ve ilgi düzeyine göre ayarlanmış premium bir hizmet vardır.<br></br><br></br>{cityName} seyahatinizle ilgili her türlü talebiniz için teklif formumuzdan veya WhatsApp üzerinden bize ulaşabilirsiniz. <strong>Ekibimiz size özel bir teklifle kısa sürede yanıt verir</strong>.",
+    "paragraph_complementary_services_country": "{country} genelindeki şoför hizmetlerimizin yanı sıra, seyahat deneyiminizi bir üst seviyeye taşımak için ayrıcalıklı seçenekler sunuyoruz.<br></br><br></br>Havalimanında kişisel karşılamadan gizli yakın korumaya kadar, {countryAdjective} yolculuğunuz boyunca tam bir huzur için <strong>her ayrıntı ayarlanabilir</strong>.<br></br><br></br><strong>Profesyonel karşılama görevlimiz sizi</strong> havalimanında, tren garında veya otel girişinde <strong>bizzat karşılar</strong>; bagaj ve işlemlerde yardımcı olarak sorunsuz bir varış sağlar.<br></br><br></br>Daha yüksek güvenlik isterseniz, <strong>koruma görevlilerimiz gizli ve profesyonel bir koruma sağlar.</strong> Her görevli en yüksek gizlilikle çalışır; konforunuzdan ve mahremiyetinizden ödün vermeden güvenliğinizi sağlar.",
+    "paragraph_pricing_country": "Fiyatlarımız <strong>her yolculuğun size özel niteliğini yansıtır.</strong> Bütçenizi planlamanıza yardımcı olacak genel bilgiler sunsak da <strong>her hizmet benzersizdir</strong>: mesafe, süre, araç sınıfı, konum ve ek isteklere göre şekillenir. Bu nedenle her teklif ihtiyaçlarınıza göre hazırlanır.<br></br><br></br><strong>Açık ve şeffaf iletişime</strong> inanıyoruz. Gizli ücret yoktur; yalnızca hak ettiğiniz konfor, mahremiyet ve ilgi düzeyine göre ayarlanmış premium bir hizmet vardır.<br></br><br></br>{country} seyahatinizle ilgili her türlü talebiniz için teklif formumuzdan veya WhatsApp üzerinden bize ulaşabilirsiniz. <strong>Ekibimiz size özel bir teklifle kısa sürede yanıt verir</strong>.",
+    "alt_icon_complementary_services": "Ek premium hizmetleri temsil eden simge",
+    "alt_icon_pricing": "Şeffaf ve size özel fiyatları temsil eden simge"
+  },
+  "Professionnals": {
+    "title": "Profesyonellere özel çözümlerimiz",
+    "subtitle": "Profesyonellere özel şoför çözümlerimizle müşterilerinizin yolculuklarını kusursuz hale getirin. Dakiklik, konfor ve gizliliği garanti ediyoruz; misafirleriniz de kendileri için gerçekten önemli olana odaklanabilir."
+  },
+  "ProfessionnalsCards": {
+    "label_button": "Hizmetlerimiz hakkında daha fazla bilgi:",
+    "title_wedding_planners": "Düğün organizatörleri",
+    "description_wedding_planners": "Düğünler ve özel kutlamalar için tasarlanmış zarif şoför hizmetlerimizle müşterilerinize unutulmaz bir deneyim yaşatın: kusursuz zamanlama ve şıklık.",
+    "description_wedding_planners_city": "{cityName} bölgesindeki düğünler ve özel kutlamalar için tasarlanmış zarif şoför hizmetlerimizle müşterilerinize unutulmaz bir deneyim yaşatın: kusursuz zamanlama, konfor ve şıklık.",
+    "button_text_wedding_planners": "Düğün organizatörleri için",
+    "title_event_organizers": "Etkinlik organizatörleri",
+    "description_event_organizers": "Kurumsal etkinlikleriniz, galalarınız ve VIP lojistiğiniz için deneyimli şoförlerimize güvenin: mükemmelliğinizi yansıtan size özel çözümler.",
+    "description_event_organizers_city": "{cityName} bölgesindeki kurumsal etkinlikler, galalar ve VIP lojistiği için profesyonel şoförlerimize güvenin: mükemmellik anlayışınızı yansıtan size özel çözümler.",
+    "button_text_event_organizers": "Etkinlik organizatörleri için",
+    "title_travel_agencies": "Seyahat acenteleri",
+    "description_travel_agencies": "Premium seyahat tekliflerinizi kişiye özel transferler, akıcı İngilizce konuşan şoförler ve üst segment araçlarla zenginleştirin; müşterilerinize konfor ve gönül rahatlığı sunun.",
+    "description_travel_agencies_city": "{country} genelindeki premium seyahat paketlerinizi kişiye özel transferler, akıcı İngilizce konuşan şoförler ve lüks araçlarla zenginleştirin. Müşterilerinize {cityAdjective} misafirperverliğinin en iyisini ve gönül rahatlığını sunun.",
+    "button_text_travel_agencies": "Seyahat acenteleri için",
+    "title_conciergeries": "Konsiyerj hizmetleri",
+    "description_conciergeries": "Konsiyerj deneyiminizin standartlarını sürdüren ve en titiz müşterilerinizin beklentilerini karşılayan gizli ve esnek şoför hizmetleri için ekibimize güvenin.",
+    "description_conciergeries_city": "Konsiyerj hizmetinizi bir üst seviyeye taşıyan ve {cityName} bölgesindeki en titiz misafirlerinizin beklentilerini karşılayan gizli ve esnek şoför hizmetleri için ekibimize güvenin.",
+    "button_text_conciergeries": "Konsiyerj hizmetleri için"
+  },
+  "Contact": {
+    "title": "No Limit Chauffeur ile iletişime geçin",
+    "description": "Her yolculuk bir sohbetle başlar. Planlarınızı bizimle paylaşın, alıştan varışa kadar her ayrıntıyla biz ilgilenelim.",
+    "button_cta": "Size özel teklifinizi isteyin",
+    "title_country": "{country} için şoförünüzü nasıl ayırtırsınız?",
+    "description_country": "{country} için rezervasyon yapmaya hazır olun ya da sadece seçenekleri inceleyin, ekibimiz size yardımcı olmak için burada.<br></br><br></br>Aşağıdaki formu seyahat bilgileriniz ve tercihlerinizle doldurun. Sizi ne kadar iyi tanırsak, <strong>{countryAdjective} şoför deneyiminizi</strong> o kadar iyi kişiselleştiririz. Size kısa sürede kişisel bir yanıt veririz.<br></br><br></br>Acil talepleriniz için doğrudan WhatsApp üzerinden bize ulaşmaktan çekinmeyin.",
+    "title_city": "{cityName} için şoförünüzü nasıl ayırtırsınız?",
+    "description_city": "{cityName} için rezervasyon yapmaya hazır olun ya da sadece seçenekleri inceleyin, ekibimiz size yardımcı olmak için burada.<br></br><br></br>Aşağıdaki formu seyahat bilgileriniz ve tercihlerinizle doldurun. Sizi ne kadar iyi tanırsak, <strong>{cityAdjective} şoför deneyiminizi</strong> o kadar iyi kişiselleştiririz. Size kısa sürede kişisel bir yanıt veririz.<br></br><br></br>Acil talepleriniz için doğrudan WhatsApp üzerinden bize ulaşmaktan çekinmeyin."
+  },
+  "Footer": {
+    "Menu": {
+      "title_services": "Hizmetlerimiz",
+      "li_airport_transfer": "Havalimanı transferi",
+      "li_hourly_chauffeur": "Saatlik şoför hizmeti",
+      "li_private_chauffeur": "Özel şoför",
+      "li_luxury_vtc": "Şoförlü lüks araç",
+      "li_wedding_chauffeur": "Şoförlü gelin arabası",
+      "title_destinations": "Destinasyonlarımız",
+      "title_pro": "Profesyoneller için",
+      "li_wedding_planners": "Düğün organizatörleri",
+      "li_event_organizers": "Etkinlik organizatörleri",
+      "li_travel_agencies": "Seyahat acenteleri",
+      "li_conciergeries": "Konsiyerj hizmetleri"
+    },
+    "subMenu": {
+      "social": {
+        "title": "Sosyal medya hesaplarımız",
+        "alt_insta": "Instagram logosu",
+        "alt_fb": "Facebook logosu",
+        "alt_snap": "Snapchat logosu",
+        "alt_ytb": "YouTube logosu"
+      },
+      "terms": {
+        "title": "Kullanım koşulları <br></br> ve Gizlilik politikası",
+        "link1": "Kullanım koşulları",
+        "link2": "Kişisel verilerin korunması politikası",
+        "link3": "Site haritası",
+        "link4": "Genel satış koşulları",
+        "link5": "Yasal bildirim"
+      },
+      "contact": {
+        "title": "İletişim",
+        "button_text": "Size özel teklifinizi isteyin"
+      },
+      "partner": {
+        "title": "İş ortağı",
+        "alt_nla": "National Limousine Association logosu"
+      }
+    },
+    "Address": {
+      "paris_address": "<strong>No Limit Chauffeur: Paris ofisi</strong><br></br>5 Rue Guy De Maupassant<br></br>Paris, 75016",
+      "riviera_address": "<strong>No Limit Chauffeur: Fransız Rivierası ofisi</strong><br></br>Le Forum, 33 boulevard du Général Leclerc, <br></br>06240 Beausoleil"
+    }
+  }
+}

@@ -13,6 +13,7 @@ import termsRu from "@/app/lib/legal/cgv-v3-ru.json";
 import termsZh from "@/app/lib/legal/cgv-v3-zh.json";
 import termsKo from "@/app/lib/legal/cgv-v3-ko.json";
 import termsJa from "@/app/lib/legal/cgv-v3-ja.json";
+import termsTr from "@/app/lib/legal/cgv-v3-tr.json";
 import { cgvDownloads } from "@/app/lib/legal/cgvDownloads";
 import styles from "@/app/styles/terms-and-conditions/sales-terms.module.css";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -54,7 +55,7 @@ export default async function SalesTermsPage() {
   const locale = await getLocale();
   // French: the original legal text. Translated locales (Italian, Spanish…) show their own translation
   // of the French text; any other locale shows the English translation.
-  const byLocale = { fr: termsFr, it: termsIt, es: termsEs, pt: termsPt, de: termsDe, nl: termsNl, ru: termsRu, zh: termsZh, ko: termsKo, ja: termsJa };
+  const byLocale = { fr: termsFr, it: termsIt, es: termsEs, pt: termsPt, de: termsDe, nl: termsNl, ru: termsRu, zh: termsZh, ko: termsKo, ja: termsJa, tr: termsTr };
   const terms = byLocale[locale] || termsEn;
   const textLang = byLocale[locale] ? locale : "en";
   const [first, second] = cgvDownloads(locale);

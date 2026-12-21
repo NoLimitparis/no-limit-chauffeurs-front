@@ -1,0 +1,9 @@
+{
+  "HeroCity": {
+    "title": "Özel şoför hizmeti:",
+    "title_city": "<city>{cityName}</city> Özel Şoför",
+    "contact_text": "Hemen rezervasyon yapın",
+    "subtitle1": "{cityName} bölgesinde lüks ulaşım",
+    "subtitle2": "size göre tasarlandı"
+  }
+}

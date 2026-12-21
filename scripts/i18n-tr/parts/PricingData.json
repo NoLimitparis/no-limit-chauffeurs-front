@@ -1,0 +1,89 @@
+{
+  "names": {
+    "barcelona": "Barselona",
+    "bordeaux": "Bordeaux",
+    "cannes": "Cannes",
+    "courchevel": "Courchevel",
+    "florence": "Floransa",
+    "france": "Fransa",
+    "geneva": "Cenevre",
+    "gstaad": "Gstaad",
+    "ibiza": "İbiza",
+    "italy": "İtalya",
+    "la-maddalena": "La Maddalena",
+    "lake-como": "Como Gölü",
+    "london": "Londra",
+    "madrid": "Madrid",
+    "marbella": "Marbella",
+    "megeve": "Megève",
+    "milan": "Milano",
+    "monaco": "Monako",
+    "paris": "Paris",
+    "portofino": "Portofino",
+    "rome": "Roma",
+    "saint-tropez": "Saint-Tropez",
+    "sardinia": "Sardinya",
+    "spain": "İspanya",
+    "switzerland": "İsviçre",
+    "united-kingdom": "Birleşik Krallık",
+    "zurich": "Zürih",
+    "e-class": "E-Serisi",
+    "v-class": "V-Serisi",
+    "s-class": "S-Serisi",
+    "range-rover": "Range Rover",
+    "maybach": "Maybach"
+  },
+  "routes": {
+    "airport-ibiza-town": "Havalimanı ↔ İbiza şehir merkezi",
+    "barajas-airport": "Barajas Havalimanı",
+    "cdg-orly-le-bourget": "CDG / Orly / Le Bourget",
+    "chambery-airport": "Chambéry Havalimanı",
+    "el-prat-airport": "El Prat Havalimanı",
+    "fiumicino": "Fiumicino",
+    "florence-airport": "Floransa Havalimanı",
+    "geneva-airport": "Cenevre Havalimanı",
+    "genoa-airport": "Cenova Havalimanı",
+    "heathrow-london-city-central-london": "Heathrow / London City ↔ Londra merkezi",
+    "malpensa": "Malpensa",
+    "malpensa-como": "Malpensa ↔ Como",
+    "malaga-airport": "Málaga Havalimanı",
+    "merignac-saint-jean-station": "Mérignac / Saint-Jean Garı",
+    "nice-airport": "Nice Havalimanı",
+    "olbia-palau-port": "Olbia ↔ Palau Limanı",
+    "olbia-porto-cervo": "Olbia ↔ Porto Cervo",
+    "toulon-hyeres-airport": "Toulon-Hyères Havalimanı",
+    "zurich-airport": "Zürih Havalimanı"
+  },
+  "season": {
+    "june-to-september-20": "Haziran–Eylül, +%20.",
+    "mid-december-to-march-20": "Aralık ortası–Mart, +%20.",
+    "20-december-to-5-january-and-february-20": "20 Aralık–5 Ocak ve Şubat, +%20."
+  },
+  "events": {
+    "cannes-film-festival-mipim-mipcom-and-cannes-lions": "Cannes Film Festivali, MIPIM, MIPCOM ve Cannes Lions.",
+    "fashion-week-and-design-week": "Moda Haftası ve Tasarım Haftası.",
+    "formula-1-grand-prix-and-monaco-yacht-show": "Formula 1 Grand Prix ve Monaco Yacht Show.",
+    "mobile-world-congress-and-formula-1": "Mobile World Congress ve Formula 1."
+  },
+  "details": {
+    "2-to-3-passengers-2-to-3-suitcases": "2–3 yolcu, 2–3 bavul",
+    "mercedes-2-to-3-passengers-2-to-3-suitcases": "Mercedes · 2–3 yolcu, 2–3 bavul",
+    "mercedes-2-to-3-passengers-up-to-3-suitcases": "Mercedes · 2–3 yolcu, en fazla 3 bavul",
+    "mercedes-3-to-7-passengers-2-to-6-suitcases": "Mercedes · 3–7 yolcu, 2–6 bavul"
+  },
+  "vat": {
+    "10": "%10",
+    "20": "%20",
+    "8-1": "%8,1"
+  },
+  "departure": {
+    "paris": "Paris",
+    "beaune-or-dijon": "Beaune veya Dijon",
+    "bordeaux": "Bordeaux",
+    "colmar-or-strasbourg": "Colmar veya Strazburg",
+    "lyon": "Lyon",
+    "lyon-or-avignon": "Lyon veya Avignon",
+    "aix-en-provence-or-avignon": "Aix-en-Provence veya Avignon",
+    "montpellier": "Montpellier"
+  }
+}

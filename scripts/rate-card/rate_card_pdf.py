@@ -44,7 +44,7 @@ def group(n):
     # Same grouping as the tours rate cards: it/es none below 10 000, pt/de/nl "1.125", en/fr "1 125".
     if lang in ("it", "es") and n < 10000:
         return str(n)
-    if lang in ("pt", "de", "nl"):
+    if lang in ("pt", "de", "nl", "tr"):  # tr: "1.125"
         return f"{n:,}".replace(",", ".")
     return f"{n:,}".replace(",", "\u202f")
 
@@ -60,6 +60,8 @@ def euro(n, suffix=""):
         return f"€\u00a0{group(n)}{suffix.replace('/h', '/u')}"
     if lang == "ru":  # Russian: "1 125 €", "90 €/ч" (час)
         return f"{group(n)}\u00a0€{suffix.replace('/h', '/ч')}"
+    if lang == "tr":  # Turkish: "1.125 €", "90 €/saat"
+        return f"{group(n)}\u00a0€{suffix.replace('/h', '/saat')}"
     if lang == "pt":  # pt-BR: "€ 1.125", "€ 90/h"
         return f"€\u00a0{group(n)}{suffix}"
     return f"{group(n)}\u00a0€{suffix}"
