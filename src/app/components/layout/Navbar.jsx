@@ -11,7 +11,8 @@ import { privateTours } from "@/app/lib/tours/navigation";
 import DesktopServicesMenu from "./DesktopServicesMenu";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { Suspense } from "react";
-import { telegramHref, whatsappHref } from "@/app/lib/contact/whatsapp";
+import { hasWeChat, telegramHref, whatsappHref } from "@/app/lib/contact/whatsapp";
+import WeChatButton from "./WeChatButton";
 
 export default function Navbar({ countries = [] }) {
   const t = useTranslations("Home.Navbar");
@@ -122,6 +123,7 @@ export default function Navbar({ countries = [] }) {
           <div className={styles.overlay}></div>
           <Link href={"/contact"}>{t("contact_button")}</Link>
         </div>
+        {hasWeChat(locale) && <WeChatButton />}
         <Link href={whatsappHref(locale)} target="_blank">
           <Image
             src={"/navbar/whatsapp-green.svg"}
