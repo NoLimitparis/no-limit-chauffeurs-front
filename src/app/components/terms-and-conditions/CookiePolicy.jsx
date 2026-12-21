@@ -101,7 +101,7 @@ export default async function CookiePolicy() {
             link2: (chunks) => (
               <Link href={"mailto:contact@nls.cab"}>{chunks}</Link>
             ),
-            link3: (chunks) => <Link href={"tel:+33668365418"}>{chunks}</Link>,
+            link3: (chunks) => <Link href={"tel:+33783968235"}>{chunks}</Link>,
           })}
         </p>
       </div>
