@@ -17,6 +17,12 @@
     color: #000;
     font-weight: bold;
   }
+
+  /* The 330 px illustration overflowed the screen by 8 px on 375 px phones (all languages). */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
 }
 
 .separator {

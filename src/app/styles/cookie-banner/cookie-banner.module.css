@@ -38,3 +38,19 @@
     border-radius: 30px;
   }
 }
+
+/* Korean: "모두 거부" / "모두 허용" must not break onto two lines (keep-all breaks only at the
+   space, giving one word per line on phones). */
+:global(html[lang="ko"]) .buttonsContainer button {
+  white-space: nowrap;
+}
+
+@media screen and (max-width: 480px) {
+  :global(html[lang="ko"]) .container {
+    padding: 40px 28px;
+  }
+
+  :global(html[lang="ko"]) .buttonsContainer {
+    gap: 16px;
+  }
+}

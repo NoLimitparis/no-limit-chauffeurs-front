@@ -27,9 +27,10 @@ html[lang="ko"] {
   overflow-wrap: break-word;
   line-break: strict;
 }
-html[lang="ko"] em,
-html[lang="ko"] i {
-  font-style: normal;
+/* Hangul has no italic: browsers only slant the letters, which looks wrong to Korean readers, so the
+   italic titles and quotes of the site are shown upright on Korean pages. */
+html[lang="ko"] * {
+  font-style: normal !important;
 }
 
 /* German, Dutch and Russian pages: long compound words (Flughafentransfer, Luchthaventransfer,
