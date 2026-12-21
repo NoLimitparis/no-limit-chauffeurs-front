@@ -5,6 +5,16 @@
   scroll-behavior: smooth;
 }
 
+/* Chinese pages: Chinese lines may break between any two characters, but never before a
+   closing punctuation mark (，。）) nor after an opening one; italics are not used in Chinese. */
+html[lang="zh-Hans"] {
+  line-break: strict;
+}
+html[lang="zh-Hans"] em,
+html[lang="zh-Hans"] i {
+  font-style: normal;
+}
+
 /* German, Dutch and Russian pages: long compound words (Flughafentransfer, Luchthaventransfer,
    Chauffeursdienst…) are hyphenated instead of overflowing photos, cards and buttons
    (German and Dutch SEO reports). */

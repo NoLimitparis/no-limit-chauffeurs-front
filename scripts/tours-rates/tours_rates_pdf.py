@@ -7,7 +7,7 @@ texts from scripts/tours-rates/strings-<lang>.json; departure cities from messag
 Usage: python3 scripts/tours-rates/tours_rates_pdf.py <repo> <lang>
 Output: public/tours/rates/no-limit-chauffeur-private-tours-rates-<lang>.pdf
 """
-import base64, html, json, re, subprocess, sys, tempfile
+import base64, html, json, os, re, subprocess, sys, tempfile
 from pathlib import Path
 
 repo, lang = Path(sys.argv[1]).resolve(), sys.argv[2]
@@ -61,9 +61,15 @@ def table(section):
     return f'<h2>{esc(s["sections"][section])}</h2><table><thead><tr>{head}</tr></thead><tbody>{rows(section)}</tbody></table>'
 
 km = {"km_min": cents(data["extraKm"][0]), "km_max": cents(data["extraKm"][-1])}
+# Chinese: Noto Sans SC from Fontsource, unpacked in $CJK_FONTS_DIR (default ~/.cache/cjkfonts, see docs/TRADUCTIONS.md);
+# no capitals nor wide letter spacing in Chinese.
+CJK_DIR = Path(os.environ.get("CJK_FONTS_DIR", Path.home() / ".cache/cjkfonts")) / "fontsource-noto-sans-sc/package"
+cjk = ("".join(f'<link rel="stylesheet" href="{(CJK_DIR / w).as_uri()}">' for w in ("200.css", "400.css", "700.css"))
+       + "<style>body { font-family: 'DejaVu Sans', 'Noto Sans SC', sans-serif; } h1, .s, h2, th { letter-spacing: 0.04em !important; }</style>"
+       ) if lang == "zh" else ""
 notes = lambda items: "".join(f"<p><b>{esc(b)}</b> {esc(t.format(**km))}</p>" for b, t in items)
 
-doc = f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><style>
+doc = f"""<!doctype html><html lang="{"zh-Hans" if lang == "zh" else lang}"><head><meta charset="utf-8"><style>
 @page {{ size: A4; margin: 0; }}
 * {{ box-sizing: border-box; }}
 body {{ margin: 0; font-family: "DejaVu Sans", sans-serif; color: #333; font-size: 7.3pt; line-height: 1.33; }}
@@ -94,7 +100,7 @@ td.e {{ font-weight: 700; color: #000; }}
 .notes b {{ color: #000; }}
 footer {{ position: absolute; left: 0; right: 0; bottom: 0; height: 8.5mm; background: #000; color: #ddd; display: flex; align-items: center; justify-content: space-between; padding: 0 10.5mm; font-size: 8.2pt; }}
 footer .g {{ color: #f0b43c; }}
-</style></head><body><div class="page">
+</style>{cjk}</head><body><div class="page">
 <header><img src="data:image/svg+xml;base64,{logo}" alt=""><div class="t"><h1>{esc(s["title"])}</h1><div class="s">{esc(s["subtitle"])}</div></div></header>
 <main><p class="intro">{s["intro"]}</p>{table("dday")}{table("wine")}
 <div class="notes"><div>{notes(s["notes_left"])}</div><div>{notes(s["notes_right"])}</div></div></main>

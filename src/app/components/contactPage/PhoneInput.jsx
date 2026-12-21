@@ -43,6 +43,7 @@ const LOCALE_COUNTRY = {
   de: "DE",
   nl: "NL",
   ru: "RU", // +7: Russia and Kazakhstan, the largest Russian-speaking countries (Russian SEO report).
+  zh: "CN", // +86 (Chinese SEO report, 21/12/2026).
 };
 
 // The country the phone field opens on.
