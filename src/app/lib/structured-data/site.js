@@ -21,7 +21,7 @@ export const BUSINESS = {
   alternateName: "No Limit Chauffeurs",
   description:
     "Luxury private chauffeur service across Europe: airport transfers, hourly chauffeur service, private chauffeur, limousine service and wedding chauffeur with professional drivers and premium vehicles.",
-  telephone: "+33668365418",
+  telephone: "+33783968235",
   email: "contact@nls.cab",
   logo: "/logo.svg",
   priceRange: "€€€",
