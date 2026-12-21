@@ -52,6 +52,8 @@ def group(n):
 def euro(n, suffix=""):
     if lang == "zh":  # Chinese: like the site, "€1,125", "€90/小时"
         return f"€{n:,}{suffix.replace('/h', '/小时')}"
+    if lang == "ko":  # Korean: like the site, "€1,125", "€90/시간"
+        return f"€{n:,}{suffix.replace('/h', '/시간')}"
     if lang == "nl":  # Dutch: "€ 1.125", "€ 90/u" (uur)
         return f"€\u00a0{group(n)}{suffix.replace('/h', '/u')}"
     if lang == "ru":  # Russian: "1 125 €", "90 €/ч" (час)
@@ -62,7 +64,7 @@ def euro(n, suffix=""):
 
 
 def cents(v):
-    if lang == "zh":  # "€2.50"
+    if lang in ("zh", "ko"):  # "€2.50"
         return f"€{v:.2f}"
     t = f"{v:.2f}".replace(".", ",")
     return f"€\u00a0{t}" if lang in ("pt", "nl") else f"{t}\u00a0€"
@@ -153,18 +155,25 @@ footer {{ position: absolute; left: 15mm; right: 15mm; bottom: 6mm; display: fle
 """
 
 
-# Chinese: Noto Sans SC and Noto Serif SC from Fontsource, unpacked in $CJK_FONTS_DIR (default ~/.cache/cjkfonts,
-# see docs/TRADUCTIONS.md); no italics in Chinese.
+# Chinese and Korean: Noto Sans and Noto Serif (SC for zh, KR for ko) from Fontsource, unpacked in $CJK_FONTS_DIR
+# (default ~/.cache/cjkfonts, see docs/TRADUCTIONS.md); no italics. One row per language: Fontsource suffix,
+# font-family suffix, html lang.
+CJK_FONTS = {"zh": ("sc", "SC", "zh-Hans"), "ko": ("kr", "KR", "ko")}
 CJK_DIR = Path(os.environ.get("CJK_FONTS_DIR", Path.home() / ".cache/cjkfonts"))
-CJK = "".join(
-    f'<link rel="stylesheet" href="{(CJK_DIR / pkg / "package" / css).as_uri()}">'
-    for pkg, css in [("fontsource-noto-sans-sc", "300.css"), ("fontsource-noto-sans-sc", "600.css"),
-                     ("fontsource-noto-sans-sc", "700.css"), ("fontsource-noto-serif-sc", "700.css")]
-) + "<style>body { font-family: M, 'Noto Sans SC', sans-serif; } h1, h2 .num { font-family: N, 'Noto Serif SC'; } h2 em { font-style: normal; }</style>" if lang == "zh" else ""
+if lang in CJK_FONTS:
+    sfx, fam, _ = CJK_FONTS[lang]
+    CJK = "".join(
+        f'<link rel="stylesheet" href="{(CJK_DIR / pkg / "package" / css).as_uri()}">'
+        for pkg, css in [(f"fontsource-noto-sans-{sfx}", "300.css"), (f"fontsource-noto-sans-{sfx}", "600.css"),
+                         (f"fontsource-noto-sans-{sfx}", "700.css"), (f"fontsource-noto-serif-{sfx}", "700.css")]
+    ) + (f"<style>body {{ font-family: M, 'Noto Sans {fam}', sans-serif; word-break: keep-all; }} "
+         f"h1, h2 .num {{ font-family: N, 'Noto Serif {fam}'; }} h2 em {{ font-style: normal; }}</style>")
+else:
+    CJK = ""
 
 
 def html_doc(pages, cls=""):
-    html_lang = "zh-Hans" if lang == "zh" else lang
+    html_lang = CJK_FONTS[lang][2] if lang in CJK_FONTS else lang
     return f'<!doctype html><html lang="{html_lang}"><head><meta charset="utf-8"><style>{CSS}</style>{CJK}</head><body class="{cls}">{"".join(pages)}</body></html>'
 
 

@@ -61,15 +61,20 @@ def table(section):
     return f'<h2>{esc(s["sections"][section])}</h2><table><thead><tr>{head}</tr></thead><tbody>{rows(section)}</tbody></table>'
 
 km = {"km_min": cents(data["extraKm"][0]), "km_max": cents(data["extraKm"][-1])}
-# Chinese: Noto Sans SC from Fontsource, unpacked in $CJK_FONTS_DIR (default ~/.cache/cjkfonts, see docs/TRADUCTIONS.md);
-# no capitals nor wide letter spacing in Chinese.
-CJK_DIR = Path(os.environ.get("CJK_FONTS_DIR", Path.home() / ".cache/cjkfonts")) / "fontsource-noto-sans-sc/package"
-cjk = ("".join(f'<link rel="stylesheet" href="{(CJK_DIR / w).as_uri()}">' for w in ("200.css", "400.css", "700.css"))
-       + "<style>body { font-family: 'DejaVu Sans', 'Noto Sans SC', sans-serif; } h1, .s, h2, th { letter-spacing: 0.04em !important; }</style>"
-       ) if lang == "zh" else ""
+# Chinese and Korean: Noto Sans SC / KR from Fontsource, unpacked in $CJK_FONTS_DIR (default ~/.cache/cjkfonts,
+# see docs/TRADUCTIONS.md); no wide letter spacing. One row per language: Fontsource suffix, font-family suffix, html lang.
+CJK_FONTS = {"zh": ("sc", "SC", "zh-Hans"), "ko": ("kr", "KR", "ko")}
+html_lang = CJK_FONTS[lang][2] if lang in CJK_FONTS else lang
+if lang in CJK_FONTS:
+    sfx, fam, _ = CJK_FONTS[lang]
+    CJK_DIR = Path(os.environ.get("CJK_FONTS_DIR", Path.home() / ".cache/cjkfonts")) / f"fontsource-noto-sans-{sfx}/package"
+    cjk = ("".join(f'<link rel="stylesheet" href="{(CJK_DIR / w).as_uri()}">' for w in ("200.css", "400.css", "700.css"))
+           + f"<style>body {{ font-family: 'DejaVu Sans', 'Noto Sans {fam}', sans-serif; word-break: keep-all; }} h1, .s, h2, th {{ letter-spacing: 0.04em !important; }}</style>")
+else:
+    cjk = ""
 notes = lambda items: "".join(f"<p><b>{esc(b)}</b> {esc(t.format(**km))}</p>" for b, t in items)
 
-doc = f"""<!doctype html><html lang="{"zh-Hans" if lang == "zh" else lang}"><head><meta charset="utf-8"><style>
+doc = f"""<!doctype html><html lang="{html_lang}"><head><meta charset="utf-8"><style>
 @page {{ size: A4; margin: 0; }}
 * {{ box-sizing: border-box; }}
 body {{ margin: 0; font-family: "DejaVu Sans", sans-serif; color: #333; font-size: 7.3pt; line-height: 1.33; }}
