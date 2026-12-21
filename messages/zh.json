@@ -331,7 +331,9 @@
       "text": "感谢您的咨询，您的信息已发送。",
       "alt": "信封图标",
       "cta": "关闭"
-    }
+    },
+    "prefill_tour": "{kind, select, wine {葡萄酒之旅} other {私人包车游览}}“{tour}” · {vehicle} · {departure}出发 · {price}（含税）",
+    "prefill_tour_message": "您好，我想预订{departure}出发的{kind, select, wine {私人葡萄酒之旅} other {私人包车游览}}“{tour}”：{vehicle}，价格 {price}（含税）。请与我联系确认，谢谢！"
   },
   "PricingPage": {
     "metatitle": "欧洲包车与机场接送价格 | No Limit Chauffeur",
@@ -3102,7 +3104,9 @@
     "overview_lead": "所有诺曼底登陆线路和酒庄线路的起价，按车计价，含增值税。巴黎出发的线路费用全包（含高速公路通行费）；地区线路每小时含 20 公里。",
     "dl_en": "下载全部线路价格（PDF，英文）",
     "dl_fr": "下载全部线路价格（PDF，法文）",
-    "dl_zh": "下载全部线路价格（PDF，中文）"
+    "dl_zh": "下载全部线路价格（PDF，中文）",
+    "book": "预订",
+    "book_hint": "点击车型，即可按此价格预订该线路。"
   },
   "Common": {
     "request_quote": "获取专属报价"

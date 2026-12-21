@@ -59,5 +59,7 @@
   "text": "感谢您的咨询，您的信息已发送。",
   "alt": "信封图标",
   "cta": "关闭"
- }
+ },
+ "prefill_tour": "{kind, select, wine {葡萄酒之旅} other {私人包车游览}}“{tour}” · {vehicle} · {departure}出发 · {price}（含税）",
+ "prefill_tour_message": "您好，我想预订{departure}出发的{kind, select, wine {私人葡萄酒之旅} other {私人包车游览}}“{tour}”：{vehicle}，价格 {price}（含税）。请与我联系确认，谢谢！"
 }
