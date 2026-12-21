@@ -10,6 +10,10 @@
 html[lang="zh-Hans"] {
   line-break: strict;
 }
+/* Short Chinese button labels (全部拒绝, 获取专属报价…) stay on one line instead of one character per line. */
+html[lang="zh-Hans"] button {
+  word-break: keep-all;
+}
 html[lang="zh-Hans"] em,
 html[lang="zh-Hans"] i {
   font-style: normal;
