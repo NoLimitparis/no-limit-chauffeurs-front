@@ -16,6 +16,15 @@ const nextConfig = {
 
   async redirects() {
     return [
+      // One address for Google: www.nolimitchauffeur.com answered with the same
+      // pages as nolimitchauffeur.com, so Search Console counted both. Permanent
+      // redirect (308) of every www address to the same path without www.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.nolimitchauffeur.com" }],
+        destination: "https://nolimitchauffeur.com/:path*",
+        permanent: true,
+      },
       {
         source: "/:locale/tours",
         destination: "/:locale/tours-in-france",
