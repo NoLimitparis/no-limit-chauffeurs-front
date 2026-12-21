@@ -92,11 +92,20 @@ const FLAGS = {
       <path d="M5.00,2.00 L5.67,4.07 L7.85,4.07 L6.09,5.35 L6.76,7.43 L5.00,6.15 L3.24,7.43 L3.91,5.35 L2.15,4.07 L4.33,4.07 z M9.14,2.51 L9.62,1.97 L9.25,1.34 L9.91,1.63 L10.39,1.08 L10.33,1.80 L11.00,2.09 L10.29,2.25 L10.22,2.97 L9.85,2.35 z M11.01,4.14 L11.66,3.82 L11.56,3.10 L12.07,3.62 L12.72,3.30 L12.38,3.95 L12.88,4.47 L12.17,4.34 L11.83,4.99 L11.73,4.27 z M11.04,6.73 L11.76,6.70 L11.96,6.00 L12.21,6.68 L12.94,6.66 L12.37,7.10 L12.62,7.79 L12.01,7.38 L11.44,7.83 L11.64,7.13 z M9.22,8.38 L9.90,8.63 L10.35,8.06 L10.32,8.79 L11.00,9.05 L10.30,9.24 L10.26,9.96 L9.87,9.36 L9.16,9.55 L9.62,8.98 z" fill="#FFFF00" />
     </svg>
   ),
+  // Korean: flag of South Korea (Taegukgi), Korean SEO report, 21/12/2026.
+  ko: (
+    <svg viewBox="0 0 30 20" aria-hidden="true">
+      <rect width="30" height="20" fill="#FFFFFF" />
+      <circle cx="15" cy="10" r="5" fill="#0047A0" />
+      <path d="M10.84,7.23 A5,5 0 0 1 19.16,12.77 A2.5,2.5 0 0 0 15,10 A2.5,2.5 0 0 1 10.84,7.23 Z" fill="#CD2E3A" />
+      <g fill="#000000"><g transform="translate(7.72 5.15) rotate(-56.31)"><rect x="-2.5" y="-1.665" width="5" height="0.83" /><rect x="-2.5" y="-0.415" width="5" height="0.83" /><rect x="-2.5" y="0.835" width="5" height="0.83" /></g><g transform="translate(22.28 14.85) rotate(-56.31)"><rect x="-2.5" y="-1.665" width="2.29" height="0.83" /><rect x="0.21" y="-1.665" width="2.29" height="0.83" /><rect x="-2.5" y="-0.415" width="2.29" height="0.83" /><rect x="0.21" y="-0.415" width="2.29" height="0.83" /><rect x="-2.5" y="0.835" width="2.29" height="0.83" /><rect x="0.21" y="0.835" width="2.29" height="0.83" /></g><g transform="translate(22.28 5.15) rotate(56.31)"><rect x="-2.5" y="-1.665" width="2.29" height="0.83" /><rect x="0.21" y="-1.665" width="2.29" height="0.83" /><rect x="-2.5" y="-0.415" width="5" height="0.83" /><rect x="-2.5" y="0.835" width="2.29" height="0.83" /><rect x="0.21" y="0.835" width="2.29" height="0.83" /></g><g transform="translate(7.72 14.85) rotate(56.31)"><rect x="-2.5" y="-1.665" width="5" height="0.83" /><rect x="-2.5" y="-0.415" width="2.29" height="0.83" /><rect x="0.21" y="-0.415" width="2.29" height="0.83" /><rect x="-2.5" y="0.835" width="5" height="0.83" /></g></g>
+    </svg>
+  ),
 };
 
 // Nom de chaque langue écrit dans cette langue (convention des sélecteurs).
-const NAMES = { en: "English", "en-in": "English (India)", fr: "Français", it: "Italiano", es: "Español", pt: "Português", de: "Deutsch", nl: "Nederlands", ru: "Русский", zh: "中文" };
-const LABEL = { en: "Choose language", "en-in": "Choose language", fr: "Choisir la langue", it: "Scegli la lingua", es: "Elegir idioma", pt: "Escolher idioma", de: "Sprache wählen", nl: "Taal kiezen", ru: "Выбрать язык", zh: "选择语言" };
+const NAMES = { en: "English", "en-in": "English (India)", fr: "Français", it: "Italiano", es: "Español", pt: "Português", de: "Deutsch", nl: "Nederlands", ru: "Русский", zh: "中文", ko: "한국어" };
+const LABEL = { en: "Choose language", "en-in": "Choose language", fr: "Choisir la langue", it: "Scegli la lingua", es: "Elegir idioma", pt: "Escolher idioma", de: "Sprache wählen", nl: "Taal kiezen", ru: "Выбрать язык", zh: "选择语言", ko: "언어 선택" };
 
 export default function LanguageSwitcher({ variant = "desktop", onNavigate }) {
   const locale = useLocale();

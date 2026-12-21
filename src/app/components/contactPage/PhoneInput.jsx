@@ -44,6 +44,7 @@ const LOCALE_COUNTRY = {
   nl: "NL",
   ru: "RU", // +7: Russia and Kazakhstan, the largest Russian-speaking countries (Russian SEO report).
   zh: "CN", // +86 (Chinese SEO report, 21/12/2026).
+  ko: "KR", // +82 (Korean SEO report, 21/12/2026).
   "en-in": "IN", // +91 (Indian SEO report, 20/12/2026).
 };
 

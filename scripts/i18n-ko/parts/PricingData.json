@@ -1,0 +1,89 @@
+{
+ "names": {
+  "barcelona": "바르셀로나",
+  "bordeaux": "보르도",
+  "cannes": "칸",
+  "courchevel": "쿠르슈벨",
+  "florence": "피렌체",
+  "france": "프랑스",
+  "geneva": "제네바",
+  "gstaad": "그슈타드",
+  "ibiza": "이비자",
+  "italy": "이탈리아",
+  "la-maddalena": "라 마달레나",
+  "lake-como": "코모 호수",
+  "london": "런던",
+  "madrid": "마드리드",
+  "marbella": "마르베야",
+  "megeve": "므제브",
+  "milan": "밀라노",
+  "monaco": "모나코",
+  "paris": "파리",
+  "portofino": "포르토피노",
+  "rome": "로마",
+  "saint-tropez": "생트로페",
+  "sardinia": "사르데냐",
+  "spain": "스페인",
+  "switzerland": "스위스",
+  "united-kingdom": "영국",
+  "zurich": "취리히",
+  "e-class": "E클래스",
+  "v-class": "V클래스",
+  "s-class": "S클래스",
+  "range-rover": "레인지로버",
+  "maybach": "마이바흐"
+ },
+ "routes": {
+  "airport-ibiza-town": "공항 ↔ 이비자 타운",
+  "barajas-airport": "바라하스 공항",
+  "cdg-orly-le-bourget": "샤를드골 / 오를리 / 르부르제",
+  "chambery-airport": "샹베리 공항",
+  "el-prat-airport": "엘프라트 공항",
+  "fiumicino": "피우미치노",
+  "florence-airport": "피렌체 공항",
+  "geneva-airport": "제네바 공항",
+  "genoa-airport": "제노바 공항",
+  "heathrow-london-city-central-london": "히드로 / 런던 시티 ↔ 런던 시내",
+  "malpensa": "말펜사",
+  "malpensa-como": "말펜사 ↔ 코모",
+  "malaga-airport": "말라가 공항",
+  "merignac-saint-jean-station": "메리냐크 공항 / 생장역",
+  "nice-airport": "니스 공항",
+  "olbia-palau-port": "올비아 ↔ 팔라우 항",
+  "olbia-porto-cervo": "올비아 ↔ 포르토 체르보",
+  "toulon-hyeres-airport": "툴롱-이에르 공항",
+  "zurich-airport": "취리히 공항"
+ },
+ "season": {
+  "june-to-september-20": "6월~9월, +20%.",
+  "mid-december-to-march-20": "12월 중순~3월, +20%.",
+  "20-december-to-5-january-and-february-20": "12월 20일~1월 5일 및 2월, +20%."
+ },
+ "events": {
+  "cannes-film-festival-mipim-mipcom-and-cannes-lions": "칸 영화제, MIPIM, MIPCOM, 칸 라이언즈.",
+  "fashion-week-and-design-week": "패션위크와 디자인위크.",
+  "formula-1-grand-prix-and-monaco-yacht-show": "F1 그랑프리와 모나코 요트쇼.",
+  "mobile-world-congress-and-formula-1": "모바일 월드 콩그레스(MWC)와 F1."
+ },
+ "details": {
+  "2-to-3-passengers-2-to-3-suitcases": "승객 2~3명, 수하물 2~3개",
+  "mercedes-2-to-3-passengers-2-to-3-suitcases": "메르세데스 · 승객 2~3명, 수하물 2~3개",
+  "mercedes-2-to-3-passengers-up-to-3-suitcases": "메르세데스 · 승객 2~3명, 수하물 최대 3개",
+  "mercedes-3-to-7-passengers-2-to-6-suitcases": "메르세데스 · 승객 3~7명, 수하물 2~6개"
+ },
+ "vat": {
+  "10": "10%",
+  "20": "20%",
+  "8-1": "8.1%"
+ },
+ "departure": {
+  "paris": "파리",
+  "beaune-or-dijon": "본 또는 디종",
+  "bordeaux": "보르도",
+  "colmar-or-strasbourg": "콜마르 또는 스트라스부르",
+  "lyon": "리옹",
+  "lyon-or-avignon": "리옹 또는 아비뇽",
+  "aix-en-provence-or-avignon": "엑상프로방스 또는 아비뇽",
+  "montpellier": "몽펠리에"
+ }
+}
