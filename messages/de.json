@@ -3138,5 +3138,23 @@
     "vat": "Inkl. {rate} MwSt., Preis pro Fahrzeug, nicht pro Person",
     "cta": "Zu diesem Preis buchen",
     "notes": "Die Kilometer werden zu Beginn und am Ende der Fahrt am Tacho abgelesen. Mehrzeit: 15 Minuten Kulanz, danach Abrechnung je angefangene 30 Minuten zum halben Stundenpreis."
+  },
+  "CityLocal": {
+    "title": "{cityName}: was Ihr Chauffeur kennt",
+    "airport": "Die meisten Gäste landen in <strong>{mainAirport}</strong>: Rechnen Sie mit {airportTime} bis ins Zentrum von {cityName}.",
+    "districts": "Unsere Chauffeure fahren täglich in den wichtigsten Vierteln von {cityName}: {keyDistricts}.",
+    "hotels": "Wir holen Sie ab und bringen Sie zu {keyHotels} und kennen jede Zufahrt.",
+    "season": "Hochsaison: <strong>{highSeason}</strong>. Buchen Sie Ihren Wagen früh.",
+    "tip_title": "Tipp vor Ort:",
+    "routes_title": "Beliebte Fahrten ab {cityName}",
+    "faq_title": "Chauffeur in {cityName}: Ihre Fragen",
+    "service_title": "In {cityName} ganz konkret",
+    "service": {
+      "airport_transfer": "In {cityName} beginnen die meisten Transfers in <strong>{mainAirport}</strong>: Rechnen Sie mit {airportTime} bis ins Zentrum, Ihr Flug wird verfolgt und Ihr Chauffeur wartet in der Ankunftshalle.",
+      "hourly_chauffeur": "Stundenweise in {cityName} fährt Ihr Chauffeur Sie von Adresse zu Adresse in {keyDistricts} und wartet auf Sie, ohne Parkplatzsuche.",
+      "private_chauffeur": "Ihr privater Chauffeur in {cityName} kennt die Zufahrten von {keyHotels} und die schnellsten Wege durch {keyDistricts}.",
+      "luxury_vtc": "Unser Limousinenservice deckt ganz {cityName} ab, von {keyDistricts} bis <strong>{mainAirport}</strong> ({airportTime}).",
+      "wedding_chauffeur": "Für eine Hochzeit in {cityName} planen wir die Zeiten passend zur Hochsaison (<strong>{highSeason}</strong>) und zur Anfahrt zu {keyHotels}."
+    }
   }
 }

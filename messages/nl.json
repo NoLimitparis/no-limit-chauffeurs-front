@@ -3138,5 +3138,23 @@
     "vat": "Incl. {rate} btw, prijs per auto, niet per persoon",
     "cta": "Boeken tegen deze prijs",
     "notes": "De kilometers worden aan het begin en einde van de rit op de kilometerteller afgelezen. Extra tijd: 15 minuten gratis, daarna per begonnen 30 minuten tegen het halve uurtarief."
+  },
+  "CityLocal": {
+    "title": "{cityName}: wat uw chauffeur kent",
+    "airport": "De meeste gasten landen op <strong>{mainAirport}</strong>: reken op {airportTime} tot het centrum van {cityName}.",
+    "districts": "Onze chauffeurs rijden elke dag in de belangrijkste wijken van {cityName}: {keyDistricts}.",
+    "hotels": "Wij halen u op en zetten u af bij {keyHotels}, en kennen elke ingang.",
+    "season": "Hoogseizoen: <strong>{highSeason}</strong>. Reserveer uw auto op tijd.",
+    "tip_title": "Lokale tip:",
+    "routes_title": "Populaire ritten vanuit {cityName}",
+    "faq_title": "Chauffeur in {cityName}: uw vragen",
+    "service_title": "In {cityName}, in de praktijk",
+    "service": {
+      "airport_transfer": "In {cityName} beginnen de meeste transfers op <strong>{mainAirport}</strong>: reken op {airportTime} tot het centrum, met uw vlucht gevolgd en uw chauffeur in de aankomsthal.",
+      "hourly_chauffeur": "Per uur in {cityName} rijdt uw chauffeur u van adres naar adres in {keyDistricts} en wacht op u, zonder parkeerplaats te zoeken.",
+      "private_chauffeur": "Uw privéchauffeur in {cityName} kent de ingangen van {keyHotels} en de snelste routes door {keyDistricts}.",
+      "luxury_vtc": "Onze limousineservice dekt heel {cityName}, van {keyDistricts} tot <strong>{mainAirport}</strong> ({airportTime}).",
+      "wedding_chauffeur": "Voor een bruiloft in {cityName} plannen we de tijden rond het hoogseizoen (<strong>{highSeason}</strong>) en de toegang tot {keyHotels}."
+    }
   }
 }

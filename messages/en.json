@@ -3316,5 +3316,23 @@
     "vat": "VAT {rate} included, price per car, not per person",
     "cta": "Book at this price",
     "notes": "Mileage is read on the odometer at the start and end of the booking. Overtime: 15 minutes free, then charged per 30 minutes started, at half the hourly rate."
+  },
+  "CityLocal": {
+    "title": "{cityName}: what your chauffeur knows",
+    "airport": "Most of our clients arrive at <strong>{mainAirport}</strong>: allow {airportTime} to reach the centre of {cityName}.",
+    "districts": "Our chauffeurs drive every day in {cityName}'s key areas: {keyDistricts}.",
+    "hotels": "We pick up and drop off at {keyHotels}, and know each entrance.",
+    "season": "High season: <strong>{highSeason}</strong>. Book your car early.",
+    "tip_title": "Local tip:",
+    "routes_title": "Popular rides from {cityName}",
+    "faq_title": "Chauffeur in {cityName}: your questions",
+    "service_title": "In {cityName}, in practice",
+    "service": {
+      "airport_transfer": "In {cityName}, most of our transfers start at <strong>{mainAirport}</strong>: allow {airportTime} to the centre, with your flight followed live and your chauffeur waiting in arrivals.",
+      "hourly_chauffeur": "By the hour in {cityName}, your chauffeur takes you from one address to the next across {keyDistricts}, and waits for you with no parking to find.",
+      "private_chauffeur": "Your private chauffeur in {cityName} knows the entrances of {keyHotels} and the quickest routes through {keyDistricts}.",
+      "luxury_vtc": "Our limousine service covers all of {cityName}, from {keyDistricts} to <strong>{mainAirport}</strong> ({airportTime}).",
+      "wedding_chauffeur": "For a wedding in {cityName}, we plan the timing around high season (<strong>{highSeason}</strong>) and the access to {keyHotels}."
+    }
   }
 }

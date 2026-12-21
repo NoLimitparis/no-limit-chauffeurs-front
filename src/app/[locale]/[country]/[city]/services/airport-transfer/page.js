@@ -1,3 +1,4 @@
+import CityServiceLocal from "@/app/components/city-local/CityServiceLocal";
 import { alternatesFor } from "@/app/lib/i18n/alternates";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { cityServiceJsonLd } from "@/app/lib/structured-data/pages/services";
@@ -81,6 +82,7 @@ export default async function AirportTransferCityPage({ params }) {
           title={elements.subHero.title}
           paragraph={elements.subHero.paragraph}
         />
+        <CityServiceLocal city={city} service="airport_transfer" />
         <About
           title={elements.About.title}
           paragraph={elements.About.paragraph}

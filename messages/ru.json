@@ -3138,5 +3138,23 @@
     "vat": "НДС {rate} включён, цена за автомобиль, а не за человека",
     "cta": "Забронировать по этой цене",
     "notes": "Пробег считывается по одометру в начале и в конце заказа. Сверхурочное время: 15 минут бесплатно, далее оплачивается каждые начатые 30 минут по половине почасового тарифа."
+  },
+  "CityLocal": {
+    "title": "{cityName}: что знает ваш водитель",
+    "airport": "Большинство наших клиентов прилетает в <strong>{mainAirport}</strong>: дорога до центра ({cityName}) занимает {airportTime}.",
+    "districts": "Наши водители каждый день работают в главных районах ({cityName}): {keyDistricts}.",
+    "hotels": "Мы встречаем и привозим вас в {keyHotels} и знаем каждый подъезд.",
+    "season": "Высокий сезон: <strong>{highSeason}</strong>. Бронируйте автомобиль заранее.",
+    "tip_title": "Совет:",
+    "routes_title": "Популярные поездки: {cityName}",
+    "faq_title": "Водитель — {cityName}: ваши вопросы",
+    "service_title": "{cityName}: на практике",
+    "service": {
+      "airport_transfer": "Большинство наших трансферов ({cityName}) начинается в <strong>{mainAirport}</strong>: до центра {airportTime}, мы следим за вашим рейсом, водитель ждёт в зоне прилёта.",
+      "hourly_chauffeur": "С почасовой арендой ({cityName}) водитель возит вас по адресам в районах {keyDistricts} и ждёт, без поиска парковки.",
+      "private_chauffeur": "Ваш личный водитель ({cityName}) знает подъезды к {keyHotels} и самые быстрые маршруты через {keyDistricts}.",
+      "luxury_vtc": "Наш сервис премиум-автомобилей работает по всему городу ({cityName}): от {keyDistricts} до <strong>{mainAirport}</strong> ({airportTime}).",
+      "wedding_chauffeur": "Для свадьбы ({cityName}) мы планируем время с учётом высокого сезона (<strong>{highSeason}</strong>) и подъезда к {keyHotels}."
+    }
   }
 }

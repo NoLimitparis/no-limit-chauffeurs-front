@@ -3137,5 +3137,23 @@
     "vat": "IVA {rate} inclusa, prezzo per auto e non a persona",
     "cta": "Prenota a questa tariffa",
     "notes": "I chilometri vengono rilevati dal contachilometri all’inizio e alla fine del servizio. Tempo extra: 15 minuti di tolleranza, poi addebito per ogni mezz’ora iniziata, a metà della tariffa oraria."
+  },
+  "CityLocal": {
+    "title": "{cityName}: quello che il vostro autista conosce",
+    "airport": "La maggior parte dei nostri clienti arriva a <strong>{mainAirport}</strong>: calcolate {airportTime} fino al centro di {cityName}.",
+    "districts": "I nostri autisti guidano ogni giorno nelle zone principali di {cityName}: {keyDistricts}.",
+    "hotels": "Vi prendiamo e vi lasciamo a {keyHotels}, di cui conosciamo ogni ingresso.",
+    "season": "Alta stagione: <strong>{highSeason}</strong>. Prenotate l'auto per tempo.",
+    "tip_title": "Consiglio locale:",
+    "routes_title": "Tragitti frequenti da {cityName}",
+    "faq_title": "Autista a {cityName}: le vostre domande",
+    "service_title": "A {cityName}, in pratica",
+    "service": {
+      "airport_transfer": "A {cityName} la maggior parte dei nostri transfer parte da <strong>{mainAirport}</strong>: calcolate {airportTime} fino al centro, con il volo monitorato e l'autista che vi aspetta agli arrivi.",
+      "hourly_chauffeur": "A ore a {cityName}, l'autista vi porta da un indirizzo all'altro tra {keyDistricts} e vi aspetta, senza cercare parcheggio.",
+      "private_chauffeur": "Il vostro autista privato a {cityName} conosce gli ingressi di {keyHotels} e i percorsi più rapidi tra {keyDistricts}.",
+      "luxury_vtc": "Il nostro servizio NCC di lusso copre tutta {cityName}, da {keyDistricts} fino a <strong>{mainAirport}</strong> ({airportTime}).",
+      "wedding_chauffeur": "Per un matrimonio a {cityName} organizziamo gli orari in base all'alta stagione (<strong>{highSeason}</strong>) e all'accesso a {keyHotels}."
+    }
   }
 }

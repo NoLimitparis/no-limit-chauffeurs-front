@@ -3138,5 +3138,23 @@
     "vat": "含 {rate} 增值税，按车计价，非按人计价",
     "cta": "按此价格预订",
     "notes": "里程以用车开始和结束时的里程表读数为准。超时：15 分钟内免费，之后每开始 30 分钟按半小时价格计费。"
+  },
+  "CityLocal": {
+    "title": "{cityName}：您的司机熟悉的一切",
+    "airport": "大多数客人抵达<strong>{mainAirport}</strong>：到{cityName}市中心约需{airportTime}。",
+    "districts": "我们的司机每天在{cityName}的主要区域服务：{keyDistricts}。",
+    "hotels": "我们在{keyHotels}接送，熟悉每一个入口。",
+    "season": "旺季：<strong>{highSeason}</strong>，请尽早预订。",
+    "tip_title": "本地提示：",
+    "routes_title": "{cityName}常用线路",
+    "faq_title": "{cityName}包车：常见问题",
+    "service_title": "在{cityName}的实际安排",
+    "service": {
+      "airport_transfer": "在{cityName}，大多数接送机从<strong>{mainAirport}</strong>出发：到市中心约{airportTime}，我们实时跟踪航班，司机在到达大厅等候。",
+      "hourly_chauffeur": "在{cityName}按小时包车，司机带您往返{keyDistricts}的各个地址并原地等候，无需找车位。",
+      "private_chauffeur": "您在{cityName}的私人司机熟悉{keyHotels}的入口，以及穿行{keyDistricts}的最快路线。",
+      "luxury_vtc": "我们的豪华专车服务覆盖{cityName}全城，从{keyDistricts}到<strong>{mainAirport}</strong>（{airportTime}）。",
+      "wedding_chauffeur": "在{cityName}举办婚礼时，我们会根据旺季（<strong>{highSeason}</strong>）和{keyHotels}的通行情况安排时间。"
+    }
   }
 }

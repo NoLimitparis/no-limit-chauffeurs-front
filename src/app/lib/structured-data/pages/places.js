@@ -10,6 +10,7 @@ import {
   countryArea,
   url,
   cleanText,
+  faqNode,
 } from "../builders";
 
 // country: the Strapi country, with its cities (populate=*).
@@ -55,7 +56,8 @@ export function countryJsonLd(country) {
 }
 
 // city: the Strapi city, with its country (populate=*).
-export function cityJsonLd(city) {
+// faq: [{ question, answer }] from the city's faq_ville field, when shown on the page.
+export function cityJsonLd(city, faq = []) {
   const countryPath = `/en/${city.country.slug}`;
   const path = `${countryPath}/${city.slug}`;
   const serviceId = `${url(path)}#service`;
@@ -66,6 +68,7 @@ export function cityJsonLd(city) {
       name: cleanText(city.meta_title),
       description: cleanText(city.meta_description),
       mainEntity: serviceId,
+      hasFaq: faq.length > 0,
     }),
     breadcrumbNode(path, [
       { name: city.country.nom_pays, path: countryPath },
@@ -79,5 +82,6 @@ export function cityJsonLd(city) {
       areaServed: cityArea(city),
       offers: cityOffers(city.nom_ville, { pageUrl: url("/en/pricing") }),
     }),
+    faq.length ? faqNode(path, faq) : null,
   );
 }
