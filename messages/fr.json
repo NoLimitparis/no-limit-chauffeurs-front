@@ -274,6 +274,8 @@
     "prefill_title": "Votre tarif :",
     "prefill_hourly": "Chauffeur à l’heure à {city} · {vehicle} · {hours} h · {price} TVA incluse · {km} km inclus",
     "prefill_message": "Bonjour, je souhaite réserver un chauffeur à l’heure à {city} : {vehicle}, pendant {hours} heures, au tarif de {price} TVA incluse ({km} km inclus). Merci de me recontacter pour confirmer. Cordialement,",
+    "prefill_tour": "{kind, select, wine {Circuit œnologique} other {Circuit privé}} « {tour} » · {vehicle} · départ : {departure} · {price} TVA incluse",
+    "prefill_tour_message": "Bonjour, je souhaite réserver le {kind, select, wine {circuit œnologique privé} other {circuit privé}} « {tour} » (départ : {departure}) : {vehicle}, au tarif de {price} TVA incluse. Merci de me recontacter pour confirmer. Cordialement,",
     "metadata": {"title": "Contact et devis chauffeur privé | No Limit Chauffeur", "description": "Demandez votre devis personnalisé pour un chauffeur privé, un transfert aéroport ou une mise à disposition à Paris et en Europe. Réponse rapide par e-mail ou WhatsApp."},
     "title": "Nous contacter",
     "label_firstname": "Nom complet*",
@@ -3094,7 +3096,9 @@
     "extra_km": ", plus les {km} km supplémentaires de l’itinéraire indiqué",
     "overview_lead": "Prix de départ de chaque circuit du Débarquement et circuit œnologique, par véhicule et TVA incluse. Les circuits au départ de Paris sont tout compris, péages inclus ; les circuits régionaux incluent 20 km par heure.",
     "dl_en": "Tarifs des circuits (PDF, anglais)",
-    "dl_fr": "Tarifs des circuits (PDF, français)"
+    "dl_fr": "Tarifs des circuits (PDF, français)",
+    "book": "Réserver",
+    "book_hint": "Cliquez sur un véhicule pour réserver ce circuit à ce tarif."
   },
   "Common": {
     "request_quote": "Demander un devis sur mesure"

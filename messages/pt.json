@@ -274,6 +274,8 @@
     "prefill_title": "Seu preço:",
     "prefill_hourly": "Motorista à disposição em {city} · {vehicle} · {hours} h · {price} IVA incluído · {km} km incluídos",
     "prefill_message": "Olá, gostaria de reservar um motorista à disposição em {city}: {vehicle}, por {hours} horas, pelo preço de {price} com IVA incluído ({km} km incluídos). Vocês poderiam entrar em contato comigo para confirmar? Atenciosamente,",
+    "prefill_tour": "{kind, select, wine {Tour enológico} other {Tour privado}} “{tour}” · {vehicle} · saída de {departure} · {price} IVA incluído",
+    "prefill_tour_message": "Olá, gostaria de reservar o {kind, select, wine {tour enológico privado} other {tour privado}} “{tour}” com saída de {departure}: {vehicle}, pelo preço de {price} com IVA incluído. Vocês poderiam entrar em contato comigo para confirmar? Atenciosamente,",
     "metadata": {
       "title": "Reserve seu motorista – No Limit Chauffeur",
       "description": "Peça seu orçamento de motorista particular em Paris, na Costa Azul, na Itália, na Espanha e em toda a Europa. Resposta rápida por e-mail ou WhatsApp."
@@ -3102,7 +3104,9 @@
     "extra_km": ", mais os {km} km extras do roteiro indicado",
     "overview_lead": "Preços de partida de cada passeio do Dia D e de cada rota dos vinhos, por veículo e com impostos incluídos. Os passeios saindo de Paris são tudo incluído, pedágios inclusive; os passeios regionais incluem 20 km por hora.",
     "dl_en": "Baixar os preços dos passeios (PDF, inglês)",
-    "dl_fr": "Baixar os preços dos passeios (PDF, francês)"
+    "dl_fr": "Baixar os preços dos passeios (PDF, francês)",
+    "book": "Reservar",
+    "book_hint": "Clique em um veículo para reservar este tour por este preço."
   },
   "Common": {
     "request_quote": "Pedir orçamento"

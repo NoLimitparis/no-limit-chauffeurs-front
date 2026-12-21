@@ -16,10 +16,13 @@ import cgv from "@/app/lib/legal/cgv-version.json";
 import { cgvDownloads } from "@/app/lib/legal/cgvDownloads";
 import { hourlyQuote, matchBookingVehicle } from "@/app/lib/pricing/hourly";
 import { label, euroFor } from "@/app/lib/i18n/label";
+import { tourPrices } from "@/app/lib/pricing/tours";
+import { wineTours } from "@/app/lib/tours/destinations";
 
 export default function ContactForm({ vehicles }) {
   const t = useTranslations("ContactPage");
   const td = useTranslations("PricingData");
+  const tt = useTranslations("ToursOverview");
   const locale = useLocale();
   const [cgvFirst, cgvSecond] = cgvDownloads(locale);
   const { setIsOpenPopUp } = usePopUp();
@@ -57,6 +60,7 @@ export default function ContactForm({ vehicles }) {
   // the request is filled in, the price is computed again from the price grid.
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
+    if (params.get("service") === "tour") return prefillTour(params);
     if (params.get("service") !== "hourly") return;
     const quote = hourlyQuote(params.get("city"), params.get("vehicle"), params.get("hours"));
     if (!quote) return;
@@ -75,6 +79,28 @@ export default function ContactForm({ vehicles }) {
     setQuoteSummary(summary);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  // Coming from a price on a France tour page (?service=tour&tour=bordeaux&vehicle=e-class):
+  // the price is read again from the tours price grid, the tour name is the translated card title.
+  function prefillTour(params) {
+    const slug = params.get("tour");
+    const tour = tourPrices(slug);
+    const choice = tour?.prices.find(({ vehicle }) => vehicle.id === params.get("vehicle"));
+    if (!choice) return;
+    const wine = wineTours.some((w) => w.slug === slug);
+    const titleKey = `${wine ? "WineCards" : "DdayCards"}.${slug}.title`;
+    const values = {
+      kind: wine ? "wine" : "dday",
+      tour: tt.has(titleKey) ? tt(titleKey) : tour.name,
+      departure: label(td, "departure", tour.departure),
+      vehicle: label(td, "names", choice.vehicle.name),
+      price: euroFor(locale)(choice.price),
+    };
+    setServiceType("Private chauffeur");
+    setVehicleType(matchBookingVehicle(vehicles, choice.vehicle.id));
+    setDetails(t("prefill_tour_message", values));
+    setQuoteSummary(t("prefill_tour", values));
+  }
 
   const handleSubmit = async (e) => {
     e.preventDefault();

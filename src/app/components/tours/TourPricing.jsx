@@ -4,6 +4,7 @@ import { montserrat300_400_500 as montserrat, notoSerifDisplay400_700 as noto } 
 import { tourPrices, toursRatesDownloads } from "@/app/lib/pricing/tours";
 import { EXTRA_KILOMETRE_RATES } from "@/app/lib/pricing/rates";
 import { label, euroFor, euroCentsFor } from "@/app/lib/i18n/label";
+import { Link } from "@/i18n/nvavigation";
 
 // Price block for one tour page (slug), or the downloads only (no slug) on the tours overview.
 export default function TourPricing({ slug }) {
@@ -28,13 +29,20 @@ export default function TourPricing({ slug }) {
             {t("route", { departure: label(td, "departure", tour.departure), km: tour.km, hours: tour.hours })}
           </p>
           <div className={styles.grid}>
+            {/* Each price opens the contact form, filled in with this tour, vehicle and price. */}
             {tour.prices.map(({ vehicle, price }) => (
-              <div key={vehicle.id} className={styles.card}>
+              <Link
+                key={vehicle.id}
+                className={styles.card}
+                href={{ pathname: "/contact", query: { service: "tour", tour: slug, vehicle: vehicle.id } }}
+              >
                 <span>{label(td, "names", vehicle.name)}</span>
                 <strong>{euro(price)}</strong>
-              </div>
+                <em className={styles.book}>{t("book")}</em>
+              </Link>
             ))}
           </div>
+          <p className={styles.bookHint}>{t("book_hint")}</p>
           <p className={styles.notes}>
             {tour.fixed
               ? t("fixed_notes", { hours: tour.hours, km: tour.km, rates: kmRates })
