@@ -1,0 +1,464 @@
+{
+"city-paris": {
+ "texte_ville": "In Parijs is niet de afstand het probleem, maar het verkeer, de eenrichtingsstraten en het gebrek aan parkeerplaatsen. Op de Avenue Montaigne of de Rue du Faubourg Saint-Honoré kan geen auto langs de stoep wachten: uw chauffeur zet u voor de deur af, rijdt een blokje om en is terug zodra u belt.\n\nOnze chauffeurs rijden elke dag in Parijs, van de paleishotels in de Gouden Driehoek tot Saint-Germain-des-Prés en de Marais. Ze houden rekening met afsluitingen tijdens de Fashion Week, beurzen en officiële bezoeken, zodat een dag vol afspraken op schema blijft.",
+ "aeroport_principal": "Parijs-Charles de Gaulle",
+ "temps_aeroport": "ongeveer 50 minuten",
+ "quartiers_cles": "Gouden Driehoek (Champs-Élysées, Avenue Montaigne), Place Vendôme, Saint-Germain-des-Prés, de Marais, Trocadéro",
+ "hotels_cles": "Ritz Paris, Four Seasons Hotel George V, Hôtel Plaza Athénée, Le Bristol, Cheval Blanc Paris",
+ "saison_forte": "april tot oktober, en de Fashion Weeks",
+ "conseil_local": "Tussen 17 en 20 uur staan de ringweg en de A1 naar Charles de Gaulle vaak vast: vertrek voor een avondvlucht vóór 16 uur uit Parijs.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Charles de Gaulle ↔ centrum van Parijs", "duree": "ca. 50 min"},
+  {"trajet": "Luchthaven Orly ↔ centrum van Parijs", "duree": "ca. 35 min"},
+  {"trajet": "Parijs ↔ Paleis van Versailles", "duree": "ca. 45 min"},
+  {"trajet": "Parijs ↔ Giverny", "duree": "ca. 1 u 15"},
+  {"trajet": "Parijs ↔ Reims (Champagne)", "duree": "ca. 1 u 45"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van luchthaven Charles de Gaulle naar het centrum van Parijs?", "answer": "Ongeveer 50 minuten bij normaal verkeer, tot 1 u 30 in de spits. Uw chauffeur volgt uw vlucht en wacht in de aankomsthal met een naambord."},
+  {"question": "Kan mijn chauffeur wachten terwijl ik op de Avenue Montaigne winkel?", "answer": "Ja. Met een boeking per uur zet uw chauffeur u bij elke boetiek af, blijft in de buurt en haalt u op zodra u belt of een bericht stuurt."},
+  {"question": "Rijdt u ook dagtochten buiten Parijs?", "answer": "Ja: Versailles, Giverny, de champagnehuizen in Reims en Épernay, de kastelen van de Loire of Normandië. De chauffeur blijft de hele dag bij u."}
+ ]
+},
+"city-monaco": {
+ "texte_ville": "Monaco is klein, maar de straten zijn steil, vaak eenrichting en regelmatig afgesloten voor evenementen. Onze chauffeurs kennen het vorstendom uit het hoofd: de oprit van het Hôtel de Paris aan de Place du Casino, de hotelingangen, de parkeergarages van Port Hercule en de snelste weg naar Larvotto.\n\nVoor een dag met afspraken, shoppen in de Carré d'Or of een avond in het Casino blijft een chauffeur per uur de hele tijd met de auto bij u. Voor een jacht in Port Hercule of Fontvieille geeft u ons de ligplaats door: we rijden u zo dicht mogelijk.",
+ "aeroport_principal": "Nice Côte d'Azur",
+ "temps_aeroport": "ongeveer 40 minuten",
+ "quartiers_cles": "Monte-Carlo, Carré d'Or, Port Hercule, Larvotto, Fontvieille",
+ "hotels_cles": "Hôtel de Paris Monte-Carlo, Hôtel Hermitage, Fairmont Monte Carlo, Monte-Carlo Bay",
+ "saison_forte": "mei tot september (Grand Prix in mei, Yacht Show in september)",
+ "conseil_local": "Tijdens de Grand Prix-week zijn veel wegen afgesloten: we plannen de route en de afzetpunten vooraf.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Nice ↔ Monaco", "duree": "ca. 40 min"},
+  {"trajet": "Monaco ↔ Cannes", "duree": "ca. 1 u"},
+  {"trajet": "Monaco ↔ Saint-Tropez", "duree": "ca. 2 u 15"},
+  {"trajet": "Monaco ↔ Èze-Village", "duree": "ca. 20 min"},
+  {"trajet": "Monaco ↔ Sanremo (Italië)", "duree": "ca. 45 min"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van luchthaven Nice naar Monaco?", "answer": "Ongeveer 40 minuten bij normaal verkeer, tot een uur in de spits of tijdens evenementen. Uw chauffeur volgt uw vlucht: een vertraging kost u niets."},
+  {"question": "Kunt u ons rijden tijdens de Grand Prix van Monaco?", "answer": "Ja. Die week zijn veel wegen afgesloten, dus plannen we de route en de afzetpunten vooraf. Boek zo vroeg mogelijk: de vraag is erg groot."},
+  {"question": "Kan ik in Monaco een chauffeur per uur boeken?", "answer": "Ja. Stuur ons de datum, het begintijdstip en het aantal uren via het contactformulier of WhatsApp; de chauffeur staat bij elke stop tot uw beschikking."}
+ ]
+},
+"city-cannes": {
+ "texte_ville": "In Cannes draait alles om de Croisette, die tijdens het Filmfestival en de grote beurzen afgesloten of traag is. Onze chauffeurs kennen de parallelle straten, de hotelingangen aan de strandkant en de officiële afzetpunten bij het Palais des Festivals.\n\nVanuit Cannes ligt de hele Côte d'Azur dichtbij: Antibes en Cap d'Antibes, Grasse en zijn parfumhuizen, Monaco of Saint-Tropez voor een dag. Privéjets landen op de luchthaven Cannes-Mandelieu, tien minuten van het centrum, waar uw chauffeur wacht bij de terminal voor zakenluchtvaart.",
+ "aeroport_principal": "Nice Côte d'Azur",
+ "temps_aeroport": "ongeveer 45 minuten",
+ "quartiers_cles": "Croisette, Le Suquet, Palm Beach, La Californie, Rue d'Antibes",
+ "hotels_cles": "Carlton Cannes, Hôtel Martinez, Hôtel Barrière Le Majestic, Hôtel du Cap-Eden-Roc (Antibes)",
+ "saison_forte": "mei tot september (Filmfestival in mei)",
+ "conseil_local": "Tijdens het Festival wordt de toegang tot de Croisette gecontroleerd: geef ons de gegevens van uw badge of uitnodiging, zodat we het juiste afzetpunt plannen.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Nice ↔ Cannes", "duree": "ca. 45 min"},
+  {"trajet": "Cannes ↔ Cap d'Antibes", "duree": "ca. 25 min"},
+  {"trajet": "Cannes ↔ Grasse", "duree": "ca. 30 min"},
+  {"trajet": "Cannes ↔ Monaco", "duree": "ca. 1 u"},
+  {"trajet": "Cannes ↔ Saint-Tropez", "duree": "ca. 1 u 30"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van luchthaven Nice naar Cannes?", "answer": "Ongeveer 45 minuten via de snelweg, langer in juli, augustus en tijdens het Festival. Uw chauffeur volgt uw vlucht en wacht in de aankomsthal."},
+  {"question": "Kunt u ons ophalen bij een privéjet in Cannes-Mandelieu?", "answer": "Ja. Stuur ons de registratie of de handling-agent en de aankomsttijd: uw chauffeur wacht bij de terminal voor zakenluchtvaart."},
+  {"question": "Levert u auto's tijdens het Filmfestival van Cannes?", "answer": "Ja, per uur of voor het hele Festival. Boek vroeg: de festivalweken zijn de drukste periode van het jaar in Cannes."}
+ ]
+},
+"city-saint-tropez": {
+ "texte_ville": "Saint-Tropez heeft maar één toegangsweg, en in juli en augustus loopt die snel vol. Onze chauffeurs vertrekken vroeg, kennen de binnenwegen via Gassin en Ramatuelle en zetten u zo dicht mogelijk bij de Oude Haven af, die op drukke momenten autovrij is.\n\nUw chauffeur brengt u van uw villa of hotel naar de beachclubs van Pampelonne, naar de lunch, 's avonds naar de haven en 's nachts weer terug. Voor een uitstapje liggen de dorpen Ramatuelle en Gassin of een wijndomein van de Côtes de Provence vlakbij.",
+ "aeroport_principal": "Nice Côte d'Azur",
+ "temps_aeroport": "ongeveer 1 u 45",
+ "quartiers_cles": "Oude Haven, Place des Lices, strand van Pampelonne, Ramatuelle, Les Parcs de Saint-Tropez",
+ "hotels_cles": "Cheval Blanc St-Tropez, Hôtel Byblos, La Réserve Ramatuelle, Airelles Château de la Messardière",
+ "saison_forte": "juni tot september (Les Voiles eind september, begin oktober)",
+ "conseil_local": "Kom in juli en augustus vóór 10 uur of na 19 uur aan: daartussen staat de weg van La Foux naar Saint-Tropez vast.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Nice ↔ Saint-Tropez", "duree": "ca. 1 u 45"},
+  {"trajet": "Luchthaven Toulon-Hyères ↔ Saint-Tropez", "duree": "ca. 1 u 15"},
+  {"trajet": "Saint-Tropez ↔ beachclubs van Pampelonne", "duree": "ca. 15 min"},
+  {"trajet": "Saint-Tropez ↔ Cannes", "duree": "ca. 1 u 30"},
+  {"trajet": "Saint-Tropez ↔ Monaco", "duree": "ca. 2 u 15"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van luchthaven Nice naar Saint-Tropez?", "answer": "Ongeveer 1 u 45 buiten het seizoen, en tot 3 uur op een zaterdag in augustus. Luchthaven Toulon-Hyères ligt dichterbij, op ongeveer 1 u 15."},
+  {"question": "Kan mijn chauffeur ons naar de beachclubs van Pampelonne brengen?", "answer": "Ja. Hij zet u af bij de ingang van de club, wacht of komt terug op het tijdstip dat u kiest en brengt u daarna naar het diner."},
+  {"question": "Kan ik in Saint-Tropez een chauffeur per uur boeken?", "answer": "Ja, voor een paar uur of de hele dag. In de zomer is dat de makkelijkste manier om zonder parkeerplaats te zoeken tussen haven, stranden en dorpen te pendelen."}
+ ]
+},
+"city-bordeaux": {
+ "texte_ville": "Bordeaux is de stad van de wijn, en de meeste van onze gasten komen voor de wijngaarden. Uw chauffeur brengt u vanuit de stad naar de châteaux van de Médoc, Saint-Émilion of Pessac-Léognan, wacht bij elke proeverij en rijdt u terug: niemand in de auto hoeft zijn glazen te tellen.\n\nIn de stad kennen onze chauffeurs de Gouden Driehoek, de Chartrons en de kades, waar verkeer en tram het parkeren lastig maken. Ze halen u op van de luchthaven Mérignac of het station Saint-Jean, met de TGV ongeveer twee uur van Parijs.",
+ "aeroport_principal": "Bordeaux-Mérignac",
+ "temps_aeroport": "ongeveer 30 minuten",
+ "quartiers_cles": "Gouden Driehoek, Place de la Bourse, Chartrons, Saint-Pierre, station Saint-Jean",
+ "hotels_cles": "InterContinental Bordeaux – Le Grand Hôtel, Les Sources de Caudalie, Château Cordeillan-Bages, Hôtel de Pavie (Saint-Émilion)",
+ "saison_forte": "april tot oktober (wijnoogst in september en oktober)",
+ "conseil_local": "De meeste châteaux ontvangen alleen op afspraak: boek eerst uw proeverijen, wij plannen de route en de tijden ertussen.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Bordeaux-Mérignac ↔ centrum", "duree": "ca. 30 min"},
+  {"trajet": "Bordeaux ↔ Saint-Émilion", "duree": "ca. 45 min"},
+  {"trajet": "Bordeaux ↔ Margaux", "duree": "ca. 45 min"},
+  {"trajet": "Bordeaux ↔ Pauillac", "duree": "ca. 1 u"},
+  {"trajet": "Bordeaux ↔ Arcachon", "duree": "ca. 1 u"}
+ ],
+ "faq_ville": [
+  {"question": "Kan een chauffeur ons een dag lang naar wijnproeverijen rond Bordeaux rijden?", "answer": "Ja. Boek de châteaux die u wilt bezoeken en stuur ons het programma: uw chauffeur rijdt u van het ene naar het andere en wacht bij elk bezoek."},
+  {"question": "Hoe lang duurt de rit van Bordeaux naar Saint-Émilion?", "answer": "Ongeveer 45 minuten. De Médoc-châteaux in Margaux en Pauillac liggen op 45 minuten tot een uur."},
+  {"question": "Haalt u ons op van station Saint-Jean?", "answer": "Ja. Geef ons het treinnummer: uw chauffeur volgt de aankomsttijd en wacht bij de uitgang van de perrons."}
+ ]
+},
+"city-courchevel": {
+ "texte_ville": "Courchevel bereikt u via een bergweg die vanaf Moûtiers omhoog klimt, met sneeuw, ijzel en lange files op winterse zaterdagen. Onze auto's hebben winterbanden en sneeuwkettingen, en onze chauffeurs rijden deze weg het hele seizoen.\n\nIn het skioord zet uw chauffeur u af voor uw chalet of hotel in Courchevel 1850, Moriond of Le Praz, brengt u naar het diner en 's nachts terug, als de wegen bevroren zijn. Voor een dag in Méribel, Val d'Isère of Megève wacht hij op u.",
+ "aeroport_principal": "Genève",
+ "temps_aeroport": "ongeveer 2 u 30 (langer op winterse zaterdagen)",
+ "quartiers_cles": "Courchevel 1850, Jardin Alpin, Courchevel Moriond, Courchevel Village, Le Praz",
+ "hotels_cles": "Cheval Blanc Courchevel, Les Airelles, L'Apogée Courchevel, Le K2 Palace",
+ "saison_forte": "half december tot half april (kerst, oud en nieuw en de voorjaarsvakantie)",
+ "conseil_local": "Op winterse zaterdagen is de klim vanaf Moûtiers tussen 10 en 16 uur overvol: we raden aan vroeg in de ochtend of 's avonds aan te komen.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Genève ↔ Courchevel", "duree": "ca. 2 u 30"},
+  {"trajet": "Luchthaven Lyon ↔ Courchevel", "duree": "ca. 2 u 30"},
+  {"trajet": "Station Moûtiers ↔ Courchevel", "duree": "ca. 30 min"},
+  {"trajet": "Courchevel ↔ Méribel", "duree": "ca. 40 min"},
+  {"trajet": "Courchevel ↔ Val d'Isère", "duree": "ca. 1 u 30"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van luchthaven Genève naar Courchevel?", "answer": "Ongeveer 2 u 30, en tot 4 uur op een drukke winterse zaterdag. Uw chauffeur volgt uw vlucht en rijdt een auto die is uitgerust voor sneeuw."},
+  {"question": "Haalt u ons op van station Moûtiers?", "answer": "Ja. De TGV en de Eurostar-skitreinen stoppen in Moûtiers, ongeveer 30 minuten van Courchevel; uw chauffeur wacht bij de uitgang van het station."},
+  {"question": "Kan ik tijdens mijn verblijf in Courchevel een chauffeur houden?", "answer": "Ja, per uur of per dag: voor diners, uitstapjes naar andere skioorden en elke rit vanaf het chalet."}
+ ]
+},
+"city-megeve": {
+ "texte_ville": "Megève is een dorp van chalets verspreid over de hellingen, met smalle wegen naar de Mont d'Arbois en Rochebrune. Onze chauffeurs kennen de opritten van de chalets en rijden de hele winter auto's die zijn uitgerust voor sneeuw.\n\nLuchthaven Genève ligt op slechts ongeveer 1 u 15, wat Megève tot een makkelijk weekend maakt. In de zomer zijn er golf, wandelingen en festivals, en de chauffeur kan u een dag naar Chamonix, Annecy of het Meer van Genève brengen.",
+ "aeroport_principal": "Genève",
+ "temps_aeroport": "ongeveer 1 u 15",
+ "quartiers_cles": "dorpscentrum, Mont d'Arbois, Rochebrune, Le Jaillet, Demi-Quartier",
+ "hotels_cles": "Four Seasons Hotel Megève, Les Fermes de Marie, Le Chalet du Mont d'Arbois, L'Alpaga",
+ "saison_forte": "december tot maart, en juli en augustus",
+ "conseil_local": "Sommige chalets boven het dorp hebben zeer steile privéopritten: stuur ons het exacte adres, zodat we met de juiste auto komen.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Genève ↔ Megève", "duree": "ca. 1 u 15"},
+  {"trajet": "Megève ↔ Chamonix", "duree": "ca. 40 min"},
+  {"trajet": "Megève ↔ Annecy", "duree": "ca. 1 u"},
+  {"trajet": "Station Sallanches ↔ Megève", "duree": "ca. 20 min"},
+  {"trajet": "Megève ↔ Courchevel", "duree": "ca. 2 u"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van luchthaven Genève naar Megève?", "answer": "Ongeveer 1 u 15, langer op winterse zaterdagen. Uw chauffeur volgt uw vlucht en rijdt een auto die is uitgerust voor sneeuw."},
+  {"question": "Kunt u ons een dag naar Chamonix rijden?", "answer": "Ja. Chamonix ligt ongeveer 40 minuten van Megève; de chauffeur wacht en rijdt u 's avonds terug."},
+  {"question": "Heeft u ook in de zomer chauffeurs in Megève?", "answer": "Ja. De zomer is het tweede seizoen van Megève, met golf, wandelen en evenementen, en het Meer van Annecy en het Meer van Genève liggen dichtbij."}
+ ]
+},
+"city-geneva": {
+ "texte_ville": "Genève is tegelijk een zakenstad en een diplomatieke stad: banken aan de Rue du Rhône, internationale organisaties in de wijk van de Naties, showrooms van horlogemakers. Onze chauffeurs kennen de beveiligde toegangen van de VN en de hotels aan de kades, en houden het tempo van een dag vol afspraken bij.\n\nDe luchthaven ligt op slechts 15 minuten van het centrum, en een deel ervan opent naar Frankrijk: het is de poort naar de Alpen. Vanuit Genève rijdt uw chauffeur u naar Lausanne, Montreux, Gstaad, Chamonix, Megève of Courchevel.",
+ "aeroport_principal": "Genève",
+ "temps_aeroport": "ongeveer 15 minuten",
+ "quartiers_cles": "Rue du Rhône, oude binnenstad, Quai du Mont-Blanc, Eaux-Vives, wijk van de Naties",
+ "hotels_cles": "Hôtel Beau-Rivage, Four Seasons Hôtel des Bergues, Mandarin Oriental Geneva, La Réserve Genève",
+ "saison_forte": "het hele jaar, vooral in het voorjaar (Watches and Wonders) en in de zomer",
+ "conseil_local": "In de spits zijn de Mont-Blancbrug en de kades traag: plan tussen 7.30 en 9 uur extra tijd in om de stad door te steken.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Genève ↔ centrum", "duree": "ca. 15 min"},
+  {"trajet": "Genève ↔ Lausanne", "duree": "ca. 50 min"},
+  {"trajet": "Genève ↔ Montreux", "duree": "ca. 1 u"},
+  {"trajet": "Genève ↔ Chamonix", "duree": "ca. 1 u 15"},
+  {"trajet": "Genève ↔ Gstaad", "duree": "ca. 2 u 15"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van luchthaven Genève naar het centrum?", "answer": "Ongeveer 15 minuten buiten de spits. Uw chauffeur volgt uw vlucht en wacht in de aankomsthal met een naambord."},
+  {"question": "Kunt u ons vanuit Genève naar de skioorden rijden?", "answer": "Ja: Megève (1 u 15), Chamonix (1 u 15), Verbier (2 u), Gstaad (2 u 15) en Courchevel (2 u 30), in auto's die zijn uitgerust voor sneeuw."},
+  {"question": "Kan ik in Genève een chauffeur per uur boeken voor afspraken?", "answer": "Ja. De chauffeur rijdt u van afspraak naar afspraak, wacht in de buurt en past zich aan wijzigingen in uw programma aan."}
+ ]
+},
+"city-gstaad": {
+ "texte_ville": "Gstaad is een bergdorp waarvan de hoofdstraat, de Promenade, autovrij is. Onze chauffeurs zetten u aan beide uiteinden af, kennen de chaletwegen van Saanen, Schönried en Rougemont en rijden auto's die zijn uitgerust voor sneeuw.\n\nPrivéjets landen op het vliegveld van Saanen, op een paar minuten van Gstaad, en Genève ligt op ongeveer 2 u 15. In de zomer zijn er het tennistoernooi Swiss Open en het Menuhin Festival, en het Meer van Genève ligt op een uur rijden.",
+ "aeroport_principal": "Genève",
+ "temps_aeroport": "ongeveer 2 u 15",
+ "quartiers_cles": "Promenade, Oberbort, Saanen, Schönried, Rougemont",
+ "hotels_cles": "Gstaad Palace, The Alpina Gstaad, Le Grand Bellevue, Ultima Gstaad",
+ "saison_forte": "december tot maart, en juli en augustus",
+ "conseil_local": "De Promenade is voetgangersgebied: voor een winkel of restaurant zet uw chauffeur u af bij het dichtstbijzijnde uiteinde en wacht ernaast.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Genève ↔ Gstaad", "duree": "ca. 2 u 15"},
+  {"trajet": "Vliegveld Saanen ↔ Gstaad", "duree": "ca. 10 min"},
+  {"trajet": "Gstaad ↔ Montreux", "duree": "ca. 1 u"},
+  {"trajet": "Gstaad ↔ Zürich", "duree": "ca. 2 u 45"},
+  {"trajet": "Gstaad ↔ Verbier", "duree": "ca. 2 u"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van luchthaven Genève naar Gstaad?", "answer": "Ongeveer 2 u 15 via het Meer van Genève en de Col des Mosses, langer bij sneeuw."},
+  {"question": "Kunt u een privéjet ontvangen in Saanen?", "answer": "Ja. Stuur ons de aankomsttijd en de operator: de chauffeur wacht op het vliegveld, ongeveer 10 minuten van Gstaad."},
+  {"question": "Heeft u in de zomer chauffeurs in Gstaad?", "answer": "Ja. In de zomer zijn er de Swiss Open in juli en het Menuhin Festival, en het Meer van Genève ligt op ongeveer een uur."}
+ ]
+},
+"zurich": {
+ "texte_ville": "Zürich is een financiële stad waar de dagen vol zitten met afspraken tussen de Paradeplatz, de Bahnhofstrasse en de Seefeld. Trams hebben voorrang en een groot deel van de Bahnhofstrasse is autovrij: onze chauffeurs weten waar ze kunnen stoppen en houden zich aan uw schema.\n\nDe luchthaven ligt op ongeveer 20 minuten van het centrum. Vanuit Zürich rijdt uw chauffeur u ook naar Luzern, naar St. Moritz of in januari naar Davos voor het World Economic Forum.",
+ "aeroport_principal": "Zürich",
+ "temps_aeroport": "ongeveer 20 minuten",
+ "quartiers_cles": "Paradeplatz, Bahnhofstrasse, oude binnenstad, Seefeld, Zürichberg",
+ "hotels_cles": "Baur au Lac, The Dolder Grand, Widder Hotel, Park Hyatt Zurich",
+ "saison_forte": "het hele jaar, vooral in januari (WEF in Davos) en in de zomer",
+ "conseil_local": "De Bahnhofstrasse is voorbehouden aan trams en voetgangers: uw chauffeur zet u af in de dichtstbijzijnde zijstraat en wacht daar.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Zürich ↔ centrum", "duree": "ca. 20 min"},
+  {"trajet": "Zürich ↔ Luzern", "duree": "ca. 50 min"},
+  {"trajet": "Zürich ↔ Bazel", "duree": "ca. 1 u"},
+  {"trajet": "Zürich ↔ Davos", "duree": "ca. 2 u"},
+  {"trajet": "Zürich ↔ St. Moritz", "duree": "ca. 3 u"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van luchthaven Zürich naar het centrum?", "answer": "Ongeveer 20 minuten buiten de spits. Uw chauffeur volgt uw vlucht en wacht in de aankomsthal."},
+  {"question": "Kunt u ons naar Davos rijden voor het World Economic Forum?", "answer": "Ja. Davos ligt ongeveer 2 uur van Zürich; boek vroeg, want tijdens de forumweek in januari zijn auto's zeer gewild."},
+  {"question": "Kan ik in Zürich een chauffeur per uur boeken?", "answer": "Ja. De chauffeur rijdt u van afspraak naar afspraak en wacht ertussen in de buurt."}
+ ]
+},
+"city-london": {
+ "texte_ville": "Londen is een grote stad waar de rit van de ene wijk naar de andere langer kan duren dan verwacht. Onze chauffeurs kennen Mayfair, Knightsbridge en de City, de hotelingangen en de zijstraten die de drukste wegen vermijden, en regelen voor u de congestieheffing.\n\nLonden heeft meerdere luchthavens: Heathrow, Gatwick, London City en Farnborough voor privéjets. Uw chauffeur ontvangt u op elk daarvan. Vanuit Londen zijn dagtochten makkelijk: Windsor, Oxford, de Cotswolds, of Ascot en Wimbledon in juni en juli.",
+ "aeroport_principal": "Londen-Heathrow",
+ "temps_aeroport": "ongeveer 1 uur",
+ "quartiers_cles": "Mayfair, Knightsbridge, Belgravia, Chelsea, de City",
+ "hotels_cles": "The Dorchester, Claridge's, The Savoy, The Connaught, The Lanesborough",
+ "saison_forte": "mei tot september (Chelsea Flower Show, Royal Ascot, Wimbledon)",
+ "conseil_local": "Heathrow heeft vier passagiersterminals die ver uit elkaar liggen: stuur ons uw vluchtnummer, zodat uw chauffeur bij de juiste wacht.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Heathrow ↔ Mayfair", "duree": "ca. 1 u"},
+  {"trajet": "Luchthaven Gatwick ↔ centrum van Londen", "duree": "ca. 1 u 15"},
+  {"trajet": "Londen ↔ Windsor", "duree": "ca. 1 u"},
+  {"trajet": "Londen ↔ Oxford", "duree": "ca. 1 u 45"},
+  {"trajet": "Londen ↔ de Cotswolds", "duree": "ca. 2 u"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van Heathrow naar het centrum van Londen?", "answer": "Ongeveer 1 uur tot Mayfair of Knightsbridge, langer in de spits. Uw chauffeur volgt uw vlucht en wacht in de aankomsthal."},
+  {"question": "Kunt u ons naar Wimbledon of Royal Ascot rijden?", "answer": "Ja. We plannen de afzet- en ophaalpunten vooraf, want het verkeer rond deze evenementen is druk."},
+  {"question": "Ontvangt u privéjets in Farnborough of Biggin Hill?", "answer": "Ja. Stuur ons de aankomsttijd en de operator: de chauffeur wacht bij de terminal voor zakenluchtvaart."}
+ ]
+},
+"city-milan": {
+ "texte_ville": "Milaan is de stad van mode, design en zaken. Onze chauffeurs kennen het Quadrilatero della Moda, Brera en Porta Nuova, en houden rekening met de afsluitingen tijdens de Fashion Week en de Salone del Mobile, als de stad het drukst is.\n\nMilaan heeft twee grote luchthavens: Malpensa, ongeveer 50 minuten van het centrum, en Linate, ongeveer 20 minuten. Vanuit Milaan rijdt de chauffeur u naar het Comomeer, het circuit van Monza of de outlet van Serravalle, en tot St. Moritz of Portofino.",
+ "aeroport_principal": "Milaan-Malpensa",
+ "temps_aeroport": "ongeveer 50 minuten",
+ "quartiers_cles": "Quadrilatero della Moda (Via Montenapoleone, Via della Spiga), Brera, Duomo, Porta Nuova, CityLife",
+ "hotels_cles": "Four Seasons Hotel Milano, Bulgari Hotel Milano, Armani Hotel Milano, Park Hyatt Milano",
+ "saison_forte": "februari en september (Fashion Weeks), april (Salone del Mobile)",
+ "conseil_local": "Het centrum is een zone met beperkt verkeer (Area C): wij regelen de toegang, zodat u voor de deur van uw hotel of showroom wordt afgezet.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Malpensa ↔ centrum van Milaan", "duree": "ca. 50 min"},
+  {"trajet": "Luchthaven Linate ↔ centrum van Milaan", "duree": "ca. 20 min"},
+  {"trajet": "Milaan ↔ Comomeer", "duree": "ca. 1 u"},
+  {"trajet": "Milaan ↔ Monza", "duree": "ca. 30 min"},
+  {"trajet": "Milaan ↔ outlet Serravalle", "duree": "ca. 1 u 15"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van luchthaven Malpensa naar het centrum van Milaan?", "answer": "Ongeveer 50 minuten, langer in de spits. Vanaf Linate rekent u op ongeveer 20 minuten."},
+  {"question": "Heeft u chauffeurs tijdens de Milaanse Fashion Week?", "answer": "Ja, per uur of voor de hele week, tussen shows, showrooms en diners. Boek vroeg: het is de drukste periode van het jaar."},
+  {"question": "Kunt u ons een dag van Milaan naar het Comomeer rijden?", "answer": "Ja. Het Comomeer ligt op ongeveer een uur; de chauffeur wacht en rijdt u 's avonds terug."}
+ ]
+},
+"city-rome": {
+ "texte_ville": "Het historische centrum van Rome is een zone met beperkt verkeer (ZTL), met smalle straten en veel autovrije pleinen. Onze chauffeurs weten waar auto's mogen stoppen bij de Spaanse Trappen, het Pantheon of de Via Veneto, en zetten u zo dichtbij af als de regels toestaan.\n\nUw chauffeur ontvangt u op de luchthaven Fiumicino of Ciampino, of in de cruisehaven van Civitavecchia. Vanuit Rome zijn uitstapjes makkelijk: Tivoli en zijn villa's, de Castelli Romani en verder weg Napels en de Amalfikust.",
+ "aeroport_principal": "Rome-Fiumicino",
+ "temps_aeroport": "ongeveer 45 minuten",
+ "quartiers_cles": "Spaanse Trappen en Via Condotti, Via Veneto, Pantheon, Trastevere, Prati en Vaticaan",
+ "hotels_cles": "Hotel Hassler Roma, Hotel de Russie, Hotel Eden, Bulgari Hotel Roma",
+ "saison_forte": "april tot juni, en september en oktober",
+ "conseil_local": "Autovrije pleinen zoals de Piazza Navona zijn afgesloten voor auto's: uw chauffeur zet u af in de dichtstbijzijnde toegestane straat.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Fiumicino ↔ centrum van Rome", "duree": "ca. 45 min"},
+  {"trajet": "Luchthaven Ciampino ↔ centrum van Rome", "duree": "ca. 35 min"},
+  {"trajet": "Haven van Civitavecchia ↔ Rome", "duree": "ca. 1 u 15"},
+  {"trajet": "Rome ↔ Tivoli", "duree": "ca. 45 min"},
+  {"trajet": "Rome ↔ Napels", "duree": "ca. 2 u 30"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van luchthaven Fiumicino naar het centrum van Rome?", "answer": "Ongeveer 45 minuten, langer in de spits. Uw chauffeur volgt uw vlucht en wacht in de aankomsthal."},
+  {"question": "Kunt u ons ophalen van een cruiseschip in Civitavecchia?", "answer": "Ja. Civitavecchia ligt ongeveer 1 u 15 van Rome; uw chauffeur wacht bij de cruiseterminal en kan u Rome laten zien voor het hotel of de vlucht."},
+  {"question": "Mag een auto het historische centrum van Rome in?", "answer": "Slechts gedeeltelijk: het centrum is een zone met beperkt verkeer. We zetten u af op het dichtstbijzijnde toegestane punt en plannen de dag daarop."}
+ ]
+},
+"city-florence": {
+ "texte_ville": "Het centrum van Florence is klein, deels autovrij en gesloten voor auto's zonder vergunning (ZTL). Onze chauffeurs weten waar ze u kunnen afzetten bij de Duomo, de Via de' Tornabuoni en de Ponte Vecchio, en hoe ze de hotels aan de Arno en de villa's in de heuvels bereiken.\n\nVanuit Florence ligt Toscane voor de deur: de wijnhuizen van de Chianti, Siena, San Gimignano of Forte dei Marmi aan de kust. De meeste wijnhuizen ontvangen op afspraak, en uw chauffeur wacht bij elke proeverij.",
+ "aeroport_principal": "Florence-Peretola",
+ "temps_aeroport": "ongeveer 20 minuten",
+ "quartiers_cles": "Duomo, Via de' Tornabuoni, Oltrarno, Santa Croce, Fiesole",
+ "hotels_cles": "Four Seasons Hotel Firenze, The St. Regis Florence, Portrait Firenze, Villa San Michele (Fiesole)",
+ "saison_forte": "april tot oktober (Pitti Uomo in januari en juni)",
+ "conseil_local": "Veel internationale vluchten landen in Pisa in plaats van Florence: reken op ongeveer 1 u 15 rijden tussen luchthaven Pisa en de stad.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Florence ↔ centrum", "duree": "ca. 20 min"},
+  {"trajet": "Luchthaven Pisa ↔ Florence", "duree": "ca. 1 u 15"},
+  {"trajet": "Florence ↔ Chianti (Greve)", "duree": "ca. 45 min"},
+  {"trajet": "Florence ↔ Siena", "duree": "ca. 1 u 15"},
+  {"trajet": "Florence ↔ Forte dei Marmi", "duree": "ca. 1 u 30"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van luchthaven Pisa naar Florence?", "answer": "Ongeveer 1 u 15. De luchthaven van Florence, Peretola, ligt op slechts 20 minuten van het centrum."},
+  {"question": "Kan een chauffeur ons meenemen op een wijntour in de Chianti?", "answer": "Ja. Boek uw wijnhuizen: de chauffeur rijdt u van het ene naar het andere, wacht bij elke proeverij en brengt u terug naar Florence."},
+  {"question": "Mag de auto het centrum van Florence in?", "answer": "Slechts gedeeltelijk: het centrum is een zone met beperkt verkeer. We zetten u af op het dichtstbijzijnde toegestane punt, of bij uw hotel als het toegang heeft."}
+ ]
+},
+"city-lake-como": {
+ "texte_ville": "Het Comomeer is lang en smal, en de oeverwegen zijn net zo bochtig en smal, vooral tussen Cernobbio, Tremezzo en Menaggio. Onze chauffeurs kennen deze wegen, de ingangen van de villa's en de aanlegsteigers, en plannen de tijd van elke rit.\n\nOm naar Bellagio over te steken is de boot vaak sneller dan de weg: uw chauffeur kan u aan de overkant opwachten. Het meer ligt op ongeveer een uur van Milaan en zijn luchthavens, en Lugano en St. Moritz zijn dichtbij.",
+ "aeroport_principal": "Milaan-Malpensa",
+ "temps_aeroport": "ongeveer 1 uur tot Como en Cernobbio",
+ "quartiers_cles": "Cernobbio, Como, Tremezzo, Bellagio, Menaggio",
+ "hotels_cles": "Villa d'Este, Grand Hotel Tremezzo, Passalacqua, Mandarin Oriental Lago di Como",
+ "saison_forte": "april tot oktober (Concorso d'Eleganza Villa d'Este in mei)",
+ "conseil_local": "In de zomer is de oeverweg naar Tremezzo en Menaggio traag: plan extra tijd in, of steek over met de boot en ontmoet uw chauffeur aan de overkant.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Malpensa ↔ Cernobbio", "duree": "ca. 1 u"},
+  {"trajet": "Milaan ↔ Como", "duree": "ca. 1 u"},
+  {"trajet": "Cernobbio ↔ Tremezzo", "duree": "ca. 30 min"},
+  {"trajet": "Como ↔ Lugano", "duree": "ca. 40 min"},
+  {"trajet": "Comomeer ↔ St. Moritz", "duree": "ca. 2 u 30"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van luchthaven Milaan-Malpensa naar het Comomeer?", "answer": "Ongeveer 1 uur tot Como en Cernobbio, en 1 u 30 tot Tremezzo of Bellagio."},
+  {"question": "Kan mijn chauffeur mij in Bellagio opwachten?", "answer": "Ja. Over de weg is Bellagio een lange omweg rond het meer; veel gasten steken over met de veerboot en de chauffeur wacht aan de overkant."},
+  {"question": "Rijdt u bruiloftsgasten aan het Comomeer?", "answer": "Ja. We plannen de tijden tussen hotels, ceremonie en receptievilla, met één of meer auto's en zo nodig een coördinator."}
+ ]
+},
+"city-portofino": {
+ "texte_ville": "Portofino is een piepklein vissersdorp aan het eind van een smalle kustweg vanaf Santa Margherita Ligure. De toegang met de auto is beperkt en parkeerplaatsen zijn zeldzaam: uw chauffeur zet u af bij de ingang van het dorp en haalt u op het afgesproken tijdstip weer op.\n\nUw chauffeur ontvangt u op de luchthaven van Genua, op ongeveer 45 minuten, of rijdt u vanuit Milaan of Nice. Vanuit Portofino liggen de Cinque Terre, Rapallo en het strand van Paraggi vlakbij.",
+ "aeroport_principal": "Genua",
+ "temps_aeroport": "ongeveer 45 minuten",
+ "quartiers_cles": "Piazzetta, Paraggi, Santa Margherita Ligure, Rapallo",
+ "hotels_cles": "Splendido (Belmond), Splendido Mare, Grand Hotel Miramare (Santa Margherita), Eight Hotel Portofino",
+ "saison_forte": "mei tot september",
+ "conseil_local": "Op zomerse weekenden is de weg tussen Santa Margherita en Portofino traag en soms gereguleerd: plan uw aankomst vroeg in de ochtend.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Genua ↔ Portofino", "duree": "ca. 45 min"},
+  {"trajet": "Milaan ↔ Portofino", "duree": "ca. 2 u 30"},
+  {"trajet": "Nice ↔ Portofino", "duree": "ca. 2 u 45"},
+  {"trajet": "Portofino ↔ Santa Margherita Ligure", "duree": "ca. 10 min"},
+  {"trajet": "Portofino ↔ Cinque Terre (La Spezia)", "duree": "ca. 1 u 15"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van luchthaven Genua naar Portofino?", "answer": "Ongeveer 45 minuten, langer op zomerse weekenden. Vanuit Milaan rekent u op ongeveer 2 u 30."},
+  {"question": "Mag de auto Portofino in?", "answer": "De toegang is beperkt en parkeerplaatsen zijn zeer zeldzaam. Uw chauffeur zet u af bij de ingang van het dorp, op een paar minuten lopen van de Piazzetta."},
+  {"question": "Kunt u ons naar de Cinque Terre rijden?", "answer": "Ja. La Spezia, de toegangspoort tot de Cinque Terre, ligt ongeveer 1 u 15 van Portofino; de chauffeur wacht en brengt u terug."}
+ ]
+},
+"city-la-maddalena": {
+ "texte_ville": "La Maddalena is een eiland voor de noordoostkust van Sardinië, verbonden met Palau door een autoveerboot van 20 minuten. Uw chauffeur neemt de veerboot met u: u houdt dezelfde auto van de luchthaven tot uw villa of uw boot.\n\nOp de eilanden leiden de wegen naar het stadje La Maddalena, naar Caprera en zijn baaien, en naar de jachthavens waar de jachten naar de archipel vertrekken. Porto Cervo en de Costa Smeralda liggen op ongeveer een uur, weg en veerboot samen.",
+ "aeroport_principal": "Olbia Costa Smeralda",
+ "temps_aeroport": "ongeveer 1 u 15, inclusief de veerboot vanaf Palau",
+ "quartiers_cles": "stadje La Maddalena, Cala Gavetta, Caprera, Palau",
+ "hotels_cles": "",
+ "saison_forte": "juni tot september (piek in augustus)",
+ "conseil_local": "In augustus zijn de veerboten vanaf Palau vol: we reserveren de overtocht van de auto vooraf, zodat u niet in de haven hoeft te wachten.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Olbia ↔ Palau", "duree": "ca. 45 min"},
+  {"trajet": "Palau ↔ La Maddalena (autoveer)", "duree": "ca. 20 min"},
+  {"trajet": "La Maddalena ↔ Caprera", "duree": "ca. 15 min"},
+  {"trajet": "Palau ↔ Porto Cervo", "duree": "ca. 30 min"},
+  {"trajet": "Palau ↔ Santa Teresa Gallura", "duree": "ca. 30 min"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe komt u van luchthaven Olbia naar La Maddalena?", "answer": "Met de auto naar Palau (ongeveer 45 minuten), daarna de autoveerboot (ongeveer 20 minuten). Uw chauffeur blijft tijdens de overtocht bij u."},
+  {"question": "Kunt u ons naar een boot voor de archipel brengen?", "answer": "Ja. Geef ons de jachthaven en de vertrektijd: de chauffeur zet u af bij de steiger en haalt u op bij terugkomst."},
+  {"question": "Wat is de beste periode voor La Maddalena?", "answer": "Van juni tot september. Augustus is de drukste maand: reserveer de auto en de veerboot vroeg."}
+ ]
+},
+"city-sardinia": {
+ "texte_ville": "De Costa Smeralda is een kust van baaien, villa's en jachthavens in het noordoosten van Sardinië, rond Porto Cervo en Porto Rotondo. De wegen tussen stranden, restaurants en uitgaansgelegenheden zijn bochtig, en in augustus vol: onze chauffeurs kennen de kortere routes.\n\nUw chauffeur ontvangt u op luchthaven Olbia, ongeveer 40 minuten van Porto Cervo, of bij de terminal voor privéjets. Tijdens uw verblijf rijdt hij u van uw villa naar het strand, het diner en de clubs, en 's nachts terug.",
+ "aeroport_principal": "Olbia Costa Smeralda",
+ "temps_aeroport": "ongeveer 40 minuten tot Porto Cervo",
+ "quartiers_cles": "Porto Cervo, Porto Rotondo, Pevero, Romazzino, Cala di Volpe",
+ "hotels_cles": "Hotel Cala di Volpe, Hotel Romazzino, Hotel Pitrizza, Hotel Cervo",
+ "saison_forte": "juni tot september (piek in augustus)",
+ "conseil_local": "In augustus is het avondverkeer naar Porto Cervo druk: laat uw chauffeur de vertrektijden voor diner en clubs plannen.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Olbia ↔ Porto Cervo", "duree": "ca. 40 min"},
+  {"trajet": "Luchthaven Olbia ↔ Porto Rotondo", "duree": "ca. 25 min"},
+  {"trajet": "Porto Cervo ↔ Palau (veerboot naar La Maddalena)", "duree": "ca. 30 min"},
+  {"trajet": "Luchthaven Olbia ↔ San Teodoro", "duree": "ca. 30 min"},
+  {"trajet": "Porto Cervo ↔ Cala di Volpe", "duree": "ca. 10 min"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van luchthaven Olbia naar Porto Cervo?", "answer": "Ongeveer 40 minuten, langer op augustusavonden. Uw chauffeur volgt uw vlucht en wacht in de aankomsthal of bij de terminal voor privéjets."},
+  {"question": "Kan ik tijdens mijn verblijf aan de Costa Smeralda een chauffeur houden?", "answer": "Ja, per uur of per dag, om tussen villa, strand, restaurants en clubs te pendelen zonder 's nachts zelf te rijden."},
+  {"question": "Kunt u ons naar La Maddalena rijden?", "answer": "Ja. Palau ligt ongeveer 30 minuten van Porto Cervo, daarna 20 minuten met de veerboot naar het eiland; de chauffeur steekt met u over."}
+ ]
+},
+"city-madrid": {
+ "texte_ville": "Madrid is een grote hoofdstad waar zaken, winkelen en cultuur over meerdere wijken verspreid zijn. Onze chauffeurs kennen de wijk Salamanca en de Calle Serrano, de Paseo de la Castellana en de musea aan de Paseo del Prado, en de zijstraten die de grote lanen vermijden.\n\nDe luchthaven ligt op slechts ongeveer 25 minuten van het centrum. In Madrid wordt laat gegeten, vaak na 21.30 uur: uw chauffeur wacht en brengt u op elk uur terug. Toledo, Segovia en de outlet Las Rozas Village zijn makkelijke uitstapjes.",
+ "aeroport_principal": "Madrid-Barajas",
+ "temps_aeroport": "ongeveer 25 minuten",
+ "quartiers_cles": "Salamanca (Calle Serrano), Paseo de la Castellana, Las Letras, Chamberí, La Moraleja",
+ "hotels_cles": "Four Seasons Madrid, Mandarin Oriental Ritz, Rosewood Villa Magna, Gran Hotel Inglés",
+ "saison_forte": "maart tot juni, en september tot november",
+ "conseil_local": "Barajas heeft vier terminals en Terminal 4 ligt ver van de andere: stuur ons uw vluchtnummer, zodat de chauffeur bij de juiste wacht.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Madrid-Barajas ↔ centrum", "duree": "ca. 25 min"},
+  {"trajet": "Madrid ↔ Toledo", "duree": "ca. 1 u"},
+  {"trajet": "Madrid ↔ Segovia", "duree": "ca. 1 u 15"},
+  {"trajet": "Madrid ↔ Las Rozas Village", "duree": "ca. 30 min"},
+  {"trajet": "Madrid ↔ El Escorial", "duree": "ca. 50 min"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van luchthaven Madrid-Barajas naar het centrum?", "answer": "Ongeveer 25 minuten buiten de spits. Uw chauffeur volgt uw vlucht en wacht in de aankomsthal."},
+  {"question": "Kunt u ons een dag naar Toledo of Segovia rijden?", "answer": "Ja. Toledo ligt op ongeveer een uur en Segovia op ongeveer 1 u 15; de chauffeur wacht en brengt u terug naar Madrid."},
+  {"question": "Kan ik in Madrid een chauffeur per uur boeken?", "answer": "Ja, voor afspraken, winkelen in de wijk Salamanca of een laat diner. De chauffeur wacht tussen de stops in de buurt."}
+ ]
+},
+"city-barcelona": {
+ "texte_ville": "Barcelona combineert het raster van brede lanen in de Eixample met de steegjes van de Gotische wijk, die voor de meeste auto's gesloten zijn. Onze chauffeurs weten waar ze kunnen stoppen op de Passeig de Gràcia, bij de Sagrada Família en voor de hotels aan de boulevard.\n\nDe luchthaven ligt op ongeveer 25 minuten van het centrum, de cruisehaven op ongeveer 15. Vanuit Barcelona rijdt uw chauffeur u naar Sitges, naar Montserrat, naar de wijnhuizen van de Penedès of naar de outlet La Roca Village.",
+ "aeroport_principal": "Barcelona-El Prat",
+ "temps_aeroport": "ongeveer 25 minuten",
+ "quartiers_cles": "Passeig de Gràcia, Eixample, Gotische wijk, Port Vell en Barceloneta, Pedralbes",
+ "hotels_cles": "Mandarin Oriental Barcelona, Hotel Arts Barcelona, El Palace Barcelona, Hotel Majestic",
+ "saison_forte": "april tot oktober (MWC eind februari, begin maart)",
+ "conseil_local": "Rond de Sagrada Família mogen auto's alleen op vaste plekken stoppen: uw chauffeur zet u af op de plek die het dichtst bij de ingang ligt.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Barcelona-El Prat ↔ centrum", "duree": "ca. 25 min"},
+  {"trajet": "Cruisehaven ↔ centrum", "duree": "ca. 15 min"},
+  {"trajet": "Barcelona ↔ Sitges", "duree": "ca. 40 min"},
+  {"trajet": "Barcelona ↔ Montserrat", "duree": "ca. 1 u"},
+  {"trajet": "Barcelona ↔ Girona", "duree": "ca. 1 u 15"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van de luchthaven van Barcelona naar het centrum?", "answer": "Ongeveer 25 minuten buiten de spits. Uw chauffeur volgt uw vlucht en wacht in de aankomsthal."},
+  {"question": "Kunt u ons ophalen van een cruiseschip in Barcelona?", "answer": "Ja. Geef ons het schip en de aankomsttijd: de chauffeur wacht bij de cruiseterminal, ongeveer 15 minuten van het centrum."},
+  {"question": "Heeft u chauffeurs tijdens het Mobile World Congress?", "answer": "Ja, per uur of voor het hele congres, tussen de Fira Gran Via, uw hotel en de diners. Boek vroeg: de vraag is die week erg groot."}
+ ]
+},
+"city-marbella": {
+ "texte_ville": "Marbella strekt zich uit langs de kust, van de oude stad tot de Golden Mile, Puerto Banús en de villa's van Nueva Andalucía en Sierra Blanca. De afstanden zijn kort, maar in de zomer is het verkeer rond Puerto Banús druk: onze chauffeurs kennen de wegen en de poorten van de villa's.\n\nUw chauffeur ontvangt u op de luchthaven van Málaga, op ongeveer 45 minuten, of in Gibraltar. Vanuit Marbella zijn de witte dorpen, Ronda, de golfbanen van Sotogrande en Sevilla makkelijke uitstapjes.",
+ "aeroport_principal": "Málaga",
+ "temps_aeroport": "ongeveer 45 minuten",
+ "quartiers_cles": "Golden Mile, Puerto Banús, Nueva Andalucía, Sierra Blanca, oude stad",
+ "hotels_cles": "Marbella Club Hotel, Puente Romano, Nobu Hotel Marbella, Finca Cortesin",
+ "saison_forte": "juni tot september (Starlite Festival in juli en augustus)",
+ "conseil_local": "Op zomeravonden is de toegang tot Puerto Banús erg traag: uw chauffeur zet u af bij de dichtstbijzijnde ingang en wacht in de buurt.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Málaga ↔ Marbella", "duree": "ca. 45 min"},
+  {"trajet": "Marbella ↔ Puerto Banús", "duree": "ca. 10 min"},
+  {"trajet": "Marbella ↔ Sotogrande", "duree": "ca. 40 min"},
+  {"trajet": "Marbella ↔ Ronda", "duree": "ca. 1 u"},
+  {"trajet": "Marbella ↔ Sevilla", "duree": "ca. 2 u 30"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van luchthaven Málaga naar Marbella?", "answer": "Ongeveer 45 minuten, langer op zomerse weekenden. Uw chauffeur volgt uw vlucht en wacht in de aankomsthal."},
+  {"question": "Kan ik tijdens mijn verblijf in Marbella een chauffeur houden?", "answer": "Ja, per uur of per dag, voor beachclubs, golf, Puerto Banús en diners, zonder 's nachts zelf te rijden."},
+  {"question": "Kunt u ons naar Ronda of Sevilla rijden?", "answer": "Ja. Ronda ligt op ongeveer een uur en Sevilla op ongeveer 2 u 30; de chauffeur wacht en brengt u terug."}
+ ]
+},
+"city-ibiza": {
+ "texte_ville": "Op Ibiza liggen de villa's vaak op het platteland, aan het eind van onverharde wegen zonder straatnaam. Onze chauffeurs kennen het eiland en zijn paden: stuur ons een locatie op de kaart, en ze vinden de poort, overdag en 's nachts.\n\nDe luchthaven ligt op ongeveer 20 minuten van Ibiza-stad. Uw chauffeur rijdt u naar de beachclubs van Cala Jondal, naar het diner in Dalt Vila of Santa Eulària en 's nachts naar de clubs, en brengt u veilig terug.",
+ "aeroport_principal": "Ibiza",
+ "temps_aeroport": "ongeveer 20 minuten tot Ibiza-stad",
+ "quartiers_cles": "Ibiza-stad (Dalt Vila, Marina Botafoch), Santa Eulària, Cala Jondal, Sant Josep, Playa d'en Bossa",
+ "hotels_cles": "Six Senses Ibiza, Ibiza Gran Hotel, Nobu Hotel Ibiza Bay, Hacienda Na Xamena",
+ "saison_forte": "juni tot september (openingsfeesten in mei, slotfeesten in oktober)",
+ "conseil_local": "Veel villa's hebben geen postadres: stuur ons een locatie op de kaart, en uw chauffeur staat in één keer bij de juiste poort.",
+ "trajets_populaires": [
+  {"trajet": "Luchthaven Ibiza ↔ Ibiza-stad", "duree": "ca. 20 min"},
+  {"trajet": "Luchthaven Ibiza ↔ Santa Eulària", "duree": "ca. 30 min"},
+  {"trajet": "Luchthaven Ibiza ↔ Cala Jondal", "duree": "ca. 20 min"},
+  {"trajet": "Ibiza-stad ↔ San Antonio", "duree": "ca. 25 min"},
+  {"trajet": "Ibiza-stad ↔ Portinatx", "duree": "ca. 40 min"}
+ ],
+ "faq_ville": [
+  {"question": "Hoe lang duurt de rit van luchthaven Ibiza naar Ibiza-stad?", "answer": "Ongeveer 20 minuten, en ongeveer 30 minuten naar Santa Eulària. Uw chauffeur volgt uw vlucht en wacht in de aankomsthal."},
+  {"question": "Kan mijn chauffeur een villa zonder adres vinden?", "answer": "Ja. Stuur ons een locatie op de kaart of de gps-coördinaten van de villa; onze chauffeurs kennen de onverharde wegen van het eiland."},
+  {"question": "Kan ik op Ibiza een chauffeur voor de nacht boeken?", "answer": "Ja. De chauffeur rijdt u naar het diner en de clubs en brengt u op elk uur terug."}
+ ]
+}
+}

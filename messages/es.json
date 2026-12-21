@@ -3141,20 +3141,20 @@
   },
   "CityLocal": {
     "title": "{cityName}: lo que su chófer conoce",
-    "airport": "La mayoría de nuestros clientes llega a <strong>{mainAirport}</strong>: cuente {airportTime} hasta el centro de {cityName}.",
+    "airport": "La mayoría de nuestros clientes llega al aeropuerto de <strong>{mainAirport}</strong>: cuente {airportTime} hasta el centro de {cityName}.",
     "districts": "Nuestros chóferes circulan a diario por las zonas clave de {cityName}: {keyDistricts}.",
-    "hotels": "Le recogemos y le dejamos en {keyHotels}, cuyas entradas conocemos.",
+    "hotels": "Conocemos cada entrada de los grandes hoteles: {keyHotels}.",
     "season": "Temporada alta: <strong>{highSeason}</strong>. Reserve su coche con antelación.",
     "tip_title": "Consejo local:",
     "routes_title": "Trayectos frecuentes desde {cityName}",
     "faq_title": "Chófer en {cityName}: sus preguntas",
     "service_title": "En {cityName}, en la práctica",
     "service": {
-      "airport_transfer": "En {cityName}, la mayoría de nuestros traslados salen de <strong>{mainAirport}</strong>: cuente {airportTime} hasta el centro, con seguimiento de su vuelo y el chófer esperándole en llegadas.",
-      "hourly_chauffeur": "Por horas en {cityName}, su chófer le lleva de una dirección a otra por {keyDistricts} y le espera, sin buscar aparcamiento.",
-      "private_chauffeur": "Su chófer privado en {cityName} conoce las entradas de {keyHotels} y las rutas más rápidas por {keyDistricts}.",
-      "luxury_vtc": "Nuestro servicio de VTC de lujo cubre todo {cityName}, desde {keyDistricts} hasta <strong>{mainAirport}</strong> ({airportTime}).",
-      "wedding_chauffeur": "Para una boda en {cityName}, planificamos los horarios según la temporada alta (<strong>{highSeason}</strong>) y el acceso a {keyHotels}."
+      "airport_transfer": "En {cityName}, la mayoría de nuestros traslados salen del aeropuerto de <strong>{mainAirport}</strong>: cuente {airportTime} hasta el centro, con seguimiento de su vuelo y el chófer esperándole en llegadas.",
+      "hourly_chauffeur": "Por horas en {cityName}, su chófer le lleva de una dirección a otra ({keyDistricts}) y le espera, sin buscar aparcamiento.",
+      "private_chauffeur": "Su chófer privado en {cityName} conoce las entradas de los grandes hoteles ({keyHotels}) y las rutas más rápidas entre los barrios ({keyDistricts}).",
+      "luxury_vtc": "Nuestro servicio de VTC de lujo cubre todo {cityName} ({keyDistricts}) hasta el aeropuerto de <strong>{mainAirport}</strong> ({airportTime}).",
+      "wedding_chauffeur": "Para una boda en {cityName}, planificamos los horarios según la temporada alta (<strong>{highSeason}</strong>) y el acceso a los lugares de celebración ({keyHotels})."
     }
   }
 }

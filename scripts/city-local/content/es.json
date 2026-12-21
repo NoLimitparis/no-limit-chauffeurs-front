@@ -1,0 +1,464 @@
+{
+"city-paris": {
+ "texte_ville": "En París, la dificultad no es la distancia, sino el tráfico, las calles de sentido único y la falta de aparcamiento. En la avenida Montaigne o en la rue du Faubourg Saint-Honoré ningún coche puede esperar junto a la acera: su chófer le deja en la puerta, da la vuelta a la manzana y vuelve en cuanto usted le llama.\n\nNuestros chóferes circulan a diario por París, desde los palacios del Triángulo de Oro hasta Saint-Germain-des-Prés y el Marais. Prevén los cortes de la Fashion Week, las ferias y las visitas oficiales, para que una jornada de citas se cumpla a tiempo.",
+ "aeroport_principal": "París-Charles de Gaulle",
+ "temps_aeroport": "unos 50 minutos",
+ "quartiers_cles": "Triángulo de Oro (Campos Elíseos, avenida Montaigne), plaza Vendôme, Saint-Germain-des-Prés, el Marais, Trocadéro",
+ "hotels_cles": "Ritz Paris, Four Seasons Hotel George V, Hôtel Plaza Athénée, Le Bristol, Cheval Blanc Paris",
+ "saison_forte": "de abril a octubre, y las Fashion Weeks",
+ "conseil_local": "Entre las 17 y las 20 h, la circunvalación y la A1 hacia Charles de Gaulle suelen estar saturadas: para un vuelo de tarde, salga de París antes de las 16 h.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto Charles de Gaulle ↔ centro de París", "duree": "unos 50 min"},
+  {"trajet": "Aeropuerto de Orly ↔ centro de París", "duree": "unos 35 min"},
+  {"trajet": "París ↔ Palacio de Versalles", "duree": "unos 45 min"},
+  {"trajet": "París ↔ Giverny", "duree": "1 h 15 aprox."},
+  {"trajet": "París ↔ Reims (Champaña)", "duree": "1 h 45 aprox."}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto Charles de Gaulle al centro de París?", "answer": "Unos 50 minutos con tráfico normal, hasta 1 h 30 en hora punta. Su chófer sigue su vuelo y le espera en la sala de llegadas con un cartel con su nombre."},
+  {"question": "¿Puede mi chófer esperarme mientras compro en la avenida Montaigne?", "answer": "Sí. Con una reserva por horas, su chófer le deja delante de cada boutique, se queda cerca y le recoge en cuanto le llama o le escribe."},
+  {"question": "¿Hacen excursiones de un día fuera de París?", "answer": "Sí: Versalles, Giverny, las casas de champán de Reims y Épernay, los castillos del Loira o Normandía. El chófer se queda con usted todo el día."}
+ ]
+},
+"city-monaco": {
+ "texte_ville": "Mónaco es pequeño, pero sus calles son empinadas, a menudo de sentido único y se cierran con frecuencia por los eventos. Nuestros chóferes conocen el Principado de memoria: la parada frente al Hôtel de Paris en la plaza del Casino, las entradas de los hoteles, los aparcamientos de Port Hercule y el camino más rápido al Larvotto.\n\nPara un día de reuniones, compras en el Carré d'Or o una velada en el Casino, un chófer por horas se queda con usted y el coche todo el tiempo. Para llegar a un yate en Port Hercule o Fontvieille, indíquenos el amarre: le llevamos lo más cerca posible.",
+ "aeroport_principal": "Niza-Costa Azul",
+ "temps_aeroport": "unos 40 minutos",
+ "quartiers_cles": "Montecarlo, Carré d'Or, Port Hercule, Larvotto, Fontvieille",
+ "hotels_cles": "Hôtel de Paris Monte-Carlo, Hôtel Hermitage, Fairmont Monte Carlo, Monte-Carlo Bay",
+ "saison_forte": "de mayo a septiembre (Gran Premio en mayo, Yacht Show en septiembre)",
+ "conseil_local": "Durante la semana del Gran Premio se cierran muchas calles: planificamos la ruta y los puntos de llegada con antelación.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Niza ↔ Mónaco", "duree": "unos 40 min"},
+  {"trajet": "Mónaco ↔ Cannes", "duree": "1 h aprox."},
+  {"trajet": "Mónaco ↔ Saint-Tropez", "duree": "2 h 15 aprox."},
+  {"trajet": "Mónaco ↔ pueblo de Èze", "duree": "unos 20 min"},
+  {"trajet": "Mónaco ↔ San Remo (Italia)", "duree": "unos 45 min"}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto de Niza a Mónaco?", "answer": "Unos 40 minutos con tráfico normal, hasta una hora en hora punta o durante los eventos. Su chófer sigue su vuelo: un retraso no le cuesta nada."},
+  {"question": "¿Pueden llevarnos durante el Gran Premio de Mónaco?", "answer": "Sí. Esa semana se cierran muchas calles, así que planificamos la ruta y los puntos de llegada con antelación. Reserve cuanto antes: la demanda es muy alta."},
+  {"question": "¿Puedo reservar un chófer por horas en Mónaco?", "answer": "Sí. Envíenos la fecha, la hora de inicio y el número de horas por el formulario de contacto o WhatsApp; el chófer queda a su disposición en cada parada."}
+ ]
+},
+"city-cannes": {
+ "texte_ville": "En Cannes todo gira en torno a La Croisette, cerrada o ralentizada durante el Festival y las grandes ferias. Nuestros chóferes conocen las calles paralelas, las entradas de los hoteles del lado de la playa y los puntos de llegada oficiales cerca del Palais des Festivals.\n\nDesde Cannes, toda la Costa Azul está cerca: Antibes y el Cap d'Antibes, Grasse y sus perfumistas, Mónaco o Saint-Tropez en el día. Los jets privados aterrizan en el aeropuerto de Cannes-Mandelieu, a diez minutos del centro, donde su chófer le espera en la terminal de aviación privada.",
+ "aeroport_principal": "Niza-Costa Azul",
+ "temps_aeroport": "unos 45 minutos",
+ "quartiers_cles": "La Croisette, Le Suquet, Palm Beach, La Californie, rue d'Antibes",
+ "hotels_cles": "Carlton Cannes, Hôtel Martinez, Hôtel Barrière Le Majestic, Hôtel du Cap-Eden-Roc (Antibes)",
+ "saison_forte": "de mayo a septiembre (Festival de Cannes en mayo)",
+ "conseil_local": "Durante el Festival, el acceso a La Croisette está filtrado: facilítenos los datos de su acreditación o invitación para prever el punto de llegada correcto.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Niza ↔ Cannes", "duree": "unos 45 min"},
+  {"trajet": "Cannes ↔ Cap d'Antibes", "duree": "unos 25 min"},
+  {"trajet": "Cannes ↔ Grasse", "duree": "unos 30 min"},
+  {"trajet": "Cannes ↔ Mónaco", "duree": "1 h aprox."},
+  {"trajet": "Cannes ↔ Saint-Tropez", "duree": "1 h 30 aprox."}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto de Niza a Cannes?", "answer": "Unos 45 minutos por autopista, más en julio, agosto y durante el Festival. Su chófer sigue su vuelo y le espera en llegadas."},
+  {"question": "¿Pueden recibirnos al bajar de un jet privado en Cannes-Mandelieu?", "answer": "Sí. Envíenos la matrícula del avión o el agente de handling y la hora de llegada: su chófer le espera en la terminal de aviación privada."},
+  {"question": "¿Ofrecen coches durante el Festival de Cannes?", "answer": "Sí, por horas o para todo el Festival. Reserve pronto: la quincena del Festival es la época de más actividad del año en Cannes."}
+ ]
+},
+"city-saint-tropez": {
+ "texte_ville": "Saint-Tropez tiene una sola carretera de acceso, y en julio y agosto se llena rápido. Nuestros chóferes salen temprano, conocen las carreteras de Gassin y Ramatuelle y le dejan lo más cerca posible del Puerto Viejo, peatonal en las horas de más afluencia.\n\nSu chófer le lleva de su villa u hotel a los beach clubs de Pampelonne, a comer, al puerto por la noche y le devuelve de madrugada. Para una escapada, los pueblos de Ramatuelle y Gassin o una bodega de Côtes de Provence están muy cerca.",
+ "aeroport_principal": "Niza-Costa Azul",
+ "temps_aeroport": "1 h 45 aproximadamente",
+ "quartiers_cles": "Puerto Viejo, plaza des Lices, playa de Pampelonne, Ramatuelle, Les Parcs de Saint-Tropez",
+ "hotels_cles": "Cheval Blanc St-Tropez, Hôtel Byblos, La Réserve Ramatuelle, Airelles Château de la Messardière",
+ "saison_forte": "de junio a septiembre (Les Voiles entre finales de septiembre y principios de octubre)",
+ "conseil_local": "En julio y agosto, llegue antes de las 10 h o después de las 19 h: entre medias, la carretera de La Foux a Saint-Tropez está atascada.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Niza ↔ Saint-Tropez", "duree": "1 h 45 aprox."},
+  {"trajet": "Aeropuerto de Toulon-Hyères ↔ Saint-Tropez", "duree": "1 h 15 aprox."},
+  {"trajet": "Saint-Tropez ↔ beach clubs de Pampelonne", "duree": "unos 15 min"},
+  {"trajet": "Saint-Tropez ↔ Cannes", "duree": "1 h 30 aprox."},
+  {"trajet": "Saint-Tropez ↔ Mónaco", "duree": "2 h 15 aprox."}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto de Niza a Saint-Tropez?", "answer": "Unos 1 h 45 fuera de temporada, y hasta 3 horas un sábado de agosto. El aeropuerto de Toulon-Hyères está más cerca, a 1 h 15 aproximadamente."},
+  {"question": "¿Puede mi chófer llevarnos a los beach clubs de Pampelonne?", "answer": "Sí. Le deja en la entrada del club, espera o vuelve a la hora que usted elija y luego le lleva a cenar."},
+  {"question": "¿Puedo reservar un chófer por horas en Saint-Tropez?", "answer": "Sí, para unas horas o el día entero. En verano es la forma más sencilla de ir del puerto a las playas y los pueblos sin buscar aparcamiento."}
+ ]
+},
+"city-bordeaux": {
+ "texte_ville": "Burdeos es la ciudad del vino, y la mayoría de nuestros clientes viene por los viñedos. Su chófer le lleva del centro a los châteaux del Médoc, de Saint-Émilion o de Pessac-Léognan, espera durante cada cata y le devuelve: nadie en el coche tiene que contar las copas.\n\nEn la ciudad, nuestros chóferes conocen el Triángulo de Oro, los Chartrons y los muelles, donde el tráfico y el tranvía complican el aparcamiento. Le reciben en el aeropuerto de Mérignac o en la estación Saint-Jean, a unas dos horas de París en TGV.",
+ "aeroport_principal": "Burdeos-Mérignac",
+ "temps_aeroport": "unos 30 minutos",
+ "quartiers_cles": "Triángulo de Oro, plaza de la Bourse, Chartrons, Saint-Pierre, estación Saint-Jean",
+ "hotels_cles": "InterContinental Bordeaux – Le Grand Hôtel, Les Sources de Caudalie, Château Cordeillan-Bages, Hôtel de Pavie (Saint-Émilion)",
+ "saison_forte": "de abril a octubre (vendimia en septiembre y octubre)",
+ "conseil_local": "La mayoría de los châteaux solo reciben con cita previa: reserve primero sus catas y nosotros organizamos la ruta y los horarios entre ellas.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Burdeos-Mérignac ↔ centro", "duree": "unos 30 min"},
+  {"trajet": "Burdeos ↔ Saint-Émilion", "duree": "unos 45 min"},
+  {"trajet": "Burdeos ↔ Margaux", "duree": "unos 45 min"},
+  {"trajet": "Burdeos ↔ Pauillac", "duree": "1 h aprox."},
+  {"trajet": "Burdeos ↔ Arcachon", "duree": "1 h aprox."}
+ ],
+ "faq_ville": [
+  {"question": "¿Puede un chófer llevarnos un día de catas por Burdeos?", "answer": "Sí. Reserve los châteaux que quiere visitar y envíenos el programa: su chófer le lleva de uno a otro y espera durante cada visita."},
+  {"question": "¿Cuánto se tarda de Burdeos a Saint-Émilion?", "answer": "Unos 45 minutos. Los châteaux del Médoc, en Margaux y Pauillac, están a entre 45 minutos y una hora."},
+  {"question": "¿Nos recogen en la estación Saint-Jean?", "answer": "Sí. Indíquenos el número del tren: su chófer sigue su hora de llegada y le espera a la salida de los andenes."}
+ ]
+},
+"city-courchevel": {
+ "texte_ville": "A Courchevel se llega por una carretera de montaña que sube desde Moûtiers, con nieve, hielo y largas colas los sábados de invierno. Nuestros coches llevan neumáticos de invierno y cadenas, y nuestros chóferes recorren esta carretera toda la temporada.\n\nEn la estación, su chófer le deja en la puerta de su chalet u hotel en Courchevel 1850, Moriond o Le Praz, le lleva a cenar y le devuelve de noche, cuando las carreteras están heladas. Para un día en Méribel, Val d'Isère o Megève, le espera.",
+ "aeroport_principal": "Ginebra",
+ "temps_aeroport": "2 h 30 aproximadamente (más los sábados de invierno)",
+ "quartiers_cles": "Courchevel 1850, Jardin Alpin, Courchevel Moriond, Courchevel Village, Le Praz",
+ "hotels_cles": "Cheval Blanc Courchevel, Les Airelles, L'Apogée Courchevel, Le K2 Palace",
+ "saison_forte": "de mediados de diciembre a mediados de abril (Navidad, Año Nuevo y vacaciones de febrero)",
+ "conseil_local": "Los sábados de invierno, la subida desde Moûtiers está saturada entre las 10 y las 16 h: le aconsejamos llegar temprano por la mañana o por la tarde-noche.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Ginebra ↔ Courchevel", "duree": "2 h 30 aprox."},
+  {"trajet": "Aeropuerto de Lyon ↔ Courchevel", "duree": "2 h 30 aprox."},
+  {"trajet": "Estación de Moûtiers ↔ Courchevel", "duree": "unos 30 min"},
+  {"trajet": "Courchevel ↔ Méribel", "duree": "unos 40 min"},
+  {"trajet": "Courchevel ↔ Val d'Isère", "duree": "1 h 30 aprox."}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto de Ginebra a Courchevel?", "answer": "Unas 2 h 30, y hasta 4 horas un sábado de invierno concurrido. Su chófer sigue su vuelo y conduce un coche equipado para la nieve."},
+  {"question": "¿Nos recogen en la estación de Moûtiers?", "answer": "Sí. Los TGV y los Eurostar de la nieve paran en Moûtiers, a unos 30 minutos de Courchevel; su chófer le espera a la salida de la estación."},
+  {"question": "¿Puedo tener un chófer en Courchevel durante mi estancia?", "answer": "Sí, por horas o por días: para las cenas, las salidas a otras estaciones y cada trayecto desde el chalet."}
+ ]
+},
+"city-megeve": {
+ "texte_ville": "Megève es un pueblo de chalets repartidos por las laderas, con carreteras estrechas hacia el Mont d'Arbois y Rochebrune. Nuestros chóferes conocen los accesos de los chalets y conducen todo el invierno coches equipados para la nieve.\n\nEl aeropuerto de Ginebra está a solo 1 h 15 aproximadamente, lo que hace de Megève un fin de semana fácil. En verano, el pueblo ofrece golf, senderismo y festivales, y el chófer puede llevarle en el día a Chamonix, Annecy o al lago Lemán.",
+ "aeroport_principal": "Ginebra",
+ "temps_aeroport": "1 h 15 aproximadamente",
+ "quartiers_cles": "centro del pueblo, Mont d'Arbois, Rochebrune, Le Jaillet, Demi-Quartier",
+ "hotels_cles": "Four Seasons Hotel Megève, Les Fermes de Marie, Le Chalet du Mont d'Arbois, L'Alpaga",
+ "saison_forte": "de diciembre a marzo, y en julio y agosto",
+ "conseil_local": "Algunos chalets por encima del pueblo tienen accesos privados muy empinados: envíenos la dirección exacta para venir con el coche adecuado.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Ginebra ↔ Megève", "duree": "1 h 15 aprox."},
+  {"trajet": "Megève ↔ Chamonix", "duree": "unos 40 min"},
+  {"trajet": "Megève ↔ Annecy", "duree": "1 h aprox."},
+  {"trajet": "Estación de Sallanches ↔ Megève", "duree": "unos 20 min"},
+  {"trajet": "Megève ↔ Courchevel", "duree": "2 h aprox."}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto de Ginebra a Megève?", "answer": "Unos 1 h 15, más los sábados de invierno. Su chófer sigue su vuelo y conduce un coche equipado para la nieve."},
+  {"question": "¿Pueden llevarnos a Chamonix en el día?", "answer": "Sí. Chamonix está a unos 40 minutos de Megève; el chófer le espera y le devuelve por la tarde."},
+  {"question": "¿También ofrecen chóferes en Megève en verano?", "answer": "Sí. El verano es la segunda temporada de Megève, con golf, senderismo y eventos, y los lagos de Annecy y Lemán están cerca."}
+ ]
+},
+"city-geneva": {
+ "texte_ville": "Ginebra es a la vez ciudad de negocios y ciudad diplomática: bancos de la rue du Rhône, organizaciones internacionales del barrio de las Naciones, salones de los relojeros. Nuestros chóferes conocen los accesos de seguridad de la ONU y los hoteles de los muelles, y siguen el ritmo de una jornada de reuniones.\n\nEl aeropuerto está a solo 15 minutos del centro, y una parte se abre a Francia: es la puerta de los Alpes. Desde Ginebra, su chófer le lleva a Lausana, Montreux, Gstaad, Chamonix, Megève o Courchevel.",
+ "aeroport_principal": "Ginebra",
+ "temps_aeroport": "unos 15 minutos",
+ "quartiers_cles": "rue du Rhône, casco antiguo, quai du Mont-Blanc, Eaux-Vives, barrio de las Naciones",
+ "hotels_cles": "Hôtel Beau-Rivage, Four Seasons Hôtel des Bergues, Mandarin Oriental Geneva, La Réserve Genève",
+ "saison_forte": "todo el año, sobre todo en primavera (Watches and Wonders) y en verano",
+ "conseil_local": "En hora punta, el puente del Mont-Blanc y los muelles van lentos: prevea margen para cruzar la ciudad entre las 7.30 y las 9 h.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Ginebra ↔ centro", "duree": "unos 15 min"},
+  {"trajet": "Ginebra ↔ Lausana", "duree": "unos 50 min"},
+  {"trajet": "Ginebra ↔ Montreux", "duree": "1 h aprox."},
+  {"trajet": "Ginebra ↔ Chamonix", "duree": "1 h 15 aprox."},
+  {"trajet": "Ginebra ↔ Gstaad", "duree": "2 h 15 aprox."}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto de Ginebra al centro?", "answer": "Unos 15 minutos fuera de la hora punta. Su chófer sigue su vuelo y le espera en llegadas con un cartel con su nombre."},
+  {"question": "¿Pueden llevarnos de Ginebra a las estaciones de esquí?", "answer": "Sí: Megève (1 h 15), Chamonix (1 h 15), Verbier (2 h), Gstaad (2 h 15) y Courchevel (2 h 30), en coches equipados para la nieve."},
+  {"question": "¿Puedo reservar un chófer por horas en Ginebra para reuniones?", "answer": "Sí. El chófer le lleva de una reunión a otra, espera cerca y se adapta a los cambios de agenda."}
+ ]
+},
+"city-gstaad": {
+ "texte_ville": "Gstaad es un pueblo de montaña cuya calle principal, la Promenade, está cerrada a los coches. Nuestros chóferes le dejan en cada extremo, conocen las carreteras de los chalets de Saanen, Schönried y Rougemont y conducen coches equipados para la nieve.\n\nLos jets privados aterrizan en el aeródromo de Saanen, a pocos minutos de Gstaad, y Ginebra está a unas 2 h 15. En verano, el pueblo acoge el torneo de tenis Swiss Open y el Menuhin Festival, y el lago Lemán está a una hora.",
+ "aeroport_principal": "Ginebra",
+ "temps_aeroport": "2 h 15 aproximadamente",
+ "quartiers_cles": "Promenade, Oberbort, Saanen, Schönried, Rougemont",
+ "hotels_cles": "Gstaad Palace, The Alpina Gstaad, Le Grand Bellevue, Ultima Gstaad",
+ "saison_forte": "de diciembre a marzo, y en julio y agosto",
+ "conseil_local": "La Promenade es peatonal: para una tienda o un restaurante, su chófer le deja en el extremo más cercano y espera al lado.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Ginebra ↔ Gstaad", "duree": "2 h 15 aprox."},
+  {"trajet": "Aeródromo de Saanen ↔ Gstaad", "duree": "unos 10 min"},
+  {"trajet": "Gstaad ↔ Montreux", "duree": "1 h aprox."},
+  {"trajet": "Gstaad ↔ Zúrich", "duree": "2 h 45 aprox."},
+  {"trajet": "Gstaad ↔ Verbier", "duree": "2 h aprox."}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto de Ginebra a Gstaad?", "answer": "Unas 2 h 15 por el lago Lemán y el Col des Mosses, más con nieve."},
+  {"question": "¿Pueden recibir un jet privado en Saanen?", "answer": "Sí. Envíenos la hora de llegada y el operador: el chófer le espera en el aeródromo, a unos 10 minutos de Gstaad."},
+  {"question": "¿Ofrecen chóferes en Gstaad en verano?", "answer": "Sí. En verano Gstaad acoge el Swiss Open de tenis en julio y el Menuhin Festival, y el lago Lemán está a una hora aproximadamente."}
+ ]
+},
+"zurich": {
+ "texte_ville": "Zúrich es una ciudad financiera donde los días se llenan de reuniones entre Paradeplatz, la Bahnhofstrasse y el Seefeld. Los tranvías tienen prioridad y gran parte de la Bahnhofstrasse está cerrada a los coches: nuestros chóferes saben dónde parar y cumplen su agenda.\n\nEl aeropuerto está a unos 20 minutos del centro. Desde Zúrich, su chófer también le lleva a Lucerna, a St. Moritz o a Davos para el Foro Económico Mundial de enero.",
+ "aeroport_principal": "Zúrich",
+ "temps_aeroport": "unos 20 minutos",
+ "quartiers_cles": "Paradeplatz, Bahnhofstrasse, casco antiguo, Seefeld, Zürichberg",
+ "hotels_cles": "Baur au Lac, The Dolder Grand, Widder Hotel, Park Hyatt Zurich",
+ "saison_forte": "todo el año, sobre todo en enero (WEF en Davos) y en verano",
+ "conseil_local": "La Bahnhofstrasse está reservada a tranvías y peatones: su chófer le deja en la calle lateral más cercana y le espera allí.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Zúrich ↔ centro", "duree": "unos 20 min"},
+  {"trajet": "Zúrich ↔ Lucerna", "duree": "unos 50 min"},
+  {"trajet": "Zúrich ↔ Basilea", "duree": "1 h aprox."},
+  {"trajet": "Zúrich ↔ Davos", "duree": "2 h aprox."},
+  {"trajet": "Zúrich ↔ St. Moritz", "duree": "3 h aprox."}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto de Zúrich al centro?", "answer": "Unos 20 minutos fuera de la hora punta. Su chófer sigue su vuelo y le espera en llegadas."},
+  {"question": "¿Pueden llevarnos a Davos para el Foro Económico Mundial?", "answer": "Sí. Davos está a unas 2 horas de Zúrich; reserve pronto, los coches están muy solicitados la semana del Foro en enero."},
+  {"question": "¿Puedo reservar un chófer por horas en Zúrich?", "answer": "Sí. El chófer le lleva de una reunión a otra y espera cerca entre cita y cita."}
+ ]
+},
+"city-london": {
+ "texte_ville": "Londres es una gran ciudad donde ir de un barrio a otro puede llevar más tiempo del previsto. Nuestros chóferes conocen Mayfair, Knightsbridge y la City, las entradas de los hoteles y las calles secundarias que evitan las grandes vías, y se encargan por usted de la zona de peaje urbano.\n\nLondres tiene varios aeropuertos: Heathrow, Gatwick, London City y Farnborough para los jets privados. Su chófer le recibe en cualquiera de ellos. Desde Londres, las excursiones son fáciles: Windsor, Oxford, los Cotswolds, o Ascot y Wimbledon en junio y julio.",
+ "aeroport_principal": "Londres-Heathrow",
+ "temps_aeroport": "1 hora aproximadamente",
+ "quartiers_cles": "Mayfair, Knightsbridge, Belgravia, Chelsea, la City",
+ "hotels_cles": "The Dorchester, Claridge's, The Savoy, The Connaught, The Lanesborough",
+ "saison_forte": "de mayo a septiembre (Chelsea Flower Show, Royal Ascot, Wimbledon)",
+ "conseil_local": "Heathrow tiene cuatro terminales de pasajeros alejadas entre sí: envíenos su número de vuelo para que su chófer le espere en la correcta.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Heathrow ↔ Mayfair", "duree": "1 h aprox."},
+  {"trajet": "Aeropuerto de Gatwick ↔ centro de Londres", "duree": "1 h 15 aprox."},
+  {"trajet": "Londres ↔ Windsor", "duree": "1 h aprox."},
+  {"trajet": "Londres ↔ Oxford", "duree": "1 h 45 aprox."},
+  {"trajet": "Londres ↔ los Cotswolds", "duree": "2 h aprox."}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda de Heathrow al centro de Londres?", "answer": "Aproximadamente 1 hora hasta Mayfair o Knightsbridge, más en hora punta. Su chófer sigue su vuelo y le espera en llegadas."},
+  {"question": "¿Pueden llevarnos a Wimbledon o a Royal Ascot?", "answer": "Sí. Planificamos con antelación los puntos de llegada y de recogida, porque el tráfico en torno a estos eventos es intenso."},
+  {"question": "¿Reciben jets privados en Farnborough o Biggin Hill?", "answer": "Sí. Envíenos la hora de llegada y el operador: el chófer le espera en la terminal de aviación privada."}
+ ]
+},
+"city-milan": {
+ "texte_ville": "Milán es la ciudad de la moda, el diseño y los negocios. Nuestros chóferes conocen el Cuadrilátero de la Moda, Brera y Porta Nuova, y prevén los cortes de la Fashion Week y del Salone del Mobile, cuando la ciudad está más concurrida.\n\nMilán tiene dos grandes aeropuertos: Malpensa, a unos 50 minutos del centro, y Linate, a unos 20 minutos. Desde Milán, el chófer le lleva al lago de Como, al circuito de Monza o al outlet de Serravalle, y hasta St. Moritz o Portofino.",
+ "aeroport_principal": "Milán-Malpensa",
+ "temps_aeroport": "unos 50 minutos",
+ "quartiers_cles": "Cuadrilátero de la Moda (Via Montenapoleone, Via della Spiga), Brera, Duomo, Porta Nuova, CityLife",
+ "hotels_cles": "Four Seasons Hotel Milano, Bulgari Hotel Milano, Armani Hotel Milano, Park Hyatt Milano",
+ "saison_forte": "febrero y septiembre (Fashion Weeks), abril (Salone del Mobile)",
+ "conseil_local": "El centro es una zona de tráfico limitado (Area C): gestionamos el acceso para dejarle en la puerta de su hotel o showroom.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Malpensa ↔ centro de Milán", "duree": "unos 50 min"},
+  {"trajet": "Aeropuerto de Linate ↔ centro de Milán", "duree": "unos 20 min"},
+  {"trajet": "Milán ↔ lago de Como", "duree": "1 h aprox."},
+  {"trajet": "Milán ↔ Monza", "duree": "unos 30 min"},
+  {"trajet": "Milán ↔ outlet de Serravalle", "duree": "1 h 15 aprox."}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto de Malpensa al centro de Milán?", "answer": "Unos 50 minutos, más en hora punta. Desde Linate, cuente unos 20 minutos."},
+  {"question": "¿Ofrecen chóferes durante la Fashion Week de Milán?", "answer": "Sí, por horas o para toda la semana, entre desfiles, showrooms y cenas. Reserve pronto: es la época de más actividad del año."},
+  {"question": "¿Pueden llevarnos de Milán al lago de Como en el día?", "answer": "Sí. El lago de Como está a una hora aproximadamente; el chófer le espera y le devuelve por la tarde."}
+ ]
+},
+"city-rome": {
+ "texte_ville": "El centro histórico de Roma es una zona de tráfico limitado (ZTL), con calles estrechas y muchas plazas peatonales. Nuestros chóferes saben dónde pueden parar los coches cerca de la plaza de España, el Panteón o la Via Veneto, y le dejan lo más cerca que permiten las normas.\n\nSu chófer le recibe en el aeropuerto de Fiumicino o de Ciampino, o en el puerto de cruceros de Civitavecchia. Desde Roma, las excursiones son fáciles: Tívoli y sus villas, los Castelli Romani y, más lejos, Nápoles y la costa amalfitana.",
+ "aeroport_principal": "Roma-Fiumicino",
+ "temps_aeroport": "unos 45 minutos",
+ "quartiers_cles": "plaza de España y Via Condotti, Via Veneto, Panteón, Trastevere, Prati y el Vaticano",
+ "hotels_cles": "Hotel Hassler Roma, Hotel de Russie, Hotel Eden, Bulgari Hotel Roma",
+ "saison_forte": "de abril a junio, y en septiembre y octubre",
+ "conseil_local": "Las plazas peatonales como la Piazza Navona están cerradas a los coches: su chófer le deja en la calle permitida más cercana.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Fiumicino ↔ centro de Roma", "duree": "unos 45 min"},
+  {"trajet": "Aeropuerto de Ciampino ↔ centro de Roma", "duree": "unos 35 min"},
+  {"trajet": "Puerto de Civitavecchia ↔ Roma", "duree": "1 h 15 aprox."},
+  {"trajet": "Roma ↔ Tívoli", "duree": "unos 45 min"},
+  {"trajet": "Roma ↔ Nápoles", "duree": "2 h 30 aprox."}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto de Fiumicino al centro de Roma?", "answer": "Unos 45 minutos, más en hora punta. Su chófer sigue su vuelo y le espera en llegadas."},
+  {"question": "¿Pueden recibirnos al bajar de un crucero en Civitavecchia?", "answer": "Sí. Civitavecchia está a 1 h 15 aproximadamente de Roma; su chófer le espera en la terminal de cruceros y puede enseñarle Roma antes del hotel o del vuelo."},
+  {"question": "¿Puede un coche entrar en el centro histórico de Roma?", "answer": "Solo en parte: el centro es una zona de tráfico limitado. Le dejamos en el punto permitido más cercano y organizamos el día en consecuencia."}
+ ]
+},
+"city-florence": {
+ "texte_ville": "El centro de Florencia es pequeño, en parte peatonal y cerrado a los coches no autorizados (ZTL). Nuestros chóferes saben dónde dejarle cerca del Duomo, de la Via de' Tornabuoni y del Ponte Vecchio, y cómo llegar a los hoteles junto al Arno y a las villas de las colinas.\n\nDesde Florencia, la Toscana está a su puerta: las bodegas del Chianti, Siena, San Gimignano o Forte dei Marmi en la costa. La mayoría de las bodegas reciben con cita previa, y su chófer espera durante cada cata.",
+ "aeroport_principal": "Florencia-Peretola",
+ "temps_aeroport": "unos 20 minutos",
+ "quartiers_cles": "Duomo, Via de' Tornabuoni, Oltrarno, Santa Croce, Fiesole",
+ "hotels_cles": "Four Seasons Hotel Firenze, The St. Regis Florence, Portrait Firenze, Villa San Michele (Fiesole)",
+ "saison_forte": "de abril a octubre (Pitti Uomo en enero y junio)",
+ "conseil_local": "Muchos vuelos internacionales llegan a Pisa y no a Florencia: cuente 1 h 15 aproximadamente por carretera entre el aeropuerto de Pisa y la ciudad.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Florencia ↔ centro", "duree": "unos 20 min"},
+  {"trajet": "Aeropuerto de Pisa ↔ Florencia", "duree": "1 h 15 aprox."},
+  {"trajet": "Florencia ↔ Chianti (Greve)", "duree": "unos 45 min"},
+  {"trajet": "Florencia ↔ Siena", "duree": "1 h 15 aprox."},
+  {"trajet": "Florencia ↔ Forte dei Marmi", "duree": "1 h 30 aprox."}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto de Pisa a Florencia?", "answer": "Aproximadamente 1 h 15. El aeropuerto de Florencia, Peretola, está a solo 20 minutos del centro."},
+  {"question": "¿Puede un chófer llevarnos de ruta por las bodegas del Chianti?", "answer": "Sí. Reserve sus bodegas: el chófer le lleva de una a otra, espera durante cada cata y le devuelve a Florencia."},
+  {"question": "¿Puede el coche entrar en el centro de Florencia?", "answer": "Solo en parte: el centro es una zona de tráfico limitado. Le dejamos en el punto permitido más cercano, o en su hotel si tiene acceso."}
+ ]
+},
+"city-lake-como": {
+ "texte_ville": "El lago de Como es largo y estrecho, y sus carreteras de orilla también son sinuosas y estrechas, sobre todo entre Cernobbio, Tremezzo y Menaggio. Nuestros chóferes conocen estas carreteras, las entradas de las villas y los embarcaderos, y calculan el tiempo de cada trayecto.\n\nPara cruzar el lago hasta Bellagio, el barco suele ser más rápido que la carretera: su chófer puede esperarle en la otra orilla. El lago está a una hora aproximadamente de Milán y sus aeropuertos, y Lugano y St. Moritz están cerca.",
+ "aeroport_principal": "Milán-Malpensa",
+ "temps_aeroport": "1 hora aproximadamente hasta Como y Cernobbio",
+ "quartiers_cles": "Cernobbio, Como, Tremezzo, Bellagio, Menaggio",
+ "hotels_cles": "Villa d'Este, Grand Hotel Tremezzo, Passalacqua, Mandarin Oriental Lago di Como",
+ "saison_forte": "de abril a octubre (Concorso d'Eleganza Villa d'Este en mayo)",
+ "conseil_local": "En verano, la carretera de la orilla hacia Tremezzo y Menaggio va lenta: prevea margen, o cruce en barco y reúnase con su chófer al otro lado.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Malpensa ↔ Cernobbio", "duree": "1 h aprox."},
+  {"trajet": "Milán ↔ Como", "duree": "1 h aprox."},
+  {"trajet": "Cernobbio ↔ Tremezzo", "duree": "unos 30 min"},
+  {"trajet": "Como ↔ Lugano", "duree": "unos 40 min"},
+  {"trajet": "Lago de Como ↔ St. Moritz", "duree": "2 h 30 aprox."}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto de Milán-Malpensa al lago de Como?", "answer": "Aproximadamente 1 hora hasta Como y Cernobbio, y 1 h 30 hasta Tremezzo o Bellagio."},
+  {"question": "¿Puede mi chófer recogerme en Bellagio?", "answer": "Sí. Por carretera, Bellagio obliga a dar un largo rodeo al lago; muchos clientes cruzan en barco y el chófer los espera en la otra orilla."},
+  {"question": "¿Llevan a los invitados de una boda en el lago de Como?", "answer": "Sí. Organizamos los horarios entre los hoteles, la ceremonia y la villa del banquete, con uno o varios coches y un coordinador si hace falta."}
+ ]
+},
+"city-portofino": {
+ "texte_ville": "Portofino es un diminuto pueblo de pescadores al final de una estrecha carretera de costa desde Santa Margherita Ligure. El acceso en coche es limitado y el aparcamiento escaso: su chófer le deja en la entrada del pueblo y vuelve a recogerle a la hora acordada.\n\nSu chófer le recibe en el aeropuerto de Génova, a unos 45 minutos, o le trae desde Milán o Niza. Desde Portofino, las Cinque Terre, Rapallo y la playa de Paraggi están muy cerca.",
+ "aeroport_principal": "Génova",
+ "temps_aeroport": "unos 45 minutos",
+ "quartiers_cles": "la Piazzetta, Paraggi, Santa Margherita Ligure, Rapallo",
+ "hotels_cles": "Splendido (Belmond), Splendido Mare, Grand Hotel Miramare (Santa Margherita), Eight Hotel Portofino",
+ "saison_forte": "de mayo a septiembre",
+ "conseil_local": "Los fines de semana de verano, la carretera entre Santa Margherita y Portofino va lenta y a veces está regulada: prevea llegar temprano por la mañana.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Génova ↔ Portofino", "duree": "unos 45 min"},
+  {"trajet": "Milán ↔ Portofino", "duree": "2 h 30 aprox."},
+  {"trajet": "Niza ↔ Portofino", "duree": "2 h 45 aprox."},
+  {"trajet": "Portofino ↔ Santa Margherita Ligure", "duree": "unos 10 min"},
+  {"trajet": "Portofino ↔ Cinque Terre (La Spezia)", "duree": "1 h 15 aprox."}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto de Génova a Portofino?", "answer": "Unos 45 minutos, más los fines de semana de verano. Desde Milán, cuente unas 2 h 30."},
+  {"question": "¿Puede el coche entrar en Portofino?", "answer": "El acceso es limitado y el aparcamiento muy escaso. Su chófer le deja en la entrada del pueblo, a pocos minutos a pie de la Piazzetta."},
+  {"question": "¿Pueden llevarnos a las Cinque Terre?", "answer": "Sí. La Spezia, puerta de las Cinque Terre, está a 1 h 15 aproximadamente de Portofino; el chófer le espera y le devuelve."}
+ ]
+},
+"city-la-maddalena": {
+ "texte_ville": "La Maddalena es una isla frente a la costa noreste de Cerdeña, unida a Palau por un ferry de 20 minutos que embarca coches. Su chófer toma el ferry con usted: conserva el mismo coche desde el aeropuerto hasta su villa o su barco.\n\nEn las islas, las carreteras llevan al pueblo de La Maddalena, a Caprera y sus calas, y a los puertos deportivos de donde salen los yates hacia el archipiélago. Porto Cervo y la Costa Esmeralda están a una hora aproximadamente entre carretera y ferry.",
+ "aeroport_principal": "Olbia-Costa Esmeralda",
+ "temps_aeroport": "1 h 15 aproximadamente, ferry desde Palau incluido",
+ "quartiers_cles": "pueblo de La Maddalena, Cala Gavetta, Caprera, Palau",
+ "hotels_cles": "",
+ "saison_forte": "de junio a septiembre (pico en agosto)",
+ "conseil_local": "En agosto los ferris desde Palau van llenos: reservamos con antelación el paso del coche para que no espere en el puerto.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Olbia ↔ Palau", "duree": "unos 45 min"},
+  {"trajet": "Palau ↔ La Maddalena (ferry)", "duree": "unos 20 min"},
+  {"trajet": "La Maddalena ↔ Caprera", "duree": "unos 15 min"},
+  {"trajet": "Palau ↔ Porto Cervo", "duree": "unos 30 min"},
+  {"trajet": "Palau ↔ Santa Teresa Gallura", "duree": "unos 30 min"}
+ ],
+ "faq_ville": [
+  {"question": "¿Cómo se va del aeropuerto de Olbia a La Maddalena?", "answer": "En coche hasta Palau (unos 45 minutos) y luego el ferry (unos 20 minutos). Su chófer se queda con usted durante la travesía."},
+  {"question": "¿Pueden llevarnos a un barco para el archipiélago?", "answer": "Sí. Indíquenos el puerto deportivo y la hora de salida: el chófer le deja en el pantalán y le recoge a su regreso."},
+  {"question": "¿Cuál es la mejor época para La Maddalena?", "answer": "De junio a septiembre. Agosto es el mes de más afluencia: reserve pronto el coche y el ferry."}
+ ]
+},
+"city-sardinia": {
+ "texte_ville": "La Costa Esmeralda es una costa de calas, villas y puertos deportivos en el noreste de Cerdeña, en torno a Porto Cervo y Porto Rotondo. Las carreteras entre playas, restaurantes y locales nocturnos son sinuosas, y en agosto van llenas: nuestros chóferes conocen los atajos.\n\nSu chófer le recibe en el aeropuerto de Olbia, a unos 40 minutos de Porto Cervo, o en la terminal de jets privados. Durante su estancia, le lleva de la villa a la playa, a cenar y a los clubes, y le devuelve de noche.",
+ "aeroport_principal": "Olbia-Costa Esmeralda",
+ "temps_aeroport": "unos 40 minutos hasta Porto Cervo",
+ "quartiers_cles": "Porto Cervo, Porto Rotondo, Pevero, Romazzino, Cala di Volpe",
+ "hotels_cles": "Hotel Cala di Volpe, Hotel Romazzino, Hotel Pitrizza, Hotel Cervo",
+ "saison_forte": "de junio a septiembre (pico en agosto)",
+ "conseil_local": "En agosto el tráfico nocturno hacia Porto Cervo es intenso: deje que su chófer planifique las horas de salida para la cena y los clubes.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Olbia ↔ Porto Cervo", "duree": "unos 40 min"},
+  {"trajet": "Aeropuerto de Olbia ↔ Porto Rotondo", "duree": "unos 25 min"},
+  {"trajet": "Porto Cervo ↔ Palau (ferry a La Maddalena)", "duree": "unos 30 min"},
+  {"trajet": "Aeropuerto de Olbia ↔ San Teodoro", "duree": "unos 30 min"},
+  {"trajet": "Porto Cervo ↔ Cala di Volpe", "duree": "unos 10 min"}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto de Olbia a Porto Cervo?", "answer": "Unos 40 minutos, más las noches de agosto. Su chófer sigue su vuelo y le espera en llegadas o en la terminal de jets privados."},
+  {"question": "¿Puedo tener un chófer durante mi estancia en la Costa Esmeralda?", "answer": "Sí, por horas o por días, para ir de la villa a la playa, los restaurantes y los clubes sin conducir de noche."},
+  {"question": "¿Pueden llevarnos a La Maddalena?", "answer": "Sí. Palau está a unos 30 minutos de Porto Cervo, y luego hay 20 minutos de ferry hasta la isla; el chófer cruza con usted."}
+ ]
+},
+"city-madrid": {
+ "texte_ville": "Madrid es una gran capital donde negocios, compras y cultura se reparten entre varios barrios. Nuestros chóferes conocen el barrio de Salamanca y la calle Serrano, el paseo de la Castellana y los museos del paseo del Prado, y las calles secundarias que evitan las grandes avenidas.\n\nEl aeropuerto está a solo 25 minutos del centro aproximadamente. En Madrid se cena tarde, a menudo después de las 21.30: su chófer espera y le devuelve a cualquier hora. Toledo, Segovia y el outlet Las Rozas Village son excursiones fáciles.",
+ "aeroport_principal": "Madrid-Barajas",
+ "temps_aeroport": "unos 25 minutos",
+ "quartiers_cles": "Salamanca (calle Serrano), paseo de la Castellana, Las Letras, Chamberí, La Moraleja",
+ "hotels_cles": "Four Seasons Madrid, Mandarin Oriental Ritz, Rosewood Villa Magna, Gran Hotel Inglés",
+ "saison_forte": "de marzo a junio, y de septiembre a noviembre",
+ "conseil_local": "Barajas tiene cuatro terminales y la T4 está lejos de las demás: envíenos su número de vuelo para que el chófer le espere en la correcta.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Madrid-Barajas ↔ centro", "duree": "unos 25 min"},
+  {"trajet": "Madrid ↔ Toledo", "duree": "1 h aprox."},
+  {"trajet": "Madrid ↔ Segovia", "duree": "1 h 15 aprox."},
+  {"trajet": "Madrid ↔ Las Rozas Village", "duree": "unos 30 min"},
+  {"trajet": "Madrid ↔ El Escorial", "duree": "unos 50 min"}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto de Madrid-Barajas al centro?", "answer": "Unos 25 minutos fuera de la hora punta. Su chófer sigue su vuelo y le espera en llegadas."},
+  {"question": "¿Pueden llevarnos a Toledo o a Segovia en el día?", "answer": "Sí. Toledo está a una hora aproximadamente y Segovia a 1 h 15; el chófer le espera y le devuelve a Madrid."},
+  {"question": "¿Puedo reservar un chófer por horas en Madrid?", "answer": "Sí, para reuniones, compras en el barrio de Salamanca o una cena tardía. El chófer espera cerca entre parada y parada."}
+ ]
+},
+"city-barcelona": {
+ "texte_ville": "Barcelona combina la cuadrícula de grandes avenidas del Eixample con las callejuelas del Barrio Gótico, cerradas a la mayoría de los coches. Nuestros chóferes saben dónde parar en el paseo de Gràcia, cerca de la Sagrada Família y frente a los hoteles del frente marítimo.\n\nEl aeropuerto está a unos 25 minutos del centro, y el puerto de cruceros a unos 15. Desde Barcelona, su chófer le lleva a Sitges, a Montserrat, a las bodegas del Penedès o al outlet La Roca Village.",
+ "aeroport_principal": "Barcelona-El Prat",
+ "temps_aeroport": "unos 25 minutos",
+ "quartiers_cles": "paseo de Gràcia, Eixample, Barrio Gótico, Port Vell y Barceloneta, Pedralbes",
+ "hotels_cles": "Mandarin Oriental Barcelona, Hotel Arts Barcelona, El Palace Barcelona, Hotel Majestic",
+ "saison_forte": "de abril a octubre (MWC entre finales de febrero y principios de marzo)",
+ "conseil_local": "Alrededor de la Sagrada Família los coches solo pueden parar en puntos concretos: su chófer le deja en el más cercano a la entrada.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Barcelona-El Prat ↔ centro", "duree": "unos 25 min"},
+  {"trajet": "Puerto de cruceros ↔ centro", "duree": "unos 15 min"},
+  {"trajet": "Barcelona ↔ Sitges", "duree": "unos 40 min"},
+  {"trajet": "Barcelona ↔ Montserrat", "duree": "1 h aprox."},
+  {"trajet": "Barcelona ↔ Girona", "duree": "1 h 15 aprox."}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto de Barcelona al centro?", "answer": "Unos 25 minutos fuera de la hora punta. Su chófer sigue su vuelo y le espera en llegadas."},
+  {"question": "¿Pueden recibirnos al bajar de un crucero en Barcelona?", "answer": "Sí. Indíquenos el barco y su hora de llegada: el chófer le espera en la terminal de cruceros, a unos 15 minutos del centro."},
+  {"question": "¿Ofrecen chóferes durante el Mobile World Congress?", "answer": "Sí, por horas o para todo el congreso, entre la Fira Gran Via, su hotel y las cenas. Reserve pronto: la demanda es muy alta esa semana."}
+ ]
+},
+"city-marbella": {
+ "texte_ville": "Marbella se extiende a lo largo de la costa, desde el casco antiguo hasta la Milla de Oro, Puerto Banús y las villas de Nueva Andalucía y Sierra Blanca. Las distancias son cortas, pero en verano el tráfico en torno a Puerto Banús es intenso: nuestros chóferes conocen las carreteras y las puertas de las villas.\n\nSu chófer le recibe en el aeropuerto de Málaga, a unos 45 minutos, o en Gibraltar. Desde Marbella, los pueblos blancos, Ronda, los campos de golf de Sotogrande y Sevilla son excursiones fáciles.",
+ "aeroport_principal": "Málaga-Costa del Sol",
+ "temps_aeroport": "unos 45 minutos",
+ "quartiers_cles": "Milla de Oro, Puerto Banús, Nueva Andalucía, Sierra Blanca, casco antiguo",
+ "hotels_cles": "Marbella Club Hotel, Puente Romano, Nobu Hotel Marbella, Finca Cortesin",
+ "saison_forte": "de junio a septiembre (Starlite Festival en julio y agosto)",
+ "conseil_local": "Las noches de verano, el acceso a Puerto Banús es muy lento: su chófer le deja en la entrada más cercana y espera al lado.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Málaga ↔ Marbella", "duree": "unos 45 min"},
+  {"trajet": "Marbella ↔ Puerto Banús", "duree": "unos 10 min"},
+  {"trajet": "Marbella ↔ Sotogrande", "duree": "unos 40 min"},
+  {"trajet": "Marbella ↔ Ronda", "duree": "1 h aprox."},
+  {"trajet": "Marbella ↔ Sevilla", "duree": "2 h 30 aprox."}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto de Málaga a Marbella?", "answer": "Unos 45 minutos, más los fines de semana de verano. Su chófer sigue su vuelo y le espera en llegadas."},
+  {"question": "¿Puedo tener un chófer durante mi estancia en Marbella?", "answer": "Sí, por horas o por días, para los beach clubs, el golf, Puerto Banús y las cenas, sin conducir de noche."},
+  {"question": "¿Pueden llevarnos a Ronda o a Sevilla?", "answer": "Sí. Ronda está a una hora aproximadamente y Sevilla a unas 2 h 30; el chófer le espera y le devuelve."}
+ ]
+},
+"city-ibiza": {
+ "texte_ville": "En Ibiza, las villas suelen estar en el campo, al final de caminos de tierra sin nombre de calle. Nuestros chóferes conocen la isla y sus caminos: envíenos una ubicación en el mapa y encuentran la puerta, de día o de noche.\n\nEl aeropuerto está a unos 20 minutos de Ibiza ciudad. Su chófer le lleva a los beach clubs de Cala Jondal, a cenar en Dalt Vila o en Santa Eulària y a las discotecas por la noche, y le devuelve con toda seguridad.",
+ "aeroport_principal": "Ibiza",
+ "temps_aeroport": "unos 20 minutos hasta Ibiza ciudad",
+ "quartiers_cles": "Ibiza ciudad (Dalt Vila, Marina Botafoch), Santa Eulària, Cala Jondal, Sant Josep, Playa d'en Bossa",
+ "hotels_cles": "Six Senses Ibiza, Ibiza Gran Hotel, Nobu Hotel Ibiza Bay, Hacienda Na Xamena",
+ "saison_forte": "de junio a septiembre (aperturas en mayo, fiestas de cierre en octubre)",
+ "conseil_local": "Muchas villas no tienen dirección postal: envíenos una ubicación en el mapa y su chófer llegará a la puerta correcta a la primera.",
+ "trajets_populaires": [
+  {"trajet": "Aeropuerto de Ibiza ↔ Ibiza ciudad", "duree": "unos 20 min"},
+  {"trajet": "Aeropuerto de Ibiza ↔ Santa Eulària", "duree": "unos 30 min"},
+  {"trajet": "Aeropuerto de Ibiza ↔ Cala Jondal", "duree": "unos 20 min"},
+  {"trajet": "Ibiza ciudad ↔ San Antonio", "duree": "unos 25 min"},
+  {"trajet": "Ibiza ciudad ↔ Portinatx", "duree": "unos 40 min"}
+ ],
+ "faq_ville": [
+  {"question": "¿Cuánto se tarda del aeropuerto de Ibiza a Ibiza ciudad?", "answer": "Unos 20 minutos, y unos 30 minutos hasta Santa Eulària. Su chófer sigue su vuelo y le espera en llegadas."},
+  {"question": "¿Puede mi chófer encontrar una villa sin dirección?", "answer": "Sí. Envíenos una ubicación en el mapa o las coordenadas GPS de la villa; nuestros chóferes conocen los caminos de la isla."},
+  {"question": "¿Puedo reservar un chófer para la noche en Ibiza?", "answer": "Sí. El chófer le lleva a cenar y a las discotecas y le devuelve a cualquier hora."}
+ ]
+}
+}
