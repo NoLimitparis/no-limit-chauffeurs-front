@@ -4,7 +4,7 @@ import { useState } from "react";
 import { createPortal } from "react-dom";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { WECHAT_ID, WECHAT_QR } from "@/app/lib/contact/whatsapp";
+import { WECHAT_ID, WECHAT_LINK, WECHAT_QR } from "@/app/lib/contact/whatsapp";
 import styles from "@/app/styles/navbar/wechat.module.css";
 
 // WeChat button (Chinese pages): WeChat has no web link that adds a contact,
@@ -34,7 +34,11 @@ export default function WeChatButton() {
             <button type="button" className={styles.close} onClick={() => setOpen(false)} aria-label={t("close")}>×</button>
             <Image src="/navbar/wechat.svg" width={48} height={48} alt="" />
             <p className={styles.title}>{t("title")}</p>
-            {WECHAT_QR && <Image src={WECHAT_QR} width={200} height={200} alt={t("alt_qr")} className={styles.qr} />}
+            {WECHAT_QR && (
+              <a href={WECHAT_LINK} target="_blank" rel="noopener noreferrer">
+                <Image src={WECHAT_QR} width={200} height={200} alt={t("alt_qr")} className={styles.qr} />
+              </a>
+            )}
             <p className={styles.label}>{t("id_label")}</p>
             <p className={styles.id}>{WECHAT_ID}</p>
             <button type="button" className={styles.copy} onClick={copy}>{copied ? t("copied") : t("copy")}</button>
