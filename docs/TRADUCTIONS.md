@@ -165,6 +165,20 @@ Cible (rapport validé par Yann le 20/12) : les russophones très aisés où qu�
 - **Mots longs** : H1 sur photo courts, césure automatique (`html[lang="ru"]` dans `globals.css`). Contrôle visuel à 375, 768 et 1440 px.
 - **CGV** : `cgv-v3-ru.json` + `public/legal/no-limit-chauffeur-cgv-v3-2026-12-17-ru.pdf` (la version française fait foi, dit l’article 16). **Tarifs des tours** : `scripts/tours-rates/strings-ru.json` → `public/tours/rates/no-limit-chauffeur-private-tours-rates-ru.pdf` (« 1 450 € »).
 
+## Chinois simplifié (21/12/2026, rapport « SEO chinois »)
+
+Cible (rapport validé par Yann le 21/12) : les clients chinois très aisés qui voyagent en Europe, Paris et la France d’abord, puis tous les pays du site. Rapport : https://claude.ai/artifact/AhUbTkvrzMzHmc6oZdELcE
+
+- **Préfixe `/zh/`** (code Strapi « zh », locale « Chinese (zh) »), `lang="zh-Hans"` (`HTML_LANG` dans `src/app/layout.js`), hreflang `zh` + `zh-Hans` + `zh-CN`, `og:locale` `zh_CN`. Adresses en pinyin sans tons (`/zh/jiage`, `/zh/bali-baoche`, `/zh/jichang/bali-daigaole`, `/zh/putaojiu/xiangbin`…). Drapeau chinois et « 中文 » dans `LanguageSwitcher.jsx`. Indicatif +86 par défaut (`PhoneInput.jsx`).
+- **Mots** : 包车 (mot central), 接机 / 送机, 机场接送, 私人司机, 专车, 豪华专车 ; jamais 出租车. Voitures : E级, V级, S级, 揽胜, 迈巴赫, 奔驰. Les chauffeurs sont « 英语流利 » : Yann n’a pas de chauffeur qui parle mandarin (21/12).
+- **Contact** : WhatsApp pré-rempli en chinois (`whatsapp.js`). WeChat : Yann va créer un compte ; quand il aura l’identifiant et le QR code, ajouter un bouton WeChat en premier sur /zh/ (comme Telegram en russe).
+- **Prix** : format anglais « €1,450 » (zh n’est pas dans AFTER/BEFORE de `label.js` ni dans `formatPrice`).
+- **Textes** : `scripts/i18n-zh/parts/<espace>.json` + `scripts/i18n-zh/airports_zh.py` → `python3 scripts/i18n-zh/build_zh.py` écrit `messages/zh.json`. Contrôles : `python3 scripts/i18n-zh/check_parts.py`, `node scripts/i18n-zh/validate.mjs`. Pas de déclinaison en chinois.
+- **Variables Strapi (zh)** : `nom_ville` / `nom_pays` = nom simple (巴黎) ; `adjectif_ville` / `adjectif_pays` = le même nom (« {cityAdjective}优雅 » → 巴黎优雅) ; `slogan_ville` groupe nominal (光之城) ; `evenement_local` groupe nominal sans verbe, placé après « 为了 » ou « 举办 » (巴黎时装周) ; `ambiance_ville` COMMENCE PAR « 的 » et suit directement le nom de la ville (« {cityName}{cityAmbiance} » → 巴黎的永恒优雅) ; `lieu_emblematique` nom (埃菲尔铁塔). `modele_vehicule` reste en anglais (sert aux formulaires). Textes : `scripts/i18n-zh/zh_content.json`, à pousser avec `STRAPI_TOKEN=… python3 scripts/i18n-zh/push_strapi.py` (jeton de Yann, jamais écrit dans un fichier).
+- **Mise en page** : le chinois se coupe entre deux caractères ; `globals.css` (`html[lang="zh-Hans"]`) met `line-break: strict`, pas d’italique, et `word-break: keep-all` sur les boutons (sinon « 全部拒绝 » s’écrit un caractère par ligne). Contrôle 375 / 768 / 1440 px.
+- **Polices des PDF** : Noto Sans SC et Noto Serif SC de Fontsource : `cd ~/.cache/cjkfonts && npm pack @fontsource/noto-sans-sc @fontsource/noto-serif-sc` puis décompresser chaque archive dans `fontsource-noto-sans-sc/` et `fontsource-noto-serif-sc/` (ou `CJK_FONTS_DIR=…`). `cgv_pdf.py`, `tours_rates_pdf.py` et `rate_card_pdf.py` les utilisent pour `zh`.
+- **CGV** : `cgv-v3-zh.json` + `public/legal/no-limit-chauffeur-cgv-v3-2026-12-17-zh.pdf`. **Tarifs des tours** : `strings-zh.json` → `...-rates-zh.pdf`. **Grille + Alpes** : `scripts/rate-card/strings-zh.json` (« €1,125 », « €90/小时 »).
+
 ## CGV d’une nouvelle langue (règle de Yann, 20/12/2026)
 
 Pour chaque langue ajoutée, les CGV de la partie de cette langue sont dans cette langue, et la version anglaise reste téléchargeable.

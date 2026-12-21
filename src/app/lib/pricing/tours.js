@@ -16,6 +16,7 @@ export const TOURS_RATES_PDF = {
   de: "/tours/rates/no-limit-chauffeur-private-tours-rates-de.pdf",
   nl: "/tours/rates/no-limit-chauffeur-private-tours-rates-nl.pdf",
   ru: "/tours/rates/no-limit-chauffeur-private-tours-rates-ru.pdf",
+  zh: "/tours/rates/no-limit-chauffeur-private-tours-rates-zh.pdf",
 };
 
 // The two tour rate PDFs offered for download, as [language, href] pairs, the

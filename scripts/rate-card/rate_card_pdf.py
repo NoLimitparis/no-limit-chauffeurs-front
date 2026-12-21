@@ -9,7 +9,7 @@ Usage: python3 scripts/rate-card/rate_card_pdf.py <repo> <lang>
 Output: public/pricing/no-limit-chauffeur-rate-card-<lang>.pdf
         public/pricing/no-limit-chauffeur-rate-card-alps-winter-<lang>.pdf
 """
-import base64, html, json, subprocess, sys, tempfile, unicodedata
+import os, base64, html, json, subprocess, sys, tempfile, unicodedata
 from pathlib import Path
 
 repo, lang = Path(sys.argv[1]).resolve(), sys.argv[2]
@@ -50,6 +50,8 @@ def group(n):
 
 
 def euro(n, suffix=""):
+    if lang == "zh":  # Chinese: like the site, "€1,125", "€90/小时"
+        return f"€{n:,}{suffix.replace('/h', '/小时')}"
     if lang == "nl":  # Dutch: "€ 1.125", "€ 90/u" (uur)
         return f"€\u00a0{group(n)}{suffix.replace('/h', '/u')}"
     if lang == "ru":  # Russian: "1 125 €", "90 €/ч" (час)
@@ -60,6 +62,8 @@ def euro(n, suffix=""):
 
 
 def cents(v):
+    if lang == "zh":  # "€2.50"
+        return f"€{v:.2f}"
     t = f"{v:.2f}".replace(".", ",")
     return f"€\u00a0{t}" if lang in ("pt", "nl") else f"{t}\u00a0€"
 
@@ -149,8 +153,19 @@ footer {{ position: absolute; left: 15mm; right: 15mm; bottom: 6mm; display: fle
 """
 
 
+# Chinese: Noto Sans SC and Noto Serif SC from Fontsource, unpacked in $CJK_FONTS_DIR (default ~/.cache/cjkfonts,
+# see docs/TRADUCTIONS.md); no italics in Chinese.
+CJK_DIR = Path(os.environ.get("CJK_FONTS_DIR", Path.home() / ".cache/cjkfonts"))
+CJK = "".join(
+    f'<link rel="stylesheet" href="{(CJK_DIR / pkg / "package" / css).as_uri()}">'
+    for pkg, css in [("fontsource-noto-sans-sc", "300.css"), ("fontsource-noto-sans-sc", "600.css"),
+                     ("fontsource-noto-sans-sc", "700.css"), ("fontsource-noto-serif-sc", "700.css")]
+) + "<style>body { font-family: M, 'Noto Sans SC', sans-serif; } h1, h2 .num { font-family: N, 'Noto Serif SC'; } h2 em { font-style: normal; }</style>" if lang == "zh" else ""
+
+
 def html_doc(pages, cls=""):
-    return f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><style>{CSS}</style></head><body class="{cls}">{"".join(pages)}</body></html>'
+    html_lang = "zh-Hans" if lang == "zh" else lang
+    return f'<!doctype html><html lang="{html_lang}"><head><meta charset="utf-8"><style>{CSS}</style>{CJK}</head><body class="{cls}">{"".join(pages)}</body></html>'
 
 
 # ---- Full rate card (4 pages: France / Switzerland + Spain / Italy + UK + hourly / seasons + inclusions)

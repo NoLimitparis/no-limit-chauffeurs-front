@@ -1,0 +1,140 @@
+{
+ "metadata": {
+  "title": "使用条款 | No Limit Chauffeur",
+  "description": "查看 No Limit Chauffeur 网站使用条款。"
+ },
+ "Hero": {
+  "title": "使用条款"
+ },
+ "CookiePolicy": {
+  "title": "Cookie 政策",
+  "subtitle": "本 Cookie 政策最近更新于2026年1月31日，适用于欧洲经济区和英国的公民及合法永久居民。",
+  "Introduction": {
+   "title": "1. 简介",
+   "paragraph": "网站 www.nolimitchauffeur.com（以下简称“本网站”）使用 Cookie 及其他相关技术（为方便起见，所有此类技术统称为 Cookie）。我们委托的第三方也会放置 Cookie。我们在下文中向您说明本网站使用 Cookie 的情况。"
+  },
+  "WhatIsCookie": {
+   "title": "2. 什么是 Cookie？",
+   "paragraph": "Cookie 是一个小而简单的文件，随本网站页面一起发送，由您的浏览器存储在您的电脑或其他设备的硬盘上。其中存储的信息可能会在您下次访问时发送回我们的服务器或相关第三方的服务器。"
+  },
+  "WhatIsScript": {
+   "title": "3. 什么是脚本？",
+   "paragraph": "脚本是一段代码，用于使我们的网站正常运行并实现互动功能。这段代码在我们的服务器或您的设备上执行。"
+  },
+  "WhatIsWebBeacon": {
+   "title": "4. 什么是网络信标？",
+   "paragraph": "网络信标（或像素标签）是网站上一段不可见的小文本或图像，用于监测网站流量。为此，会通过网络信标存储与您相关的各类数据。"
+  },
+  "Cookies": {
+   "principal_title": "5. Cookie",
+   "subtitle1": "5.1 技术性或功能性 Cookie",
+   "paragraph1": "部分 Cookie 确保网站某些部分正常运行，并记住您的用户偏好。通过放置功能性 Cookie，我们让您更方便地访问本网站，您无需在每次访问时重复输入相同信息。我们可以在未经您同意的情况下放置此类 Cookie。",
+   "subtitle2": "5.2 统计类 Cookie",
+   "paragraph2": "我们使用统计类 Cookie 优化用户的网站体验。通过这些统计类 Cookie，我们可以了解网站的使用情况。放置统计类 Cookie 需征得您的同意。",
+   "subtitle3": "5.3 营销/追踪类 Cookie",
+   "paragraph3": "营销/追踪类 Cookie 是指 Cookie 或任何其他形式的本地存储，用于建立用户画像以展示广告，或出于类似营销目的在本网站或多个网站上追踪用户。"
+  },
+  "CookiesPlaced": {
+   "title": "6. 已放置的 Cookie",
+   "paragraph": "Google Analytics（GA4）<br></br> 目的：收集访客使用本网站情况的匿名统计数据 <br></br> 类型：统计类 Cookie <br></br> 保存期限：最长 2 年"
+  },
+  "Consent": {
+   "title": "7. 同意",
+   "paragraph": "您首次访问本网站时，我们会显示一个关于 Cookie 的弹窗说明。一旦您点击“保存偏好”，即表示您同意我们按照本 Cookie 政策的说明，使用您在弹窗中选择的 Cookie 类别和插件。您可以通过浏览器禁用 Cookie，但请注意，本网站可能因此无法正常运行。"
+  },
+  "Rights": {
+   "title": "8. 您对个人数据享有的权利",
+   "subtitle": "您对个人数据享有以下权利：",
+   "li1": "<strong>知情权：</strong>您有权知道为何需要您的个人数据、数据将如何处理以及保存多久。",
+   "li2": "<strong>访问权：</strong>您有权访问我们所掌握的您的个人数据。",
+   "li3": "<strong>更正权：</strong>您有权随时补充、更正、删除或封存您的个人数据。",
+   "li4": "<strong>撤回同意权：</strong>如果您同意我们处理您的数据，您有权撤回该同意并要求删除您的个人数据。",
+   "li5": "<strong>数据可携带权：</strong>您有权向数据控制者索取您的全部个人数据，并将其完整转移给另一数据控制者。",
+   "li6": "<strong>反对权：</strong>您可以反对处理您的数据。除非有正当理由需要处理，我们将尊重您的意见。",
+   "paragraph": "如需行使上述权利，请与我们联系，联系方式见本 Cookie 政策末尾。如果您对我们处理数据的方式有投诉，欢迎告诉我们；您也有权向监管机构（数据保护机构）投诉。"
+  },
+  "EnablingDisabling": {
+   "title": "9. 启用/禁用和删除 Cookie",
+   "paragraph": "您可以通过浏览器自动或手动删除 Cookie，也可以指定不允许放置某些 Cookie。另一种方式是更改浏览器设置，使每次放置 Cookie 时都收到提示。有关这些选项的更多信息，请参阅浏览器“帮助”部分的说明。<br></br><br></br>请注意，如果禁用所有 Cookie，本网站可能无法正常运行。如果您在浏览器中删除了 Cookie，再次访问本网站并经您同意后，Cookie 会被重新放置。"
+  },
+  "ContactDetails": {
+   "title": "10. 联系方式",
+   "paragraph": "如对本 Cookie 政策和本声明有任何疑问或意见，请通过以下方式联系我们：<br></br>NO LIMIT PARIS 网站：<link1>www.nolimitchauffeur.com</link1><br></br>电子邮箱：<link2>contact@nls.cab</link2><br></br>电话：<link3>+33 6 68 36 54 18</link3>"
+  }
+ },
+ "LegalNotice": {
+  "title": "法律声明",
+  "headings": {
+   "legal": "网站发布者与托管",
+   "terms": "网站使用条款",
+   "privacy": "个人数据保护政策"
+  },
+  "Publisher": {
+   "title": "网站发布者",
+   "li1": "本网站发布者：",
+   "li2": "No Limit Paris SAS（商业名称 No Limit Chauffeur）",
+   "li3": "法律形式：简化股份有限公司（SAS）",
+   "li4": "注册资本：15,000.00 欧元",
+   "li5": "注册地址：5 rue Guy de Maupassant, 75016 Paris, France（法国巴黎）",
+   "li6": "SIREN：848 231 726",
+   "li7": "SIRET：848 231 726 00029",
+   "li8": "增值税号：FR03848231726",
+   "li9": "巴黎商业注册（RCS Paris）：848 231 726",
+   "li10": "行业代码：49.32Z（出租车客运）",
+   "li11": "电子邮箱：contact@nls.cab 电话：+33 6 68 36 54 18",
+   "li12": "本网站发布者：",
+   "li13": "出版负责人：Yann Ruchpaul 先生，总裁",
+   "vtc": "VTC 登记号：EVTC075240533",
+   "li14": "本网站开发者：<strong>Arthur Verhofstadt</strong>，Mirage Média 工作室"
+  },
+  "Hosting": {
+   "title": "网站托管",
+   "paragraph": "网站前端：OVH SAS, 2 rue Kellermann, 59100 Roubaix, France（法国鲁贝）。电话：+33 9 72 10 10 07。网站：www.ovh.com。",
+   "backend": "后端（Strapi Cloud）：Strapi, Inc., 548 Market St, PMB 60577, San Francisco, CA 94104, United States（美国旧金山）。",
+   "backend_contact": "联系 Strapi Cloud"
+  },
+  "WebsitePurpose": {
+   "title": "网站用途",
+   "paragraph": "nolimitchauffeur.com 网站旨在介绍 NO LIMIT PARIS 提供的专车服务。访客可以通过本网站了解我们的服务、获取报价并进行预订。使用本网站即表示接受本法律声明。"
+  },
+  "IntellectualProperty": {
+   "title": "知识产权",
+   "paragraph": "除另有说明外，本网站所有内容（文字、图片、视频、图形、代码、标志等）均受知识产权法保护，归 NO LIMIT PARIS 独家所有。严禁任何未经授权的复制或使用。"
+  },
+  "PersonalData": {
+   "title": "个人数据收集",
+   "subtitle": "在业务活动中，nolimitchauffeur.com 网站可能通过联系表单和预订表单收集某些个人数据（姓名、电子邮箱、电话号码、上下车地址等）。<br></br><br></br>",
+   "title_list": "这些数据仅用于：<br></br>",
+   "li1": "回复咨询",
+   "li2": "处理和管理预订",
+   "li3": "提供专车服务",
+   "li4": "进行营销分析（Google Analytics）",
+   "li5": "在每次预订请求中记录对销售条款的接受情况（日期和时间、适用版本及文件哈希值、IP 地址）",
+   "end": "<br></br><br></br>这些信息绝不会用于上述以外的目的。"
+  },
+  "DataController": {
+   "title": "数据控制者",
+   "paragraph": "NO LIMIT PARIS 电子邮箱：contact@nls.cab"
+  },
+  "Compliance": {
+   "title": "遵守《通用数据保护条例》（GDPR）",
+   "paragraph": "根据《通用数据保护条例》（GDPR），您有权访问、更正、反对处理、删除和转移您的个人数据。如需行使权利，请联系：contact@nls.cab"
+  },
+  "Cookies": {
+   "title": "Cookie",
+   "title_list": "您浏览时可能会自动安装 Cookie，用于：<br></br>",
+   "li1": "统计网站流量（Google Analytics）",
+   "li2": "方便您浏览",
+   "li3": "改善用户体验",
+   "end": "<br></br><br></br>首次访问时，信息横幅可让您管理同意设置。您也可以在浏览器设置中修改偏好。"
+  },
+  "ExternalLinks": {
+   "title": "外部链接",
+   "paragraph": "本网站可能包含指向其他网站的链接。NO LIMIT PARIS 对其内容或隐私政策不承担任何责任。"
+  },
+  "Liability": {
+   "title": "责任",
+   "paragraph": "尽管我们认真更新内容并确保其可靠性，NO LIMIT PARIS 对使用本网站相关的错误、遗漏或故障不承担责任。"
+  }
+ }
+}

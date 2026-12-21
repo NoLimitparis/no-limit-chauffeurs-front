@@ -1,0 +1,12 @@
+{
+ "HeroCountry": {
+  "title": "专车服务",
+  "contact_text": "立即预订",
+  "subtitle1": "{country}豪华用车",
+  "subtitle2": "以您为中心"
+ },
+ "City_Country_Cards": {
+  "label_button": "了解我们的专车服务",
+  "button_text": "：{cityName}"
+ }
+}
