@@ -3138,5 +3138,23 @@
     "vat": "IVA de {rate} incluído, preço por carro e não por pessoa",
     "cta": "Reservar por este preço",
     "notes": "A quilometragem é registrada no hodômetro no início e no fim do serviço. Tempo extra: 15 minutos de tolerância, depois cobrança por meia hora iniciada, pela metade do preço por hora."
+  },
+  "CityLocal": {
+    "title": "{cityName}: o que o seu motorista conhece",
+    "airport": "A maioria dos nossos clientes chega ao aeroporto de <strong>{mainAirport}</strong>: conte {airportTime} até o centro de {cityName}.",
+    "districts": "Nossos motoristas circulam todos os dias pelas regiões principais de {cityName}: {keyDistricts}.",
+    "hotels": "Conhecemos cada entrada dos grandes hotéis: {keyHotels}.",
+    "season": "Alta temporada: <strong>{highSeason}</strong>. Reserve seu carro com antecedência.",
+    "tip_title": "Dica local:",
+    "routes_title": "Trajetos frequentes a partir de {cityName}",
+    "faq_title": "Motorista em {cityName}: suas perguntas",
+    "service_title": "Em {cityName}, na prática",
+    "service": {
+      "airport_transfer": "Em {cityName}, a maioria dos nossos transfers sai do aeroporto de <strong>{mainAirport}</strong>: conte {airportTime} até o centro, com seu voo acompanhado e o motorista esperando no desembarque.",
+      "hourly_chauffeur": "Por hora em {cityName}, seu motorista leva você de um endereço a outro ({keyDistricts}) e espera, sem precisar procurar estacionamento.",
+      "private_chauffeur": "Seu motorista particular em {cityName} conhece as entradas dos grandes hotéis ({keyHotels}) e os caminhos mais rápidos entre os bairros ({keyDistricts}).",
+      "luxury_vtc": "Nosso serviço de carro executivo de luxo cobre toda {cityName} ({keyDistricts}) até o aeroporto de <strong>{mainAirport}</strong> ({airportTime}).",
+      "wedding_chauffeur": "Para um casamento em {cityName}, planejamos os horários conforme a alta temporada (<strong>{highSeason}</strong>) e o acesso aos locais da festa ({keyHotels})."
+    }
   }
 }

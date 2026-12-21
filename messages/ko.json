@@ -3138,5 +3138,23 @@
     "vat": "부가세 {rate} 포함, 1인당이 아닌 차량 1대당 요금",
     "cta": "이 요금으로 예약하기",
     "notes": "주행 거리는 이용 시작과 종료 시점의 계기판으로 확인합니다. 시간 초과: 15분까지는 무료이며, 이후 30분 단위로 시간당 요금의 절반이 부과됩니다."
+  },
+  "CityLocal": {
+    "title": "{cityName}: 기사가 잘 아는 것들",
+    "airport": "대부분의 고객은 <strong>{mainAirport}</strong>에 도착합니다. {cityName} 시내까지 {airportTime} 걸립니다.",
+    "districts": "저희 기사는 매일 {cityName}의 주요 지역을 운행합니다: {keyDistricts}.",
+    "hotels": "{keyHotels}에서 픽업과 하차를 하며, 각 입구를 잘 알고 있습니다.",
+    "season": "성수기: <strong>{highSeason}</strong>. 차량은 미리 예약하세요.",
+    "tip_title": "현지 팁:",
+    "routes_title": "{cityName} 출발 인기 노선",
+    "faq_title": "{cityName} 기사 서비스: 자주 묻는 질문",
+    "service_title": "{cityName}에서는 이렇게",
+    "service": {
+      "airport_transfer": "{cityName}에서는 대부분의 공항 픽업이 <strong>{mainAirport}</strong>에서 시작됩니다. 시내까지 {airportTime}, 항공편을 실시간으로 확인하며 기사가 도착 홀에서 기다립니다.",
+      "hourly_chauffeur": "{cityName}에서 시간제로 이용하면 기사가 {keyDistricts} 곳곳으로 모시고 주차 걱정 없이 기다립니다.",
+      "private_chauffeur": "{cityName}의 전용 기사는 {keyHotels}의 입구와 {keyDistricts}를 지나는 가장 빠른 길을 알고 있습니다.",
+      "luxury_vtc": "저희 고급 차량 서비스는 {keyDistricts}부터 <strong>{mainAirport}</strong>({airportTime})까지 {cityName} 전역을 운행합니다.",
+      "wedding_chauffeur": "{cityName} 웨딩에는 성수기(<strong>{highSeason}</strong>)와 {keyHotels} 진입 상황에 맞춰 일정을 준비합니다."
+    }
   }
 }

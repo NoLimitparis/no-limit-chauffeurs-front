@@ -3134,5 +3134,23 @@
     "vat": "付加価値税{rate}込み。料金は1台あたり（お一人あたりではありません）",
     "cta": "この料金で予約する",
     "notes": "走行距離はご利用の開始時と終了時にメーターで確認します。延長：15分までは無料、それ以降は30分ごとに時間料金の半額を申し受けます。"
+  },
+  "CityLocal": {
+    "title": "{cityName}：ドライバーが知っていること",
+    "airport": "多くのお客様は<strong>{mainAirport}</strong>に到着されます。{cityName}の中心部まで{airportTime}です。",
+    "districts": "ドライバーは毎日{cityName}の主要エリアを走っています：{keyDistricts}。",
+    "hotels": "{keyHotels}での送迎に対応し、各エントランスを熟知しています。",
+    "season": "ハイシーズン：<strong>{highSeason}</strong>。お早めにご予約ください。",
+    "tip_title": "現地のヒント：",
+    "routes_title": "{cityName}発の人気ルート",
+    "faq_title": "{cityName}のハイヤー：よくあるご質問",
+    "service_title": "{cityName}での実際",
+    "service": {
+      "airport_transfer": "{cityName}では多くの空港送迎が<strong>{mainAirport}</strong>から始まります。中心部まで{airportTime}、フライトを追跡し、ドライバーが到着ロビーでお待ちします。",
+      "hourly_chauffeur": "{cityName}の時間制貸切では、ドライバーが{keyDistricts}の各所へご案内し、駐車場を探すことなくお待ちします。",
+      "private_chauffeur": "{cityName}の専属ドライバーは、{keyHotels}のエントランスや{keyDistricts}を抜ける最短ルートを熟知しています。",
+      "luxury_vtc": "ハイヤーサービスは{keyDistricts}から<strong>{mainAirport}</strong>（{airportTime}）まで、{cityName}全域に対応します。",
+      "wedding_chauffeur": "{cityName}での結婚式では、ハイシーズン（<strong>{highSeason}</strong>）と{keyHotels}へのアクセスに合わせて時間を計画します。"
+    }
   }
 }

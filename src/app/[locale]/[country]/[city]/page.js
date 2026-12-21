@@ -14,6 +14,8 @@ import Why from "@/app/components/why/Why";
 import { getLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { strapiLocale } from "@/app/lib/i18n/strapi-locale";
+import CityLocal from "@/app/components/city-local/CityLocal";
+import { cityFaq } from "@/app/lib/city-local/fields";
 
 export const revalidate = 3600;
 
@@ -54,7 +56,8 @@ export default async function CityPage({ params }) {
   if (!finalData) {
     notFound();
   }
-  const jsonLd = cityJsonLd(finalData);
+  // The JSON-LD of city pages describes the English page: FAQ only in English.
+  const jsonLd = cityJsonLd(finalData, locale === "en" ? cityFaq(finalData) : []);
 
   return (
     <>
@@ -63,6 +66,7 @@ export default async function CityPage({ params }) {
         <HeroCity finalData={finalData} />
         <Services variant={"city"} finalData={finalData} />
         <AboutUs variant={"city"} finalData={finalData} />
+        <CityLocal city={finalData} />
         <Safety variant={"city"} finalData={finalData} />
         <CityCards params={params} />
         <Why variant={"city"} finalData={finalData} />

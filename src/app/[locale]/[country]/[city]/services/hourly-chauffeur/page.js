@@ -1,3 +1,4 @@
+import CityServiceLocal from "@/app/components/city-local/CityServiceLocal";
 import { alternatesFor } from "@/app/lib/i18n/alternates";
 import { notFound } from "next/navigation";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
@@ -97,6 +98,7 @@ export default async function HourlyChauffeurCityPage({ params }) {
           optionalTitle={elements.SubHero.title2}
           maxWidth={"750px"}
         />
+        <CityServiceLocal city={city} service="hourly_chauffeur" />
         <About
           title={elements.About.title}
           paragraph={elements.About.paragraph}
