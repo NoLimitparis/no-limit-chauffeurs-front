@@ -1,0 +1,423 @@
+{
+ "countries": {
+  "c7m2928wxis4ya8tfzyie3v0": {
+   "nom_pays": "法国",
+   "adjectif_pays": "法国",
+   "description_card": "在法国各地享受精致的专车服务：从巴黎到戛纳、摩纳哥、圣特罗佩、波尔多、高雪维尔和梅杰夫，每段旅程都尽显法式优雅。",
+   "meta_title": "法国包车与私人司机：巴黎、蔚蓝海岸、阿尔卑斯",
+   "meta_description": "法国豪华包车：巴黎和尼斯机场接送、戛纳、摩纳哥、圣特罗佩、高雪维尔和梅杰夫按小时包车，专业司机，固定价格。"
+  },
+  "a1et0ygsbfjv3l94115ajaud": {
+   "nom_pays": "西班牙",
+   "adjectif_pays": "西班牙",
+   "description_card": "在巴塞罗那、马德里、马贝拉和伊维萨岛轻松出行，享受地中海风情与豪华专车的完美结合。",
+   "meta_title": "西班牙包车与私人司机：马贝拉、伊维萨岛、巴塞罗那",
+   "meta_description": "西班牙豪华包车：马拉加机场至马贝拉接送，伊维萨岛、巴塞罗那和马德里私人司机，按小时包车，固定价格。"
+  },
+  "zw786mdwl3yv7dmnoji9j70p": {
+   "nom_pays": "意大利",
+   "adjectif_pays": "意大利",
+   "description_card": "探索意大利最具代表性的目的地：罗马、佛罗伦萨、米兰、科莫湖和波托菲诺，私人司机全程相伴，优雅安心。",
+   "meta_title": "意大利包车与私人司机：米兰、罗马、科莫湖",
+   "meta_description": "意大利豪华包车：马尔彭萨和菲乌米奇诺机场接送，科莫湖、佛罗伦萨、波托菲诺和撒丁岛私人司机。"
+  },
+  "k1yj4o8wtgmwyibm3indesx7": {
+   "nom_pays": "瑞士",
+   "adjectif_pays": "瑞士",
+   "description_card": "在日内瓦、苏黎世和格施塔德享受舒适与安心，专业司机带您畅游瑞士最尊贵的目的地。",
+   "meta_title": "瑞士包车与私人司机：日内瓦、苏黎世、格施塔德",
+   "meta_description": "瑞士豪华包车：日内瓦机场至高雪维尔、梅杰夫和格施塔德接送，苏黎世私人司机，按小时包车。"
+  },
+  "d6gswwlmpsawja0b0gfiww1q": {
+   "nom_pays": "英国",
+   "adjectif_pays": "英国",
+   "description_card": "在伦敦享受低调、准时的接送服务，英式精致与现代奢华完美结合。",
+   "meta_title": "伦敦包车与私人司机：希思罗、盖特威克、金融城",
+   "meta_description": "伦敦私人司机：希思罗、盖特威克、斯坦斯特德和伦敦城市机场接送，按小时包车，豪华车辆。"
+  }
+ },
+ "cities": {
+  "daafg52gxndg2eo0nitn887n": {
+   "nom_ville": "巴黎",
+   "slogan_ville": "光之城",
+   "adjectif_ville": "巴黎",
+   "evenement_local": "巴黎时装周",
+   "ambiance_ville": "的永恒优雅",
+   "lieu_emblematique": "埃菲尔铁塔",
+   "description_ville": "从香榭丽舍大街到埃菲尔铁塔，从卢浮宫到玛黑区，在巴黎轻松出行。私人司机带您穿梭于光之城最具代表性的地标之间。",
+   "meta_title": "巴黎包车与私人司机 · 戴高乐机场接送",
+   "meta_description": "巴黎豪华包车：戴高乐和奥利机场接送、举牌接机，按小时包车购物观光，诺曼底和香槟区一日游。奔驰座驾，固定价格。"
+  },
+  "ya13vetkm4hhrr9wbl4zi5bu": {
+   "nom_ville": "戛纳",
+   "slogan_ville": "魅力之城",
+   "adjectif_ville": "戛纳",
+   "evenement_local": "戛纳电影节",
+   "ambiance_ville": "的红毯魅力",
+   "lieu_emblematique": "十字大道",
+   "description_ville": "沿着十字大道和节日宫优雅抵达。从豪华酒店到老港和海滨餐厅，我们的司机为您在戛纳提供顺畅优雅的接送。",
+   "meta_title": "戛纳包车与私人司机 · 尼斯机场接送",
+   "meta_description": "戛纳豪华包车：尼斯机场至戛纳接送，戛纳电影节期间专车，按小时包车，专业司机。"
+  },
+  "rxe7918wv04c3xy69t2vq6un": {
+   "nom_ville": "摩纳哥",
+   "slogan_ville": "尊贵公国",
+   "adjectif_ville": "摩纳哥",
+   "evenement_local": "摩纳哥一级方程式大奖赛",
+   "ambiance_ville": "的蔚蓝海岸尊贵气息",
+   "lieu_emblematique": "蒙特卡洛赌场",
+   "description_ville": "探索摩纳哥的精致：从蒙特卡洛赌场到亲王宫和摩纳哥游艇俱乐部，在蔚蓝海岸的豪华场所与专属活动之间轻松往来。",
+   "meta_title": "摩纳哥包车与私人司机 · 尼斯机场接送",
+   "meta_description": "摩纳哥豪华包车：尼斯机场至摩纳哥接送，F1 大奖赛和游艇展期间专车，按小时包车，专业司机。"
+  },
+  "xtk7eyci35jgjfidhslm6urt": {
+   "nom_ville": "圣特罗佩",
+   "slogan_ville": "蔚蓝海岸明珠",
+   "adjectif_ville": "圣特罗佩",
+   "evenement_local": "圣特罗佩帆船赛",
+   "ambiance_ville": "的阳光时尚",
+   "lieu_emblematique": "老港",
+   "description_ville": "从帕姆佩洛纳海滩和 Club 55 到热闹的老港和利斯广场，在圣特罗佩轻松接送，舒适优雅地畅游这座法式地中海名城。",
+   "meta_title": "圣特罗佩包车与私人司机 · 尼斯机场接送",
+   "meta_description": "圣特罗佩豪华包车：尼斯和土伦机场至圣特罗佩接送，按小时包车前往海滩俱乐部，专业司机。"
+  },
+  "yab6esi5dtkptv8qtrazgvdo": {
+   "nom_ville": "波尔多",
+   "slogan_ville": "葡萄酒之都",
+   "adjectif_ville": "波尔多",
+   "evenement_local": "波尔多葡萄酒节",
+   "ambiance_ville": "的葡萄酒文化底蕴",
+   "lieu_emblematique": "交易所广场",
+   "description_ville": "从历史城区和交易所广场到圣埃美隆的世界名庄和葡萄酒城，在波尔多轻松出行，感受传统与优雅。",
+   "meta_title": "波尔多包车与私人司机 · 酒庄一日游",
+   "meta_description": "波尔多豪华包车：梅里尼亚克机场和圣让火车站接送，梅多克、圣埃美隆酒庄包车游，专业司机。"
+  },
+  "cfjdj02b0yypxrtcmu715s7a": {
+   "nom_ville": "高雪维尔",
+   "slogan_ville": "优雅之巅",
+   "adjectif_ville": "高雪维尔",
+   "evenement_local": "高山滑雪世界杯",
+   "ambiance_ville": "的阿尔卑斯精致",
+   "lieu_emblematique": "萨吕尔峰",
+   "description_ville": "舒适直达高雪维尔 1850 的豪华木屋和三峡谷雪场。从高雪维尔高山机场到五星级酒店，我们的司机确保您的山区接送安全而时尚。",
+   "meta_title": "高雪维尔包车与私人司机 · 日内瓦机场接送",
+   "meta_description": "高雪维尔豪华包车：日内瓦、里昂和尚贝里机场至高雪维尔接送，冬季装备车辆，按小时包车。"
+  },
+  "jeoop7fl2zlgthlmp0cu3i2n": {
+   "nom_ville": "梅杰夫",
+   "slogan_ville": "阿尔卑斯港湾",
+   "adjectif_ville": "梅杰夫",
+   "evenement_local": "梅杰夫国际爵士音乐节",
+   "ambiance_ville": "的阿尔卑斯宁静",
+   "lieu_emblematique": "村中心广场",
+   "description_ville": "从迷人的村庄中心和阿尔布瓦山雪道，到著名的米其林餐厅和豪华木屋，舒适前往梅杰夫，在法国阿尔卑斯享受宁静旅程。",
+   "meta_title": "梅杰夫包车与私人司机 · 日内瓦机场接送",
+   "meta_description": "梅杰夫豪华包车：日内瓦机场至梅杰夫接送，冬季装备车辆，度假村内接送与按小时包车。"
+  },
+  "svwrpghsxmpg55w4c8i5142u": {
+   "nom_ville": "日内瓦",
+   "slogan_ville": "湖畔之城",
+   "adjectif_ville": "日内瓦",
+   "evenement_local": "日内瓦钟表日",
+   "ambiance_ville": "的湖畔宁静",
+   "lieu_emblematique": "日内瓦大喷泉",
+   "description_ville": "从日内瓦湖和老城，到罗讷街的奢侈品店和联合国区，在日内瓦顺畅接送，舒适游览瑞士的外交之都。",
+   "meta_title": "日内瓦包车与私人司机 · 机场接送",
+   "meta_description": "日内瓦豪华包车：日内瓦机场接送，前往高雪维尔、梅杰夫和格施塔德，按小时包车，专业司机。"
+  },
+  "wimxb48o2ttdp38j0ry0x4vw": {
+   "nom_ville": "苏黎世",
+   "slogan_ville": "瑞士金融之都",
+   "adjectif_ville": "苏黎世",
+   "evenement_local": "苏黎世街头大游行",
+   "ambiance_ville": "的瑞士精致",
+   "lieu_emblematique": "林登霍夫山丘",
+   "description_ville": "从班霍夫大街和苏黎世湖到金融区和老城，在苏黎世享受顺畅精致的出行，轻松穿梭于瑞士的国际都会。",
+   "meta_title": "苏黎世包车与私人司机 · 机场接送",
+   "meta_description": "苏黎世豪华包车：苏黎世机场接送，商务出行和按小时包车，专业司机，固定价格。"
+  },
+  "vg00bqbf2ojpyuckgm6g7wpu": {
+   "nom_ville": "格施塔德",
+   "slogan_ville": "阿尔卑斯奢华度假地",
+   "adjectif_ville": "格施塔德",
+   "evenement_local": "格施塔德瑞士网球公开赛",
+   "ambiance_ville": "的阿尔卑斯尊贵",
+   "lieu_emblematique": "格施塔德宫酒店",
+   "description_ville": "从豪华木屋和五星级酒店，到长廊上的设计师精品店和附近的滑雪场，在格施塔德轻松接送，舒适畅游瑞士最尊贵的阿尔卑斯度假地。",
+   "meta_title": "格施塔德包车与私人司机 · 日内瓦机场接送",
+   "meta_description": "格施塔德豪华包车：日内瓦机场至格施塔德接送，冬季装备车辆，按小时包车，专业司机。"
+  },
+  "rbod9sr2xw8pc7p5ovkb4d7b": {
+   "nom_ville": "马德里",
+   "slogan_ville": "皇家之都",
+   "adjectif_ville": "马德里",
+   "evenement_local": "圣伊西德罗节",
+   "ambiance_ville": "的皇家气韵",
+   "lieu_emblematique": "马德里王宫",
+   "description_ville": "从雄伟的王宫和丽池公园，到高端的萨拉曼卡区和格兰大道，在马德里轻松出行。我们的司机为您在西班牙首都带来精致体验。",
+   "meta_title": "马德里包车与私人司机 · 巴拉哈斯机场接送",
+   "meta_description": "马德里豪华包车：巴拉哈斯机场接送，萨拉曼卡区购物和商务出行，按小时包车，专业司机。"
+  },
+  "mfpwcftwdtlk20nq1lmrqui2": {
+   "nom_ville": "巴塞罗那",
+   "slogan_ville": "高迪之城",
+   "adjectif_ville": "巴塞罗那",
+   "evenement_local": "世界移动通信大会（MWC）",
+   "ambiance_ville": "的现代主义活力",
+   "lieu_emblematique": "圣家堂",
+   "description_ville": "从圣家堂和格拉西亚大道到哥特区和旧港，舒适优雅地探索巴塞罗那，在加泰罗尼亚的活力中心顺畅出行。",
+   "meta_title": "巴塞罗那包车与私人司机 · 机场接送",
+   "meta_description": "巴塞罗那豪华包车：埃尔普拉特机场接送，MWC 期间专车，按小时包车，专业司机，固定价格。"
+  },
+  "e02zczd3o8tkzmeiotn5ttjt": {
+   "nom_ville": "马贝拉",
+   "slogan_ville": "安达卢西亚明珠",
+   "adjectif_ville": "马贝拉",
+   "evenement_local": "Starlite 音乐节",
+   "ambiance_ville": "的海滨奢华",
+   "lieu_emblematique": "巴努斯港",
+   "description_ville": "在太阳海岸享受奢华：从巴努斯港及其设计师精品店，到老城的迷人街道和海滨度假村，在马贝拉私人接送。",
+   "meta_title": "马贝拉包车与私人司机 · 马拉加机场接送",
+   "meta_description": "马贝拉豪华包车：马拉加机场至马贝拉接送，巴努斯港和海滨俱乐部按小时包车，专业司机。"
+  },
+  "oegmxv0an50vegpdwyy3hhgu": {
+   "nom_ville": "伊维萨岛",
+   "slogan_ville": "自由之岛",
+   "adjectif_ville": "伊维萨岛",
+   "evenement_local": "伊维萨闭幕派对",
+   "ambiance_ville": "的波西米亚夜生活气息",
+   "lieu_emblematique": "上城（Dalt Vila）",
+   "description_ville": "从热闹的上城和 Botafoch 码头，到俯瞰地中海的专属海滩俱乐部和豪华别墅，在伊维萨岛顺畅出行，日夜自由往来。",
+   "meta_title": "伊维萨岛包车与私人司机 · 机场接送",
+   "meta_description": "伊维萨岛豪华包车：伊维萨机场接送，海滩俱乐部和别墅往返，按小时包车，专业司机。"
+  },
+  "c73qehxbdbqznr6zc1bxuq9o": {
+   "nom_ville": "米兰",
+   "slogan_ville": "时尚之都",
+   "adjectif_ville": "米兰",
+   "evenement_local": "米兰时装周",
+   "ambiance_ville": "的前卫时尚",
+   "lieu_emblematique": "米兰大教堂",
+   "description_ville": "从米兰大教堂和斯卡拉歌剧院，到蒙特拿破仑大街的奢侈品店和新门商务区，在米兰顺畅接送，畅游意大利时尚之都。",
+   "meta_title": "米兰包车与私人司机 · 马尔彭萨机场接送",
+   "meta_description": "米兰豪华包车：马尔彭萨和利纳特机场接送，时装周期间专车，前往科莫湖，按小时包车。"
+  },
+  "ilh4cdnkz2eibe7tmpbd8yku": {
+   "nom_ville": "罗马",
+   "slogan_ville": "永恒之城",
+   "adjectif_ville": "罗马",
+   "evenement_local": "参观罗马斗兽场",
+   "ambiance_ville": "的古典气韵",
+   "lieu_emblematique": "罗马斗兽场",
+   "description_ville": "从斗兽场和梵蒂冈，到特雷维喷泉和孔多蒂大街，舒适游览罗马。我们的司机让您在永恒之城的旅程顺畅优雅。",
+   "meta_title": "罗马包车与私人司机 · 菲乌米奇诺机场接送",
+   "meta_description": "罗马豪华包车：菲乌米奇诺和钱皮诺机场接送，梵蒂冈和古迹一日游，按小时包车，专业司机。"
+  },
+  "n40meouvly8iwxe91n8icbh4": {
+   "nom_ville": "佛罗伦萨",
+   "slogan_ville": "文艺复兴的摇篮",
+   "adjectif_ville": "佛罗伦萨",
+   "evenement_local": "Pitti Uomo 男装展",
+   "ambiance_ville": "的文艺复兴艺术气息",
+   "lieu_emblematique": "老桥",
+   "description_ville": "从圣母百花大教堂和老桥，到乌菲兹美术馆和领主广场，在佛罗伦萨轻松出行，每一程都感受永恒的意大利艺术与精致。",
+   "meta_title": "佛罗伦萨包车与私人司机 · 托斯卡纳",
+   "meta_description": "佛罗伦萨豪华包车：佛罗伦萨机场和火车站接送，托斯卡纳酒庄一日游，按小时包车，专业司机。"
+  },
+  "ov5be22kt21tcagd4sdzcw7e": {
+   "nom_ville": "科莫湖",
+   "slogan_ville": "丝绸之城",
+   "adjectif_ville": "科莫湖",
+   "evenement_local": "德斯特别墅优雅汽车大赛",
+   "ambiance_ville": "的湖畔精致优雅",
+   "lieu_emblematique": "巴尔比亚内洛别墅",
+   "description_ville": "优雅探索科莫湖：沿着贝拉焦的优雅湖岸和传奇的巴尔比亚内洛别墅，前往精致的湖畔餐厅和历史庄园，尽情欣赏意大利湖区的绝美风光。",
+   "meta_title": "科莫湖包车与私人司机 · 马尔彭萨机场接送",
+   "meta_description": "科莫湖豪华包车：马尔彭萨机场至科莫湖接送，贝拉焦和湖畔别墅往返，按小时包车，专业司机。"
+  },
+  "spj5bzrywmxp2g9zstqefkhy": {
+   "nom_ville": "波托菲诺",
+   "slogan_ville": "利古里亚海岸明珠",
+   "adjectif_ville": "波托菲诺",
+   "evenement_local": "参观布朗城堡",
+   "ambiance_ville": "的海滨甜美生活",
+   "lieu_emblematique": "小广场",
+   "description_ville": "优雅抵达利古里亚海岸的明珠波托菲诺。从波托菲诺码头和殉道者广场，到海滨酒店和隐秘海湾，每一次接送都尽显意式优雅。",
+   "meta_title": "波托菲诺包车与私人司机 · 热那亚机场接送",
+   "meta_description": "波托菲诺豪华包车：热那亚机场至波托菲诺接送，五渔村和利古里亚海岸一日游，专业司机。"
+  },
+  "kap4kp6vf86bh5o18b34e90w": {
+   "nom_ville": "撒丁岛",
+   "slogan_ville": "野性奢华的地中海岛屿",
+   "adjectif_ville": "撒丁岛",
+   "evenement_local": "翡翠海岸夏季专属活动",
+   "ambiance_ville": "的地中海野性优雅",
+   "lieu_emblematique": "翡翠海岸",
+   "description_ville": "从翡翠海岸的精致海岸，到僻静的海滩和迷人的海滨小镇，在撒丁岛轻松出行，感受地中海优雅与原始自然的交融。",
+   "meta_title": "撒丁岛包车与私人司机 · 奥尔比亚机场接送",
+   "meta_description": "撒丁岛豪华包车：奥尔比亚机场至切尔沃港和翡翠海岸接送，按小时包车，专业司机。"
+  },
+  "nz9flxmkztg77hig0s1e5y1u": {
+   "nom_ville": "马达莱纳",
+   "slogan_ville": "水晶般海水与低调奢华的隐秘群岛",
+   "adjectif_ville": "马达莱纳",
+   "evenement_local": "马达莱纳群岛私人游艇之旅",
+   "ambiance_ville": "的海岛隐逸优雅",
+   "lieu_emblematique": "马达莱纳群岛",
+   "description_ville": "轻松探索马达莱纳，往返于这片受保护的海岛天堂中的码头、私人海滩和观景点，在优雅与自然交融的私密环境中顺畅出行。",
+   "meta_title": "马达莱纳包车与私人司机 · 奥尔比亚机场接送",
+   "meta_description": "马达莱纳豪华包车：奥尔比亚机场至帕劳港接送，马达莱纳群岛按小时包车，专业司机。"
+  },
+  "mtmzkr5m1ru4wulljimhn5ns": {
+   "nom_ville": "伦敦",
+   "slogan_ville": "传统与现代之心",
+   "adjectif_ville": "伦敦",
+   "evenement_local": "温布尔登网球锦标赛",
+   "ambiance_ville": "的国际化格调",
+   "lieu_emblematique": "白金汉宫",
+   "description_ville": "从梅菲尔和骑士桥，到白金汉宫、伦敦眼和金融城，在伦敦顺畅接送，畅游英国充满活力的首都。",
+   "meta_title": "伦敦包车与私人司机 · 希思罗机场接送",
+   "meta_description": "伦敦豪华包车：希思罗和伦敦城市机场接送，按小时包车购物和商务出行，专业司机。"
+  }
+ },
+ "vehicles": {
+  "ao2jhlo15jmlzgoa9up6ixgx": {
+   "modele_vehicule": "S Class",
+   "nom_affiche": "梅赛德斯-奔驰 S级",
+   "categorie": "头等舱轿车",
+   "description_vehicule": "我们最精致的轿车，具备高管级的舒适与先进科技，满足对每个细节都追求卓越的客户。",
+   "accroche": "巴黎商务出行与夜间活动的标杆之选。",
+   "introduction": "当每个细节都很重要时，客户会选择 S级：安静宽敞的后排空间，可以在两次会面之间工作、通话或休息，还有专业司机的低调陪伴。",
+   "meta_title": "巴黎奔驰 S级包车 · 配专职司机 | No Limit Chauffeur",
+   "meta_description": "巴黎及欧洲各地奔驰 S级包车，配专业司机。巴黎商务出行与夜间活动的标杆之选。",
+   "ideal_pour": [
+    "商务会议与路演",
+    "机场与火车站接送",
+    "晚宴、夜间活动与庆典",
+    "VIP 贵宾与企业高管"
+   ],
+   "equipements": [
+    "宽敞的后排腿部空间",
+    "安静隔音的车厢",
+    "自动空调",
+    "可容纳旅途行李",
+    "专业司机"
+   ]
+  },
+  "wqghxh6zzxzwyqapw6tt9i50": {
+   "modele_vehicule": "E Class",
+   "nom_affiche": "梅赛德斯-奔驰 E级",
+   "categorie": "商务轿车",
+   "description_vehicule": "优雅高效，适合市内短途接送或商务出行。低调之选，舒适与日常奢华兼备。",
+   "accroche": "优雅、高效、低调的日常奢华。",
+   "introduction": "E级兼顾舒适与效率，适合市内接送和商务出行。为希望以合理价格享受高端专车服务的旅客提供精致之选。",
+   "meta_title": "巴黎奔驰 E级包车 · 配专职司机 | No Limit Chauffeur",
+   "meta_description": "巴黎及欧洲各地奔驰 E级包车，配专业司机。优雅、高效、低调的日常奢华。",
+   "ideal_pour": [
+    "机场与火车站接送",
+    "市内商务出行",
+    "酒店至会议地点接送",
+    "单人旅客与情侣"
+   ],
+   "equipements": [
+    "舒适的后排座椅",
+    "安静平稳的乘坐体验",
+    "自动空调",
+    "城市路况灵活穿行",
+    "专业司机"
+   ]
+  },
+  "o1itczohixsqz60nd1unorr1": {
+   "modele_vehicule": "Range Rover",
+   "nom_affiche": "路虎揽胜",
+   "categorie": "豪华 SUV",
+   "description_vehicule": "尊贵强劲，适合长途出行或彰显身份。性能、舒适与格调的完美结合。",
+   "accroche": "尊贵气场，城市与山区皆宜。",
+   "introduction": "揽胜强劲尊贵，适合长途旅程，抵达时气场十足。冬季是我们前往阿尔卑斯的首选车型。",
+   "meta_title": "巴黎路虎揽胜包车 · 配专职司机 | No Limit Chauffeur",
+   "meta_description": "巴黎及欧洲各地路虎揽胜包车，配专业司机。尊贵气场，城市与山区皆宜。",
+   "ideal_pour": [
+    "长途旅程",
+    "阿尔卑斯滑雪度假村",
+    "气场十足的抵达",
+    "偏好 SUV 的客户"
+   ],
+   "equipements": [
+    "四轮驱动",
+    "高坐姿，视野开阔",
+    "宽敞后备箱",
+    "阿尔卑斯冬季装备：雪地轮胎与随车防滑链",
+    "自动空调",
+    "专业司机"
+   ]
+  },
+  "pyjk613vbzdgnzpja9bfzctl": {
+   "modele_vehicule": "S Class",
+   "nom_affiche": "梅赛德斯-迈巴赫 S级",
+   "categorie": "顶级豪华轿车",
+   "description_vehicule": "奢华与精致的极致体现。为看重非凡舒适、私密与优雅的客户而生。",
+   "accroche": "舒适、私密与尊贵的极致体现。",
+   "introduction": "对于最挑剔的贵宾，迈巴赫带来的精致与静谧，让每段旅程都如同私人会客厅。代表团团长、名人和特别场合的自然之选。",
+   "meta_title": "巴黎迈巴赫包车 · 配专职司机 | No Limit Chauffeur",
+   "meta_description": "巴黎及欧洲各地梅赛德斯-迈巴赫 S级包车，配专业司机。舒适、私密与尊贵的极致体现。",
+   "ideal_pour": [
+    "VIP 与名人出行",
+    "婚礼与晚宴",
+    "正式访问与代表团",
+    "奢华酒店宾客"
+   ],
+   "equipements": [
+    "加长后排，腿部空间非凡",
+    "极其安静、精致的车厢",
+    "自动空调",
+    "低调优雅的抵达",
+    "专业司机"
+   ]
+  },
+  "si9nxawre087nhh0z3ahbidx": {
+   "modele_vehicule": "V Class",
+   "nom_affiche": "梅赛德斯-奔驰 V级",
+   "categorie": "行政商务车",
+   "description_vehicule": "宽敞多用途，非常适合团体或家庭出行。如休息室般舒适，即使行李较多也有充足空间。",
+   "accroche": "为家庭和小团体打造的休息室级舒适。",
+   "introduction": "V级宽敞多用途，可容纳最多七位乘客及其行李。家庭、团队和小型代表团可以一起出行，舒适宽敞，从容休息。",
+   "meta_title": "巴黎奔驰 V级包车 · 配专职司机 | No Limit Chauffeur",
+   "meta_description": "巴黎及欧洲各地奔驰 V级包车，配专业司机。为家庭和小团体打造的休息室级舒适。",
+   "ideal_pour": [
+    "携带行李的家庭",
+    "小团体与团队",
+    "多件行李的机场接送",
+    "一日游与私人包车游览"
+   ],
+   "equipements": [
+    "七个舒适座椅",
+    "大行李空间",
+    "宽大的电动侧滑门",
+    "自动空调",
+    "专业司机"
+   ]
+  },
+  "yfeakj57fyqhmgaywuijpqlu": {
+   "modele_vehicule": "Bus Sprinter",
+   "nom_affiche": "梅赛德斯-奔驰 Sprinter",
+   "categorie": "高端小巴",
+   "description_vehicule": "宽敞多用途，适合团体出行或企业代表团。舒适、私密与大容量奢华的高端结合。",
+   "accroche": "为团体和代表团打造的大容量舒适。",
+   "introduction": "最多 19 位乘客携行李一同出行。Sprinter 专为企业代表团、活动和团体接送而设计，服务标准与我们的轿车相同。",
+   "meta_title": "巴黎奔驰 Sprinter 包车 · 配专职司机 | No Limit Chauffeur",
+   "meta_description": "巴黎及欧洲各地奔驰 Sprinter 包车，配专业司机。为团体和代表团打造的大容量舒适。",
+   "ideal_pour": [
+    "企业代表团",
+    "活动与会议",
+    "团体机场接送",
+    "婚礼宾客接送"
+   ],
+   "equipements": [
+    "最多 19 个座位：全团一起出行",
+    "最多可放 12 件行李",
+    "自动空调",
+    "专业司机"
+   ]
+  }
+ }
+}
