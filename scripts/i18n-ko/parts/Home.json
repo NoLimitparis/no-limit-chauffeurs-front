@@ -1,0 +1,255 @@
+{
+ "metadata": {
+  "metadescription": "유럽 전역 프라이빗 기사 포함 차량 서비스. 파리 공항 픽업, 니스·칸·모나코 이동, 밀라노·로마, 마드리드까지. 영어 가능 전문 기사, 벤츠 고급 차량, VIP 차량 의전.",
+  "metatitle": "유럽 프라이빗 기사 서비스 | 파리·니스·밀라노 VIP 차량 의전"
+ },
+ "Cookies": {
+  "cookie_consent_text": "웹사이트의 정상적인 작동에 필요한 <strong>쿠키</strong>를 사용합니다. 그 밖의 쿠키는 동의하신 경우에만 사용됩니다.",
+  "cookie_accept_all": "모두 허용",
+  "cookie_decline_all": "모두 거부"
+ },
+ "Navbar": {
+  "menu_item1": "서비스",
+  "menu_item2": "기업 고객",
+  "menu_item3": "프라이빗 투어",
+  "menu_item4": "여행지",
+  "contact_button": "문의하기",
+  "contact_button_mobile": "문의하기",
+  "mobile_menu_label": "메인 메뉴",
+  "alt_logo": "No Limit Chauffeur 로고",
+  "alt_whatsapp": "WhatsApp 로고",
+  "alt_telegram": "Telegram 로고",
+  "alt_menu": "메뉴 아이콘",
+  "Dropdown_services": {
+   "item1": "공항 픽업·샌딩",
+   "item2": "시간제 차량 대절",
+   "item3": "전용 기사",
+   "item4": "VIP 차량 의전",
+   "item5": "웨딩카"
+  },
+  "Dropdown_airports": {
+   "overview": "모든 공항 픽업",
+   "france": "프랑스",
+   "italy": "이탈리아",
+   "spain": "스페인",
+   "united_kingdom": "영국"
+  },
+  "Dropdown_tours": {
+   "france": "프랑스 프라이빗 투어"
+  },
+  "Dropdown_professionals": {
+   "item1": "웨딩 플래너",
+   "item2": "행사 기획사",
+   "item3": "여행사",
+   "item4": "컨시어지"
+  },
+  "wechat": {
+   "alt": "WeChat 로고",
+   "title": "WeChat에서 추가하기",
+   "id_label": "WeChat ID",
+   "copy": "WeChat ID 복사",
+   "copied": "복사됨",
+   "hint": "WeChat을 열고 “친구 추가”를 누른 뒤 ID를 붙여 넣으십시오.",
+   "close": "닫기",
+   "alt_qr": "WeChat 계정 QR 코드"
+  }
+ },
+ "Hero": {
+  "title": "럭셔리 이동 서비스",
+  "subtitle": "고객 한 분 한 분을 위해"
+ },
+ "Partners": {
+  "title": "파트너",
+  "pause": "파트너 로고 스크롤 멈추기",
+  "play": "파트너 로고 스크롤 다시 시작"
+ },
+ "Services": {
+  "title": "서비스",
+  "title_pricing": "전용 기사 서비스와 요금",
+  "subtitle_pricing": "이 페이지의 모든 요금은 전문 기사와 고급 차량을 포함한 차량 1대당 시작 요금이며 부가세가 포함되어 있습니다. 파리, 프렌치 리비에라, 알프스, 스위스, 스페인, 이탈리아의 공항 픽업 요금과 시간제 대절 요금을 비교하시고, 일정에 맞는 서비스를 찾아보십시오.",
+  "subtitle": "No Limit Chauffeur는 모든 이동을 고객님의 편안함, 프라이버시, 시간에 맞춰 준비합니다. 고급 차량, 전문 기사, 여정의 모든 단계에서의 세심한 배려로 최고의 서비스를 약속드립니다.",
+  "title_city": "{cityName}, {citySlogan}",
+  "subtitle_city": "No Limit Chauffeur는 {cityName}에서의 모든 이동을 고객님의 편안함, 프라이버시, 시간에 맞춰 준비합니다. 비즈니스, 여행, 특별한 행사 등 어떤 목적이든 고급 차량, 전문 기사, 세심한 배려로 편안하고 매끄러운 이동을 약속드립니다.",
+  "title_country": "{country}에서의 서비스",
+  "subtitle_country": "No Limit Chauffeur는 {country}에서의 모든 이동을 고객님의 편안함, 프라이버시, 시간에 맞춰 준비합니다. 비즈니스, 여행, 특별한 행사 등 어떤 목적이든 고급 차량, 전문 기사, 세심한 배려로 편안하고 매끄러운 이동을 약속드립니다."
+ },
+ "ServicesCards": {
+  "label_button": "자세히 보기: ",
+  "AirportTransfer": {
+   "title": "공항 픽업·샌딩",
+   "description_pricing": "목적지에 따라 {airportFrom}부터 시작하는 고정 요금(부가세 포함)으로, 이름 보드 픽업과 주차비가 포함됩니다. 파리 샤를드골·오를리부터 니스, 제네바, 밀라노 말펜사, 마드리드 바라하스까지, 예약 전에 공항 픽업의 전체 요금을 확인하실 수 있습니다.",
+   "description": "전문 기사가 도착부터 목적지까지 정시 픽업, 편안함, 세심한 도움을 약속하는 공항 픽업·샌딩 서비스입니다.",
+   "description_country": "{country}에서의 공항 픽업·샌딩. 전문 기사가 도착부터 목적지까지 정시 픽업, 편안함, 세심한 도움을 약속합니다.",
+   "description_city": "{cityName}에서의 공항 픽업·샌딩. 전문 기사가 도착부터 목적지까지 편안함, 정시 픽업, 세심한 도움을 약속합니다.",
+   "alt": "비행기와 이동 화살표가 그려진 공항 픽업 아이콘",
+   "button_cta": "공항 픽업·샌딩",
+   "button_cta_city": "{cityName} 공항 픽업·샌딩"
+  },
+  "HourlyChauffeurService": {
+   "title": "시간제 차량 대절",
+   "description_pricing": "목적지에 따라 {hourlyFrom}부터(부가세 포함) 시간 단위로 기사 포함 차량을 예약하실 수 있습니다. 런던 외 지역의 최소 이용 시간은 E클래스 2시간, V클래스·S클래스 4시간, 레인지로버·마이바흐 6시간입니다. 런던에서는 E클래스·V클래스·S클래스 4시간, 레인지로버·마이바흐 5시간입니다. 미팅, 쇼핑, 하루 관광에 적합합니다.",
+   "description": "전용 기사가 대기하며 원하시는 곳 어디든 유연하고 조용하게 모십니다.",
+   "description_country": "{countryAdjective}의 도시들을 우아하고 편안하게, 고객님의 일정에 맞춰 이동하십시오.",
+   "description_city": "시간제 차량 대절로 {cityName}에서 자유롭게 이동하십시오. 미팅, 쇼핑, 행사 동안 전용 기사가 대기합니다.",
+   "alt": "시계가 그려진 시간제 대절 아이콘",
+   "button_cta": "시간제 차량 대절",
+   "button_cta_city": "{city} 시간제 차량 대절"
+  },
+  "PrivateChauffeur": {
+   "title": "전용 기사",
+   "description_pricing": "출장, 일상 이동, 개인 행사를 위한 전용 기사를 같은 투명한 요금으로 이용하십시오: 목적지에 따라 공항 픽업 {airportFrom}부터, 시간제 대절 {hourlyFrom}부터(부가세 포함). 파리–쿠르슈벨 같은 장거리 이동은 맞춤 견적을 보내 드립니다.",
+   "description": "일상 이동, 출장, 개인 행사에 언제나 편안하게 이용하실 수 있는 전용 기사 서비스입니다.",
+   "description_country": "{countryAdjective}에서 전용 기사의 편안함을 경험하십시오. 출장, 개인 행사, 일상 이동에 적합합니다.",
+   "description_city": "전용 기사와 함께 {cityName} 곳곳을 편안하게 둘러보십시오. 출장, 일상 이동, 특별한 날에 적합합니다.",
+   "alt": "모자와 안경을 쓴 기사 아이콘",
+   "button_cta": "전용 기사 서비스",
+   "button_cta_city": "{city} 전용 기사"
+  },
+  "LuxuryVtcService": {
+   "title": "VIP 차량 의전",
+   "description_pricing": "전문 기사가 운전하는 메르세데스 S클래스, 레인지로버, 메르세데스-마이바흐. 목적지에 따라 S클래스 이동 {sClassFrom}부터, 레인지로버 {rangeRoverFrom}부터, 마이바흐 {maybachFrom}부터(부가세 포함).",
+   "description": "원하실 때 언제든, 최고급 차량과 전문 기사가 모시는 VIP 이동 서비스입니다.",
+   "description_country": "{country} 전역에서 원하실 때 언제든 이용하는 VIP 이동. {countryAdjective}의 최고급 차량과 전문 기사가 모십니다.",
+   "description_city": "{cityName}에서 원하실 때 언제든 이용하는 VIP 차량 의전. 최고급 차량과 전문 기사가 모십니다.",
+   "alt": "고급 차량과 별이 그려진 VIP 차량 아이콘",
+   "button_cta": "VIP 차량 의전",
+   "button_cta_city": "{city} VIP 차량 의전"
+  },
+  "WeddingChauffeur": {
+   "title": "웨딩카",
+   "description_pricing": "목적지에 따라 시간당 {hourlyFrom}부터(부가세 포함)인 시간제 요금을 기준으로 웨딩 차량 예산을 미리 계획하십시오. 메르세데스 S클래스, V클래스, 마이바흐. 결혼식 일정을 알려 주시면 맞춤 견적을 보내 드립니다.",
+   "description": "전문 기사가 두 분과 하객의 이동을 우아하고 정확하게 책임지는, 잊지 못할 결혼식을 위한 웨딩카 서비스입니다.",
+   "description_country": "{countryAdjective}에서의 결혼식을 잊지 못할 순간으로. 전문 기사가 우아한 도착과 완벽한 시간 관리를 책임집니다.",
+   "description_city": "{cityName}에서의 결혼식을 잊지 못할 순간으로. 웨딩카 서비스가 우아함과 완벽한 시간 관리를 약속합니다.",
+   "alt": "결혼반지와 하트가 그려진 웨딩카 아이콘",
+   "button_cta": "웨딩카 서비스",
+   "button_cta_city": "{cityName} 웨딩카"
+  }
+ },
+ "AboutUs": {
+  "title": "No Limit Chauffeur와 함께하는 <br></br> 한계 없는 여행",
+  "paragraph": "<link>No Limit Chauffeur</link>는 단순한 이동이 아닌 경험을 만듭니다.<br></br><br></br><strong>럭셔리는 디테일에 있다</strong>고 믿습니다: 고객님을 맞이하고, 모시고, 배려하는 방식에 있습니다.<br></br><br></br>비즈니스든 여행이든, 모든 이동을 시간, 편안함, 프라이버시가 조화를 이루는 <strong>맞춤형 경험</strong>으로 만드는 것이 저희의 사명입니다.<br></br><br></br>저희 기사는 단순한 운전자가 아니라 <strong>최고를 지향하는 전문가</strong>입니다. 유창한 영어로 소통하며 모든 요청에 귀 기울여, 처음부터 끝까지 세련된 맞춤 서비스를 제공합니다.<br></br><br></br>파리에서 유럽 최고의 여행지까지, 모든 이동이 목적지만큼 세련되고 평온하도록 모시겠습니다.",
+  "paragraph_city": "<link>No Limit Chauffeur</link>는 단순한 이동이 아닌 {cityName}, {citySlogan}에서의 경험을 만듭니다.<br></br><br></br>{cityAdjective}의 진정한 우아함은 디테일에 있다고 믿습니다: 고객님을 맞이하고, 모시고, 배려하는 방식에 있습니다.<br></br><br></br>{localEvent}, 비즈니스 미팅, 휴가 등 어떤 이유로 {cityName}에 오시든, 모든 이동은 편안함, 프라이버시, 정확한 시간이 어우러진 맞춤형 경험이 됩니다.<br></br><br></br>저희 기사는 단순한 운전자가 아니라 영어에 능통한 숙련된 전문가로, 고객님의 필요에 귀 기울이며 {cityName} 특유의 분위기, {cityAmbiance}까지 전해 드립니다.<br></br><br></br><strong>{iconicPlace}</strong>에서 현지인만 아는 골목까지, {cityName}의 세련됨과 여유를 그대로 느끼실 수 있도록 모시겠습니다.",
+  "paragraph_country": "<link>No Limit Chauffeur</link>는 단순한 이동이 아닌 {country} 전역에서의 경험을 만듭니다.<br></br><br></br><strong>{countryAdjective}의 진정한 럭셔리는 디테일에 있다</strong>고 믿습니다: 고객님을 맞이하고, 모시고, 배려하는 방식에 있습니다.<br></br><br></br>비즈니스든 여행이든, {country}에서의 모든 일정을 시간, 편안함, 프라이버시가 조화를 이루는 <strong>맞춤형 경험</strong>으로 만드는 것이 저희의 사명입니다.<br></br><br></br>저희 기사는 단순한 운전자가 아니라 숙련된 <strong>최고를 지향하는 전문가</strong>입니다. 유창한 영어로 소통하며 모든 요청에 귀 기울여, {country}의 세련됨과 매력을 담은 맞춤 서비스를 제공합니다.<br></br><br></br>활기찬 도시부터 아름다운 풍경까지, {country}에서의 모든 이동이 목적지만큼 세련되고 평온하도록 모시겠습니다."
+ },
+ "Safety": {
+  "title": "보안 교육을 받은 기사가 <br/>고객님의 안전을 지킵니다",
+  "title_city": "{cityName}에서의 안전, <br/>보안 교육을 받은 기사가 지킵니다",
+  "title_country": "{country}에서의 안전, <br/>보안 교육을 받은 기사가 지킵니다",
+  "paragraph": "저희 기사는 <strong>VIP 경호 운전</strong> 전문 교육을 이수하여, 방어 운전과 예측 운전 기술로 어떤 상황에서도 완벽하게 대응합니다.<br></br><br></br>스트레스 관리와 돌발 상황 대응 훈련을 받아 <strong>보안 의식과 침착함</strong>을 겸비한 전문 기사의 정확함을 보여 드립니다.<br></br><br></br>이러한 전문성으로 매끄럽고 조용하며 안심할 수 있는 이동을 약속드립니다.",
+  "paragraph_city": "<strong>{cityName}</strong>에서 이동하시는 동안 고객님의 안전이 저희의 최우선입니다.<br></br><br></br>저희 기사는 <strong>VIP 경호 운전 전문 교육</strong>을 이수하여, 방어 운전과 예측 운전 기술로 {cityName}의 어떤 상황에서도 완벽하게 대응합니다.<br></br><br></br>스트레스 관리와 돌발 상황 대응 훈련을 받은 <strong>{cityAdjective}의 기사</strong>는 보안 의식과 숙련된 전문가의 침착함을 겸비하고 있습니다.<br></br><br></br>이러한 전문성으로 {cityName} 어디에서나 매끄럽고 조용하며 안심할 수 있는 이동을 약속드립니다.",
+  "paragraph_country": "<strong>{country}</strong>에서 이동하시는 동안 고객님의 안전이 저희의 최우선입니다.<br></br><br></br>저희 기사는 <strong>VIP 경호 운전 전문 교육</strong>을 이수하여, 방어 운전과 예측 운전 기술로 {country}의 어떤 상황에서도 완벽하게 대응합니다.<br></br><br></br>스트레스 관리와 돌발 상황 대응 훈련을 받은 <strong>{countryAdjective}의 기사</strong>는 보안 의식과 숙련된 전문가의 침착함을 겸비하고 있습니다.<br></br><br></br>이러한 전문성으로 {country} 어디에서나 매끄럽고 조용하며 안심할 수 있는 이동을 약속드립니다.",
+  "title2": "유럽 전역의 여행지",
+  "title2_city": "{country}의 다른 여행지",
+  "title2_country": "{country}에서 고객님을 모십니다",
+  "paragraph2": "No Limit Chauffeur는 유럽 최고의 여행지 어디에서나 같은 수준의 편안함, 프라이버시, 탁월함으로 고객님과 함께합니다.",
+  "paragraph2_city": "<strong><link>{country}</link></strong> 전용 기사 서비스는 어디를 여행하시든 <strong>같은 수준의 편안함, 프라이버시, 탁월함</strong>을 제공합니다.<br></br><br></br>공항, 럭셔리 호텔, 비즈니스 지구, 주요 기차역, 명소, 주요 행사까지, 모든 이동에 No Limit Chauffeur의 세련된 서비스가 함께합니다.<br></br><br></br>다음 도시의 전용 기사 서비스를 알아보십시오:",
+  "paragraph2_country": "No Limit Chauffeur는 <strong>{country}</strong>의 최고 여행지 어디에서나 같은 수준의 편안함, 프라이버시, 탁월함으로 고객님과 함께합니다."
+ },
+ "Country_Cards": {
+  "label_button": "자세히 보기:",
+  "button_text": "{country} 전용 기사 서비스"
+ },
+ "Why": {
+  "title": "No Limit Chauffeur를 선택하는 이유",
+  "paragraph": "<strong>No Limit Chauffeur</strong>의 모든 이동 뒤에는 귀 기울이고, 미리 준비하고, 맞춰 드리는 팀이 있습니다.<br></br><br></br>예약부터 하차까지 <strong>경험의 모든 요소를 맞춤으로 준비합니다</strong>: 원하시는 차량, 픽업 장소, 특별 요청, 차내 편의 사항.<br></br><br></br>저희 기사는 <strong>예의, 신중함, 전문성</strong>이라는 가치를 실천합니다. 엄격하게 선발되고 교육받아 정확하고 진심 어린 서비스를 제공합니다.<br></br><br></br>No Limit Chauffeur는 단순한 이동이 아니라 사람과 사람의 관계를 만들며, 매 이동마다 <strong>편안함, 프라이버시, 마음의 평온</strong>을 약속합니다.",
+  "button_text": "맞춤 견적 요청하기",
+  "paragraph_city": "{cityName}에서 No Limit Chauffeur와 함께하는 모든 이동 뒤에는 귀 기울이고, 미리 준비하고, 고객님께 맞춰 드리는 팀이 있습니다.<br></br><br></br>예약부터 하차까지 <strong>경험의 모든 디테일을 맞춤으로 준비합니다</strong>: 원하시는 차량, 픽업 장소, 특별 요청, 차내 편의 사항.<br></br><br></br>{cityName}의 기사는 <strong>예의, 신중함, 전문성</strong>이라는 가치를 실천합니다. 엄격하게 선발되고 교육받아 정확하고 믿을 수 있으며 진심 어린 서비스를 제공합니다.<br></br><br></br>No Limit Chauffeur는 {cityName}에서 단순한 이동이 아니라 사람과 사람의 관계를 만들며, 매 이동마다 <strong>편안함, 프라이버시, 마음의 평온</strong>을 약속합니다.",
+  "paragraph_country": "{country}에서 No Limit Chauffeur와 함께하는 모든 이동 뒤에는 귀 기울이고, 미리 준비하고, 고객님께 맞춰 드리는 팀이 있습니다.<br></br><br></br>예약부터 하차까지 <strong>경험의 모든 디테일을 맞춤으로 준비합니다</strong>: 원하시는 차량, 픽업 장소, 특별 요청, 차내 편의 사항.<br></br><br></br>{countryAdjective}의 기사는 <strong>예의, 신중함, 전문성</strong>이라는 가치를 실천합니다. 엄격하게 선발되고 교육받아 정확하고 믿을 수 있으며 진심 어린 서비스를 제공합니다.<br></br><br></br>No Limit Chauffeur는 {country}에서 단순한 이동이 아니라 사람과 사람의 관계를 만들며, 매 이동마다 <strong>편안함, 프라이버시, 마음의 평온</strong>을 약속합니다."
+ },
+ "Fleet": {
+  "title": "고급 차량 라인업",
+  "pricing_button": "요금 보기",
+  "alt_icon_places": "승객 아이콘",
+  "alt_icon_bagages": "수하물 아이콘"
+ },
+ "Arguments": {
+  "title_complementary_services": "프리미엄 부가 서비스",
+  "title_pricing": "투명한 맞춤 요금",
+  "paragraph_complementary_services": "전용 기사 서비스 외에도 여행을 한층 특별하게 만드는 <strong>프리미엄 옵션</strong>을 제공합니다.<br></br><br></br>공항 맞춤 지원부터 조용한 근접 경호까지, 여정 내내 안심하실 수 있도록 <strong>모든 디테일을 준비해 드립니다</strong>.<br></br><br></br><strong>전문 영접 담당자가 공항, 기차역, 호텔 입구에서 직접 맞이하며</strong> 짐과 수속을 도와 매끄러운 도착을 돕습니다.<br></br><br></br>더 높은 수준의 보안이 필요하시면 <strong>경호원이 조용하고 전문적인 보호</strong>를 제공합니다. 모든 요원은 철저한 기밀 유지 속에 고객님의 편안함과 프라이버시를 해치지 않고 안전을 지킵니다.",
+  "paragraph_pricing": "저희 요금은 <strong>모든 이동이 맞춤이라는 점을 반영합니다.</strong> 예산 계획을 위한 기준 요금을 안내해 드리지만, <strong>모든 서비스는 고유하며</strong> 거리, 시간, 차량 등급, 지역, 추가 요청에 따라 달라집니다. 따라서 모든 견적은 고객님의 필요에 맞춰 작성됩니다.<br></br><br></br><strong>명확하고 투명한 소통</strong>을 약속합니다. <strong>숨겨진 비용은 없으며</strong>, 고객님이 누리셔야 할 편안함, 프라이버시, 배려에 맞춘 프리미엄 서비스만 있습니다.<br></br><br></br>어떤 요청이든 견적 양식이나 WhatsApp으로 연락해 주십시오. 저희 팀이 <strong>신속하게</strong> 맞춤 제안으로 답변해 드립니다.",
+  "paragraph_complementary_services_city": "{cityName}의 전용 기사 서비스 외에도 여행을 한층 특별하게 만드는 <strong>프리미엄 옵션</strong>을 제공합니다.<br></br><br></br>공항 맞춤 지원부터 조용한 근접 경호까지, {cityAdjective}에서의 여정 내내 안심하실 수 있도록 <strong>모든 디테일을 준비해 드립니다</strong>.<br></br><br></br><strong>전문 영접 담당자가 공항, 기차역, 호텔 입구에서 직접 맞이하며</strong> 짐과 수속을 도와 매끄러운 도착을 돕습니다.<br></br><br></br>더 높은 수준의 보안이 필요하시면 <strong>경호원이 조용하고 전문적인 보호를 제공합니다.</strong> 모든 요원은 철저한 기밀 유지 속에 고객님의 편안함과 프라이버시를 해치지 않고 안전을 지킵니다.",
+  "paragraph_pricing_city": "저희 요금은 <strong>모든 이동이 맞춤이라는 점을 반영합니다.</strong> 예산 계획을 위한 기준 요금을 안내해 드리지만, <strong>모든 서비스는 고유하며</strong> 거리, 시간, 차량 등급, 지역, 추가 요청에 따라 달라집니다. 따라서 모든 견적은 고객님의 필요에 맞춰 작성됩니다.<br></br><br></br><strong>명확하고 투명한 소통</strong>을 약속합니다. 숨겨진 비용은 없으며, 고객님이 누리셔야 할 편안함, 프라이버시, 배려에 맞춘 프리미엄 서비스만 있습니다.<br></br><br></br>{cityName} 여행에 관한 어떤 요청이든 견적 양식이나 WhatsApp으로 연락해 주십시오. <strong>저희 팀이 신속하게</strong> 맞춤 제안으로 답변해 드립니다.",
+  "paragraph_complementary_services_country": "{country}의 전용 기사 서비스 외에도 여행을 한층 특별하게 만드는 프리미엄 옵션을 제공합니다.<br></br><br></br>공항 맞춤 지원부터 조용한 근접 경호까지, {countryAdjective}에서의 여정 내내 안심하실 수 있도록 <strong>모든 디테일을 준비해 드립니다</strong>.<br></br><br></br><strong>전문 영접 담당자가 공항, 기차역, 호텔 입구에서 직접 맞이하며</strong> 짐과 수속을 도와 매끄러운 도착을 돕습니다.<br></br><br></br>더 높은 수준의 보안이 필요하시면 <strong>경호원이 조용하고 전문적인 보호를 제공합니다.</strong> 모든 요원은 철저한 기밀 유지 속에 고객님의 편안함과 프라이버시를 해치지 않고 안전을 지킵니다.",
+  "paragraph_pricing_country": "저희 요금은 <strong>모든 이동이 맞춤이라는 점을 반영합니다.</strong> 예산 계획을 위한 기준 요금을 안내해 드리지만, <strong>모든 서비스는 고유하며</strong> 거리, 시간, 차량 등급, 지역, 추가 요청에 따라 달라집니다. 따라서 모든 견적은 고객님의 필요에 맞춰 작성됩니다.<br></br><br></br><strong>명확하고 투명한 소통</strong>을 약속합니다. 숨겨진 비용은 없으며, 고객님이 누리셔야 할 편안함, 프라이버시, 배려에 맞춘 프리미엄 서비스만 있습니다.<br></br><br></br>{country} 여행에 관한 어떤 요청이든 견적 양식이나 WhatsApp으로 연락해 주십시오. <strong>저희 팀이 신속하게</strong> 맞춤 제안으로 답변해 드립니다.",
+  "alt_icon_complementary_services": "프리미엄 부가 서비스 아이콘",
+  "alt_icon_pricing": "투명한 맞춤 요금 아이콘"
+ },
+ "Professionnals": {
+  "title": "기업 고객을 위한 솔루션",
+  "subtitle": "전문가를 위한 맞춤형 기사 서비스로 고객의 이동을 최적화하십시오. 정시성, 편안함, 프라이버시를 보장하여 고객이 정말 중요한 일에 집중할 수 있도록 돕습니다."
+ },
+ "ProfessionnalsCards": {
+  "label_button": "자세히 보기: ",
+  "title_wedding_planners": "웨딩 플래너",
+  "description_wedding_planners": "결혼식과 프라이빗 행사를 위한 우아한 기사 서비스로, 완벽한 시간 관리와 스타일을 갖춘 잊지 못할 경험을 고객에게 선사하십시오.",
+  "description_wedding_planners_city": "{cityName}의 결혼식과 프라이빗 행사를 위한 우아한 기사 서비스로, 완벽한 시간 관리, 편안함, 스타일을 갖춘 잊지 못할 경험을 고객에게 선사하십시오.",
+  "button_text_wedding_planners": "웨딩 플래너 서비스",
+  "title_event_organizers": "행사 기획사",
+  "description_event_organizers": "기업 행사, 갈라, VIP 이동 관리에 전담 기사를 믿고 맡기십시오. 귀사의 수준에 맞는 맞춤 솔루션을 제공합니다.",
+  "description_event_organizers_city": "{cityName}의 기업 행사, 갈라, VIP 이동 관리에 전문 기사를 믿고 맡기십시오. 귀사의 수준에 맞는 맞춤 솔루션을 제공합니다.",
+  "button_text_event_organizers": "행사 기획사 서비스",
+  "title_travel_agencies": "여행사",
+  "description_travel_agencies": "맞춤 이동, 다국어 가능 기사, 고급 차량으로 프리미엄 여행 상품의 가치를 높이고 고객에게 편안함과 안심을 제공하십시오.",
+  "description_travel_agencies_city": "{country} 프리미엄 여행 상품에 맞춤 이동, 다국어 가능 기사, 고급 차량을 더하십시오. 고객에게 {cityAdjective} 최고의 환대와 안심을 선사합니다.",
+  "button_text_travel_agencies": "여행사 서비스",
+  "title_conciergeries": "컨시어지",
+  "description_conciergeries": "조용하고 유연한 기사 서비스로 컨시어지 서비스의 수준을 높이고 가장 까다로운 고객의 기대에 부응하십시오.",
+  "description_conciergeries_city": "{cityName}에서 조용하고 유연한 기사 서비스로 컨시어지 서비스의 수준을 높이고 가장 까다로운 고객의 기대에 부응하십시오.",
+  "button_text_conciergeries": "컨시어지 서비스"
+ },
+ "Contact": {
+  "title": "No Limit Chauffeur 문의",
+  "description": "모든 여정은 대화에서 시작됩니다. 일정을 알려 주시면 픽업부터 도착까지 모든 디테일을 준비해 드립니다.",
+  "button_cta": "맞춤 견적 요청하기",
+  "title_country": "{country}에서 기사 포함 차량 예약 방법",
+  "description_country": "바로 예약하시든 {country}에서의 선택지를 알아보시든, 저희 팀이 도와드립니다.<br></br><br></br>아래 양식에 여행 정보와 원하시는 사항을 입력해 주십시오. 많이 알려 주실수록 <strong>{countryAdjective}에서의 전용 기사 서비스</strong>를 더 꼼꼼하게 맞춰 드릴 수 있습니다. 신속하게 맞춤 답변을 드리겠습니다.<br></br><br></br>급한 요청은 WhatsApp으로 바로 연락해 주십시오.",
+  "title_city": "{cityName}에서 기사 포함 차량 예약 방법",
+  "description_city": "바로 예약하시든 {cityName}에서의 선택지를 알아보시든, 저희 팀이 도와드립니다.<br></br><br></br>아래 양식에 여행 정보와 원하시는 사항을 입력해 주십시오. 많이 알려 주실수록 <strong>{cityAdjective}에서의 전용 기사 서비스</strong>를 더 꼼꼼하게 맞춰 드릴 수 있습니다. 신속하게 맞춤 답변을 드리겠습니다.<br></br><br></br>급한 요청은 WhatsApp으로 바로 연락해 주십시오."
+ },
+ "Footer": {
+  "Menu": {
+   "title_services": "서비스",
+   "li_airport_transfer": "공항 픽업·샌딩",
+   "li_hourly_chauffeur": "시간제 차량 대절",
+   "li_private_chauffeur": "전용 기사",
+   "li_luxury_vtc": "VIP 차량 의전",
+   "li_wedding_chauffeur": "웨딩카",
+   "title_destinations": "여행지",
+   "title_pro": "기업 고객",
+   "li_wedding_planners": "웨딩 플래너",
+   "li_event_organizers": "행사 기획사",
+   "li_travel_agencies": "여행사",
+   "li_conciergeries": "컨시어지"
+  },
+  "subMenu": {
+   "social": {
+    "title": "소셜 미디어",
+    "alt_insta": "Instagram 로고",
+    "alt_fb": "Facebook 로고",
+    "alt_snap": "Snapchat 로고",
+    "alt_ytb": "YouTube 로고"
+   },
+   "terms": {
+    "title": "이용 약관 <br></br> 및 개인정보 처리방침",
+    "link1": "이용 약관",
+    "link2": "개인정보 처리방침",
+    "link3": "사이트맵",
+    "link4": "판매 약관",
+    "link5": "법적 고지"
+   },
+   "contact": {
+    "title": "연락처",
+    "button_text": "맞춤 견적 요청하기"
+   },
+   "partner": {
+    "title": "파트너",
+    "alt_nla": "National Limousine Association 로고"
+   }
+  },
+  "Address": {
+   "paris_address": "<strong>No Limit Chauffeur: 파리 사무소</strong><br></br>5 Rue Guy De Maupassant<br></br>Paris, 75016",
+   "riviera_address": "<strong>No Limit Chauffeur: 프렌치 리비에라 사무소</strong><br></br>Le Forum, 33 boulevard du Général Leclerc, <br></br>06240 Beausoleil"
+  }
+ }
+}

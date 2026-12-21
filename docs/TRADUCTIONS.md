@@ -223,6 +223,22 @@ Néerlandais (20/12/2026) : `strings-nl.json`, montants au format « € 1.125 �
 
 Russe (20/12/2026) : `strings-ru.json`, montants « 1 125 € », « 90 €/ч » (heure = « ч »).
 
+## Coréen (/ko/, 21/12/2026, rapport « SEO coréen »)
+
+Cible (Yann, 21/12) : « un bon SEO pour tous les voyageurs » coréens qui viennent à Paris, Cannes, Monaco, Saint-Tropez, en Italie, à Madrid… (tous les pays du site). Rapport : https://claude.ai/artifact/WnjkbNo9dBx7ZYUtGyTkM3
+
+- **Préfixe `/ko/`** (code Strapi « ko », locale « Korean (ko) »), `lang="ko"`, hreflang `ko` + `ko-KR`, `og:locale` `ko_KR`. Adresses en coréen romanisé (`/ko/gagyeok`, `/ko/gonghang-pikeop`, `/ko/paris-jeonyong-gisa`, `/ko/gonghang/paris-charles-de-gaulle`, `/ko/wain-tueo/champagne`…). Drapeau coréen et « 한국어 » dans `LanguageSwitcher.jsx`. Indicatif +82 par défaut (`PhoneInput.jsx`).
+- **Mots** : 전용 기사 / 기사 포함 차량, 공항 픽업·샌딩, 시간제 대절, 프라이빗 투어, 의전 차량 ; 택시 seulement pour parler des files de taxis, jamais pour notre service. Les chauffeurs parlent anglais (« 유창한 영어로 소통 », « 영어 가능 »), aucun ne parle coréen (Yann, 21/12). Vouvoiement de politesse (-습니다 / -십시오).
+- **Contact** : WhatsApp pré-rempli en coréen (`whatsapp.js`). Pas de KakaoTalk pour l’instant (à ajouter si Yann crée une chaîne).
+- **Prix** : format anglais « €1,450 », comme le chinois.
+- **Textes** : `scripts/i18n-ko/parts/<espace>.json` + `scripts/i18n-ko/airports_ko.py` → `python3 scripts/i18n-ko/build_ko.py` écrit `messages/ko.json`. Contrôles : `python3 scripts/i18n-ko/check_parts.py`, `node scripts/i18n-ko/validate.mjs`.
+- **Particules** : la particule coréenne dépend de la dernière syllabe du mot (을/를, 이/가, 은/는, 으로/로). Après une variable (`{cityName}`, prix…), n’utiliser que des particules invariables : 의, 에서, 에, 까지, 부터, 및. Dans `airports_ko.py`, `josa()` calcule la bonne particule.
+- **Variables Strapi (ko)** : `nom_ville` / `nom_pays` = nom simple (파리) ; `adjectif_ville` / `adjectif_pays` = le même nom ; `slogan_ville`, `ambiance_ville`, `evenement_local` = groupes nominaux ; `modele_vehicule` reste en anglais (sert aux formulaires). Textes : `scripts/i18n-ko/ko_content.json`, à pousser avec `STRAPI_TOKEN=… python3 scripts/i18n-ko/push_strapi.py` (jeton de Yann, jamais écrit dans un fichier) une fois la langue « Korean (ko) » ajoutée dans Strapi. Sans cela, pages pays / villes / véhicules /ko/ en 404.
+- **Mise en page** : `globals.css` (`html[lang="ko"]`) : `word-break: keep-all` (coupure aux espaces, jamais au milieu d’un mot), `line-break: strict`, et aucune italique (le hangeul n’a pas d’italique, le navigateur penche juste les lettres). Boutons du bandeau cookies sur une ligne (`cookie-banner.module.css`). Contrôle 375 / 768 / 1440 px fait le 21/12 (49 pages fixes).
+- **Polices des PDF** : Noto Sans KR et Noto Serif KR de Fontsource, dans `~/.cache/cjkfonts/fontsource-noto-sans-kr/` et `fontsource-noto-serif-kr/` (même procédure que le chinois). Les trois scripts PDF ont une table `CJK_FONTS` (langue → polices) : une nouvelle langue asiatique = une ligne de plus.
+- **CGV** : `cgv-v3-ko.json` + `public/legal/no-limit-chauffeur-cgv-v3-2026-12-17-ko.pdf` (l’article 16 précise que la version française prévaut). **Tarifs des tours** : `scripts/tours-rates/strings-ko.json` → `...-rates-ko.pdf`. **Grille + Alpes** : `scripts/rate-card/strings-ko.json` (« €1,125 », « €90/시간 »).
+- **Moteurs de recherche** : Naver (le plus utilisé en Corée) + Google. Après mise en ligne : /ko/ dans Google Search Console, Naver Search Advisor et Daum (liste d’Arthur).
+
 ## Anglais de l’Inde (/en-in/, 21/12/2026, rapport « SEO Inde »)
 
 Cible (Yann) : les Indiens très aisés qui voyagent en Europe, dans tous les pays du site. Rapport : https://claude.ai/artifact/4osafcnN1CGqYntiYGrXy8

@@ -19,6 +19,20 @@ html[lang="zh-Hans"] i {
   font-style: normal;
 }
 
+/* Korean pages: Korean is written with spaces between words, and a line must break at those spaces,
+   never inside a word (the browser default cuts between any two Hangul syllables). The Korean text has no
+   font in the site fonts: devices use their own Hangul font (Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR). */
+html[lang="ko"] {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  line-break: strict;
+}
+/* Hangul has no italic: browsers only slant the letters, which looks wrong to Korean readers, so the
+   italic titles and quotes of the site are shown upright on Korean pages. */
+html[lang="ko"] * {
+  font-style: normal !important;
+}
+
 /* German, Dutch and Russian pages: long compound words (Flughafentransfer, Luchthaventransfer,
    Chauffeursdienst…) are hyphenated instead of overflowing photos, cards and buttons
    (German and Dutch SEO reports). */

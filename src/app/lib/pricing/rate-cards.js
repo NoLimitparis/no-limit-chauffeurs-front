@@ -2,7 +2,7 @@
 // every other language offers the English PDF plus its own translation, built with
 // scripts/rate-card/rate_card_pdf.py (see docs/TRADUCTIONS.md).
 // Each entry: [PricingPage message key, VehiclePage message key, file].
-const TRANSLATED = ["it", "es", "pt", "de", "nl", "ru", "zh"];
+const TRANSLATED = ["it", "es", "pt", "de", "nl", "ru", "zh", "ko"];
 
 export function rateCardDownloads(locale) {
   if (!TRANSLATED.includes(locale)) {
