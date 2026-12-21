@@ -13,6 +13,7 @@ import Services from "@/app/components/services/Services";
 import Why from "@/app/components/why/Why";
 import { getLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
+import { strapiLocale } from "@/app/lib/i18n/strapi-locale";
 
 export const revalidate = 3600;
 
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }) {
   const locale = await getLocale();
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?locale=${locale}&filters[country][slug][$eq]=${country}&filters[slug][$eq]=${city}&populate=*`,
+    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?locale=${strapiLocale(locale)}&filters[country][slug][$eq]=${country}&filters[slug][$eq]=${city}&populate=*`,
     { next: { revalidate: 3600 } },
   );
   const data = await res.json();
@@ -43,7 +44,7 @@ export default async function CityPage({ params }) {
   const locale = await getLocale();
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?locale=${locale}&filters[country][slug][$eq]=${country}&filters[slug][$eq]=${city}&populate=*`,
+    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?locale=${strapiLocale(locale)}&filters[country][slug][$eq]=${country}&filters[slug][$eq]=${city}&populate=*`,
     { next: { revalidate: 3600 } },
   );
 

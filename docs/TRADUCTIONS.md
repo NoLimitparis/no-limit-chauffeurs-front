@@ -222,3 +222,14 @@ Chaque autre langue propose l'anglais + sa propre version, générée au même s
 Néerlandais (20/12/2026) : `strings-nl.json`, montants au format « € 1.125 », « € 90/u » (heure = « uur ») comme le portugais pour l’ordre du signe €.
 
 Russe (20/12/2026) : `strings-ru.json`, montants « 1 125 € », « 90 €/ч » (heure = « ч »).
+
+## Anglais de l’Inde (/en-in/, 21/12/2026, rapport « SEO Inde »)
+
+Cible (Yann) : les Indiens très aisés qui voyagent en Europe, dans tous les pays du site. Rapport : https://claude.ai/artifact/4osafcnN1CGqYntiYGrXy8
+
+- **Langue** : anglais de l’Inde, pas de hindi. Préfixe `/en-in/`, adresses anglaises (colonne `"en-in"` de `pathnames` = anglais), hreflang `en-IN` (`alternates.js`), `lang="en-IN"` (`HTML_LANG`), `og:locale` `en_IN`. Drapeau indien et « English (India) » dans `LanguageSwitcher.jsx`. Indicatif +91 par défaut (`PhoneInput.jsx`). WhatsApp pré-rempli « Namaste! … » (`whatsapp.js`).
+- **Strapi** : pas de locale Strapi pour l’Inde. `src/app/lib/i18n/strapi-locale.js` fait lire les fiches anglaises (`en`) aux pages /en-in/ (pays, villes, véhicules). Tout nouvel appel Strapi doit passer par `strapiLocale(locale)`.
+- **Textes** : `messages/en-in.json` est GÉNÉRÉ : `python3 scripts/i18n-en-in/build_en_in.py` part de `messages/en.json`, met l’orthographe britannique (personalised, travelling, centre…) et applique `scripts/i18n-en-in/overrides.json` (textes réécrits pour l’Inde). Après une modification de `en.json`, relancer le script. Le script refuse une clé inconnue, une variable ou balise absente de l’anglais, un titre SEO > 60 caractères, une description SEO > 165, et le mot « Hindi ».
+- **Ton (Yann, 21/12)** : anglais avec des mots indiens pour que les visiteurs sentent que c’est fait pour eux : Namaste, swagat hai, parivaar, shaadi, baraat, mehndi, sangeet, yatra, ji, chai, pure veg, Jain, mandir, Atithi Devo Bhava, Shubh yatra, Dhanyavaad. Ne jamais écrire qu’un chauffeur parle hindi : aucun ne le parle (Yann, 20/12). Les chauffeurs parlent anglais.
+- **CGV, tarifs des tours, grilles PDF** : versions anglaises (même langue), rien à générer.
+- **Search Console** : déclarer /en-in/ (liste d’Arthur).

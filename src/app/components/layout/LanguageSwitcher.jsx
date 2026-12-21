@@ -74,6 +74,17 @@ const FLAGS = {
       <rect width="9" height="2" y="4" fill="#D52B1E" />
     </svg>
   ),
+  // Indian version (/en-in/): flag of India with its 24-spoke Ashoka Chakra (Yann, 21/12/2026).
+  "en-in": (
+    <svg viewBox="0 0 30 20" aria-hidden="true">
+      <rect width="30" height="20" fill="#FFFFFF" />
+      <rect width="30" height="6.67" y="0" fill="#FF9933" />
+      <rect width="30" height="6.67" y="13.33" fill="#138808" />
+      <circle cx="15" cy="10" r="2.8" fill="none" stroke="#000080" strokeWidth="0.4" />
+      <g stroke="#000080" strokeWidth="0.18"><path d="M15,10 L17.60,10.00" /><path d="M15,10 L17.51,10.67" /><path d="M15,10 L17.25,11.30" /><path d="M15,10 L16.84,11.84" /><path d="M15,10 L16.30,12.25" /><path d="M15,10 L15.67,12.51" /><path d="M15,10 L15.00,12.60" /><path d="M15,10 L14.33,12.51" /><path d="M15,10 L13.70,12.25" /><path d="M15,10 L13.16,11.84" /><path d="M15,10 L12.75,11.30" /><path d="M15,10 L12.49,10.67" /><path d="M15,10 L12.40,10.00" /><path d="M15,10 L12.49,9.33" /><path d="M15,10 L12.75,8.70" /><path d="M15,10 L13.16,8.16" /><path d="M15,10 L13.70,7.75" /><path d="M15,10 L14.33,7.49" /><path d="M15,10 L15.00,7.40" /><path d="M15,10 L15.67,7.49" /><path d="M15,10 L16.30,7.75" /><path d="M15,10 L16.84,8.16" /><path d="M15,10 L17.25,8.70" /><path d="M15,10 L17.51,9.33" /></g>
+      <circle cx="15" cy="10" r="0.5" fill="#000080" />
+    </svg>
+  ),
   // Chinese (simplified): flag of the People's Republic of China.
   zh: (
     <svg viewBox="0 0 30 20" aria-hidden="true">
@@ -84,8 +95,8 @@ const FLAGS = {
 };
 
 // Nom de chaque langue écrit dans cette langue (convention des sélecteurs).
-const NAMES = { en: "English", fr: "Français", it: "Italiano", es: "Español", pt: "Português", de: "Deutsch", nl: "Nederlands", ru: "Русский", zh: "中文" };
-const LABEL = { en: "Choose language", fr: "Choisir la langue", it: "Scegli la lingua", es: "Elegir idioma", pt: "Escolher idioma", de: "Sprache wählen", nl: "Taal kiezen", ru: "Выбрать язык", zh: "选择语言" };
+const NAMES = { en: "English", "en-in": "English (India)", fr: "Français", it: "Italiano", es: "Español", pt: "Português", de: "Deutsch", nl: "Nederlands", ru: "Русский", zh: "中文" };
+const LABEL = { en: "Choose language", "en-in": "Choose language", fr: "Choisir la langue", it: "Scegli la lingua", es: "Elegir idioma", pt: "Escolher idioma", de: "Sprache wählen", nl: "Taal kiezen", ru: "Выбрать язык", zh: "选择语言" };
 
 export default function LanguageSwitcher({ variant = "desktop", onNavigate }) {
   const locale = useLocale();

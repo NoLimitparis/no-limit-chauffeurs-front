@@ -6,8 +6,8 @@ import { GoogleAnalytics } from "@next/third-parties/google";
 import { cookies } from "next/headers";
 import Script from "next/script";
 
-// <html lang>: Portuguese is written for Brazil, Chinese in simplified characters.
-const HTML_LANG = { pt: "pt-BR", zh: "zh-Hans" };
+// <html lang>: Portuguese is written for Brazil, Chinese in simplified characters, /en-in/ in Indian English.
+const HTML_LANG = { pt: "pt-BR", zh: "zh-Hans", "en-in": "en-IN" };
 
 export default async function RootLayout({ children }) {
   const locale = await getLocale();

@@ -13,6 +13,7 @@ import { getElements } from "@/app/lib/wedding-chauffeur/copywriting-wedding-cha
 import { getLocale, getTranslations } from "next-intl/server";
 import styles from "@/app/styles/services-page/wedding-chauffeur.module.css";
 import { notoSerifDisplay600ItalicPreload as noto } from "@/app/fonts/heading";
+import { strapiLocale } from "@/app/lib/i18n/strapi-locale";
 
 export const revalidate = 3600;
 
@@ -22,7 +23,7 @@ export const generateMetadata = async ({ params }) => {
   const t = await getTranslations("Services.Wedding-chauffeur.metadata");
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${locale}&populate=*`,
+    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${strapiLocale(locale)}&populate=*`,
     { next: { revalidate: 3600 } },
   );
   const data = await res.json();
@@ -51,7 +52,7 @@ export default async function WeddingChauffeurCityPage({ params }) {
   const p = await params;
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${locale}&populate=*`,
+    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${strapiLocale(locale)}&populate=*`,
     { next: { revalidate: 3600 } },
   );
 

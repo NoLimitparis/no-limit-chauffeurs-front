@@ -91,19 +91,19 @@ export const getElements = (t, city, locale) => ({
       strong: (chunks) => <strong>{chunks}</strong>,
       br: () => <br />,
       link1: (chunks) => (
-        <Link href={locale === "en" ? "/france" : "/"}>{chunks}</Link>
+        <Link href={locale.startsWith("en") ? "/france" : "/"}>{chunks}</Link>
       ),
       link2: (chunks) => (
-        <Link href={locale === "en" ? "/spain" : "/"}>{chunks}</Link>
+        <Link href={locale.startsWith("en") ? "/spain" : "/"}>{chunks}</Link>
       ),
       link3: (chunks) => (
-        <Link href={locale === "en" ? "/italy" : "/"}>{chunks}</Link>
+        <Link href={locale.startsWith("en") ? "/italy" : "/"}>{chunks}</Link>
       ),
       link4: (chunks) => (
-        <Link href={locale === "en" ? "/england" : "/"}>{chunks}</Link>
+        <Link href={locale.startsWith("en") ? "/england" : "/"}>{chunks}</Link>
       ),
       link5: (chunks) => (
-        <Link href={locale === "en" ? "/switzerland" : "/"}>{chunks}</Link>
+        <Link href={locale.startsWith("en") ? "/switzerland" : "/"}>{chunks}</Link>
       ),
     }),
     alt: t("Destinations.alt"),

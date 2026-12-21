@@ -1,3 +1,4 @@
+import { strapiLocale } from "@/app/lib/i18n/strapi-locale";
 const DEFAULT_API_URL = "https://wise-treasure-6a6758646d.strapiapp.com";
 
 // Fetch only the fields needed by the booking form, including every page
@@ -10,7 +11,7 @@ export async function getBookingVehicleOptions(locale) {
     let pageCount = 1;
     do {
       const query = new URLSearchParams({
-        locale,
+        locale: strapiLocale(locale),
         status: "published",
         "fields[0]": "marque_vehicule",
         "fields[1]": "modele_vehicule",

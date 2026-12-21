@@ -13,6 +13,7 @@ import styles from "@/app/styles/services-page/luxury-vtc.module.css";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
 import Argument from "@/app/components/services-page/Argument";
 import { notoSerifDisplay600ItalicPreload as noto } from "@/app/fonts/heading";
+import { strapiLocale } from "@/app/lib/i18n/strapi-locale";
 
 export const revalidate = 3600;
 
@@ -23,7 +24,7 @@ export const generateMetadata = async ({ params }) => {
   const p = await params;
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${locale}&populate=*`,
+    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${strapiLocale(locale)}&populate=*`,
     { next: { revalidate: 3600 } },
   );
 
@@ -54,7 +55,7 @@ export default async function LuxuryVtcCityPage({ params }) {
   const p = await params;
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${locale}&populate=*`,
+    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${strapiLocale(locale)}&populate=*`,
     { next: { revalidate: 3600 } },
   );
 

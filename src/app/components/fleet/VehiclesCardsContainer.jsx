@@ -1,12 +1,13 @@
 import { getLocale } from "next-intl/server";
 import styles from "@/app/styles/fleet/vehicles-cards-container.module.css";
 import VehicleCard from "./VehicleCard";
+import { strapiLocale } from "@/app/lib/i18n/strapi-locale";
 
 export default async function VehiclesCardsContainer({ variant } = {}) {
   const locale = await getLocale();
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/vehicles?locale=${locale}&populate=*`,
+    `${process.env.NEXT_PUBLIC_API_URL}/api/vehicles?locale=${strapiLocale(locale)}&populate=*`,
     { next: { revalidate: 3600 } },
   );
   const data = await res.json();

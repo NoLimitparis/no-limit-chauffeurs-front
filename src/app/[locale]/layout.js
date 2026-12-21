@@ -11,6 +11,7 @@ import CookieBanner from "../components/cookie-banner/CookieBanner";
 import JsonLd from "../components/JsonLd/JsonLd";
 import { graph, organizationNodes } from "../lib/structured-data/builders";
 import { url } from "../lib/structured-data/site";
+import { strapiLocale } from "@/app/lib/i18n/strapi-locale";
 
 // Default share tags (LinkedIn, WhatsApp, Facebook). Pages that set their own
 // openGraph replace these; the others share their own <title> and description
@@ -34,7 +35,7 @@ export async function generateMetadata({ params }) {
 async function getMenuCountries(locale) {
   try {
     const res = await fetch(
-      `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${locale}&fields[0]=nom_pays&fields[1]=slug`,
+      `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${strapiLocale(locale)}&fields[0]=nom_pays&fields[1]=slug`,
       { next: { revalidate: 3600 } },
     );
     if (!res.ok) return [];
