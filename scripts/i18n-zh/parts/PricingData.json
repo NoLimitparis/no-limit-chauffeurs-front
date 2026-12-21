@@ -1,0 +1,89 @@
+{
+ "names": {
+  "barcelona": "巴塞罗那",
+  "bordeaux": "波尔多",
+  "cannes": "戛纳",
+  "courchevel": "高雪维尔",
+  "florence": "佛罗伦萨",
+  "france": "法国",
+  "geneva": "日内瓦",
+  "gstaad": "格施塔德",
+  "ibiza": "伊维萨岛",
+  "italy": "意大利",
+  "la-maddalena": "马达莱纳",
+  "lake-como": "科莫湖",
+  "london": "伦敦",
+  "madrid": "马德里",
+  "marbella": "马贝拉",
+  "megeve": "梅杰夫",
+  "milan": "米兰",
+  "monaco": "摩纳哥",
+  "paris": "巴黎",
+  "portofino": "波托菲诺",
+  "rome": "罗马",
+  "saint-tropez": "圣特罗佩",
+  "sardinia": "撒丁岛",
+  "spain": "西班牙",
+  "switzerland": "瑞士",
+  "united-kingdom": "英国",
+  "zurich": "苏黎世",
+  "e-class": "E级",
+  "v-class": "V级",
+  "s-class": "S级",
+  "range-rover": "揽胜",
+  "maybach": "迈巴赫"
+ },
+ "routes": {
+  "airport-ibiza-town": "机场 ↔ 伊维萨镇",
+  "barajas-airport": "巴拉哈斯机场",
+  "cdg-orly-le-bourget": "戴高乐 / 奥利 / 勒布尔热",
+  "chambery-airport": "尚贝里机场",
+  "el-prat-airport": "埃尔普拉特机场",
+  "fiumicino": "菲乌米奇诺",
+  "florence-airport": "佛罗伦萨机场",
+  "geneva-airport": "日内瓦机场",
+  "genoa-airport": "热那亚机场",
+  "heathrow-london-city-central-london": "希思罗 / 伦敦城市机场 ↔ 伦敦市中心",
+  "malpensa": "马尔彭萨",
+  "malpensa-como": "马尔彭萨 ↔ 科莫",
+  "malaga-airport": "马拉加机场",
+  "merignac-saint-jean-station": "梅里尼亚克机场 / 圣让火车站",
+  "nice-airport": "尼斯机场",
+  "olbia-palau-port": "奥尔比亚 ↔ 帕劳港",
+  "olbia-porto-cervo": "奥尔比亚 ↔ 切尔沃港",
+  "toulon-hyeres-airport": "土伦-耶尔机场",
+  "zurich-airport": "苏黎世机场"
+ },
+ "season": {
+  "june-to-september-20": "6月至9月，+20%。",
+  "mid-december-to-march-20": "12月中旬至3月，+20%。",
+  "20-december-to-5-january-and-february-20": "12月20日至1月5日及2月，+20%。"
+ },
+ "events": {
+  "cannes-film-festival-mipim-mipcom-and-cannes-lions": "戛纳电影节、MIPIM、MIPCOM 及戛纳国际创意节。",
+  "fashion-week-and-design-week": "时装周及设计周。",
+  "formula-1-grand-prix-and-monaco-yacht-show": "一级方程式大奖赛及摩纳哥游艇展。",
+  "mobile-world-congress-and-formula-1": "世界移动通信大会及一级方程式。"
+ },
+ "details": {
+  "2-to-3-passengers-2-to-3-suitcases": "2至3位乘客，2至3件行李",
+  "mercedes-2-to-3-passengers-2-to-3-suitcases": "奔驰 · 2至3位乘客，2至3件行李",
+  "mercedes-2-to-3-passengers-up-to-3-suitcases": "奔驰 · 2至3位乘客，最多3件行李",
+  "mercedes-3-to-7-passengers-2-to-6-suitcases": "奔驰 · 3至7位乘客，2至6件行李"
+ },
+ "vat": {
+  "10": "10%",
+  "20": "20%",
+  "8-1": "8.1%"
+ },
+ "departure": {
+  "paris": "巴黎",
+  "beaune-or-dijon": "博讷或第戎",
+  "bordeaux": "波尔多",
+  "colmar-or-strasbourg": "科尔马或斯特拉斯堡",
+  "lyon": "里昂",
+  "lyon-or-avignon": "里昂或阿维尼翁",
+  "aix-en-provence-or-avignon": "普罗旺斯地区艾克斯或阿维尼翁",
+  "montpellier": "蒙彼利埃"
+ }
+}

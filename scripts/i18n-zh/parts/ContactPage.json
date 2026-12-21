@@ -1,0 +1,63 @@
+{
+ "prefill_title": "您的价格：",
+ "prefill_hourly": "{city}按小时包车 · {vehicle} · {hours} 小时 · {price}（含增值税）· 含 {km} 公里",
+ "prefill_message": "您好，我想预订{city}的按小时包车服务：{vehicle}，{hours} 小时，价格 {price}（含增值税，含 {km} 公里）。请与我联系确认。谢谢！",
+ "metadata": {
+  "title": "联系 No Limit Chauffeur | 获取专属报价",
+  "description": "填写表单或通过微信、WhatsApp 联系我们，获取欧洲包车、机场接送的专属报价。"
+ },
+ "title": "联系我们",
+ "label_firstname": "姓名*",
+ "label_phone": "电话*",
+ "label_email": "电子邮箱*",
+ "label_departure_date": "用车日期*",
+ "label_pickup_time": "上车时间*",
+ "label_pickup_location": "上车地点*",
+ "label_destination": "目的地",
+ "label_destination_required": "目的地*",
+ "label_train_flight_number": "火车车次或航班号",
+ "label_train_flight_number_required": "火车车次或航班号*",
+ "label_passengers": "乘客人数*",
+ "label_luggage": "行李件数",
+ "label_service_type": "服务类型*",
+ "service_placeholder": "选择服务",
+ "service_options": {
+  "airport_transfer": "机场或火车站接送",
+  "hourly_chauffeur": "按小时包车",
+  "private_chauffeur": "私人司机",
+  "wedding_chauffeur": "婚车服务"
+ },
+ "label_vehicle_type": "车型*",
+ "vehicle_placeholder": "选择车型",
+ "vehicle_unavailable": "车型暂时无法显示，请刷新页面重试。",
+ "label_additional_details": "补充说明（可填写微信号）",
+ "WhatsApp": "或通过 WhatsApp",
+ "button_wa": "通过 WhatsApp 联系我们",
+ "button_send": "发送",
+ "button_loading": "正在加载……",
+ "alt_icon_dropdown_phone": "向下箭头图标，用于打开下拉菜单",
+ "phone_select_country": "国家/地区区号：{country} {dial}。更改国家/地区",
+ "phone_search": "搜索国家/地区或区号",
+ "phone_no_result": "未找到国家/地区",
+ "phone_invalid": "请检查电话号码。",
+ "cgv": {
+  "accept": "我已阅读并接受一般销售条款。",
+  "view": "阅读销售条款",
+  "download": "下载 PDF（中文）",
+  "download_original": "下载 PDF（英文）"
+ },
+ "Errors": {
+  "required_date": "请填写日期",
+  "required_time": "请填写上车时间。",
+  "required_transfer": "机场或火车站接送请填写航班号或车次及目的地。",
+  "required_cgv": "提交前请接受销售条款。",
+  "required_service": "请选择服务类型。",
+  "required_vehicle": "请从车队中选择车型。",
+  "submit_failed": "无法提交您的需求，请检查信息后重试。如条款已更新，请刷新页面并接受最新版本。"
+ },
+ "PopUp": {
+  "text": "感谢您的咨询，您的信息已发送。",
+  "alt": "信封图标",
+  "cta": "关闭"
+ }
+}

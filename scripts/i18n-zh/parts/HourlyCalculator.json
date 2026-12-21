@@ -1,0 +1,18 @@
+{
+ "title": "计算您的价格",
+ "lead": "{city}按小时包车：选择车型和用车时长，价格即时显示。",
+ "step_vehicle": "1. 选择车型",
+ "step_hours": "2. 用车时长",
+ "per_hour": "{rate} / 小时",
+ "hours": "{hours} 小时",
+ "less": "减少一小时",
+ "more": "增加一小时",
+ "minimum": "此车型最少 {hours} 小时",
+ "total_label": "您的价格（含增值税）",
+ "summary": "{city} {vehicle} 带司机，{hours} 小时",
+ "included_km": "含 {km} 公里",
+ "extra_km": "超出每公里：{rate}",
+ "vat": "含 {rate} 增值税，按车计价，非按人计价",
+ "cta": "按此价格预订",
+ "notes": "里程以用车开始和结束时的里程表读数为准。超时：15 分钟内免费，之后每开始 30 分钟按半小时价格计费。"
+}
