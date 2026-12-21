@@ -179,6 +179,21 @@ Cible (rapport validé par Yann le 21/12) : les clients chinois très aisés qui
 - **Polices des PDF** : Noto Sans SC et Noto Serif SC de Fontsource : `cd ~/.cache/cjkfonts && npm pack @fontsource/noto-sans-sc @fontsource/noto-serif-sc` puis décompresser chaque archive dans `fontsource-noto-sans-sc/` et `fontsource-noto-serif-sc/` (ou `CJK_FONTS_DIR=…`). `cgv_pdf.py`, `tours_rates_pdf.py` et `rate_card_pdf.py` les utilisent pour `zh`.
 - **CGV** : `cgv-v3-zh.json` + `public/legal/no-limit-chauffeur-cgv-v3-2026-12-17-zh.pdf`. **Tarifs des tours** : `strings-zh.json` → `...-rates-zh.pdf`. **Grille + Alpes** : `scripts/rate-card/strings-zh.json` (« €1,125 », « €90/小时 »).
 
+## Japonais (21/12/2026, rapport « SEO japonais »)
+
+Cible (rapport validé par Yann le 21/12) : « un bon SEO pour tous les voyageurs » japonais qui viennent à Paris, Cannes, Monaco, Saint-Tropez, en Italie, à Madrid… (tous les pays du site). Rapport : https://claude.ai/artifact/96JEF6CSt4ZUqkFchBdTVr
+
+- **Préfixe `/ja/`** (code Strapi « ja », locale « Japanese (ja) »), `lang="ja"`, hreflang `ja`, `og:locale` `ja_JP`. Adresses en romaji (Hepburn simplifié, sans macrons) : `/ja/ryokin`, `/ja/pari-haiya`, `/ja/kuko/pari-sharuru-do-goru`, `/ja/wain-tsua/shanpanyu`… Drapeau japonais et « 日本語 » dans `LanguageSwitcher.jsx`. Indicatif +81 par défaut (`PhoneInput.jsx`).
+- **Mots** : ハイヤー (mot central, voiture avec chauffeur haut de gamme), 空港送迎, 貸切, 専属運転手, 運転手付き ; JAMAIS リムジン seul (au Japon, c'est le bus de l'aéroport) ni タクシー. Voitures : Eクラス, Vクラス, Sクラス, レンジローバー, マイバッハ. Les chauffeurs parlent anglais (« 英語が堪能 ») : aucun chauffeur japonais (Yann, 21/12). Vouvoiement poli (です・ます, お客様).
+- **Contact** : WhatsApp pré-rempli en japonais (`whatsapp.js`). Pas de compte LINE pour l'instant (question ouverte du rapport).
+- **Prix** : format anglais « €1,450 » (ja n'est pas dans AFTER/BEFORE de `label.js`).
+- **Textes** : `scripts/i18n-ja/parts/<espace>.json` + `scripts/i18n-ja/airports_ja.py` → `python3 scripts/i18n-ja/build_ja.py` écrit `messages/ja.json`. Contrôles : `python3 scripts/i18n-ja/check_parts.py`, `node scripts/i18n-ja/validate.mjs`. Pas de déclinaison en japonais.
+- **Variables Strapi (ja)** : `nom_ville` / `nom_pays` = nom en katakana (パリ) ; `adjectif_ville` / `adjectif_pays` = le même nom (« {cityAdjective}らしい » → パリらしい, « {cityAdjective}の運転手 ») ; `slogan_ville` groupe nominal, cité entre 「」 (光の都) ; `evenement_local` nom d'événement sans verbe (パリ・ファッションウィーク) ; `ambiance_ville` groupe nominal abstrait, placé après « {cityName}の » ou « {cityName}らしい » (時を超えたエレガンス) ; `lieu_emblematique` nom (エッフェル塔). `modele_vehicule` reste en anglais. Textes : `scripts/i18n-ja/ja_content.json`, à pousser avec `STRAPI_TOKEN=… python3 scripts/i18n-ja/push_strapi.py` (jeton de Yann, jamais écrit dans un fichier), une fois la langue « Japanese (ja) » ajoutée dans Strapi.
+- **Mise en page** : `globals.css` (`html[lang="ja"]`) met `line-break: strict`, pas d'italique, et `word-break: keep-all` sur les boutons. Contrôle 375 / 768 / 1440 px.
+- **Polices des PDF** : Noto Sans JP et Noto Serif JP de Fontsource : `cd ~/.cache/cjkfonts && npm pack @fontsource/noto-sans-jp @fontsource/noto-serif-jp` puis décompresser chaque archive dans `fontsource-noto-sans-jp/` et `fontsource-noto-serif-jp/`. Les trois scripts PDF choisissent la police par la table `CJK_FONTS` (zh → SC, ja → JP) : une nouvelle langue CJK = une ligne de plus.
+- **CGV** : `cgv-v3-ja.json` + `public/legal/no-limit-chauffeur-cgv-v3-2026-12-17-ja.pdf`. **Tarifs des tours** : `strings-ja.json` → `...-rates-ja.pdf`. **Grille + Alpes** : `scripts/rate-card/strings-ja.json` (« €1,125 », « €90/時間 »).
+- **Après la mise en ligne** (Arthur) : redéployer, déclarer /ja/ dans Google Search Console, et ajouter le site dans Bing Webmaster Tools (Bing ≈ 31 % des recherches au Japon).
+
 ## CGV d’une nouvelle langue (règle de Yann, 20/12/2026)
 
 Pour chaque langue ajoutée, les CGV de la partie de cette langue sont dans cette langue, et la version anglaise reste téléchargeable.

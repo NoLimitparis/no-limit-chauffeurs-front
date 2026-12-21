@@ -1,0 +1,89 @@
+{
+ "names": {
+  "barcelona": "バルセロナ",
+  "bordeaux": "ボルドー",
+  "cannes": "カンヌ",
+  "courchevel": "クールシュヴェル",
+  "florence": "フィレンツェ",
+  "france": "フランス",
+  "geneva": "ジュネーブ",
+  "gstaad": "グシュタード",
+  "ibiza": "イビサ",
+  "italy": "イタリア",
+  "la-maddalena": "ラ・マッダレーナ",
+  "lake-como": "コモ湖",
+  "london": "ロンドン",
+  "madrid": "マドリード",
+  "marbella": "マルベーリャ",
+  "megeve": "ムジェーヴ",
+  "milan": "ミラノ",
+  "monaco": "モナコ",
+  "paris": "パリ",
+  "portofino": "ポルトフィーノ",
+  "rome": "ローマ",
+  "saint-tropez": "サントロペ",
+  "sardinia": "サルデーニャ",
+  "spain": "スペイン",
+  "switzerland": "スイス",
+  "united-kingdom": "イギリス",
+  "zurich": "チューリッヒ",
+  "e-class": "Eクラス",
+  "v-class": "Vクラス",
+  "s-class": "Sクラス",
+  "range-rover": "レンジローバー",
+  "maybach": "マイバッハ"
+ },
+ "routes": {
+  "airport-ibiza-town": "空港 ↔ イビサタウン",
+  "barajas-airport": "バラハス空港",
+  "cdg-orly-le-bourget": "シャルル・ド・ゴール／オルリー／ル・ブルジェ",
+  "chambery-airport": "シャンベリ空港",
+  "el-prat-airport": "エル・プラット空港",
+  "fiumicino": "フィウミチーノ空港",
+  "florence-airport": "フィレンツェ空港",
+  "geneva-airport": "ジュネーブ空港",
+  "genoa-airport": "ジェノヴァ空港",
+  "heathrow-london-city-central-london": "ヒースロー／ロンドン・シティ ↔ ロンドン中心部",
+  "malpensa": "マルペンサ空港",
+  "malpensa-como": "マルペンサ空港 ↔ コモ",
+  "malaga-airport": "マラガ空港",
+  "merignac-saint-jean-station": "メリニャック空港／サン・ジャン駅",
+  "nice-airport": "ニース空港",
+  "olbia-palau-port": "オルビア ↔ パラウ港",
+  "olbia-porto-cervo": "オルビア ↔ ポルト・チェルヴォ",
+  "toulon-hyeres-airport": "トゥーロン・イエール空港",
+  "zurich-airport": "チューリッヒ空港"
+ },
+ "season": {
+  "june-to-september-20": "6月〜9月は＋20%。",
+  "mid-december-to-march-20": "12月中旬〜3月は＋20%。",
+  "20-december-to-5-january-and-february-20": "12月20日〜1月5日と2月は＋20%。"
+ },
+ "events": {
+  "cannes-film-festival-mipim-mipcom-and-cannes-lions": "カンヌ国際映画祭、MIPIM、MIPCOM、カンヌライオンズ。",
+  "fashion-week-and-design-week": "ファッションウィークとデザインウィーク。",
+  "formula-1-grand-prix-and-monaco-yacht-show": "F1モナコグランプリとモナコ・ヨットショー。",
+  "mobile-world-congress-and-formula-1": "モバイル・ワールド・コングレスとF1。"
+ },
+ "details": {
+  "2-to-3-passengers-2-to-3-suitcases": "2〜3名、スーツケース2〜3個",
+  "mercedes-2-to-3-passengers-2-to-3-suitcases": "メルセデス・ベンツ・2〜3名、スーツケース2〜3個",
+  "mercedes-2-to-3-passengers-up-to-3-suitcases": "メルセデス・ベンツ・2〜3名、スーツケース最大3個",
+  "mercedes-3-to-7-passengers-2-to-6-suitcases": "メルセデス・ベンツ・3〜7名、スーツケース2〜6個"
+ },
+ "vat": {
+  "10": "10%",
+  "20": "20%",
+  "8-1": "8.1%"
+ },
+ "departure": {
+  "paris": "パリ",
+  "beaune-or-dijon": "ボーヌまたはディジョン",
+  "bordeaux": "ボルドー",
+  "colmar-or-strasbourg": "コルマールまたはストラスブール",
+  "lyon": "リヨン",
+  "lyon-or-avignon": "リヨンまたはアヴィニョン",
+  "aix-en-provence-or-avignon": "エクス・アン・プロヴァンスまたはアヴィニョン",
+  "montpellier": "モンペリエ"
+ }
+}

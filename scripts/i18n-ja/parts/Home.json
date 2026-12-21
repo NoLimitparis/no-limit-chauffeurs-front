@@ -1,0 +1,255 @@
+{
+ "metadata": {
+  "metadescription": "ヨーロッパ各地で運転手付きハイヤーを。パリ、南仏、モナコ、イタリア、スペイン、スイス、ロンドンで、プロの運転手と高級車がお客様をお迎えします。",
+  "metatitle": "No Limit Chauffeur｜ヨーロッパのハイヤー・空港送迎"
+ },
+ "Cookies": {
+  "cookie_consent_text": "当サイトでは、サイトの正常な動作に必要な<strong>Cookie</strong>を使用しています。その他のCookieは、お客様の同意がある場合にのみ使用します。",
+  "cookie_accept_all": "すべて許可",
+  "cookie_decline_all": "すべて拒否"
+ },
+ "Navbar": {
+  "menu_item1": "サービス",
+  "menu_item2": "法人のお客様",
+  "menu_item3": "貸切ツアー",
+  "menu_item4": "目的地",
+  "contact_button": "お問い合わせ",
+  "contact_button_mobile": "お問い合わせ",
+  "mobile_menu_label": "メインメニュー",
+  "alt_logo": "No Limit Chauffeur ロゴ",
+  "alt_whatsapp": "WhatsApp ロゴ",
+  "alt_telegram": "Telegram ロゴ",
+  "alt_menu": "メニューアイコン",
+  "Dropdown_services": {
+   "item1": "空港送迎",
+   "item2": "時間制ハイヤー",
+   "item3": "専属運転手",
+   "item4": "高級ハイヤー",
+   "item5": "ウェディングハイヤー"
+  },
+  "Dropdown_airports": {
+   "overview": "すべての空港送迎",
+   "france": "フランス",
+   "italy": "イタリア",
+   "spain": "スペイン",
+   "united_kingdom": "イギリス"
+  },
+  "Dropdown_tours": {
+   "france": "フランスの貸切ツアー"
+  },
+  "Dropdown_professionals": {
+   "item1": "ウェディングプランナー",
+   "item2": "イベント主催者",
+   "item3": "旅行会社",
+   "item4": "コンシェルジュ"
+  },
+  "wechat": {
+   "alt": "WeChat ロゴ",
+   "title": "WeChatで友だち追加",
+   "id_label": "WeChat ID",
+   "copy": "WeChat IDをコピー",
+   "copied": "コピーしました",
+   "hint": "WeChatを開き、「友だち追加」をタップしてIDを貼り付けてください。",
+   "close": "閉じる",
+   "alt_qr": "WeChatアカウントのQRコード"
+  }
+ },
+ "Hero": {
+  "title": "上質な移動を",
+  "subtitle": "お客様を中心に"
+ },
+ "Partners": {
+  "title": "パートナー",
+  "pause": "パートナーロゴのスクロールを一時停止",
+  "play": "パートナーロゴのスクロールを再開"
+ },
+ "Services": {
+  "title": "サービス",
+  "title_pricing": "ハイヤーサービスと料金",
+  "subtitle_pricing": "このページの料金はすべて1台あたりの最低料金（税込）で、プロの運転手と高級車を含みます。パリ、南仏コート・ダジュール、アルプス、スイス、スペイン、イタリアの空港送迎と時間制ハイヤーの料金を比べ、ご旅行に合ったサービスをお選びください。",
+  "subtitle": "No Limit Chauffeurでは、すべての移動をお客様の快適さ、プライバシー、時間に合わせてお仕立てします。高級車、プロの運転手、細やかなおもてなしを組み合わせ、旅のあらゆる場面で最高のサービスをお約束します。",
+  "title_city": "{cityName}へようこそ。{citySlogan}",
+  "subtitle_city": "No Limit Chauffeurでは、{cityName}でのすべての移動をお客様の快適さ、プライバシー、時間に合わせてお仕立てします。ビジネスでも、ご旅行でも、特別なイベントでも、高級車、プロの運転手、細やかなおもてなしで、すべての送迎をスムーズで安心なものにします。",
+  "title_country": "{country}でのサービス",
+  "subtitle_country": "No Limit Chauffeurでは、{country}でのすべての移動をお客様の快適さ、プライバシー、時間に合わせてお仕立てします。ビジネスでも、ご旅行でも、特別なイベントでも、高級車、プロの運転手、細やかなおもてなしで、すべての送迎をスムーズで安心なものにします。"
+ },
+ "ServicesCards": {
+  "label_button": "詳しく見る：",
+  "AirportTransfer": {
+   "title": "空港送迎",
+   "description_pricing": "空港送迎は目的地により{airportFrom}〜の固定料金（税込）。お名前入りボードでのお出迎えと駐車料金を含みます。パリのシャルル・ド・ゴール空港やオルリー空港から、ニース、ジュネーブ、ミラノ・マルペンサ、マドリード・バラハスまで、ご予約前に総額がわかります。",
+   "description": "プロの運転手が時間厳守で快適にお送りし、到着から目的地までしっかりサポートする、スムーズな空港送迎。",
+   "description_country": "{country}でのスムーズな空港送迎。プロの運転手が時間厳守で快適にお送りし、到着から目的地までしっかりサポートします。",
+   "description_city": "{cityName}でのスムーズな空港送迎。プロの運転手が快適に時間通りお送りし、到着から目的地までしっかりサポートします。",
+   "alt": "飛行機と送迎の矢印を描いた空港送迎のアイコン",
+   "button_cta": "空港送迎サービス",
+   "button_cta_city": "{cityName}の空港送迎サービス"
+  },
+  "HourlyChauffeurService": {
+   "title": "時間制ハイヤー",
+   "description_pricing": "目的地により1時間{hourlyFrom}〜（税込）で運転手を貸切。ロンドン以外では最低ご利用時間はEクラス2時間、VクラスとSクラス4時間、レンジローバーとマイバッハ6時間。ロンドンではEクラス、Vクラス、Sクラス4時間、レンジローバーとマイバッハ5時間。商談、ショッピング、観光の1日に最適です。",
+   "description": "専属の運転手がお客様のご都合に合わせて待機し、どこへでも柔軟に、控えめに、最高のサービスでお供します。",
+   "description_country": "{countryAdjective}の都市間を、エレガンス、プライバシー、快適さとともに、お客様のご予定に合わせてスムーズに移動。",
+   "description_city": "時間制ハイヤーで{cityName}を自由に移動。商談、ショッピング、イベントの間も専属の運転手が待機します。",
+   "alt": "時計のマークの時間制ハイヤーのアイコン",
+   "button_cta": "時間制ハイヤー",
+   "button_cta_city": "{city}の時間制ハイヤー"
+  },
+  "PrivateChauffeur": {
+   "title": "専属運転手",
+   "description_pricing": "出張、日々の移動、プライベートなイベントに専属運転手を。料金は目的地により空港送迎{airportFrom}〜、時間制{hourlyFrom}〜（税込）。パリからクールシュヴェルなどの長距離は個別にお見積もりします。",
+   "description": "日々の移動、出張、プライベートなイベントに、いつでも安心してご利用いただける専属運転手の快適さを。",
+   "description_country": "{countryAdjective}での専属運転手の快適さを。出張、プライベートなイベント、日々の移動に安心してご利用いただけます。",
+   "description_city": "専属運転手付きハイヤーで{cityName}を快適に。出張、日々の移動、特別な日に最適です。",
+   "alt": "帽子と眼鏡の運転手を描いた専属運転手のアイコン",
+   "button_cta": "専属運転手サービス",
+   "button_cta_city": "{city}の専属運転手"
+  },
+  "LuxuryVtcService": {
+   "title": "高級ハイヤー",
+   "description_pricing": "メルセデス・ベンツ Sクラス、レンジローバー、メルセデス・マイバッハをプロの運転手付きで。料金は目的地によりSクラスの送迎{sClassFrom}〜、レンジローバー{rangeRoverFrom}〜、マイバッハ{maybachFrom}〜（税込）。",
+   "description": "必要なときに呼べる自由さと、高級車とプロの運転手による最高の品質を。",
+   "description_country": "{country}各地で、必要なときに呼べる自由さと、{countryAdjective}の高級車とプロの運転手による最高の品質を。",
+   "description_city": "高級ハイヤーで{cityName}を自在に移動。上質な車両とプロの運転手がお迎えします。",
+   "alt": "高級車と星を描いた高級ハイヤーのアイコン",
+   "button_cta": "高級ハイヤー",
+   "button_cta_city": "{city}の高級ハイヤー"
+  },
+  "WeddingChauffeur": {
+   "title": "ウェディングハイヤー",
+   "description_pricing": "時間制ハイヤーの料金（目的地により1時間{hourlyFrom}〜、税込）をもとに、メルセデス・ベンツ Sクラス、Vクラス、マイバッハで結婚式の移動を明瞭な予算で。当日のご予定をお知らせいただければ、個別にお見積もりをお送りします。",
+   "description": "プロの運転手が、新郎新婦とゲストの皆さまを優雅に、時間通りに、安心してお送りし、特別な日を忘れられないものにします。",
+   "description_country": "{countryAdjective}での結婚式を忘れられないものに。プロの運転手が優雅な到着、完璧なタイミング、穏やかな移動をお約束します。",
+   "description_city": "{cityName}での結婚式を忘れられないものに。ウェディングハイヤーが優雅さ、完璧なタイミング、安心をお届けします。",
+   "alt": "結婚指輪とハートを描いたウェディングハイヤーのアイコン",
+   "button_cta": "ウェディングハイヤー",
+   "button_cta_city": "{cityName}のウェディングハイヤー"
+  }
+ },
+ "AboutUs": {
+  "title": "No Limit Chauffeurとともに、<br></br>限りない旅を",
+  "paragraph": "<link>No Limit Chauffeur</link>がご提供するのは、単なる移動ではなく、ひとつの体験です。<br></br><br></br><strong>本当の贅沢は細部に宿る</strong>と私たちは考えます。お出迎え、移動、そしておもてなしのすべてに。<br></br><br></br>ビジネスでもご旅行でも、すべての移動を、時間、快適さ、プライバシーが調和した<strong>お客様だけの体験</strong>に変えることが私たちの使命です。<br></br><br></br>運転手は単なるドライバーではなく、<strong>最高のサービスに身を捧げるプロフェッショナル</strong>です。英語に堪能で、あらゆるご要望に細やかに気を配り、最初から最後まで洗練されたサービスをお届けします。<br></br><br></br>パリからヨーロッパの名だたる目的地まで、移動のすべてが目的地そのものと同じ洗練と安心に満ちたものになるようお約束します。",
+  "paragraph_city": "<link>No Limit Chauffeur</link>がご提供するのは、単なる送迎ではなく、「{citySlogan}」{cityName}でのひとつの体験です。<br></br><br></br>本当の{cityAdjective}らしいエレガンスは細部に宿ると私たちは考えます。お出迎え、移動、そしておもてなしのすべてに。<br></br><br></br>{localEvent}、商談、ご旅行など、{cityName}を訪れる目的が何であれ、すべての移動を、快適さ、プライバシー、時間厳守が調和したお客様だけの体験にします。<br></br><br></br>運転手は単なるドライバーではなく、訓練を受けた英語に堪能なプロフェッショナルです。お客様のご要望に細やかに気を配り、{cityName}の{cityAmbiance}をご案内します。<br></br><br></br><strong>{iconicPlace}</strong>から地元の人しか知らない小道まで、{cityName}らしい洗練とゆとりある移動をお届けします。",
+  "paragraph_country": "<link>No Limit Chauffeur</link>がご提供するのは、単なる移動ではなく、{country}各地でのひとつの体験です。<br></br><br></br>本当の<strong>{countryAdjective}らしい贅沢は細部に宿る</strong>と私たちは考えます。お出迎え、移動、そしておもてなしのすべてに。<br></br><br></br>{country}へのご旅行がビジネスでも観光でも、すべての移動を、時間、快適さ、プライバシーが調和した<strong>お客様だけの体験</strong>に変えることが私たちの使命です。<br></br><br></br>運転手は単なるドライバーではなく、訓練を受けた<strong>最高のサービスに身を捧げるプロフェッショナル</strong>です。英語に堪能で、あらゆるご要望に細やかに気を配り、{country}の洗練と魅力を映したサービスをお届けします。<br></br><br></br>活気ある都市から美しい景色まで、{country}での移動を目的地そのものと同じく洗練された穏やかなものにします。"
+ },
+ "Safety": {
+  "title": "警護訓練を受けた<br/>運転手が安全をお守りします",
+  "title_city": "{cityName}での安全は、<br/>警護訓練を受けた運転手が",
+  "title_country": "{country}での安全は、<br/>警護訓練を受けた運転手が",
+  "paragraph": "運転手は<strong>要人警護のための運転</strong>の専門訓練を修了し、防衛運転と予測運転の技術を身につけ、どんな状況でも確実に対応します。<br></br><br></br>ストレス管理や予期せぬ状況への対応訓練も受けており、<strong>安全への意識とプロの運転手ならではの落ち着いた</strong>正確さを兼ね備えています。<br></br><br></br>この専門性が、穏やかでプライベートな、安心の移動をお約束し、心からくつろいでご移動いただけます。",
+  "paragraph_city": "<strong>{cityName}</strong>での移動中のお客様の安全は、私たちの最優先事項です。<br></br><br></br>運転手は<strong>要人警護のための運転の専門訓練</strong>を修了し、防衛運転と予測運転の技術を身につけ、{cityName}のどんな状況でも確実に対応します。<br></br><br></br>ストレス管理や予期せぬ状況への対応訓練も受けており、<strong>{cityAdjective}の運転手</strong>は安全への意識とベテランならではの落ち着いた正確さを兼ね備えています。<br></br><br></br>この専門性が、穏やかでプライベートな、安心の移動をお約束し、{cityName}のどこでも心からくつろいでご移動いただけます。",
+  "paragraph_country": "<strong>{country}</strong>での移動中のお客様の安全は、私たちの最優先事項です。<br></br><br></br>運転手は<strong>要人警護のための運転の専門訓練</strong>を修了し、防衛運転と予測運転の技術を身につけ、{country}のどんな状況でも確実に対応します。<br></br><br></br>ストレス管理や予期せぬ状況への対応訓練も受けており、<strong>{countryAdjective}の運転手</strong>は安全への意識とベテランならではの落ち着いた正確さを兼ね備えています。<br></br><br></br>この専門性が、穏やかでプライベートな、安心の移動をお約束し、{country}のどこでも心からくつろいでご移動いただけます。",
+  "title2": "ヨーロッパ各地の目的地",
+  "title2_city": "{country}のその他の目的地",
+  "title2_country": "{country}でお待ちしています",
+  "paragraph2": "No Limit Chauffeurは、ヨーロッパの名だたる目的地で、変わらぬ快適さ、プライバシー、最高の品質でお客様に寄り添います。",
+  "paragraph2_city": "<strong><link>{country}</link></strong>でのハイヤーサービスの一環として、どこへご旅行されても<strong>変わらぬ高い水準の快適さ、プライバシー、品質</strong>をお届けします。<br></br><br></br>空港、高級ホテル、ビジネス街、主要駅、名所、格式あるイベントまで、すべての移動にNo Limit Chauffeurならではの洗練された体験を。<br></br><br></br>ハイヤーサービスのある都市：",
+  "paragraph2_country": "No Limit Chauffeurは、<strong>{country}</strong>の名だたる目的地で、変わらぬ快適さ、プライバシー、最高の品質でお客様に寄り添います。"
+ },
+ "Country_Cards": {
+  "label_button": "詳しく見る：",
+  "button_text": "{country}のハイヤーサービス"
+ },
+ "Why": {
+  "title": "No Limit Chauffeurが選ばれる理由",
+  "paragraph": "<strong>No Limit Chauffeur</strong>の移動の裏には、お客様の声に耳を傾け、先を読み、柔軟に対応するチームがいます。<br></br><br></br>ご予約からお送りするまで、お好みの車種、お迎えの場所、特別なご要望、車内の快適さなど、<strong>体験のすべてをお客様に合わせてお仕立てします</strong>。<br></br><br></br>運転手は<strong>礼儀、慎み、プロ意識</strong>という私たちの価値観を体現しています。一人ひとりを厳選し、正確さと心からのおもてなしを大切にするよう訓練しています。<br></br><br></br>No Limit Chauffeurがご提供するのは移動だけではありません。人と人とのつながりを大切にし、<strong>すべての移動で快適さ、プライバシー、安心をお約束します</strong>。",
+  "button_text": "お見積もりを依頼する",
+  "paragraph_city": "{cityName}でのNo Limit Chauffeurの移動の裏には、お客様の声に耳を傾け、先を読み、ご要望に柔軟に対応するチームがいます。<br></br><br></br>ご予約からお送りするまで、お好みの車種、お迎えの場所、特別なご要望、車内の快適さなど、<strong>体験の細部までお客様に合わせてお仕立てします</strong>。<br></br><br></br>{cityName}の運転手は<strong>礼儀、慎み、プロ意識</strong>という私たちの価値観を体現しています。一人ひとりを厳選し、正確さ、信頼性、心からのおもてなしを大切にするよう訓練しています。<br></br><br></br>No Limit Chauffeurが{cityName}でご提供するのは移動だけではありません。人と人とのつながりを大切にし、<strong>すべての移動で快適さ、プライバシー、安心をお約束します</strong>。",
+  "paragraph_country": "{country}でのNo Limit Chauffeurの移動の裏には、お客様の声に耳を傾け、先を読み、ご要望に柔軟に対応するチームがいます。<br></br><br></br>ご予約からお送りするまで、お好みの車種、お迎えの場所、特別なご要望、車内の快適さなど、<strong>体験の細部までお客様に合わせてお仕立てします</strong>。<br></br><br></br>{countryAdjective}の運転手は<strong>礼儀、慎み、プロ意識</strong>という私たちの価値観を体現しています。一人ひとりを厳選し、正確さ、信頼性、心からのおもてなしを大切にするよう訓練しています。<br></br><br></br>No Limit Chauffeurが{country}でご提供するのは移動だけではありません。人と人とのつながりを大切にし、<strong>すべての移動で快適さ、プライバシー、安心をお約束します</strong>。"
+ },
+ "Fleet": {
+  "title": "高級車のラインナップ",
+  "pricing_button": "料金を見る",
+  "alt_icon_places": "乗客のアイコン",
+  "alt_icon_bagages": "スーツケースのアイコン"
+ },
+ "Arguments": {
+  "title_complementary_services": "上質な追加サービス",
+  "title_pricing": "明瞭でお客様に合わせた料金",
+  "paragraph_complementary_services": "ハイヤーサービスに加え、<strong>ご旅行をさらに特別なものにする特別なオプション</strong>をご用意しています。<br></br><br></br>空港での個別サポートから控えめな身辺警護まで、<strong>あらゆる細部を手配</strong>し、移動中の安心をお約束します。<br></br><br></br><strong>専任のスタッフが空港、駅、ホテルの入口で直接お出迎えし</strong>、お荷物や手続きをお手伝いして、スムーズな到着をサポートします。<br></br><br></br>より高い安全をご希望の場合は、<strong>ボディガードが控えめでプロフェッショナルな警護</strong>をご提供します。各警護員は最高の守秘義務のもとで行動し、快適さやプライバシーを損なうことなくお客様の安全をお守りします。",
+  "paragraph_pricing": "料金は<strong>ひとつひとつの移動がオーダーメイドであることを反映しています。</strong>ご予算の目安をご案内していますが、<strong>すべてのサービスは唯一のもの</strong>であり、距離、時間、車種、場所、その他のご要望によって異なります。そのため、お見積もりはお客様のご要望に合わせて個別に作成いたします。<br></br><br></br>私たちは<strong>明瞭で誠実なご案内</strong>をお約束します。<strong>隠れた費用は一切なく</strong>、お客様にふさわしい快適さ、プライバシー、おもてなしを備えた上質なサービスのみをご提供します。<br></br><br></br>ご相談は、お見積もりフォームまたはWhatsAppからお気軽にどうぞ。担当チームが<strong>すぐにご返信し</strong>、お客様に合わせたご提案をいたします。",
+  "paragraph_complementary_services_city": "{cityName}でのハイヤーサービスに加え、<strong>ご旅行をさらに特別なものにする特別なオプション</strong>をご用意しています。<br></br><br></br>空港での個別サポートから控えめな身辺警護まで、<strong>あらゆる細部を手配</strong>し、{cityAdjective}でのご滞在中の安心をお約束します。<br></br><br></br><strong>専任のスタッフが空港、駅、ホテルの入口で直接お出迎えし</strong>、お荷物や手続きをお手伝いして、スムーズな到着をサポートします。<br></br><br></br>より高い安全をご希望の場合は、<strong>ボディガードが控えめでプロフェッショナルな警護をご提供します。</strong>各警護員は最高の守秘義務のもとで行動し、快適さやプライバシーを損なうことなくお客様の安全をお守りします。",
+  "paragraph_pricing_city": "料金は<strong>ひとつひとつの移動がオーダーメイドであることを反映しています。</strong>ご予算の目安をご案内していますが、<strong>すべてのサービスは唯一のもの</strong>であり、距離、時間、車種、場所、その他のご要望によって異なります。そのため、お見積もりはお客様のご要望に合わせて個別に作成いたします。<br></br><br></br>私たちは<strong>明瞭で誠実なご案内</strong>をお約束します。隠れた費用は一切なく、お客様にふさわしい快適さ、プライバシー、おもてなしを備えた上質なサービスのみをご提供します。<br></br><br></br>{cityName}でのご旅行のご相談は、お見積もりフォームまたはWhatsAppからお気軽にどうぞ。<strong>担当チームがすぐにご返信し</strong>、お客様に合わせたご提案をいたします。",
+  "paragraph_complementary_services_country": "{country}でのハイヤーサービスに加え、ご旅行をさらに特別なものにする特別なオプションをご用意しています。<br></br><br></br>空港での個別サポートから控えめな身辺警護まで、<strong>あらゆる細部を手配</strong>し、{countryAdjective}でのご旅行中の安心をお約束します。<br></br><br></br><strong>専任のスタッフが空港、駅、ホテルの入口で直接お出迎えし</strong>、お荷物や手続きをお手伝いして、スムーズな到着をサポートします。<br></br><br></br>より高い安全をご希望の場合は、<strong>ボディガードが控えめでプロフェッショナルな警護をご提供します。</strong>各警護員は最高の守秘義務のもとで行動し、快適さやプライバシーを損なうことなくお客様の安全をお守りします。",
+  "paragraph_pricing_country": "料金は<strong>ひとつひとつの移動がオーダーメイドであることを反映しています。</strong>ご予算の目安をご案内していますが、<strong>すべてのサービスは唯一のもの</strong>であり、距離、時間、車種、場所、その他のご要望によって異なります。そのため、お見積もりはお客様のご要望に合わせて個別に作成いたします。<br></br><br></br>私たちは<strong>明瞭で誠実なご案内</strong>をお約束します。隠れた費用は一切なく、お客様にふさわしい快適さ、プライバシー、おもてなしを備えた上質なサービスのみをご提供します。<br></br><br></br>{country}でのご旅行のご相談は、お見積もりフォームまたはWhatsAppからお気軽にどうぞ。<strong>担当チームがすぐにご返信し</strong>、お客様に合わせたご提案をいたします。",
+  "alt_icon_complementary_services": "上質な追加サービスのアイコン",
+  "alt_icon_pricing": "明瞭でお客様に合わせた料金のアイコン"
+ },
+ "Professionnals": {
+  "title": "法人のお客様へのソリューション",
+  "subtitle": "法人のお客様向けのオーダーメイドのハイヤーで、お客様のゲストの移動を最適化します。時間厳守、快適さ、プライバシーをお約束し、ゲストの皆さまが本当に大切なことに集中できるようにします。"
+ },
+ "ProfessionnalsCards": {
+  "label_button": "サービスを詳しく見る：",
+  "title_wedding_planners": "ウェディングプランナー",
+  "description_wedding_planners": "結婚式やプライベートなお祝いのための優雅なハイヤーで、完璧なタイミングとスタイルを備えた忘れられない体験をお客様に。",
+  "description_wedding_planners_city": "{cityName}での結婚式やプライベートなお祝いのための優雅なハイヤーで、完璧なタイミング、快適さ、スタイルを備えた忘れられない体験をお客様に。",
+  "button_text_wedding_planners": "ウェディングプランナー向け",
+  "title_event_organizers": "イベント主催者",
+  "description_event_organizers": "企業イベント、ガラ、VIPの移動手配に、専任の運転手と御社の品質にふさわしいオーダーメイドのソリューションを。",
+  "description_event_organizers_city": "{cityName}での企業イベント、ガラ、VIPの移動手配に、プロの運転手と御社の品質へのこだわりにふさわしいオーダーメイドのソリューションを。",
+  "button_text_event_organizers": "イベント主催者向け",
+  "title_travel_agencies": "旅行会社",
+  "description_travel_agencies": "お客様に合わせた送迎、英語対応の運転手、高級車で、プレミアムな旅行商品の価値を高め、お客様に快適さと安心を。",
+  "description_travel_agencies_city": "{country}のプレミアムな旅行商品に、お客様に合わせた送迎、英語対応の運転手、高級車を。{cityAdjective}ならではのおもてなしと安心をお客様に。",
+  "button_text_travel_agencies": "旅行会社向け",
+  "title_conciergeries": "コンシェルジュ",
+  "description_conciergeries": "控えめで柔軟なハイヤーサービスで、コンシェルジュサービスの水準をさらに高め、最も要求の高いお客様のご期待にお応えします。",
+  "description_conciergeries_city": "控えめで柔軟なハイヤーサービスで、コンシェルジュサービスをさらに高め、{cityName}で最も要求の高いゲストのご期待にお応えします。",
+  "button_text_conciergeries": "コンシェルジュ向け"
+ },
+ "Contact": {
+  "title": "No Limit Chauffeurへのお問い合わせ",
+  "description": "すべての移動は、ひとつの会話から始まります。ご予定をお知らせいただければ、お迎えから到着まで、細部まで私たちがお手配します。",
+  "button_cta": "お見積もりを依頼する",
+  "title_country": "{country}でハイヤーを予約するには？",
+  "description_country": "ご予約がお決まりの方も、{country}での選択肢を検討中の方も、担当チームがお手伝いします。<br></br><br></br>下のフォームにご旅行の詳細とご希望をご記入ください。詳しく伺うほど、<strong>{countryAdjective}でのハイヤー体験</strong>をお客様に合わせてお仕立てできます。すぐにお客様に合わせたご返信をいたします。<br></br><br></br>お急ぎの場合は、WhatsAppで直接お気軽にご連絡ください。",
+  "title_city": "{cityName}でハイヤーを予約するには？",
+  "description_city": "ご予約がお決まりの方も、{cityName}での選択肢を検討中の方も、担当チームがお手伝いします。<br></br><br></br>下のフォームにご旅行の詳細とご希望をご記入ください。詳しく伺うほど、<strong>{cityAdjective}でのハイヤー体験</strong>をお客様に合わせてお仕立てできます。すぐにお客様に合わせたご返信をいたします。<br></br><br></br>お急ぎの場合は、WhatsAppで直接お気軽にご連絡ください。"
+ },
+ "Footer": {
+  "Menu": {
+   "title_services": "サービス",
+   "li_airport_transfer": "空港送迎",
+   "li_hourly_chauffeur": "時間制ハイヤー",
+   "li_private_chauffeur": "専属運転手",
+   "li_luxury_vtc": "高級ハイヤー",
+   "li_wedding_chauffeur": "ウェディングハイヤー",
+   "title_destinations": "目的地",
+   "title_pro": "法人のお客様",
+   "li_wedding_planners": "ウェディングプランナー",
+   "li_event_organizers": "イベント主催者",
+   "li_travel_agencies": "旅行会社",
+   "li_conciergeries": "コンシェルジュ"
+  },
+  "subMenu": {
+   "social": {
+    "title": "SNS",
+    "alt_insta": "Instagram ロゴ",
+    "alt_fb": "Facebook ロゴ",
+    "alt_snap": "Snapchat ロゴ",
+    "alt_ytb": "YouTube ロゴ"
+   },
+   "terms": {
+    "title": "利用規約<br></br>＆プライバシーポリシー",
+    "link1": "利用規約",
+    "link2": "個人情報保護方針",
+    "link3": "サイトマップ",
+    "link4": "販売条件",
+    "link5": "法的表示"
+   },
+   "contact": {
+    "title": "お問い合わせ",
+    "button_text": "お見積もりを依頼する"
+   },
+   "partner": {
+    "title": "パートナー",
+    "alt_nla": "全米リムジン協会（National Limousine Association）のロゴ"
+   }
+  },
+  "Address": {
+   "paris_address": "<strong>No Limit Chauffeur：パリオフィス</strong><br></br>5 Rue Guy De Maupassant<br></br>Paris, 75016",
+   "riviera_address": "<strong>No Limit Chauffeur：コート・ダジュールオフィス</strong><br></br>Le Forum, 33 boulevard du Général Leclerc, <br></br>06240 Beausoleil"
+  }
+ }
+}

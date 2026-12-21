@@ -1,0 +1,12 @@
+{
+ "HeroCountry": {
+  "title": "ハイヤーサービス",
+  "contact_text": "今すぐ予約",
+  "subtitle1": "{country}での上質な移動",
+  "subtitle2": "お客様を中心に"
+ },
+ "City_Country_Cards": {
+  "label_button": "ハイヤーサービスを見る",
+  "button_text": "：{cityName}"
+ }
+}

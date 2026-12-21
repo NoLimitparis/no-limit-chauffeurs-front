@@ -1,7 +1,8 @@
 """Render a CGV JSON (src/app/lib/legal/cgv-v3-<lang>.json) to a PDF in the style of the official V3 PDFs.
 Usage: python3 build_pdf.py <repo> <lang> <out.pdf> "<footer text>" "<header subtitle>"
-Chinese (zh) and Korean (ko) also need the Noto Sans and Noto Serif fonts of Fontsource (SC for zh, KR for ko),
-unpacked in $CJK_FONTS_DIR (default ~/.cache/cjkfonts): see docs/TRADUCTIONS.md, sections Chinois and Coréen.
+Chinese (zh), Korean (ko) and Japanese (ja) also need the Noto Sans and Noto Serif fonts of Fontsource
+(SC for zh, KR for ko, JP for ja), unpacked in $CJK_FONTS_DIR (default ~/.cache/cjkfonts): see docs/TRADUCTIONS.md,
+sections Chinois, Coréen and Japonais.
 """
 import os
 import base64, html, json, re, sys
@@ -16,15 +17,15 @@ b64 = lambda p: base64.b64encode(p.read_bytes()).decode()
 logo = b64(repo / "public/logo-conciergerie.svg")
 
 # Per-language bits: the bold lead-in of article 2 and the opening sentence of article 1.
-ABROAD = {"it": "Servizi in Francia e all’estero", "es": "Servicios en Francia y en el extranjero", "pt": "Serviços na França e no exterior", "de": "Leistungen in Frankreich und im Ausland", "nl": "Diensten in Frankrijk en in het buitenland", "ru": "Услуги во Франции и за рубежом", "zh": "法国境内及境外服务", "ko": "프랑스 및 해외 서비스"}
-OPENING = {"it": "I servizi sono forniti da", "es": "Los servicios son prestados por", "pt": "Os serviços são prestados pela", "de": "Die Leistungen werden von der", "nl": "De diensten worden geleverd door", "ru": "Услуги оказывает", "zh": "本服务由", "ko": "서비스는 상호"}
-# Chinese ends the bold lead-in with "。" and puts no space after it.
-LEAD = (re.compile(r"^(\d+\.\d+\.\s[^.。]+。|" + re.escape(ABROAD[lang]) + r"。)") if lang == "zh"
+ABROAD = {"it": "Servizi in Francia e all’estero", "es": "Servicios en Francia y en el extranjero", "pt": "Serviços na França e no exterior", "de": "Leistungen in Frankreich und im Ausland", "nl": "Diensten in Frankrijk en in het buitenland", "ru": "Услуги во Франции и за рубежом", "zh": "法国境内及境外服务", "ko": "프랑스 및 해외 서비스", "ja": "フランス国内および国外でのサービス"}
+OPENING = {"it": "I servizi sono forniti da", "es": "Los servicios son prestados por", "pt": "Os serviços são prestados pela", "de": "Die Leistungen werden von der", "nl": "De diensten worden geleverd door", "ru": "Услуги оказывает", "zh": "本服务由", "ko": "서비스는 상호", "ja": "本サービスは、"}
+# Chinese and Japanese end the bold lead-in with "。" and put no space after it.
+LEAD = (re.compile(r"^(\d+\.\d+\.\s[^.。]+。|" + re.escape(ABROAD[lang]) + r"。)") if lang in ("zh", "ja")
         else re.compile(r"^(\d+\.\d+\.\s[^.]+\.|" + re.escape(ABROAD[lang]) + r"\.)(\s|$)"))
 
-# Chinese and Korean characters: Noto Sans (text) and Noto Serif (titles), loaded from Fontsource's CSS files.
+# Chinese, Korean and Japanese characters: Noto Sans (text) and Noto Serif (titles), loaded from Fontsource's CSS files.
 # One row per language: Fontsource suffix, font-family suffix, html lang.
-CJK_FONTS = {"zh": ("sc", "SC", "zh-Hans"), "ko": ("kr", "KR", "ko")}
+CJK_FONTS = {"zh": ("sc", "SC", "zh-Hans"), "ko": ("kr", "KR", "ko"), "ja": ("jp", "JP", "ja")}
 CJK_DIR = Path(os.environ.get("CJK_FONTS_DIR", Path.home() / ".cache/cjkfonts"))
 CJK = lang in CJK_FONTS
 if CJK:

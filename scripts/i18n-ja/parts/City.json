@@ -1,0 +1,9 @@
+{
+  "HeroCity": {
+    "title": "ハイヤーサービス",
+    "title_city": "<city>{cityName}</city>のハイヤー",
+    "contact_text": "今すぐ予約",
+    "subtitle1": "{cityName}での上質な移動",
+    "subtitle2": "お客様を中心に"
+  }
+}

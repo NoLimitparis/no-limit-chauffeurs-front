@@ -46,6 +46,7 @@ const LOCALE_COUNTRY = {
   zh: "CN", // +86 (Chinese SEO report, 21/12/2026).
   ko: "KR", // +82 (Korean SEO report, 21/12/2026).
   "en-in": "IN", // +91 (Indian SEO report, 20/12/2026).
+  ja: "JP", // +81 (Japanese SEO report, 21/12/2026).
 };
 
 // The country the phone field opens on.
