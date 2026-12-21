@@ -54,8 +54,8 @@ export default async function FooterSubMenu() {
         </div>
         <div className={styles.contact}>
           <h2 className={noto.className}>{t("contact.title")}</h2>
-          <Link className={montserrat.className} href={"tel:+33668365418"}>
-            +33 6 68 36 54 18
+          <Link className={montserrat.className} href={"tel:+33783968235"}>
+            +33 7 83 96 82 35
           </Link>
           <Link
             className={montserrat.className}
