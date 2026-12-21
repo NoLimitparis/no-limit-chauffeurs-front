@@ -1,0 +1,140 @@
+{
+  "metadata": {
+    "title": "Kullanım koşulları | No Limit Chauffeur",
+    "description": "No Limit Chauffeur web sitesinin kullanımına ilişkin koşulları okuyun."
+  },
+  "Hero": {
+    "title": "Kullanım koşulları"
+  },
+  "CookiePolicy": {
+    "title": "Çerez Politikası",
+    "subtitle": "Bu çerez politikası en son 31 Ocak 2026 tarihinde güncellenmiştir ve Avrupa Ekonomik Alanı ile Birleşik Krallık vatandaşları ve daimi yasal sakinleri için geçerlidir.",
+    "Introduction": {
+      "title": "1. Giriş",
+      "paragraph": "www.nolimitchauffeur.com web sitesi (bundan sonra: web sitesi) çerezler ve ilgili diğer teknolojileri kullanır (kolaylık olması için bu teknolojilerin tümü çerez olarak anılır). Çerezler, birlikte çalıştığımız üçüncü taraflarca da yerleştirilir. Aşağıdaki belgede web sitemizde çerez kullanımı hakkında sizi bilgilendiriyoruz."
+    },
+    "WhatIsCookie": {
+      "title": "2. Çerez nedir?",
+      "paragraph": "Çerez, bu web sitesinin sayfalarıyla birlikte gönderilen ve tarayıcınız tarafından bilgisayarınızın veya başka bir cihazın sabit diskinde saklanan küçük, basit bir dosyadır. İçinde saklanan bilgiler, sonraki bir ziyaret sırasında sunucularımıza veya ilgili üçüncü tarafların sunucularına geri gönderilebilir."
+    },
+    "WhatIsScript": {
+      "title": "3. Komut dosyası (script) nedir?",
+      "paragraph": "Komut dosyası, web sitemizin düzgün ve etkileşimli çalışmasını sağlayan bir kod parçasıdır. Bu kod sunucumuzda veya cihazınızda çalıştırılır."
+    },
+    "WhatIsWebBeacon": {
+      "title": "4. Web işaretçisi (web beacon) nedir?",
+      "paragraph": "Web işaretçisi (veya piksel etiketi), bir web sitesindeki trafiği izlemek için kullanılan küçük, görünmez bir metin veya görsel parçasıdır. Bunun için web işaretçileri aracılığıyla sizinle ilgili çeşitli veriler saklanır."
+    },
+    "Cookies": {
+      "principal_title": "5. Çerezler",
+      "subtitle1": "5.1 Teknik veya işlevsel çerezler",
+      "paragraph1": "Bazı çerezler web sitesinin belirli bölümlerinin düzgün çalışmasını ve kullanıcı tercihlerinizin hatırlanmasını sağlar. İşlevsel çerezler yerleştirerek web sitemizi ziyaret etmenizi kolaylaştırırız. Böylece web sitemizi ziyaret ettiğinizde aynı bilgileri tekrar tekrar girmeniz gerekmez. Bu çerezleri onayınız olmadan yerleştirebiliriz.",
+      "subtitle2": "5.2 İstatistik çerezleri",
+      "paragraph2": "Kullanıcılarımız için web sitesi deneyimini iyileştirmek amacıyla istatistik çerezleri kullanırız. Bu istatistik çerezleri sayesinde web sitemizin nasıl kullanıldığını anlarız. İstatistik çerezleri yerleştirmek için izninizi isteriz.",
+      "subtitle3": "5.3 Pazarlama/izleme çerezleri",
+      "paragraph3": "Pazarlama/izleme çerezleri; reklam göstermek veya benzer pazarlama amaçlarıyla kullanıcıyı bu web sitesinde ya da birden fazla web sitesinde izlemek için kullanıcı profilleri oluşturmaya yarayan çerezler veya diğer yerel depolama biçimleridir."
+    },
+    "CookiesPlaced": {
+      "title": "6. Yerleştirilen çerezler",
+      "paragraph": "Google Analytics (GA4) <br></br> Amaç: Ziyaretçilerin web sitemizi nasıl kullandığına dair anonim istatistikler toplamak <br></br> Tür: İstatistik çerezleri <br></br> Saklama süresi: En fazla 2 yıl"
+    },
+    "Consent": {
+      "title": "7. Onay",
+      "paragraph": "Web sitemizi ilk kez ziyaret ettiğinizde, size çerezler hakkında açıklama içeren bir açılır pencere gösteririz. “Tercihleri kaydet”e tıkladığınız anda, açılır pencerede seçtiğiniz çerez ve eklenti kategorilerini bu çerez politikasında açıklandığı şekilde kullanmamıza onay vermiş olursunuz. Çerezlerin kullanımını tarayıcınızdan devre dışı bırakabilirsiniz; ancak bu durumda web sitemizin artık düzgün çalışmayabileceğini lütfen unutmayın."
+    },
+    "Rights": {
+      "title": "8. Kişisel verilerinize ilişkin haklarınız",
+      "subtitle": "Kişisel verilerinizle ilgili olarak aşağıdaki haklara sahipsiniz:",
+      "li1": "<strong>Bilgi edinme hakkı:</strong> Kişisel verilerinizin neden gerektiğini, bunlara ne olacağını ve ne kadar süre saklanacağını öğrenme hakkına sahipsiniz.",
+      "li2": "<strong>Erişim hakkı:</strong> Hakkınızda bildiğimiz kişisel verilere erişme hakkına sahipsiniz.",
+      "li3": "<strong>Düzeltme hakkı:</strong> Kişisel verilerinizi dilediğiniz zaman tamamlama, düzeltme, sildirme veya engelleme hakkına sahipsiniz.",
+      "li4": "<strong>Onayı geri çekme hakkı:</strong> Verilerinizin işlenmesine onay verdiyseniz, bu onayı geri çekme ve kişisel verilerinizi sildirme hakkına sahipsiniz.",
+      "li5": "<strong>Veri taşınabilirliği hakkı:</strong> Tüm kişisel verilerinizi veri sorumlusundan talep etme ve bunları eksiksiz olarak başka bir veri sorumlusuna aktarma hakkına sahipsiniz.",
+      "li6": "<strong>İtiraz hakkı:</strong> Verilerinizin işlenmesine itiraz edebilirsiniz. İşleme için haklı gerekçeler bulunmadıkça buna uyarız.",
+      "paragraph": "Bu hakları kullanmak için lütfen bizimle iletişime geçin. İletişim bilgilerimizi bu çerez politikasının sonunda bulabilirsiniz. Verilerinizi nasıl işlediğimizle ilgili bir şikâyetiniz varsa bunu duymak isteriz; ancak denetim makamına (Veri Koruma Kurumu) şikâyette bulunma hakkınız da vardır."
+    },
+    "EnablingDisabling": {
+      "title": "9. Çerezleri etkinleştirme/devre dışı bırakma ve silme",
+      "paragraph": "İnternet tarayıcınızı kullanarak çerezleri otomatik veya elle silebilirsiniz. Belirli çerezlerin yerleştirilmemesini de belirtebilirsiniz. Diğer bir seçenek, her çerez yerleştirildiğinde bir bildirim alacak şekilde tarayıcı ayarlarınızı değiştirmektir. Bu seçenekler hakkında daha fazla bilgi için tarayıcınızın Yardım bölümündeki talimatlara bakın.<br></br><br></br>Tüm çerezler devre dışı bırakılırsa web sitemizin düzgün çalışmayabileceğini lütfen unutmayın. Tarayıcınızdaki çerezleri silerseniz, web sitemizi yeniden ziyaret ettiğinizde onayınızın ardından tekrar yerleştirilirler."
+    },
+    "ContactDetails": {
+      "title": "10. İletişim bilgileri",
+      "paragraph": "Çerez politikamız ve bu beyan hakkındaki sorularınız ve/veya yorumlarınız için lütfen aşağıdaki iletişim bilgilerinden bize ulaşın:<br></br>NO LIMIT PARIS Web sitesi: <link1>www.nolimitchauffeur.com</link1><br></br>E-posta: <link2>contact@nls.cab</link2><br></br>Telefon: <link3>+33 6 68 36 54 18</link3>"
+    }
+  },
+  "LegalNotice": {
+    "title": "Yasal Bildirim",
+    "headings": {
+      "legal": "Web sitesi yayıncısı ve barındırma",
+      "terms": "Web sitesi kullanım koşulları",
+      "privacy": "Kişisel verilerin korunması politikası"
+    },
+    "Publisher": {
+      "title": "Web Sitesi Yayıncısı",
+      "li1": "Bu web sitesinin yayıncısı:",
+      "li2": "No Limit Paris SAS (No Limit Chauffeur ticari adıyla)",
+      "li3": "Şirket türü: SAS (basitleştirilmiş anonim şirket)",
+      "li4": "Sermaye: 15.000,00 €",
+      "li5": "Merkez adresi: 5 rue Guy de Maupassant, 75016 Paris, Fransa",
+      "li6": "SIREN: 848 231 726",
+      "li7": "SIRET: 848 231 726 00029",
+      "li8": "KDV numarası: FR03848231726",
+      "li9": "RCS Paris: 848 231 726",
+      "li10": "Faaliyet kodu: 49.32Z (Taksi ile yolcu taşımacılığı)",
+      "li11": "E-posta: contact@nls.cab Telefon: +33 6 68 36 54 18",
+      "li12": "Bu web sitesinin yayıncısı:",
+      "li13": "Yayın Yönetmeni: Sayın Yann Ruchpaul, Başkan",
+      "vtc": "VTC sicil numarası: EVTC075240533",
+      "li14": "Bu web sitesini geliştiren: <strong>Arthur Verhofstadt</strong>, Mirage Média Agency"
+    },
+    "Hosting": {
+      "title": "Barındırma Sağlayıcısı",
+      "paragraph": "Web sitesi ön yüzü: OVH SAS, 2 rue Kellermann, 59100 Roubaix, Fransa. Telefon: +33 9 72 10 10 07. Web sitesi: www.ovh.com.",
+      "backend": "Arka uç (Strapi Cloud): Strapi, Inc., 548 Market St, PMB 60577, San Francisco, CA 94104, Amerika Birleşik Devletleri.",
+      "backend_contact": "Strapi Cloud ile iletişim"
+    },
+    "WebsitePurpose": {
+      "title": "Web Sitesinin Amacı",
+      "paragraph": "nolimitchauffeur.com web sitesi, NO LIMIT PARIS tarafından sunulan şoförlü araç hizmetlerini tanıtmayı amaçlar. Ziyaretçilerin hizmetlerimiz hakkında bilgi edinmesini, teklif istemesini ve rezervasyon yapmasını sağlar. Bu web sitesinin her türlü kullanımı, bu yasal bildirimlerin kabulü anlamına gelir."
+    },
+    "IntellectualProperty": {
+      "title": "Fikrî Mülkiyet",
+      "paragraph": "Bu web sitesindeki tüm içerikler (metinler, görseller, videolar, grafikler, kod, logo vb.) fikrî mülkiyet hukuku ile korunur ve aksi belirtilmedikçe NO LIMIT PARIS'in münhasır mülkiyetindedir. İzinsiz her türlü çoğaltma veya kullanım kesinlikle yasaktır."
+    },
+    "PersonalData": {
+      "title": "Kişisel Verilerin Toplanması",
+      "subtitle": "nolimitchauffeur.com web sitesi, faaliyetleri kapsamında iletişim ve rezervasyon formları aracılığıyla bazı kişisel verileri (ad, e-posta, telefon numarası, alış/bırakış adresleri vb.) toplayabilir.<br></br><br></br>",
+      "title_list": "Bu veriler yalnızca şu amaçlarla işlenir:<br></br>",
+      "li1": "Taleplere yanıt vermek",
+      "li2": "Rezervasyonları işlemek ve yönetmek",
+      "li3": "Şoför hizmetlerini sunmak",
+      "li4": "Pazarlama analizi yapmak (Google Analytics)",
+      "li5": "Her rezervasyon talebinde satış koşullarının kabulünü kaydetmek (tarih ve saat, geçerli sürüm ve belge özeti (hash), IP adresi)",
+      "end": "<br></br><br></br>Bu bilgiler hiçbir zaman yukarıda belirtilenler dışındaki amaçlarla kullanılmaz."
+    },
+    "DataController": {
+      "title": "Veri Sorumlusu",
+      "paragraph": "NO LIMIT PARIS E-posta: contact@nls.cab"
+    },
+    "Compliance": {
+      "title": "GDPR Uyumu",
+      "paragraph": "Genel Veri Koruma Tüzüğü (GDPR) uyarınca kişisel verilerinize erişme, bunları düzeltme, işlenmesine itiraz etme, silme ve aktarma hakkına sahipsiniz. Haklarınızı kullanmak için lütfen şu adrese yazın: contact@nls.cab"
+    },
+    "Cookies": {
+      "title": "Çerezler",
+      "title_list": "Gezinmeniz sırasında şu amaçlarla otomatik olarak çerezler yüklenebilir:<br></br>",
+      "li1": "Web sitesi trafiğini ölçmek (Google Analytics)",
+      "li2": "Gezinmenizi kolaylaştırmak",
+      "li3": "Kullanıcı deneyimini iyileştirmek",
+      "end": "<br></br><br></br>İlk ziyaretinizde gösterilen bir bilgilendirme bandı, onayınızı yönetmenizi sağlar. Tercihlerinizi tarayıcı ayarlarınızdan da değiştirebilirsiniz."
+    },
+    "ExternalLinks": {
+      "title": "Dış Bağlantılar",
+      "paragraph": "Bu web sitesi başka web sitelerine bağlantılar içerebilir. NO LIMIT PARIS, bu sitelerin içeriğinden veya gizlilik politikasından hiçbir sorumluluk kabul etmez."
+    },
+    "Liability": {
+      "title": "Sorumluluk",
+      "paragraph": "İçeriğin güncellenmesine ve güvenilirliğine gösterilen özene rağmen NO LIMIT PARIS, bu web sitesinin kullanımıyla ilgili hatalar, eksiklikler veya arızalardan sorumlu tutulamaz."
+    }
+  }
+}

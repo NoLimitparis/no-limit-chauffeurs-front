@@ -16,13 +16,13 @@ export function label(t, group, text) {
 }
 
 // Languages that write the euro sign after the amount, with their number format.
-const AFTER = { fr: "fr-FR", it: "it-IT", es: "es-ES", de: "de-DE", ru: "ru-RU" };
+const AFTER = { fr: "fr-FR", it: "it-IT", es: "es-ES", de: "de-DE", ru: "ru-RU", tr: "tr-TR" };
 
 // Brazilian Portuguese and Dutch write the euro sign first, with Brazilian number format: "€ 1.450".
 const BEFORE = { pt: "pt-BR", nl: "nl-NL" };
 
 // A no-break space keeps the euro sign on the same line as the amount.
-// "€1,450" in English and Chinese, "1 450 €" in French, "1450 €" in Italian and Spanish, "1.450 €" in German, "€ 1.450" in Portuguese and Dutch.
+// "€1,450" in English and Chinese, "1 450 €" in French, "1450 €" in Italian and Spanish, "1.450 €" in German and Turkish, "€ 1.450" in Portuguese and Dutch.
 export const euroFor = (locale) => (value) =>
   AFTER[locale]
     ? `${value.toLocaleString(AFTER[locale])}\u00a0€`

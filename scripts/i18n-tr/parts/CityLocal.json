@@ -1,0 +1,18 @@
+{
+  "title": "{cityName}: şoförünüzün bildikleri",
+  "airport": "Müşterilerimizin çoğu <strong>{mainAirport}</strong> üzerinden gelir: {cityName} merkezine ulaşmak için {airportTime} hesaplayın.",
+  "districts": "Şoförlerimiz her gün {cityName} genelinde şu önemli semtlerde araç kullanır: {keyDistricts}.",
+  "hotels": "{keyHotels} gibi otellerden sizi alır ve oraya bırakırız; her birinin girişini biliriz.",
+  "season": "Yüksek sezon: <strong>{highSeason}</strong>. Aracınızı erken ayırtın.",
+  "tip_title": "Yerel ipucu:",
+  "routes_title": "{cityName} çıkışlı popüler güzergâhlar",
+  "faq_title": "{cityName} için şoför: sorularınız",
+  "service_title": "{cityName}: uygulamada hizmetimiz",
+  "service": {
+    "airport_transfer": "{cityName} bölgesindeki transferlerimizin çoğu <strong>{mainAirport}</strong> çıkışlıdır: merkeze {airportTime} hesaplayın. Uçuşunuz canlı takip edilir, şoförünüz sizi geliş salonunda bekler.",
+    "hourly_chauffeur": "{cityName} bölgesinde saatlik hizmetle şoförünüz sizi {keyDistricts} gibi semtlerde bir adresten diğerine götürür ve park yeri aramadan sizi bekler.",
+    "private_chauffeur": "{cityName} bölgesindeki özel şoförünüz {keyHotels} gibi otellerin girişlerini ve {keyDistricts} gibi semtlerdeki en hızlı güzergâhları bilir.",
+    "luxury_vtc": "Şoförlü lüks araç hizmetimiz {cityName} bölgesinin tamamını kapsar: {keyDistricts} gibi semtler ve <strong>{mainAirport}</strong> ({airportTime}).",
+    "wedding_chauffeur": "{cityName} bölgesindeki bir düğün için zamanlamayı yüksek sezona (<strong>{highSeason}</strong>) ve {keyHotels} gibi otellere erişime göre planlarız."
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "lang": "tr",
+  "number_locale": "tr-TR",
+  "euro_after": true,
+  "title": "Özel turlar",
+  "subtitle": "Normandiya Çıkarması · Fransa şarapları · 17.12.2026 tarihli fiyatlar",
+  "intro": "Şoförlü lüks araçla, kendi temponuzda ve kendi rotanızda günübirlik özel turlar. Fiyatlar kişi başı değil araç başınadır; belirtilen güzergâh, süre ve kilometre için <strong>tüm vergiler dahil başlangıç fiyatlarıdır</strong>.",
+  "sections": {
+    "dday": "Normandiya Çıkarması ve D-Day plajları",
+    "wine": "Şarap rotaları"
+  },
+  "columns": [
+    "Tur",
+    "Kalkış",
+    "Süre",
+    "E-Serisi",
+    "V-Serisi",
+    "S-Serisi",
+    "Range Rover",
+    "Maybach"
+  ],
+  "hours": "{h} saat",
+  "tours": {
+    "normandy-dday-tours": [
+      "D-Day plajları",
+      "Omaha Beach, Pointe du Hoc, Amerikan Mezarlığı"
+    ],
+    "normandy-tours-from-paris": [
+      "Paris’ten Normandiya",
+      "Çıkarma plajlarında tam bir gün"
+    ],
+    "private-normandy-tours": [
+      "Normandiya özel turları",
+      "Tamamen size göre bir rota"
+    ],
+    "omaha-beach": [
+      "Omaha Beach",
+      "Omaha Beach, Pointe du Hoc, Colleville"
+    ],
+    "american-cemetery-normandy": [
+      "Amerikan Mezarlığı",
+      "Amerikan Mezarlığı, Colleville-sur-Mer"
+    ],
+    "utah-beach": [
+      "Utah Beach",
+      "Utah Beach Müzesi, Sainte-Mère-Église"
+    ],
+    "gold-beach": [
+      "Gold Beach",
+      "Arromanches, Longues-sur-Mer, Bayeux"
+    ],
+    "champagne": [
+      "Şampanya",
+      "Reims, Épernay"
+    ],
+    "loire-valley": [
+      "Loire Vadisi",
+      "Şatolar ve bağlar"
+    ],
+    "normandy": [
+      "Normandiya",
+      "Pays d’Auge, elma şarabı ve calvados"
+    ],
+    "burgundy": [
+      "Burgonya",
+      "Côte de Nuits, Côte de Beaune"
+    ],
+    "bordeaux": [
+      "Bordeaux",
+      "Médoc, Saint-Émilion"
+    ],
+    "alsace": [
+      "Alsas",
+      "Alsas Şarap Yolu"
+    ],
+    "beaujolais": [
+      "Beaujolais",
+      "10 cru, Pierres Dorées"
+    ],
+    "rhone-valley": [
+      "Rhône Vadisi",
+      "Côte-Rôtie’den Châteauneuf-du-Pape’a"
+    ],
+    "provence": [
+      "Provence",
+      "Provence roze şarapları"
+    ],
+    "languedoc": [
+      "Languedoc",
+      "Minervois, Pic Saint-Loup, Picpoul"
+    ]
+  },
+  "notes_left": [
+    [
+      "Dahil olanlar:",
+      "belirtilen süre boyunca özel şoför ve araç, adresinizden alış ve adresinize bırakış, yakıt ve belirtilen kilometre. Paris çıkışlı turlar “her şey dahil”dir: otoyol ücretleri fiyata dahildir."
+    ],
+    [
+      "Dahil olmayanlar:",
+      "bölgesel turlarda otoyol ücretleri, park, şoförün yemekleri, müze girişleri, rehberli ziyaretler ve tadımlar. Bunları sizin için rezerve edebiliriz."
+    ],
+    [
+      "Ek süre:",
+      "15 dakikalık ücretsiz bekleme süresinden sonra, başlayan her yarım saat için aracın saatlik ücreti üzerinden. Ek kilometre: kilometre başına {km_min} (E-Serisi) ile {km_max} (Maybach) arası."
+    ]
+  ],
+  "notes_right": [
+    [
+      "Fiyat artışları:",
+      "pazar günleri, resmî tatiller ve bölgenin yüksek sezonunda +%20. Büyük etkinlikler (örneğin 6 Haziran anma törenleri): talep üzerine."
+    ],
+    [
+      "Kalkış:",
+      "“Paris” turları Paris’teki adresinizden başlar ve orada sona erer. Bölgesel turlar belirtilen şehirden başlar; Paris’ten, bir gardan veya havalimanından transfer eklenebilir."
+    ],
+    [
+      "Rezervasyon:",
+      "tüm turlar size göre uyarlanabilir ve nolimitchauffeur.com sitesindeki genel satış koşullarımıza tabidir. Talep üzerine lisanslı rehberler."
+    ]
+  ],
+  "footer_left": "2008’den beri Paris’te özel şoför",
+  "footer_right": "nolimitchauffeur.com · contact@nls.cab"
+}

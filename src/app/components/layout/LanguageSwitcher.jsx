@@ -108,11 +108,20 @@ const FLAGS = {
       <circle cx="15" cy="10" r="6" fill="#BC002D" />
     </svg>
   ),
+  // Turkish: flag of Turkey (crescent and star). One Turkish version for Turkey and Azerbaijan (Turkish SEO report, 21/12/2026).
+  tr: (
+    <svg viewBox="0 0 30 20" aria-hidden="true">
+      <rect width="30" height="20" fill="#E30A17" />
+      <circle cx="10.5" cy="10" r="5" fill="#FFFFFF" />
+      <circle cx="11.75" cy="10" r="4" fill="#E30A17" />
+      <path d="M13.67,10.00 L15.40,9.44 L15.40,7.62 L16.47,9.09 L18.19,8.53 L17.12,10.00 L18.19,11.47 L16.47,10.91 L15.40,12.38 L15.40,10.56 z" fill="#FFFFFF" />
+    </svg>
+  ),
 };
 
 // Nom de chaque langue écrit dans cette langue (convention des sélecteurs).
-const NAMES = { en: "English", "en-in": "English (India)", fr: "Français", it: "Italiano", es: "Español", pt: "Português", de: "Deutsch", nl: "Nederlands", ru: "Русский", zh: "中文", ko: "한국어", ja: "日本語" };
-const LABEL = { en: "Choose language", "en-in": "Choose language", fr: "Choisir la langue", it: "Scegli la lingua", es: "Elegir idioma", pt: "Escolher idioma", de: "Sprache wählen", nl: "Taal kiezen", ru: "Выбрать язык", zh: "选择语言", ko: "언어 선택", ja: "言語を選択" };
+const NAMES = { en: "English", "en-in": "English (India)", fr: "Français", it: "Italiano", es: "Español", pt: "Português", de: "Deutsch", nl: "Nederlands", ru: "Русский", zh: "中文", ko: "한국어", ja: "日本語", tr: "Türkçe" };
+const LABEL = { en: "Choose language", "en-in": "Choose language", fr: "Choisir la langue", it: "Scegli la lingua", es: "Elegir idioma", pt: "Escolher idioma", de: "Sprache wählen", nl: "Taal kiezen", ru: "Выбрать язык", zh: "选择语言", ko: "언어 선택", ja: "言語を選択", tr: "Dil seçin" };
 
 export default function LanguageSwitcher({ variant = "desktop", onNavigate }) {
   const locale = useLocale();

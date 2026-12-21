@@ -165,6 +165,13 @@ Cible (rapport validé par Yann le 20/12) : les russophones très aisés où qu�
 - **Mots longs** : H1 sur photo courts, césure automatique (`html[lang="ru"]` dans `globals.css`). Contrôle visuel à 375, 768 et 1440 px.
 - **CGV** : `cgv-v3-ru.json` + `public/legal/no-limit-chauffeur-cgv-v3-2026-12-17-ru.pdf` (la version française fait foi, dit l’article 16). **Tarifs des tours** : `scripts/tours-rates/strings-ru.json` → `public/tours/rates/no-limit-chauffeur-private-tours-rates-ru.pdf` (« 1 450 € »).
 
+### Russe : Kazakhstan et pays voisins (21/12/2026)
+
+Yann (21/12) : la version /ru/ doit aussi parler au Kazakhstan et aux pays russophones voisins (Ouzbékistan, Azerbaïdjan, Kirghizistan, Arménie, Géorgie, Biélorussie, Tadjikistan, Moldavie). Pas de version kazakhe ni azérie : ces visiteurs cherchent en russe.
+
+- **Accueil /ru/** : section « Гостям из Казахстана, Узбекистана, Азербайджана… » (`src/app/components/region-welcome/RegionWelcome.jsx`), textes dans `src/app/lib/region/region-welcome.js` (une entrée par langue ; une langue sans entrée n’affiche rien). Aucun vol direct n’est promis.
+- **Téléphone** (`PhoneInput.jsx`) : `FEATURED_COUNTRIES.ru` place la Russie et ses voisins en tête de la liste ; `TIMEZONE_COUNTRY` choisit le pays d’après le fuseau horaire du visiteur (Almaty → +7 Kazakhstan, Bakou → +994, Tachkent → +998), après la région du navigateur. Pour la future version turque : ajouter `tr: ["TR", "AZ", …]`.
+
 ## Chinois simplifié (21/12/2026, rapport « SEO chinois »)
 
 Cible (rapport validé par Yann le 21/12) : les clients chinois très aisés qui voyagent en Europe, Paris et la France d’abord, puis tous les pays du site. Rapport : https://claude.ai/artifact/AhUbTkvrzMzHmc6oZdELcE
@@ -264,3 +271,18 @@ Cible (Yann) : les Indiens très aisés qui voyagent en Europe, dans tous les pa
 - **Ton (Yann, 21/12)** : anglais avec des mots indiens pour que les visiteurs sentent que c’est fait pour eux : Namaste, swagat hai, parivaar, shaadi, baraat, mehndi, sangeet, yatra, ji, chai, pure veg, Jain, mandir, Atithi Devo Bhava, Shubh yatra, Dhanyavaad. Ne jamais écrire qu’un chauffeur parle hindi : aucun ne le parle (Yann, 20/12). Les chauffeurs parlent anglais.
 - **CGV, tarifs des tours, grilles PDF** : versions anglaises (même langue), rien à générer.
 - **Search Console** : déclarer /en-in/ (liste d’Arthur).
+
+## Turc (/tr/, 21/12/2026, rapport « SEO turc »)
+
+Cible (Yann, 21/12) : les Turcs aisés (Istanbul, Ankara, Izmir, Bodrum) ET les Azerbaïdjanais de Bakou, qui lisent bien le turc, dans tous les pays du site. Rapport : https://claude.ai/artifact/VWgtmWx7fVDonuh3W4avDT
+
+- **Préfixe `/tr/`** (code Strapi « tr », locale « Turkish (tr) », pas « tr-TR »), `lang="tr"`, hreflang `tr` + `tr-TR` + `tr-AZ` (`alternates.js`), `og:locale` `tr_TR`. Adresses en turc sans lettres turques (`/tr/fiyatlar`, `/tr/havalimani-transferi`, `/tr/paris-ozel-sofor`, `/tr/havalimanlari/paris-charles-de-gaulle`, `/tr/sarap-turlari/sampanya`…). Drapeau turc et « Türkçe » dans `LanguageSwitcher.jsx`. Indicatif +90 par défaut, Azerbaïdjan (+994) en deuxième dans la liste (`FEATURED_COUNTRIES.tr`) et choisi d’après le fuseau horaire à Bakou.
+- **Mots** : özel şoför, şoförlü araç kiralama, VIP transfer, havalimanı transferi, saatlik şoför, şoförlü lüks araç, şoförlü gelin arabası ; jamais « taksi » pour notre service, jamais « limuzin » seul. Voitures : E-Serisi, S-Serisi, V-Serisi. Vouvoiement « siz ». Turc simple, sans argot d’Istanbul, pour que les Azerbaïdjanais le lisent facilement.
+- **Chauffeurs** : « akıcı İngilizce » : aucun chauffeur ne parle turc ni azéri (Yann, 21/12). Ne rien promettre en turc.
+- **Suffixes** : en turc, la fin d’un nom de lieu change selon ses voyelles (Paris’te, Monako’da). Jamais de suffixe collé à une variable (`{cityName}'de` interdit) : après une variable, seulement des mots invariables (için, bölgesinde, genelinde, ile, gibi) ou « {cityName}: … ». Après un nom écrit en dur, suffixe avec apostrophe.
+- **Accueil** : section « Bakü’den ve Türkiye’den gelen misafirlerimize » (`REGION_WELCOME.tr` dans `src/app/lib/region/region-welcome.js`).
+- **Prix** : « 1.450 € » (`label.js` AFTER tr-TR, `formatPrice` dans `pricing/seo.js`), « 90 €/saat » dans les PDF.
+- **Textes** : `scripts/i18n-tr/parts/<espace>.json` + `scripts/i18n-tr/airports_tr.py` → `python3 scripts/i18n-tr/build_tr.py` écrit `messages/tr.json`. Contrôles : `python3 scripts/i18n-tr/check_parts.py`, `node scripts/i18n-tr/validate.mjs`.
+- **Variables Strapi (tr)** : `nom_ville` / `nom_pays` = nom turc au nominatif (Paris, Monako, Fransa) ; `adjectif_ville` / `adjectif_pays` = le même nom, placé devant un nom (« {cityAdjective} zarafeti ») ; `slogan_ville`, `ambiance_ville`, `evenement_local`, `lieu_emblematique` = groupes nominaux sans suffixe ; `modele_vehicule` reste en anglais. Textes : `scripts/i18n-tr/tr_content.json`, à pousser avec `STRAPI_TOKEN=… python3 scripts/i18n-tr/push_strapi.py` (jeton de Yann, jamais écrit dans un fichier) AVANT la mise en ligne, sinon pages pays / villes / véhicules /tr/ en 404. Contexte local des villes : `scripts/city-local/content/tr.json` (même script que les autres langues).
+- **CGV** : `cgv-v3-tr.json` + `public/legal/no-limit-chauffeur-cgv-v3-2026-12-17-tr.pdf` (la version française prévaut). **Tarifs des tours** : `scripts/tours-rates/strings-tr.json`. **Grille + Alpes** : `scripts/rate-card/strings-tr.json`.
+- **Moteurs** : Google (73 % en Turquie, 97 % en Azerbaïdjan) + Yandex (25 % en Turquie). Après mise en ligne (Arthur) : redéployer, déclarer /tr/ dans Google Search Console et Yandex Webmaster.

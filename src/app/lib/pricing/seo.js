@@ -26,7 +26,9 @@ const lowestTour = (slug) =>
   Math.min(...tourPrices(slug).prices.map((p) => p.price));
 
 // French: "1 450 €"; Italian: "1450 €"; Portuguese (Brazil): "€ 1.450"; German: "1.450 €"; Dutch: "€ 1.450"; Russian: "1 450 €"; English and Chinese: "€1,450".
+// Turkish: "1.450 €", like the price labels and PDFs (Intl would write "€1.450").
 export function formatPrice(value, locale) {
+  if (locale === "tr") return `${Math.round(value).toLocaleString("tr-TR")}\u00a0€`;
   return new Intl.NumberFormat({ fr: "fr-FR", it: "it-IT", es: "es-ES", pt: "pt-BR", de: "de-DE", nl: "nl-NL", ru: "ru-RU" }[locale] ?? "en-GB", {
     style: "currency",
     currency: "EUR",

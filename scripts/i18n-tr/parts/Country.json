@@ -1,0 +1,12 @@
+{
+  "HeroCountry": {
+    "title": "Özel şoför hizmeti:",
+    "contact_text": "Hemen rezervasyon yapın",
+    "subtitle1": "{country} genelinde lüks ulaşım",
+    "subtitle2": "size göre tasarlandı"
+  },
+  "City_Country_Cards": {
+    "label_button": "Şoför hizmetimizi keşfedin:",
+    "button_text": "{cityName}"
+  }
+}

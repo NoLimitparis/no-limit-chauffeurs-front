@@ -1,0 +1,992 @@
+{
+  "city-paris": {
+    "texte_ville": "Paris'te zorluk mesafede değil; trafikte, tek yönlü sokaklarda ve park yeri azlığındadır. Avenue Montaigne'de ya da rue du Faubourg Saint-Honoré'de hiçbir araç kaldırım kenarında bekleyemez: şoförünüz sizi kapının önünde indirir, çevrede tur atar ve aradığınız anda geri gelir.\n\nŞoförlerimiz her gün Paris'te araç kullanır; Altın Üçgen'deki palace otellerden Saint-Germain-des-Prés ve Marais semtlerine kadar. Moda Haftası, fuarlar ve resmî ziyaretler sırasındaki yol kapanmalarını önceden planlarlar; böylece randevularla dolu bir gün programa uygun ilerler.",
+    "aeroport_principal": "Paris-Charles de Gaulle Havalimanı",
+    "temps_aeroport": "yaklaşık 50 dakika",
+    "quartiers_cles": "Altın Üçgen (Champs-Élysées, Avenue Montaigne), Place Vendôme, Saint-Germain-des-Prés, Le Marais, Trocadéro",
+    "hotels_cles": "Ritz Paris, Four Seasons Hotel George V, Hôtel Plaza Athénée, Le Bristol, Cheval Blanc Paris",
+    "saison_forte": "nisan–ekim arası ve Moda Haftaları",
+    "conseil_local": "Saat 17.00 ile 20.00 arasında çevre yolu ve Charles de Gaulle Havalimanı'na giden A1 otoyolu sık sık tıkanır: akşam uçuşu için şehirden 16.00'dan önce çıkın.",
+    "trajets_populaires": [
+      {
+        "trajet": "Charles de Gaulle Havalimanı ↔ Paris merkezi",
+        "duree": "yaklaşık 50 dk"
+      },
+      {
+        "trajet": "Orly Havalimanı ↔ Paris merkezi",
+        "duree": "yaklaşık 35 dk"
+      },
+      {
+        "trajet": "Paris ↔ Versailles Sarayı",
+        "duree": "yaklaşık 45 dk"
+      },
+      {
+        "trajet": "Paris ↔ Giverny",
+        "duree": "yaklaşık 1 sa 15 dk"
+      },
+      {
+        "trajet": "Paris ↔ Reims (Şampanya)",
+        "duree": "yaklaşık 1 sa 45 dk"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Charles de Gaulle Havalimanı'ndan Paris merkezine yolculuk ne kadar sürer?",
+        "answer": "Normal trafikte yaklaşık 50 dakika, yoğun saatlerde ise 1 saat 30 dakikaya kadar. Şoförünüz uçuşunuzu takip eder ve geliş salonunda adınızın yazılı olduğu bir tabelayla sizi bekler."
+      },
+      {
+        "question": "Avenue Montaigne'de alışveriş yaparken şoförüm beni bekleyebilir mi?",
+        "answer": "Evet. Saatlik rezervasyonda şoförünüz sizi her butiğin önünde indirir, yakında bekler ve aradığınız ya da mesaj gönderdiğiniz anda sizi alır."
+      },
+      {
+        "question": "Günübirlik Paris dışına da gidiyor musunuz?",
+        "answer": "Evet: Versailles, Giverny, Reims ve Épernay'deki şampanya evleri, Loire şatoları ya da Normandiya. Şoför gün boyunca sizinle kalır."
+      }
+    ]
+  },
+  "city-monaco": {
+    "texte_ville": "Monako küçüktür, ancak sokakları diktir, çoğu tek yönlüdür ve etkinlikler için sık sık trafiğe kapatılır. Şoförlerimiz Prensliği ezbere bilir: Place du Casino'da Hôtel de Paris önündeki iniş noktasını, otel girişlerini, Port Hercule otoparklarını ve Larvotto'ya inen en kısa yolu.\n\nToplantılarla dolu bir gün, Carré d'Or'da alışveriş ya da Casino'da bir akşam için saatlik şoförünüz araçla birlikte tüm gün yanınızda kalır. Port Hercule'de ya da Fontvieille'de bir yata ulaşmak için bize rıhtım numarasını bildirin: limanın izin verdiği en yakın noktaya kadar sizi götürürüz.",
+    "aeroport_principal": "Nice Côte d'Azur Havalimanı",
+    "temps_aeroport": "yaklaşık 40 dakika",
+    "quartiers_cles": "Monte-Carlo, Carré d'Or, Port Hercule, Larvotto, Fontvieille",
+    "hotels_cles": "Hôtel de Paris Monte-Carlo, Hôtel Hermitage, Fairmont Monte Carlo, Monte-Carlo Bay",
+    "saison_forte": "mayıs–eylül arası (mayısta Grand Prix, eylülde Yacht Show)",
+    "conseil_local": "Grand Prix haftasında birçok yol kapanır: güzergâhı ve iniş noktalarını önceden planlarız.",
+    "trajets_populaires": [
+      {
+        "trajet": "Nice Havalimanı ↔ Monako",
+        "duree": "yaklaşık 40 dk"
+      },
+      {
+        "trajet": "Monako ↔ Cannes",
+        "duree": "yaklaşık 1 sa"
+      },
+      {
+        "trajet": "Monako ↔ Saint-Tropez",
+        "duree": "yaklaşık 2 sa 15 dk"
+      },
+      {
+        "trajet": "Monako ↔ Èze köyü",
+        "duree": "yaklaşık 20 dk"
+      },
+      {
+        "trajet": "Monako ↔ Sanremo (İtalya)",
+        "duree": "yaklaşık 45 dk"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Nice Havalimanı'ndan Monako'ya yolculuk ne kadar sürer?",
+        "answer": "Normal trafikte yaklaşık 40 dakika; yoğun saatlerde ya da etkinlikler sırasında bir saate kadar. Şoförünüz uçuşunuzu takip eder; uçağınız rötar yapsa bile size ek bir yükü olmaz."
+      },
+      {
+        "question": "Monako Grand Prix sırasında bizi taşıyabilir misiniz?",
+        "answer": "Evet. O hafta birçok yol kapanır; bu yüzden güzergâhı ve iniş noktalarını önceden planlarız. Mümkün olduğunca erken rezervasyon yapın: araçlara talep çok yüksektir."
+      },
+      {
+        "question": "Monako'da saatlik şoför ayırtabilir miyim?",
+        "answer": "Evet. Tarihi, başlangıç saatini ve kaç saat istediğinizi iletişim formu ya da WhatsApp üzerinden bize gönderin; şoför her durakta hizmetinizde kalır."
+      }
+    ]
+  },
+  "city-cannes": {
+    "texte_ville": "Cannes'da her şey La Croisette çevresinde döner; bu bulvar Film Festivali ve büyük fuarlar sırasında trafiğe kapatılır ya da yavaşlar. Şoförlerimiz ara sokakları, otellerin sahil tarafındaki girişlerini ve Palais des Festivals yakınındaki resmî iniş noktalarını bilir.\n\nCannes'dan tüm Fransız Rivierası yakındır: Antibes ve Cap d'Antibes, parfüm evleriyle Grasse, günübirlik Monako ya da Saint-Tropez. Özel jetler merkeze on dakika uzaklıktaki Cannes-Mandelieu Havalimanı'na iner; şoförünüz sizi burada iş jeti terminalinde bekler.",
+    "aeroport_principal": "Nice Côte d'Azur Havalimanı",
+    "temps_aeroport": "yaklaşık 45 dakika",
+    "quartiers_cles": "La Croisette, Le Suquet, Palm Beach, La Californie, Rue d'Antibes",
+    "hotels_cles": "Carlton Cannes, Hôtel Martinez, Hôtel Barrière Le Majestic, Hôtel du Cap-Eden-Roc (Antibes)",
+    "saison_forte": "mayıs–eylül arası (mayısta Film Festivali)",
+    "conseil_local": "Film Festivali sırasında La Croisette'e giriş kontrollüdür: doğru iniş noktasını planlayabilmemiz için yaka kartı ya da davetiye bilgilerinizi bize iletin.",
+    "trajets_populaires": [
+      {
+        "trajet": "Nice Havalimanı ↔ Cannes",
+        "duree": "yaklaşık 45 dk"
+      },
+      {
+        "trajet": "Cannes ↔ Cap d'Antibes",
+        "duree": "yaklaşık 25 dk"
+      },
+      {
+        "trajet": "Cannes ↔ Grasse",
+        "duree": "yaklaşık 30 dk"
+      },
+      {
+        "trajet": "Cannes ↔ Monako",
+        "duree": "yaklaşık 1 sa"
+      },
+      {
+        "trajet": "Cannes ↔ Saint-Tropez",
+        "duree": "yaklaşık 1 sa 30 dk"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Nice Havalimanı'ndan Cannes'a yolculuk ne kadar sürer?",
+        "answer": "Otoyoldan yaklaşık 45 dakika; temmuz, ağustos ve Film Festivali sırasında daha uzun. Şoförünüz uçuşunuzu takip eder ve geliş salonunda sizi bekler."
+      },
+      {
+        "question": "Cannes-Mandelieu Havalimanı'nda özel jetten bizi alabilir misiniz?",
+        "answer": "Evet. Bize uçağın tescil numarasını ya da yer hizmetleri şirketini ve varış saatini gönderin: şoförünüz iş jeti terminalinde sizi bekler."
+      },
+      {
+        "question": "Cannes Film Festivali sırasında araç sağlıyor musunuz?",
+        "answer": "Evet, saatlik ya da festivalin tamamı için. Erken rezervasyon yapın: festivalin iki haftası Cannes'da yılın en yoğun dönemidir."
+      }
+    ]
+  },
+  "city-saint-tropez": {
+    "texte_ville": "Saint-Tropez'nin tek bir giriş-çıkış yolu vardır ve temmuz-ağustos aylarında bu yol çabucak dolar. Şoförlerimiz erken yola çıkar, Gassin ve Ramatuelle üzerinden geçen ara yolları bilir ve yoğun saatlerde yayalara ayrılan Eski Liman'a mümkün olduğunca yakın bir noktada sizi indirir.\n\nŞoförünüz sizi villanızdan ya da otelinizden Pampelonne'daki beach club'lara, öğle yemeğine, akşam için yeniden limana götürür ve gece eve getirir. Günübirlik bir gezi için Ramatuelle ve Gassin köyleri ya da bir Côtes de Provence bağı hemen yakındadır.",
+    "aeroport_principal": "Nice Côte d'Azur Havalimanı",
+    "temps_aeroport": "yaklaşık 1 saat 45 dakika",
+    "quartiers_cles": "Eski Liman, Place des Lices, Pampelonne plajı, Ramatuelle, Les Parcs de Saint-Tropez",
+    "hotels_cles": "Cheval Blanc St-Tropez, Hôtel Byblos, La Réserve Ramatuelle, Airelles Château de la Messardière",
+    "saison_forte": "haziran–eylül arası (eylül sonu ve ekim başında Les Voiles)",
+    "conseil_local": "Temmuz ve ağustosta varışınızı saat 10.00'dan önceye ya da 19.00'dan sonraya planlayın: bu saatler arasında La Foux ile Saint-Tropez arasındaki yol tıkanır.",
+    "trajets_populaires": [
+      {
+        "trajet": "Nice Havalimanı ↔ Saint-Tropez",
+        "duree": "yaklaşık 1 sa 45 dk"
+      },
+      {
+        "trajet": "Toulon-Hyères Havalimanı ↔ Saint-Tropez",
+        "duree": "yaklaşık 1 sa 15 dk"
+      },
+      {
+        "trajet": "Saint-Tropez ↔ Pampelonne beach club'ları",
+        "duree": "yaklaşık 15 dk"
+      },
+      {
+        "trajet": "Saint-Tropez ↔ Cannes",
+        "duree": "yaklaşık 1 sa 30 dk"
+      },
+      {
+        "trajet": "Saint-Tropez ↔ Monako",
+        "duree": "yaklaşık 2 sa 15 dk"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Nice Havalimanı ile Saint-Tropez arasındaki yolculuk ne kadar sürer?",
+        "answer": "Yaz dışında yaklaşık 1 saat 45 dakika, ağustosta bir cumartesi günü ise 3 saate kadar. Toulon-Hyères Havalimanı daha yakındır: yaklaşık 1 saat 15 dakika."
+      },
+      {
+        "question": "Şoförüm bizi Pampelonne'daki beach club'lara götürebilir mi?",
+        "answer": "Evet. Şoförünüz sizi kulübün girişinde indirir, bekler ya da seçtiğiniz saatte geri gelir ve ardından sizi akşam yemeğine götürür."
+      },
+      {
+        "question": "Saint-Tropez'de saatlik şoför ayırtabilir miyim?",
+        "answer": "Evet, birkaç saatliğine ya da tüm gün için. Yazın liman, plajlar ve köyler arasında park yeri aramadan dolaşmanın en kolay yolu budur."
+      }
+    ]
+  },
+  "city-bordeaux": {
+    "texte_ville": "Bordeaux şarabın şehridir ve müşterilerimizin çoğu bağlar için gelir. Şoförünüz sizi şehir merkezinden Médoc, Saint-Émilion ya da Pessac-Léognan şatolarına götürür, her tadım sırasında bekler ve sizi geri getirir: araçtaki kimsenin kadehlerini saymasına gerek kalmaz.\n\nŞehirde şoförlerimiz Altın Üçgen'i, Chartrons semtini ve trafik ile tramvay hatlarının park etmeyi zorlaştırdığı nehir kıyısındaki rıhtımları bilir. Sizi Mérignac Havalimanı'ndan ya da Paris'ten gelen TGV'nin yaklaşık iki saatte ulaştığı Saint-Jean Garı'ndan alırlar.",
+    "aeroport_principal": "Bordeaux-Mérignac Havalimanı",
+    "temps_aeroport": "yaklaşık 30 dakika",
+    "quartiers_cles": "Altın Üçgen, Place de la Bourse, Chartrons, Saint-Pierre, Saint-Jean Garı",
+    "hotels_cles": "InterContinental Bordeaux – Le Grand Hôtel, Les Sources de Caudalie, Château Cordeillan-Bages, Hôtel de Pavie (Saint-Émilion)",
+    "saison_forte": "nisan–ekim arası (eylül ve ekimde bağ bozumu)",
+    "conseil_local": "Şatoların çoğu ziyaretçileri yalnızca randevuyla kabul eder: önce tadımlarınızı ayırtın, aradaki güzergâhı ve zamanlamayı biz planlayalım.",
+    "trajets_populaires": [
+      {
+        "trajet": "Bordeaux-Mérignac Havalimanı ↔ şehir merkezi",
+        "duree": "yaklaşık 30 dk"
+      },
+      {
+        "trajet": "Bordeaux ↔ Saint-Émilion",
+        "duree": "yaklaşık 45 dk"
+      },
+      {
+        "trajet": "Bordeaux ↔ Margaux",
+        "duree": "yaklaşık 45 dk"
+      },
+      {
+        "trajet": "Bordeaux ↔ Pauillac",
+        "duree": "yaklaşık 1 sa"
+      },
+      {
+        "trajet": "Bordeaux ↔ Arcachon",
+        "duree": "yaklaşık 1 sa"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Bordeaux çevresinde bir günlük şarap tadımı için şoför tutabilir miyiz?",
+        "answer": "Evet. Ziyaret etmek istediğiniz şatoları ayırtın, programı bize gönderin; şoförünüz sizi birinden diğerine götürür ve her ziyaret sırasında bekler."
+      },
+      {
+        "question": "Bordeaux ile Saint-Émilion arasındaki yolculuk ne kadar sürer?",
+        "answer": "Yaklaşık 45 dakika. Médoc bölgesindeki Margaux ve Pauillac şatoları ise 45 dakika ile bir saat arası uzaklıktadır."
+      },
+      {
+        "question": "Bordeaux Saint-Jean Garı'nda karşılama yapıyor musunuz?",
+        "answer": "Evet. Bize tren numarasını verin: şoförünüz trenin varış saatini takip eder ve sizi peron çıkışında bekler."
+      }
+    ]
+  },
+  "city-courchevel": {
+    "texte_ville": "Courchevel'e Moûtiers'den tırmanan bir dağ yoluyla ulaşılır; kış cumartesilerinde bu yolda kar, buzlanma ve uzun kuyruklar olur. Araçlarımızda kış lastikleri ve zincir bulunur; şoförlerimiz bu yolu tüm sezon boyunca kullanır.\n\nKayak merkezinde şoförünüz sizi Courchevel 1850, Moriond ya da Le Praz'daki dağ evinizin veya otelinizin kapısında indirir, akşam yemeğine götürür ve yolların buz tuttuğu gece saatlerinde geri getirir. Méribel, Val d'Isère ya da Megève'de geçireceğiniz bir gün için şoför sizi bekler.",
+    "aeroport_principal": "Cenevre Havalimanı",
+    "temps_aeroport": "yaklaşık 2 saat 30 dakika (kış cumartesilerinde daha uzun)",
+    "quartiers_cles": "Courchevel 1850, Jardin Alpin, Courchevel Moriond, Courchevel Village, Le Praz",
+    "hotels_cles": "Cheval Blanc Courchevel, Les Airelles, L'Apogée Courchevel, Le K2 Palace",
+    "saison_forte": "aralık ortasından nisan ortasına (Noel, yılbaşı ve şubat tatilleri)",
+    "conseil_local": "Kış cumartesilerinde Moûtiers'den çıkan yol 10.00 ile 16.00 arasında tıkanır: sabah erken ya da akşam varmanızı öneririz.",
+    "trajets_populaires": [
+      {
+        "trajet": "Cenevre Havalimanı ↔ Courchevel",
+        "duree": "yaklaşık 2 sa 30 dk"
+      },
+      {
+        "trajet": "Lyon Havalimanı ↔ Courchevel",
+        "duree": "yaklaşık 2 sa 30 dk"
+      },
+      {
+        "trajet": "Moûtiers Garı ↔ Courchevel",
+        "duree": "yaklaşık 30 dk"
+      },
+      {
+        "trajet": "Courchevel ↔ Méribel",
+        "duree": "yaklaşık 40 dk"
+      },
+      {
+        "trajet": "Courchevel ↔ Val d'Isère",
+        "duree": "yaklaşık 1 sa 30 dk"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Cenevre Havalimanı'ndan Courchevel'e yolculuk ne kadar sürer?",
+        "answer": "Yaklaşık 2 saat 30 dakika; yoğun bir kış cumartesisinde 4 saate kadar. Şoförünüz uçuşunuzu takip eder ve kara uygun donanımlı bir araç kullanır."
+      },
+      {
+        "question": "Bizi Moûtiers Garı'nda karşılayabilir misiniz?",
+        "answer": "Evet. TGV ve Eurostar'ın kayak trenleri, Courchevel'e yaklaşık 30 dakika uzaklıktaki Moûtiers'de durur; şoförünüz sizi gar çıkışında bekler."
+      },
+      {
+        "question": "Konaklamam boyunca Courchevel'de bir şoförü yanımda tutabilir miyim?",
+        "answer": "Evet, saatlik ya da günlük: akşam yemekleri, diğer kayak merkezlerine geziler ve dağ evine her gidiş-dönüş için."
+      }
+    ]
+  },
+  "city-megeve": {
+    "texte_ville": "Megève, yamaçlara yayılmış dağ evlerinden oluşan bir köydür; Mont d'Arbois ve Rochebrune yönüne dar yollar çıkar. Şoförlerimiz dağ evlerinin giriş yollarını bilir ve kış boyunca kara uygun donanımlı araçlar kullanır.\n\nCenevre Havalimanı yalnızca yaklaşık 1 saat 15 dakika uzaklıktadır; bu da Megève'i kolay bir hafta sonu adresi yapar. Yazın köyde golf, doğa yürüyüşleri ve festivaller vardır; şoför sizi günübirlik Chamonix, Annecy ya da Cenevre Gölü'ne de götürebilir.",
+    "aeroport_principal": "Cenevre Havalimanı",
+    "temps_aeroport": "yaklaşık 1 saat 15 dakika",
+    "quartiers_cles": "köy merkezi, Mont d'Arbois, Rochebrune, Le Jaillet, Demi-Quartier",
+    "hotels_cles": "Four Seasons Hotel Megève, Les Fermes de Marie, Le Chalet du Mont d'Arbois, L'Alpaga",
+    "saison_forte": "aralık–mart arası, temmuz ve ağustos",
+    "conseil_local": "Köyün yukarısındaki bazı dağ evlerine dik özel yollardan çıkılır: doğru aracı getirebilmemiz için bize tam adresi gönderin.",
+    "trajets_populaires": [
+      {
+        "trajet": "Cenevre Havalimanı ↔ Megève",
+        "duree": "yaklaşık 1 sa 15 dk"
+      },
+      {
+        "trajet": "Megève ↔ Chamonix",
+        "duree": "yaklaşık 40 dk"
+      },
+      {
+        "trajet": "Megève ↔ Annecy",
+        "duree": "yaklaşık 1 sa"
+      },
+      {
+        "trajet": "Sallanches Garı ↔ Megève",
+        "duree": "yaklaşık 20 dk"
+      },
+      {
+        "trajet": "Megève ↔ Courchevel",
+        "duree": "yaklaşık 2 sa"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Cenevre Havalimanı'ndan Megève'e yolculuk ne kadar sürer?",
+        "answer": "Yaklaşık 1 saat 15 dakika; kış cumartesilerinde daha uzun. Şoförünüz uçuşunuzu takip eder ve kara uygun donanımlı bir araç kullanır."
+      },
+      {
+        "question": "Bizi günübirlik Chamonix'ye götürebilir misiniz?",
+        "answer": "Evet. Chamonix, Megève'e yaklaşık 40 dakika uzaklıktadır; şoför sizi bekler ve akşam geri getirir."
+      },
+      {
+        "question": "Yazın da Megève'de hizmet veriyor musunuz?",
+        "answer": "Evet. Yaz, Megève'in ikinci sezonudur: golf, doğa yürüyüşleri ve etkinlikler vardır; Annecy ve Cenevre gölleri de yakındadır."
+      }
+    ]
+  },
+  "city-geneva": {
+    "texte_ville": "Cenevre hem iş hem diplomasi şehridir: rue du Rhône'daki bankalar, Nations semtindeki uluslararası kuruluşlar ve saat üreticilerinin showroom'ları. Şoförlerimiz BM'nin güvenlik kapılarını ve göl kıyısındaki otelleri bilir, toplantılarla dolu bir günün programına uyar.\n\nCenevre Havalimanı merkeze yalnızca 15 dakika uzaklıktadır ve bir bölümü Fransa tarafına açılır; bu da onu Alplerin kapısı yapar. Cenevre'den şoförünüz sizi Lozan, Montrö, Gstaad, Chamonix, Megève ya da Courchevel'e götürür.",
+    "aeroport_principal": "Cenevre Havalimanı",
+    "temps_aeroport": "yaklaşık 15 dakika",
+    "quartiers_cles": "rue du Rhône, Eski Şehir, Quai du Mont-Blanc, Eaux-Vives, Nations semti",
+    "hotels_cles": "Hôtel Beau-Rivage, Four Seasons Hôtel des Bergues, Mandarin Oriental Geneva, La Réserve Genève",
+    "saison_forte": "yıl boyunca; en yoğun dönemler ilkbahar (Watches and Wonders) ve yaz",
+    "conseil_local": "Yoğun saatlerde Mont-Blanc Köprüsü ve göl kıyısı yolları yavaş ilerler: 7.30 ile 9.00 arasında şehri geçmek için ek süre ayırın.",
+    "trajets_populaires": [
+      {
+        "trajet": "Cenevre Havalimanı ↔ şehir merkezi",
+        "duree": "yaklaşık 15 dk"
+      },
+      {
+        "trajet": "Cenevre ↔ Lozan",
+        "duree": "yaklaşık 50 dk"
+      },
+      {
+        "trajet": "Cenevre ↔ Montrö",
+        "duree": "yaklaşık 1 sa"
+      },
+      {
+        "trajet": "Cenevre ↔ Chamonix",
+        "duree": "yaklaşık 1 sa 15 dk"
+      },
+      {
+        "trajet": "Cenevre ↔ Gstaad",
+        "duree": "yaklaşık 2 sa 15 dk"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Cenevre Havalimanı'ndan şehir merkezine yolculuk ne kadar sürer?",
+        "answer": "Yoğun saatler dışında yaklaşık 15 dakika. Şoförünüz uçuşunuzu takip eder ve geliş salonunda adınızın yazılı olduğu bir tabelayla sizi bekler."
+      },
+      {
+        "question": "Cenevre'den kayak merkezlerine bizi götürebilir misiniz?",
+        "answer": "Evet: Megève (1 sa 15 dk), Chamonix (1 sa 15 dk), Verbier (2 sa), Gstaad (2 sa 15 dk) ve Courchevel (2 sa 30 dk), kara uygun donanımlı araçlarla."
+      },
+      {
+        "question": "Cenevre'de toplantılarım için saatlik şoför ayırtabilir miyim?",
+        "answer": "Evet. Şoför sizi bir toplantıdan diğerine götürür, yakında bekler ve programınızdaki değişikliklere uyum sağlar."
+      }
+    ]
+  },
+  "city-gstaad": {
+    "texte_ville": "Gstaad, ana caddesi Promenade'ın araç trafiğine kapalı olduğu bir dağ köyüdür. Şoförlerimiz sizi caddenin iki ucundan birinde indirir, Saanen, Schönried ve Rougemont çevresindeki dağ evi yollarını bilir ve kara uygun donanımlı araçlar kullanır.\n\nÖzel jetler Gstaad'a birkaç dakika uzaklıktaki Saanen havaalanına iner; Cenevre ise yaklaşık 2 saat 15 dakika uzaklıktadır. Yazın köy, Swiss Open tenis turnuvasına ve Menuhin Festivali'ne ev sahipliği yapar; Cenevre Gölü bir saatlik mesafededir.",
+    "aeroport_principal": "Cenevre Havalimanı",
+    "temps_aeroport": "yaklaşık 2 saat 15 dakika",
+    "quartiers_cles": "Promenade, Oberbort, Saanen, Schönried, Rougemont",
+    "hotels_cles": "Gstaad Palace, The Alpina Gstaad, Le Grand Bellevue, Ultima Gstaad",
+    "saison_forte": "aralık–mart arası, temmuz ve ağustos",
+    "conseil_local": "Promenade yayalara ayrılmıştır: bu caddedeki bir mağaza ya da restoran için şoförünüz sizi en yakın uçta indirir ve yakında bekler.",
+    "trajets_populaires": [
+      {
+        "trajet": "Cenevre Havalimanı ↔ Gstaad",
+        "duree": "yaklaşık 2 sa 15 dk"
+      },
+      {
+        "trajet": "Saanen havaalanı ↔ Gstaad",
+        "duree": "yaklaşık 10 dk"
+      },
+      {
+        "trajet": "Gstaad ↔ Montrö",
+        "duree": "yaklaşık 1 sa"
+      },
+      {
+        "trajet": "Gstaad ↔ Zürih",
+        "duree": "yaklaşık 2 sa 45 dk"
+      },
+      {
+        "trajet": "Gstaad ↔ Verbier",
+        "duree": "yaklaşık 2 sa"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Cenevre Havalimanı'ndan Gstaad'a yolculuk ne kadar sürer?",
+        "answer": "Cenevre Gölü ve Col des Mosses üzerinden yaklaşık 2 saat 15 dakika; karlı havalarda daha uzun."
+      },
+      {
+        "question": "Saanen'de özel jetle gelenleri karşılayabilir misiniz?",
+        "answer": "Evet. Bize varış saatini ve operatörü gönderin: şoför, Gstaad'a yaklaşık 10 dakika uzaklıktaki havaalanında sizi bekler."
+      },
+      {
+        "question": "Yazın Gstaad'da hizmet veriyor musunuz?",
+        "answer": "Evet. Yazın temmuzda Swiss Open tenis turnuvası ve Menuhin Festivali düzenlenir; Cenevre Gölü de yaklaşık bir saat uzaklıktadır."
+      }
+    ]
+  },
+  "zurich": {
+    "texte_ville": "Zürih, günlerin Paradeplatz, Bahnhofstrasse ve Seefeld arasındaki toplantılarla geçtiği bir finans şehridir. Tramvayların önceliği vardır ve Bahnhofstrasse'nin büyük bölümü araçlara kapalıdır: şoförlerimiz nerede durulabileceğini bilir ve programınıza uyar.\n\nHavalimanı merkeze yaklaşık 20 dakika uzaklıktadır. Zürih'ten şoförünüz sizi Luzern'e, St. Moritz'e ya da ocak ayındaki Dünya Ekonomik Forumu için Davos'a da götürür.",
+    "aeroport_principal": "Zürih Havalimanı",
+    "temps_aeroport": "yaklaşık 20 dakika",
+    "quartiers_cles": "Paradeplatz, Bahnhofstrasse, Eski Şehir, Seefeld, Zürichberg",
+    "hotels_cles": "Baur au Lac, The Dolder Grand, Widder Hotel, Park Hyatt Zurich",
+    "saison_forte": "yıl boyunca; en yoğun dönemler ocak (Davos'taki WEF) ve yaz",
+    "conseil_local": "Bahnhofstrasse tramvaylara ve yayalara ayrılmıştır: şoförünüz sizi en yakın yan sokakta indirir ve orada bekler.",
+    "trajets_populaires": [
+      {
+        "trajet": "Zürih Havalimanı ↔ şehir merkezi",
+        "duree": "yaklaşık 20 dk"
+      },
+      {
+        "trajet": "Zürih ↔ Luzern",
+        "duree": "yaklaşık 50 dk"
+      },
+      {
+        "trajet": "Zürih ↔ Basel",
+        "duree": "yaklaşık 1 sa"
+      },
+      {
+        "trajet": "Zürih ↔ Davos",
+        "duree": "yaklaşık 2 sa"
+      },
+      {
+        "trajet": "Zürih ↔ St. Moritz",
+        "duree": "yaklaşık 3 sa"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Zürih Havalimanı'ndan şehir merkezine yolculuk ne kadar sürer?",
+        "answer": "Yoğun saatler dışında yaklaşık 20 dakika. Şoförünüz uçuşunuzu takip eder ve geliş salonunda sizi bekler."
+      },
+      {
+        "question": "Dünya Ekonomik Forumu için bizi Davos'a götürebilir misiniz?",
+        "answer": "Evet. Davos, Zürih'e yaklaşık 2 saat uzaklıktadır; ocak ayındaki forum haftasında araçlara talep çok yüksek olduğu için erken rezervasyon yapın."
+      },
+      {
+        "question": "Zürih'te saatlik şoför ayırtabilir miyim?",
+        "answer": "Evet. Şoför sizi bir toplantıdan diğerine götürür ve randevular arasında yakında bekler."
+      }
+    ]
+  },
+  "city-london": {
+    "texte_ville": "Londra, bir semtten diğerine yolculuğun beklenenden uzun sürebildiği büyük bir şehirdir. Şoförlerimiz Mayfair, Knightsbridge ve City'yi, otel girişlerini ve en yoğun caddelerden kaçınan ara sokakları bilir; trafik yoğunluğu bölgesiyle ilgili işlemleri de sizin yerinize halleder.\n\nLondra'nın birkaç havalimanı vardır: Heathrow, Gatwick, London City ve özel jetler için Farnborough. Şoförünüz sizi bunların herhangi birinde karşılar. Londra'dan günübirlik geziler kolaydır: Windsor, Oxford, Cotswolds ya da haziran ve temmuzda Ascot ve Wimbledon.",
+    "aeroport_principal": "Heathrow Havalimanı",
+    "temps_aeroport": "yaklaşık 1 saat",
+    "quartiers_cles": "Mayfair, Knightsbridge, Belgravia, Chelsea, City",
+    "hotels_cles": "The Dorchester, Claridge's, The Savoy, The Connaught, The Lanesborough",
+    "saison_forte": "mayıs–eylül arası (Chelsea Flower Show, Royal Ascot, Wimbledon)",
+    "conseil_local": "Heathrow'da birbirinden uzak dört yolcu terminali vardır: şoförünüzün doğru terminalde beklemesi için bize uçuş numaranızı gönderin.",
+    "trajets_populaires": [
+      {
+        "trajet": "Heathrow Havalimanı ↔ Mayfair",
+        "duree": "yaklaşık 1 sa"
+      },
+      {
+        "trajet": "Gatwick Havalimanı ↔ Londra merkezi",
+        "duree": "yaklaşık 1 sa 15 dk"
+      },
+      {
+        "trajet": "Londra ↔ Windsor",
+        "duree": "yaklaşık 1 sa"
+      },
+      {
+        "trajet": "Londra ↔ Oxford",
+        "duree": "yaklaşık 1 sa 45 dk"
+      },
+      {
+        "trajet": "Londra ↔ Cotswolds",
+        "duree": "yaklaşık 2 sa"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Heathrow'dan Londra merkezine yolculuk ne kadar sürer?",
+        "answer": "Mayfair ya da Knightsbridge'e yaklaşık 1 saat; yoğun saatlerde daha uzun. Şoförünüz uçuşunuzu takip eder ve geliş salonunda sizi bekler."
+      },
+      {
+        "question": "Bizi Wimbledon'a ya da Royal Ascot'a götürebilir misiniz?",
+        "answer": "Evet. Bu etkinlikler çevresinde trafik yoğun olduğu için iniş ve alış noktalarını önceden planlarız."
+      },
+      {
+        "question": "Farnborough ya da Biggin Hill'de özel jetle gelenleri karşılıyor musunuz?",
+        "answer": "Evet. Bize varış saatini ve operatörü gönderin: şoför iş jeti terminalinde sizi bekler."
+      }
+    ]
+  },
+  "city-milan": {
+    "texte_ville": "Milano moda, tasarım ve iş şehridir. Şoförlerimiz Quadrilatero della Moda'yı, Brera'yı ve Porta Nuova'yı bilir; şehrin en yoğun olduğu Moda Haftası ve Salone del Mobile dönemlerindeki yol kapanmalarını önceden planlar.\n\nMilano'nun iki ana havalimanı vardır: merkeze yaklaşık 50 dakika uzaklıktaki Malpensa ve yaklaşık 20 dakika uzaklıktaki Linate. Milano'dan şoför sizi Como Gölü'ne, Monza pistine ya da Serravalle outlet'ine, hatta St. Moritz'e veya Portofino'ya götürür.",
+    "aeroport_principal": "Milano Malpensa Havalimanı",
+    "temps_aeroport": "yaklaşık 50 dakika",
+    "quartiers_cles": "Quadrilatero della Moda (Via Montenapoleone, Via della Spiga), Brera, Duomo, Porta Nuova, CityLife",
+    "hotels_cles": "Four Seasons Hotel Milano, Bulgari Hotel Milano, Armani Hotel Milano, Park Hyatt Milano",
+    "saison_forte": "şubat ve eylül (Moda Haftaları), nisan (Salone del Mobile)",
+    "conseil_local": "Şehir merkezi, Area C adlı trafiğe sınırlı bir bölgedir: giriş işlemlerini biz hallederiz, böylece otelinizin ya da showroom'unuzun kapısında inersiniz.",
+    "trajets_populaires": [
+      {
+        "trajet": "Malpensa Havalimanı ↔ Milano merkezi",
+        "duree": "yaklaşık 50 dk"
+      },
+      {
+        "trajet": "Linate Havalimanı ↔ Milano merkezi",
+        "duree": "yaklaşık 20 dk"
+      },
+      {
+        "trajet": "Milano ↔ Como Gölü",
+        "duree": "yaklaşık 1 sa"
+      },
+      {
+        "trajet": "Milano ↔ Monza",
+        "duree": "yaklaşık 30 dk"
+      },
+      {
+        "trajet": "Milano ↔ Serravalle outlet",
+        "duree": "yaklaşık 1 sa 15 dk"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Malpensa Havalimanı'ndan Milano merkezine yolculuk ne kadar sürer?",
+        "answer": "Yaklaşık 50 dakika; yoğun saatlerde daha uzun. Linate'den ise yaklaşık 20 dakika hesaplayın."
+      },
+      {
+        "question": "Milano Moda Haftası sırasında şoför sağlıyor musunuz?",
+        "answer": "Evet, saatlik ya da tüm hafta için; defileler, showroom'lar ve akşam yemekleri arasında. Erken rezervasyon yapın: Moda Haftası yılın en yoğun dönemidir."
+      },
+      {
+        "question": "Bizi Milano'dan günübirlik Como Gölü'ne götürebilir misiniz?",
+        "answer": "Evet. Como Gölü yaklaşık bir saat uzaklıktadır; şoför sizi bekler ve akşam geri getirir."
+      }
+    ]
+  },
+  "city-rome": {
+    "texte_ville": "Roma'nın tarihi merkezi, dar sokakları ve çok sayıda yaya meydanıyla trafiğe sınırlı bir bölgedir (ZTL). Şoförlerimiz İspanyol Merdivenleri, Pantheon ya da Via Veneto yakınında araçların nerede durabileceğini bilir ve kuralların izin verdiği en yakın noktada sizi indirir.\n\nŞoförünüz sizi Fiumicino ya da Ciampino Havalimanı'nda veya Civitavecchia kruvaziyer limanında karşılar. Roma'dan günübirlik geziler kolaydır: villalarıyla Tivoli, Castelli Romani ve daha uzakta Napoli ile Amalfi Kıyısı.",
+    "aeroport_principal": "Roma Fiumicino Havalimanı",
+    "temps_aeroport": "yaklaşık 45 dakika",
+    "quartiers_cles": "İspanyol Merdivenleri ve Via Condotti, Via Veneto, Pantheon, Trastevere, Prati ve Vatikan",
+    "hotels_cles": "Hotel Hassler Roma, Hotel de Russie, Hotel Eden, Bulgari Hotel Roma",
+    "saison_forte": "nisan–haziran arası, eylül ve ekim",
+    "conseil_local": "Piazza Navona gibi yaya meydanları araçlara kapalıdır: şoförünüz sizi izin verilen en yakın sokakta indirir.",
+    "trajets_populaires": [
+      {
+        "trajet": "Fiumicino Havalimanı ↔ Roma merkezi",
+        "duree": "yaklaşık 45 dk"
+      },
+      {
+        "trajet": "Ciampino Havalimanı ↔ Roma merkezi",
+        "duree": "yaklaşık 35 dk"
+      },
+      {
+        "trajet": "Civitavecchia Limanı ↔ Roma",
+        "duree": "yaklaşık 1 sa 15 dk"
+      },
+      {
+        "trajet": "Roma ↔ Tivoli",
+        "duree": "yaklaşık 45 dk"
+      },
+      {
+        "trajet": "Roma ↔ Napoli",
+        "duree": "yaklaşık 2 sa 30 dk"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Fiumicino Havalimanı'ndan Roma merkezine yolculuk ne kadar sürer?",
+        "answer": "Yaklaşık 45 dakika; yoğun saatlerde daha uzun. Şoförünüz uçuşunuzu takip eder ve geliş salonunda sizi bekler."
+      },
+      {
+        "question": "Civitavecchia'da kruvaziyer gemisinden bizi alabilir misiniz?",
+        "answer": "Evet. Civitavecchia, Roma'ya yaklaşık 1 saat 15 dakika uzaklıktadır; şoförünüz kruvaziyer terminalinde sizi bekler ve otelinize ya da havalimanına gitmeden önce size bir Roma turu yaptırabilir."
+      },
+      {
+        "question": "Araçla Roma'nın tarihi merkezine girilebilir mi?",
+        "answer": "Yalnızca kısmen: merkez trafiğe sınırlı bir bölgedir. Sizi izin verilen en yakın noktada indirir ve günü buna göre planlarız."
+      }
+    ]
+  },
+  "city-florence": {
+    "texte_ville": "Floransa'nın merkezi küçüktür, kısmen yayalara ayrılmıştır ve izinsiz araçlara kapalıdır (ZTL). Şoförlerimiz Duomo, Via de' Tornabuoni ve Ponte Vecchio yakınında sizi nerede indireceklerini, Arno kıyısındaki otellere ve tepelerdeki villalara nasıl ulaşacaklarını bilir.\n\nFloransa'dan Toskana kapınızın önündedir: Chianti şarap evleri, Siena, San Gimignano ya da sahildeki Forte dei Marmi. Şarap evlerinin çoğu ziyaretçileri randevuyla kabul eder; şoförünüz her tadım sırasında sizi bekler.",
+    "aeroport_principal": "Floransa Peretola Havalimanı",
+    "temps_aeroport": "yaklaşık 20 dakika",
+    "quartiers_cles": "Duomo, Via de' Tornabuoni, Oltrarno, Santa Croce, Fiesole",
+    "hotels_cles": "Four Seasons Hotel Firenze, The St. Regis Florence, Portrait Firenze, Villa San Michele (Fiesole)",
+    "saison_forte": "nisan–ekim arası (ocak ve haziranda Pitti Uomo)",
+    "conseil_local": "Pek çok uluslararası uçuş Floransa yerine Piza'ya iner: Piza Havalimanı ile şehir arasında araçla yaklaşık 1 saat 15 dakika hesaplayın.",
+    "trajets_populaires": [
+      {
+        "trajet": "Floransa Havalimanı ↔ şehir merkezi",
+        "duree": "yaklaşık 20 dk"
+      },
+      {
+        "trajet": "Piza Havalimanı ↔ Floransa",
+        "duree": "yaklaşık 1 sa 15 dk"
+      },
+      {
+        "trajet": "Floransa ↔ Chianti (Greve)",
+        "duree": "yaklaşık 45 dk"
+      },
+      {
+        "trajet": "Floransa ↔ Siena",
+        "duree": "yaklaşık 1 sa 15 dk"
+      },
+      {
+        "trajet": "Floransa ↔ Forte dei Marmi",
+        "duree": "yaklaşık 1 sa 30 dk"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Piza Havalimanı'ndan Floransa'ya yolculuk ne kadar sürer?",
+        "answer": "Yaklaşık 1 saat 15 dakika. Floransa'nın kendi havalimanı Peretola ise merkeze yalnızca 20 dakika uzaklıktadır."
+      },
+      {
+        "question": "Chianti'de şarap turu için şoför tutabilir miyiz?",
+        "answer": "Evet. Şarap evlerinizi ayırtın; şoför sizi birinden diğerine götürür, her tadım sırasında bekler ve Floransa'ya geri getirir."
+      },
+      {
+        "question": "Araçla Floransa'nın merkezine girilebilir mi?",
+        "answer": "Yalnızca kısmen: merkez trafiğe sınırlı bir bölgedir. Sizi izin verilen en yakın noktada ya da araç girişi olan otelinizin önünde indiririz."
+      }
+    ]
+  },
+  "city-lake-como": {
+    "texte_ville": "Como Gölü uzun ve dardır; kıyı yolları da özellikle Cernobbio, Tremezzo ve Menaggio arasında virajlı ve dardır. Şoförlerimiz bu yolları, villa girişlerini ve feribot iskelelerini bilir; her yolculuğun zamanlamasını planlar.\n\nGölün karşı kıyısındaki Bellagio'ya geçmek için feribot çoğu zaman karayolundan daha hızlıdır: şoförünüz sizi karşı kıyıda karşılayabilir. Como Gölü, Milano'ya ve havalimanlarına yaklaşık bir saat uzaklıktadır; Lugano ve St. Moritz de yakındadır.",
+    "aeroport_principal": "Milano Malpensa Havalimanı",
+    "temps_aeroport": "Como ve Cernobbio'ya yaklaşık 1 saat",
+    "quartiers_cles": "Cernobbio, Como, Tremezzo, Bellagio, Menaggio",
+    "hotels_cles": "Villa d'Este, Grand Hotel Tremezzo, Passalacqua, Mandarin Oriental Lago di Como",
+    "saison_forte": "nisan–ekim arası (mayısta Concorso d'Eleganza Villa d'Este)",
+    "conseil_local": "Yazın Tremezzo ve Menaggio yönündeki kıyı yolu yavaş ilerler: ek süre ayırın ya da tekneyle karşıya geçip şoförünüzle diğer kıyıda buluşun.",
+    "trajets_populaires": [
+      {
+        "trajet": "Malpensa Havalimanı ↔ Cernobbio",
+        "duree": "yaklaşık 1 sa"
+      },
+      {
+        "trajet": "Milano ↔ Como",
+        "duree": "yaklaşık 1 sa"
+      },
+      {
+        "trajet": "Cernobbio ↔ Tremezzo",
+        "duree": "yaklaşık 30 dk"
+      },
+      {
+        "trajet": "Como ↔ Lugano",
+        "duree": "yaklaşık 40 dk"
+      },
+      {
+        "trajet": "Como Gölü ↔ St. Moritz",
+        "duree": "yaklaşık 2 sa 30 dk"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Milano Malpensa Havalimanı'ndan Como Gölü'ne yolculuk ne kadar sürer?",
+        "answer": "Como ve Cernobbio'ya yaklaşık 1 saat, Tremezzo ya da Bellagio'ya ise 1 saat 30 dakika."
+      },
+      {
+        "question": "Şoförüm beni Bellagio'da karşılayabilir mi?",
+        "answer": "Evet. Karayoluyla Bellagio, gölün çevresinden dolaşan uzun bir yolculuktur; birçok müşterimiz feribotla karşıya geçer ve şoför onları diğer kıyıda karşılar."
+      },
+      {
+        "question": "Como Gölü'ndeki düğünlerde misafirleri taşıyor musunuz?",
+        "answer": "Evet. Oteller, nikâh töreni ve davetin yapılacağı villa arasındaki zamanlamayı bir ya da birden fazla araçla ve gerekirse bir koordinatörle planlarız."
+      }
+    ]
+  },
+  "city-portofino": {
+    "texte_ville": "Portofino, Santa Margherita Ligure'den gelen dar bir sahil yolunun sonunda yer alan küçük bir balıkçı köyüdür. Araç girişi sınırlıdır ve park yeri nadirdir: şoförünüz sizi köyün girişinde indirir ve kararlaştırılan saatte sizi almaya gelir.\n\nŞoförünüz sizi yaklaşık 45 dakika uzaklıktaki Cenova Havalimanı'nda karşılar ya da Milano'dan veya Nice'ten getirir. Portofino'dan Cinque Terre, Rapallo ve Paraggi plajı yakındır.",
+    "aeroport_principal": "Cenova Havalimanı",
+    "temps_aeroport": "yaklaşık 45 dakika",
+    "quartiers_cles": "Piazzetta, Paraggi, Santa Margherita Ligure, Rapallo",
+    "hotels_cles": "Splendido (Belmond), Splendido Mare, Grand Hotel Miramare (Santa Margherita), Eight Hotel Portofino",
+    "saison_forte": "mayıs–eylül arası",
+    "conseil_local": "Yaz hafta sonlarında Santa Margherita ile Portofino arasındaki yol yavaş ilerler ve zaman zaman trafik düzenlemesi uygulanır: varışınızı sabah erken saatlere planlayın.",
+    "trajets_populaires": [
+      {
+        "trajet": "Cenova Havalimanı ↔ Portofino",
+        "duree": "yaklaşık 45 dk"
+      },
+      {
+        "trajet": "Milano ↔ Portofino",
+        "duree": "yaklaşık 2 sa 30 dk"
+      },
+      {
+        "trajet": "Nice ↔ Portofino",
+        "duree": "yaklaşık 2 sa 45 dk"
+      },
+      {
+        "trajet": "Portofino ↔ Santa Margherita Ligure",
+        "duree": "yaklaşık 10 dk"
+      },
+      {
+        "trajet": "Portofino ↔ Cinque Terre (La Spezia)",
+        "duree": "yaklaşık 1 sa 15 dk"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Cenova Havalimanı'ndan Portofino'ya yolculuk ne kadar sürer?",
+        "answer": "Yaklaşık 45 dakika; yaz hafta sonlarında daha uzun. Milano'dan ise yaklaşık 2 saat 30 dakika hesaplayın."
+      },
+      {
+        "question": "Araçla Portofino'ya girilebilir mi?",
+        "answer": "Araç girişi sınırlıdır ve park yeri çok nadirdir. Şoförünüz sizi Piazzetta'ya birkaç dakikalık yürüme mesafesindeki köy girişinde indirir."
+      },
+      {
+        "question": "Bizi Cinque Terre'ye götürebilir misiniz?",
+        "answer": "Evet. Cinque Terre'nin kapısı La Spezia, Portofino'ya yaklaşık 1 saat 15 dakika uzaklıktadır; şoför sizi bekler ve geri getirir."
+      }
+    ]
+  },
+  "city-la-maddalena": {
+    "texte_ville": "La Maddalena, Sardinya'nın kuzeydoğu kıyısı açığında bir adadır; Palau'dan kalkan 20 dakikalık arabalı feribotla ulaşılır. Şoförünüz feribota sizinle birlikte biner; böylece havalimanından villanıza ya da teknenize kadar aynı araçla yolculuk edersiniz.\n\nAdalarda yollar La Maddalena kasabasına, koylarıyla Caprera'ya ve yatların takımadalara açıldığı marinalara uzanır. Porto Cervo ve Costa Smeralda, karayolu ve feribotla yaklaşık bir saat uzaklıktadır.",
+    "aeroport_principal": "Olbia Costa Smeralda Havalimanı",
+    "temps_aeroport": "Palau'dan feribot dahil yaklaşık 1 saat 15 dakika",
+    "quartiers_cles": "La Maddalena kasabası, Cala Gavetta, Caprera, Palau",
+    "hotels_cles": "",
+    "saison_forte": "haziran–eylül arası (zirve ağustosta)",
+    "conseil_local": "Ağustosta Palau'dan kalkan feribotlar dolu olur: limanda beklememeniz için araç geçişini önceden ayırtırız.",
+    "trajets_populaires": [
+      {
+        "trajet": "Olbia Havalimanı ↔ Palau",
+        "duree": "yaklaşık 45 dk"
+      },
+      {
+        "trajet": "Palau ↔ La Maddalena (arabalı feribot)",
+        "duree": "yaklaşık 20 dk"
+      },
+      {
+        "trajet": "La Maddalena ↔ Caprera",
+        "duree": "yaklaşık 15 dk"
+      },
+      {
+        "trajet": "Palau ↔ Porto Cervo",
+        "duree": "yaklaşık 30 dk"
+      },
+      {
+        "trajet": "Palau ↔ Santa Teresa Gallura",
+        "duree": "yaklaşık 30 dk"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Olbia Havalimanı'ndan La Maddalena'ya nasıl gidilir?",
+        "answer": "Araçla Palau'ya (yaklaşık 45 dakika), ardından arabalı feribotla (yaklaşık 20 dakika). Şoförünüz geçiş boyunca sizinle kalır."
+      },
+      {
+        "question": "Takımada gezisi için bizi bir tekneye götürebilir misiniz?",
+        "answer": "Evet. Bize marinayı ve kalkış saatini bildirin; şoför sizi iskelede indirir ve dönüşünüzde alır."
+      },
+      {
+        "question": "La Maddalena'yı ziyaret etmek için en iyi dönem hangisidir?",
+        "answer": "Haziran–eylül arası. Ağustos en yoğun aydır; bu yüzden aracı ve feribotu erkenden ayırtın."
+      }
+    ]
+  },
+  "city-sardinia": {
+    "texte_ville": "Costa Smeralda, Sardinya'nın kuzeydoğusunda, Porto Cervo ve Porto Rotondo çevresinde koylar, villalar ve marinalarla dolu bir kıyı şerididir. Plajlar, restoranlar ve gece mekânları arasındaki yollar virajlıdır ve ağustosta çok kalabalıktır: şoförlerimiz kestirme yolları bilir.\n\nŞoförünüz sizi Porto Cervo'ya yaklaşık 40 dakika uzaklıktaki Olbia Havalimanı'nda ya da özel jet terminalinde karşılar. Konaklamanız boyunca şoför sizi villanızdan plaja, akşam yemeğine ve kulüplere götürür, gece de geri getirir.",
+    "aeroport_principal": "Olbia Costa Smeralda Havalimanı",
+    "temps_aeroport": "Porto Cervo'ya yaklaşık 40 dakika",
+    "quartiers_cles": "Porto Cervo, Porto Rotondo, Pevero, Romazzino, Cala di Volpe",
+    "hotels_cles": "Hotel Cala di Volpe, Hotel Romazzino, Hotel Pitrizza, Hotel Cervo",
+    "saison_forte": "haziran–eylül arası (zirve ağustosta)",
+    "conseil_local": "Ağustosta Porto Cervo'ya giden akşam trafiği yoğundur: akşam yemeği ve kulüpler için çıkış saatlerini şoförünüz planlasın.",
+    "trajets_populaires": [
+      {
+        "trajet": "Olbia Havalimanı ↔ Porto Cervo",
+        "duree": "yaklaşık 40 dk"
+      },
+      {
+        "trajet": "Olbia Havalimanı ↔ Porto Rotondo",
+        "duree": "yaklaşık 25 dk"
+      },
+      {
+        "trajet": "Porto Cervo ↔ Palau (La Maddalena feribotu)",
+        "duree": "yaklaşık 30 dk"
+      },
+      {
+        "trajet": "Olbia Havalimanı ↔ San Teodoro",
+        "duree": "yaklaşık 30 dk"
+      },
+      {
+        "trajet": "Porto Cervo ↔ Cala di Volpe",
+        "duree": "yaklaşık 10 dk"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Olbia Havalimanı'ndan Porto Cervo'ya yolculuk ne kadar sürer?",
+        "answer": "Yaklaşık 40 dakika; ağustos akşamlarında daha uzun. Şoförünüz uçuşunuzu takip eder ve geliş salonunda ya da özel jet terminalinde sizi bekler."
+      },
+      {
+        "question": "Costa Smeralda'daki konaklamam boyunca bir şoförü yanımda tutabilir miyim?",
+        "answer": "Evet, saatlik ya da günlük; geceleri direksiyona geçmeden villa, plaj, restoranlar ve kulüpler arasında rahatça dolaşmanız için."
+      },
+      {
+        "question": "Bizi La Maddalena'ya götürebilir misiniz?",
+        "answer": "Evet. Palau, Porto Cervo'ya yaklaşık 30 dakika uzaklıktadır; ardından adaya 20 dakikalık bir arabalı feribot yolculuğu vardır. Şoför sizinle birlikte karşıya geçer."
+      }
+    ]
+  },
+  "city-madrid": {
+    "texte_ville": "Madrid; iş, alışveriş ve kültürün birkaç semte yayıldığı büyük bir başkenttir. Şoförlerimiz Salamanca semtini ve Calle Serrano'yu, Paseo de la Castellana'yı, Paseo del Prado'daki müzeleri ve en yoğun caddelerden kaçınan ara sokakları bilir.\n\nHavalimanı merkeze yalnızca yaklaşık 25 dakika uzaklıktadır. Madrid'de akşam yemekleri geç, çoğu zaman 21.30'dan sonra başlar: şoförünüz bekler ve saat kaç olursa olsun sizi geri götürür. Toledo, Segovia ve Las Rozas Village outlet'i kolayca gidilebilecek yerlerdir.",
+    "aeroport_principal": "Madrid-Barajas Havalimanı",
+    "temps_aeroport": "yaklaşık 25 dakika",
+    "quartiers_cles": "Salamanca (Calle Serrano), Paseo de la Castellana, Las Letras, Chamberí, La Moraleja",
+    "hotels_cles": "Four Seasons Madrid, Mandarin Oriental Ritz, Rosewood Villa Magna, Gran Hotel Inglés",
+    "saison_forte": "mart–haziran arası ve eylül–kasım arası",
+    "conseil_local": "Barajas'ta dört terminal vardır ve Terminal 4 diğerlerinden uzaktır: şoförün doğru terminalde beklemesi için bize uçuş numaranızı gönderin.",
+    "trajets_populaires": [
+      {
+        "trajet": "Madrid-Barajas Havalimanı ↔ şehir merkezi",
+        "duree": "yaklaşık 25 dk"
+      },
+      {
+        "trajet": "Madrid ↔ Toledo",
+        "duree": "yaklaşık 1 sa"
+      },
+      {
+        "trajet": "Madrid ↔ Segovia",
+        "duree": "yaklaşık 1 sa 15 dk"
+      },
+      {
+        "trajet": "Madrid ↔ Las Rozas Village",
+        "duree": "yaklaşık 30 dk"
+      },
+      {
+        "trajet": "Madrid ↔ El Escorial",
+        "duree": "yaklaşık 50 dk"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Madrid-Barajas Havalimanı'ndan şehir merkezine yolculuk ne kadar sürer?",
+        "answer": "Yoğun saatler dışında yaklaşık 25 dakika. Şoförünüz uçuşunuzu takip eder ve geliş salonunda sizi bekler."
+      },
+      {
+        "question": "Bizi günübirlik Toledo'ya ya da Segovia'ya götürebilir misiniz?",
+        "answer": "Evet. Toledo yaklaşık bir saat, Segovia ise yaklaşık 1 saat 15 dakika uzaklıktadır; şoför sizi bekler ve Madrid'e geri getirir."
+      },
+      {
+        "question": "Madrid'de saatlik şoför ayırtabilir miyim?",
+        "answer": "Evet; toplantılar, Salamanca semtinde alışveriş ya da geç saatte bir akşam yemeği için. Şoför duraklar arasında yakında bekler."
+      }
+    ]
+  },
+  "city-barcelona": {
+    "texte_ville": "Barselona, Eixample'ın geniş caddelerden oluşan ızgara düzenini, araçların çoğuna kapalı Gotik Mahalle'nin dar sokaklarıyla birleştirir. Şoförlerimiz Passeig de Gràcia'da, Sagrada Família yakınında ve sahildeki otellerde nerede durulacağını bilir.\n\nHavalimanı merkeze yaklaşık 25 dakika, kruvaziyer limanı ise yaklaşık 15 dakika uzaklıktadır. Barselona'dan şoförünüz sizi Sitges'e, Montserrat'a, Penedès şarap evlerine ya da La Roca Village outlet'ine götürür.",
+    "aeroport_principal": "Barselona-El Prat Havalimanı",
+    "temps_aeroport": "yaklaşık 25 dakika",
+    "quartiers_cles": "Passeig de Gràcia, Eixample, Gotik Mahalle, Port Vell ve Barceloneta, Pedralbes",
+    "hotels_cles": "Mandarin Oriental Barcelona, Hotel Arts Barcelona, El Palace Barcelona, Hotel Majestic",
+    "saison_forte": "nisan–ekim arası (şubat sonu ya da mart başında MWC)",
+    "conseil_local": "Sagrada Família çevresinde araçlar yalnızca belirli noktalarda durabilir: şoförünüz sizi girişe en yakın noktada indirir.",
+    "trajets_populaires": [
+      {
+        "trajet": "Barselona-El Prat Havalimanı ↔ şehir merkezi",
+        "duree": "yaklaşık 25 dk"
+      },
+      {
+        "trajet": "Kruvaziyer limanı ↔ şehir merkezi",
+        "duree": "yaklaşık 15 dk"
+      },
+      {
+        "trajet": "Barselona ↔ Sitges",
+        "duree": "yaklaşık 40 dk"
+      },
+      {
+        "trajet": "Barselona ↔ Montserrat",
+        "duree": "yaklaşık 1 sa"
+      },
+      {
+        "trajet": "Barselona ↔ Girona",
+        "duree": "yaklaşık 1 sa 15 dk"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Barselona Havalimanı'ndan şehir merkezine yolculuk ne kadar sürer?",
+        "answer": "Yoğun saatler dışında yaklaşık 25 dakika. Şoförünüz uçuşunuzu takip eder ve geliş salonunda sizi bekler."
+      },
+      {
+        "question": "Barselona'da kruvaziyer gemisinden bizi alabilir misiniz?",
+        "answer": "Evet. Bize geminin adını ve varış saatini bildirin; şoför, merkeze yaklaşık 15 dakika uzaklıktaki kruvaziyer terminalinde sizi bekler."
+      },
+      {
+        "question": "Mobile World Congress sırasında şoför sağlıyor musunuz?",
+        "answer": "Evet, saatlik ya da kongrenin tamamı için; Fira Gran Via, oteliniz ve akşam yemekleri arasında. Erken rezervasyon yapın: o hafta talep çok yüksektir."
+      }
+    ]
+  },
+  "city-marbella": {
+    "texte_ville": "Marbella, eski şehirden Golden Mile'a, Puerto Banús'a ve Nueva Andalucía ile Sierra Blanca villalarına kadar kıyı boyunca uzanır. Mesafeler kısadır, ancak yazın Puerto Banús çevresinde trafik yoğundur: şoförlerimiz yolları ve villa kapılarını bilir.\n\nŞoförünüz sizi yaklaşık 45 dakika uzaklıktaki Málaga Havalimanı'nda ya da Cebelitarık'ta karşılar. Marbella'dan beyaz köyler, Ronda, Sotogrande golf sahaları ve Sevilla kolayca gidilebilecek yerlerdir.",
+    "aeroport_principal": "Málaga Havalimanı",
+    "temps_aeroport": "yaklaşık 45 dakika",
+    "quartiers_cles": "Golden Mile, Puerto Banús, Nueva Andalucía, Sierra Blanca, eski şehir",
+    "hotels_cles": "Marbella Club Hotel, Puente Romano, Nobu Hotel Marbella, Finca Cortesin",
+    "saison_forte": "haziran–eylül arası (temmuz ve ağustosta Starlite Festivali)",
+    "conseil_local": "Yaz akşamlarında Puerto Banús'a giden yol çok yavaştır: şoförünüz sizi en yakın girişte indirir ve yakında bekler.",
+    "trajets_populaires": [
+      {
+        "trajet": "Málaga Havalimanı ↔ Marbella",
+        "duree": "yaklaşık 45 dk"
+      },
+      {
+        "trajet": "Marbella ↔ Puerto Banús",
+        "duree": "yaklaşık 10 dk"
+      },
+      {
+        "trajet": "Marbella ↔ Sotogrande",
+        "duree": "yaklaşık 40 dk"
+      },
+      {
+        "trajet": "Marbella ↔ Ronda",
+        "duree": "yaklaşık 1 sa"
+      },
+      {
+        "trajet": "Marbella ↔ Sevilla",
+        "duree": "yaklaşık 2 sa 30 dk"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "Málaga Havalimanı'ndan Marbella'ya yolculuk ne kadar sürer?",
+        "answer": "Yaklaşık 45 dakika; yaz hafta sonlarında daha uzun. Şoförünüz uçuşunuzu takip eder ve geliş salonunda sizi bekler."
+      },
+      {
+        "question": "Marbella'daki konaklamam boyunca bir şoförü yanımda tutabilir miyim?",
+        "answer": "Evet, saatlik ya da günlük; geceleri direksiyona geçmeden beach club'lar, golf, Puerto Banús ve akşam yemekleri için."
+      },
+      {
+        "question": "Bizi Ronda'ya ya da Sevilla'ya götürebilir misiniz?",
+        "answer": "Evet. Ronda yaklaşık bir saat, Sevilla ise yaklaşık 2 saat 30 dakika uzaklıktadır; şoför sizi bekler ve geri getirir."
+      }
+    ]
+  },
+  "city-ibiza": {
+    "texte_ville": "İbiza'da villalar çoğu zaman kırsalda, sokak adı olmayan toprak yolların sonunda yer alır. Şoförlerimiz adayı ve patikalarını bilir: bize bir harita konumu gönderin, gece ya da gündüz kapıyı bulsunlar.\n\nHavalimanı, İbiza şehrine yaklaşık 20 dakika uzaklıktadır. Şoförünüz sizi Cala Jondal'daki beach club'lara, Dalt Vila'da ya da Santa Eulària'da akşam yemeğine ve gece kulüplere götürür, ardından sizi güvenle geri getirir.",
+    "aeroport_principal": "İbiza Havalimanı",
+    "temps_aeroport": "İbiza şehrine yaklaşık 20 dakika",
+    "quartiers_cles": "İbiza şehri (Dalt Vila, Marina Botafoch), Santa Eulària, Cala Jondal, Sant Josep, Playa d'en Bossa",
+    "hotels_cles": "Six Senses Ibiza, Ibiza Gran Hotel, Nobu Hotel Ibiza Bay, Hacienda Na Xamena",
+    "saison_forte": "haziran–eylül arası (mayısta açılışlar, ekimde kapanış partileri)",
+    "conseil_local": "Pek çok villanın sokak adresi yoktur: bize bir harita konumu gönderin, şoförünüz ilk seferde doğru kapıya ulaşsın.",
+    "trajets_populaires": [
+      {
+        "trajet": "İbiza Havalimanı ↔ İbiza şehri",
+        "duree": "yaklaşık 20 dk"
+      },
+      {
+        "trajet": "İbiza Havalimanı ↔ Santa Eulària",
+        "duree": "yaklaşık 30 dk"
+      },
+      {
+        "trajet": "İbiza Havalimanı ↔ Cala Jondal",
+        "duree": "yaklaşık 20 dk"
+      },
+      {
+        "trajet": "İbiza şehri ↔ San Antonio",
+        "duree": "yaklaşık 25 dk"
+      },
+      {
+        "trajet": "İbiza şehri ↔ Portinatx",
+        "duree": "yaklaşık 40 dk"
+      }
+    ],
+    "faq_ville": [
+      {
+        "question": "İbiza Havalimanı'ndan İbiza şehrine yolculuk ne kadar sürer?",
+        "answer": "Yaklaşık 20 dakika; Santa Eulària'ya ise yaklaşık 30 dakika. Şoförünüz uçuşunuzu takip eder ve geliş salonunda sizi bekler."
+      },
+      {
+        "question": "Şoförüm adresi olmayan bir villayı bulabilir mi?",
+        "answer": "Evet. Bize bir harita konumu ya da villanın GPS koordinatlarını gönderin; şoförlerimiz adanın toprak yollarını bilir."
+      },
+      {
+        "question": "İbiza'da gece için şoför ayırtabilir miyim?",
+        "answer": "Evet. Şoför sizi akşam yemeğine ve kulüplere götürür, saat kaç olursa olsun geri getirir."
+      }
+    ]
+  }
+}

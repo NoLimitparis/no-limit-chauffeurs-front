@@ -1,0 +1,65 @@
+{
+  "prefill_title": "Fiyatınız:",
+  "prefill_hourly": "{city} için saatlik şoför · {vehicle} · {hours} saat · KDV dahil {price} · {km} km dahil",
+  "prefill_message": "Merhaba, {city} için saatlik şoför ayırtmak istiyorum: {vehicle}, {hours} saat, KDV dahil {price} fiyatla ({km} km dahil). Onaylamak için benimle iletişime geçebilir misiniz? Saygılarımla,",
+  "prefill_tour": "{kind, select, wine {Şarap turu} other {Özel tur}} “{tour}” · {vehicle} · kalkış: {departure} · KDV dahil {price}",
+  "prefill_tour_message": "Merhaba, {departure} çıkışlı “{tour}” {kind, select, wine {özel şarap turunu} other {özel turunu}} ayırtmak istiyorum: {vehicle}, KDV dahil {price} fiyatla. Onaylamak için benimle iletişime geçebilir misiniz? Saygılarımla,",
+  "metadata": {
+    "title": "Size özel teklifinizi isteyin | No Limit Chauffeur",
+    "description": "Özel şoför, VIP transfer veya havalimanı transferi için size özel teklifinizi isteyin. Ekibimiz kısa sürede yanıt verir."
+  },
+  "title": "Bize ulaşın",
+  "label_firstname": "Ad soyad*",
+  "label_phone": "Telefon*",
+  "label_email": "E-posta*",
+  "label_departure_date": "Alış tarihi*",
+  "label_pickup_time": "Alış saati*",
+  "label_pickup_location": "Alış adresi*",
+  "label_destination": "Varış noktası",
+  "label_destination_required": "Varış noktası*",
+  "label_train_flight_number": "Tren veya uçuş numarası",
+  "label_train_flight_number_required": "Tren veya uçuş numarası*",
+  "label_passengers": "Yolcu sayısı*",
+  "label_luggage": "Bavul sayısı",
+  "label_service_type": "Hizmet türü*",
+  "service_placeholder": "Bir hizmet seçin",
+  "service_options": {
+    "airport_transfer": "Havalimanı veya tren garı transferi",
+    "hourly_chauffeur": "Saatlik şoför hizmeti",
+    "private_chauffeur": "Özel şoför",
+    "wedding_chauffeur": "Şoförlü gelin arabası"
+  },
+  "label_vehicle_type": "Araç türü*",
+  "vehicle_placeholder": "Bir araç seçin",
+  "vehicle_unavailable": "Araçlar geçici olarak gösterilemiyor. Lütfen sayfayı yeniden yükleyip tekrar deneyin.",
+  "label_additional_details": "Ek bilgiler",
+  "WhatsApp": "Veya WhatsApp üzerinden",
+  "button_wa": "WhatsApp'tan bize yazın",
+  "button_send": "Gönder",
+  "button_loading": "Yükleniyor...",
+  "alt_icon_dropdown_phone": "Açılır menüyü açmak için aşağıyı gösteren ok simgesi",
+  "phone_select_country": "Ülke kodu: {country} {dial}. Ülkeyi değiştir",
+  "phone_search": "Ülke veya kod arayın",
+  "phone_no_result": "Ülke bulunamadı",
+  "phone_invalid": "Lütfen bu telefon numarasını kontrol edin.",
+  "cgv": {
+    "accept": "Genel Satış Koşulları'nı okudum ve kabul ediyorum.",
+    "view": "Satış koşullarını okuyun",
+    "download": "PDF'yi indir (Türkçe)",
+    "download_original": "PDF'yi indir (İngilizce)"
+  },
+  "Errors": {
+    "required_date": "Tarih zorunludur",
+    "required_time": "Lütfen alış saatini girin.",
+    "required_transfer": "Havalimanı veya tren garı transferi için lütfen uçuş veya tren numarasını ve varış noktasını girin.",
+    "required_cgv": "Göndermeden önce satış koşullarını kabul etmelisiniz.",
+    "required_service": "Lütfen bir hizmet seçin.",
+    "required_vehicle": "Lütfen filodan bir araç seçin.",
+    "submit_failed": "Talebinizi gönderemedik. Lütfen bilgilerinizi kontrol edip tekrar deneyin. Koşullar değiştiyse sayfayı yeniden yükleyin ve güncel sürümü kabul edin."
+  },
+  "PopUp": {
+    "text": "Talebiniz için teşekkür ederiz. Mesajınız gönderildi.",
+    "alt": "Zarfı temsil eden simge",
+    "cta": "Kapat"
+  }
+}

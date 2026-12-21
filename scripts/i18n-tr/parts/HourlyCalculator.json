@@ -1,0 +1,18 @@
+{
+  "title": "Fiyatınızı hesaplayın",
+  "lead": "{city} için saatlik şoför: aracınızı ve süreyi seçin, fiyatınız anında görünsün.",
+  "step_vehicle": "1. Aracınız",
+  "step_hours": "2. Süre",
+  "per_hour": "{rate} / saat",
+  "hours": "{hours} saat",
+  "less": "Bir saat az",
+  "more": "Bir saat fazla",
+  "minimum": "Bu araç için en az {hours} saat",
+  "total_label": "KDV dahil fiyatınız",
+  "summary": "{city} için şoförlü {vehicle}, {hours} saat",
+  "included_km": "{km} km dahil",
+  "extra_km": "Ek kilometre: {rate}",
+  "vat": "KDV ({rate}) dahil, fiyat kişi başı değil araç başıdır",
+  "cta": "Bu fiyata rezervasyon yapın",
+  "notes": "Kilometre, rezervasyonun başında ve sonunda kilometre sayacından okunur. Ek süre: ilk 15 dakika ücretsizdir, ardından başlayan her 30 dakika saatlik ücretin yarısı üzerinden ücretlendirilir."
+}

@@ -47,19 +47,63 @@ const LOCALE_COUNTRY = {
   ko: "KR", // +82 (Korean SEO report, 21/12/2026).
   "en-in": "IN", // +91 (Indian SEO report, 20/12/2026).
   ja: "JP", // +81 (Japanese SEO report, 21/12/2026).
+  tr: "TR", // +90; Azerbaijan (+994) comes second (Turkish SEO report, 21/12/2026).
+};
+
+// Countries listed first in the phone list, in this order, for a language read
+// in several countries. Russian: Russia and its Russian-speaking neighbours, where
+// many visitors of /ru/ live (Yann, 21/12/2026). Add a language here when it is.
+const FEATURED_COUNTRIES = {
+  ru: ["RU", "KZ", "UZ", "AZ", "KG", "AM", "GE", "BY", "TJ", "MD", "TM"],
+  // Turkish: Turkey and Azerbaijan, where Turkish is widely read (Turkish SEO report, 21/12/2026).
+  tr: ["TR", "AZ"],
+};
+
+// Time zone → country, for the featured countries: a visitor of /ru/ in Almaty
+// whose browser just says "ru" still gets +7 Kazakhstan, one in Tashkent +998.
+const TIMEZONE_COUNTRY = {
+  "Asia/Almaty": "KZ",
+  "Asia/Qostanay": "KZ",
+  "Asia/Aqtobe": "KZ",
+  "Asia/Aqtau": "KZ",
+  "Asia/Atyrau": "KZ",
+  "Asia/Oral": "KZ",
+  "Asia/Qyzylorda": "KZ",
+  "Asia/Tashkent": "UZ",
+  "Asia/Samarkand": "UZ",
+  "Asia/Baku": "AZ",
+  "Asia/Bishkek": "KG",
+  "Asia/Yerevan": "AM",
+  "Asia/Tbilisi": "GE",
+  "Europe/Minsk": "BY",
+  "Asia/Dushanbe": "TJ",
+  "Europe/Chisinau": "MD",
+  "Asia/Ashgabat": "TM",
+};
+
+const timezoneCountry = (locale) => {
+  try {
+    const zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    const code = TIMEZONE_COUNTRY[zone];
+    return FEATURED_COUNTRIES[locale]?.includes(code) ? code : null;
+  } catch {
+    return null;
+  }
 };
 
 // The country the phone field opens on.
 // 1. The browser speaks the page's language with a region (it-CH, de-AT, pt-PT, nl-BE…): that region.
-// 2. Otherwise the page's language decides (/it/ → Italy), whatever the browser's language.
-// 3. English pages: the browser's region, else France.
+// 2. A language with featured countries: the visitor's time zone, if it is one of them (/ru/ in Baku → +994).
+// 3. Otherwise the page's language decides (/it/ → Italy), whatever the browser's language.
+// 4. English pages: the browser's region, else France.
 const startCountry = (locale, browserLanguage) => {
   const [lang, region] = (browserLanguage ?? "").split("-");
   const browserRegion = region?.toUpperCase();
   const known = (code) => code && getCountries().includes(code);
   const sameLanguage = lang?.toLowerCase() === locale;
   if (LOCALE_COUNTRY[locale]) {
-    return sameLanguage && known(browserRegion) ? browserRegion : LOCALE_COUNTRY[locale];
+    if (sameLanguage && known(browserRegion)) return browserRegion;
+    return timezoneCountry(locale) ?? LOCALE_COUNTRY[locale];
   }
   return known(browserRegion) ? browserRegion : FALLBACK_COUNTRY;
 };
@@ -103,7 +147,12 @@ export default function PhoneInput({ label, phone, setPhone, dial, setDial }) {
           dial: "+" + getCountryCallingCode(code),
           name: countryNames?.of(code) ?? code,
         }))
-        .sort((a, b) => a.name.localeCompare(b.name, locale)),
+        .sort((a, b) => {
+          // Featured countries of the page's language first, in their order; then A to Z.
+          const featured = FEATURED_COUNTRIES[locale] ?? [];
+          const rank = (c) => (featured.includes(c.code) ? featured.indexOf(c.code) : featured.length);
+          return rank(a) - rank(b) || a.name.localeCompare(b.name, locale);
+        }),
     [countryNames, locale],
   );
 

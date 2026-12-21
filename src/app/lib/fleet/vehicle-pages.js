@@ -35,6 +35,7 @@ const FALLBACK = {
   ru: { interior: (n) => `${n}, салон`, main: (n) => `${n} с водителем, No Limit Chauffeur`, title: (n) => `${n} с водителем в Париже | No Limit Chauffeur` },
   ja: { interior: (n) => `${n} 車内`, main: (n) => `${n} 運転手付きハイヤー | No Limit Chauffeur`, title: (n) => `パリの${n}ハイヤー（運転手付き） | No Limit Chauffeur` },
   zh: { interior: (n) => `${n} 内饰`, main: (n) => `${n} 配专职司机 | No Limit Chauffeur`, title: (n) => `巴黎${n}包车与专职司机 | No Limit Chauffeur` },
+  tr: { interior: (n) => `${n}, iç mekân`, main: (n) => `Şoförlü ${n}, No Limit Chauffeur`, title: (n) => `Paris'te Şoförlü ${n} | No Limit Chauffeur` },
   ko: { interior: (n) => `${n} 실내`, main: (n) => `${n} 전용 기사 포함 차량, No Limit Chauffeur`, title: (n) => `파리 ${n} 기사 포함 차량 | No Limit Chauffeur` },
 };
 
@@ -179,7 +180,21 @@ const japaneseAlt = (alt) =>
     .replace(/^(.+) interior: black leather seats and ambient lighting$/, "$1 車内：黒いレザーシートとアンビエントライト")
     .replace(/^(.+) with chauffeur: aisle and black leather seats$/, "$1 運転手付き：通路と黒いレザーシート");
 
-const ALT = { fr: frenchAlt, it: italianAlt, es: spanishAlt, pt: portugueseAlt, de: germanAlt, nl: dutchAlt, ru: russianAlt, zh: chineseAlt, ko: koreanAlt, ja: japaneseAlt };
+// Same patterns for the Turkish pages (Mercedes sells its classes in Turkey as "E-Serisi", "S-Serisi", "V-Serisi").
+const turkishAlt = (alt) =>
+  alt
+    .replace(/\b([SEV])-Class\b/g, "$1-Serisi")
+    .replace(/^(.+) with chauffeur: rear seats in white leather$/, "Şoförlü $1: beyaz deri arka koltuklar")
+    .replace(/^(.+) interior: dashboard and front seats$/, "$1 iç mekânı: gösterge paneli ve ön koltuklar")
+    .replace(/^(.+) in black, front view$/, "Siyah $1, önden görünüm")
+    .replace(/^(.+) in black, rear view$/, "Siyah $1, arkadan görünüm")
+    .replace(/^(.+) with chauffeur: face-to-face lounge in white leather$/, "Şoförlü $1: beyaz deri karşılıklı oturma salonu")
+    .replace(/^(.+) interior: six white leather seats$/, "$1 iç mekânı: altı beyaz deri koltuk")
+    .replace(/^(.+) 20 seats: black leather passenger cabin$/, "$1 20 kişilik: siyah deri yolcu kabini")
+    .replace(/^(.+) interior: black leather seats and ambient lighting$/, "$1 iç mekânı: siyah deri koltuklar ve ambiyans aydınlatması")
+    .replace(/^(.+) with chauffeur: aisle and black leather seats$/, "Şoförlü $1: orta koridor ve siyah deri koltuklar");
+
+const ALT = { fr: frenchAlt, it: italianAlt, es: spanishAlt, pt: portugueseAlt, de: germanAlt, nl: dutchAlt, ru: russianAlt, zh: chineseAlt, ko: koreanAlt, ja: japaneseAlt, tr: turkishAlt };
 
 function toPage(vehicle, locale = "en") {
   const fb = FALLBACK[locale] ?? FALLBACK.en;

@@ -30,11 +30,13 @@ export function alternatesFor(canonical, locale) {
   }
   // Korean is written for South Korea (Korean SEO report, 21/12/2026).
   if (languages.ko) languages["ko-KR"] = languages.ko;
+  // One Turkish version for Turkey and Azerbaijan, where Turkish is widely read (Turkish SEO report, 21/12/2026).
+  if (languages.tr) for (const region of ["tr-TR", "tr-AZ"]) languages[region] = languages.tr;
   languages["x-default"] = build(routing.defaultLocale);
   return { canonical: build(locale), languages };
 }
 
 // Open Graph: a page that sets its own `openGraph` replaces the layout's one
 // entirely, so it must repeat these fields (og:locale is it_IT on /it/ pages).
-export const ogLocale = (locale) => ({ fr: "fr_FR", it: "it_IT", es: "es_ES", pt: "pt_BR", de: "de_DE", nl: "nl_NL", ru: "ru_RU", zh: "zh_CN", ko: "ko_KR", "en-in": "en_IN", ja: "ja_JP" }[locale] ?? "en_GB");
+export const ogLocale = (locale) => ({ fr: "fr_FR", it: "it_IT", es: "es_ES", pt: "pt_BR", de: "de_DE", nl: "nl_NL", ru: "ru_RU", zh: "zh_CN", ko: "ko_KR", "en-in": "en_IN", ja: "ja_JP", tr: "tr_TR" }[locale] ?? "en_GB");
 export const ogBase = (locale) => ({ siteName: "No Limit Chauffeur", type: "website", locale: ogLocale(locale) });
