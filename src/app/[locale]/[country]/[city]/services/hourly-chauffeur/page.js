@@ -14,6 +14,7 @@ import ComplementaryCard from "@/app/components/services-page/ComplementaryCard"
 import { notoSerifDisplay600ItalicPreload as noto } from "@/app/fonts/heading";
 import Argument from "@/app/components/services-page/Argument";
 import HourlyCalculator from "@/app/components/pricing/HourlyCalculator";
+import { strapiLocale } from "@/app/lib/i18n/strapi-locale";
 
 // Cities whose hourly page shows the price calculator (Strapi slug → city name in rates.js).
 // Paris first, then every French city of the price grid (Yann, 20/12/2026).
@@ -36,7 +37,7 @@ export const generateMetadata = async ({ params }) => {
   const p = await params;
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${locale}&populate=*`,
+    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${strapiLocale(locale)}&populate=*`,
     { next: { revalidate: 3600 } },
   );
 
@@ -66,7 +67,7 @@ export default async function HourlyChauffeurCityPage({ params }) {
   const p = await params;
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${locale}&populate=*`,
+    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${strapiLocale(locale)}&populate=*`,
     { next: { revalidate: 3600 } },
   );
 

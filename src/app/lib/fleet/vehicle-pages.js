@@ -2,6 +2,7 @@
 // Edit a vehicle in Strapi (texts, lists, gallery, rate card link…) and its page
 // follows within the hour. Starting prices come from the rate card (pricing/rates.js),
 // through the vehicle's "grille_tarifaire" field.
+import { strapiLocale } from "@/app/lib/i18n/strapi-locale";
 import { COUNTRIES, VEHICLES } from "@/app/lib/pricing/rates";
 
 const API_URL = (process.env.NEXT_PUBLIC_API_URL || "https://wise-treasure-6a6758646d.strapiapp.com").replace(/\/$/, "");
@@ -189,7 +190,7 @@ function toPage(vehicle, locale = "en") {
 // Every published vehicle of the locale, in display order.
 export async function getVehiclePages(locale = "en") {
   try {
-    const query = new URLSearchParams({ locale, populate: "*", "pagination[pageSize]": "100" });
+    const query = new URLSearchParams({ locale: strapiLocale(locale), populate: "*", "pagination[pageSize]": "100" });
     const res = await fetch(`${API_URL}/api/vehicles?${query}`, { next: { revalidate: 3600 } });
     if (!res.ok) return [];
     const { data = [] } = await res.json();

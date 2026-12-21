@@ -12,6 +12,7 @@ import Fleet from "@/app/components/fleet/Fleet";
 import Arguments from "@/app/components/arguments/Arguments";
 import Contact from "@/app/components/contact/Contact";
 import CityCountryCards from "@/app/components/safety/CityCountryCards";
+import { strapiLocale } from "@/app/lib/i18n/strapi-locale";
 
 export const revalidate = 3600;
 
@@ -20,7 +21,7 @@ export const generateMetadata = async ({ params }) => {
   const locale = await getLocale();
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${locale}&filters[slug][$eq]=${country}`,
+    `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${strapiLocale(locale)}&filters[slug][$eq]=${country}`,
     { next: { revalidate: 3600 } },
   );
   const data = await res.json();
@@ -41,7 +42,7 @@ export default async function CountryPage({ params }) {
   const locale = await getLocale();
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${locale}&filters[slug][$eq]=${country}&populate=*`,
+    `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${strapiLocale(locale)}&filters[slug][$eq]=${country}&populate=*`,
     { next: { revalidate: 3600 } },
   );
 

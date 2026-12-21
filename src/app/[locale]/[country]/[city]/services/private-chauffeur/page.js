@@ -11,6 +11,7 @@ import { getElements } from "@/app/lib/private-chauffeur/copywriting-private-cha
 import { getLocale, getTranslations } from "next-intl/server";
 import styles from "@/app/styles/services-page/private-chauffeur.module.css";
 import SafetyService from "@/app/components/services-page/SafetyService";
+import { strapiLocale } from "@/app/lib/i18n/strapi-locale";
 
 export const revalidate = 3600;
 
@@ -21,7 +22,7 @@ export const generateMetadata = async ({ params }) => {
   const p = await params;
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${locale}&populate=*`,
+    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${strapiLocale(locale)}&populate=*`,
     { next: { revalidate: 3600 } },
   );
 
@@ -53,7 +54,7 @@ export default async function PrivateChauffeurServiceCityPage({ params }) {
   const p = await params;
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${locale}&populate=*`,
+    `${process.env.NEXT_PUBLIC_API_URL}/api/cities?filters[slug][$eq]=${p.city}&locale=${strapiLocale(locale)}&populate=*`,
     { next: { revalidate: 3600 } },
   );
 

@@ -1,12 +1,13 @@
 import styles from "@/app/styles/safety/country-cards.module.css";
 import { getLocale } from "next-intl/server";
 import CountryCard from "./CountryCard";
+import { strapiLocale } from "@/app/lib/i18n/strapi-locale";
 
 export default async function CountryCards() {
   const locale = await getLocale();
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${locale}&populate=*`,
+    `${process.env.NEXT_PUBLIC_API_URL}/api/countries?locale=${strapiLocale(locale)}&populate=*`,
     { next: { revalidate: 3600 } },
   );
 
