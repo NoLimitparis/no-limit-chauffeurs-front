@@ -3135,7 +3135,7 @@
     "title": "{cityName} : ce que votre chauffeur connaît",
     "airport": "La plupart de nos clients arrivent à <strong>{mainAirport}</strong> : comptez {airportTime} jusqu'au centre de {cityName}.",
     "districts": "Nos chauffeurs circulent chaque jour dans les quartiers clés de {cityName} : {keyDistricts}.",
-    "hotels": "Nous vous prenons et vous déposons à {keyHotels}, dont nous connaissons chaque entrée.",
+    "hotels": "Nous connaissons chaque entrée des grands hôtels : {keyHotels}.",
     "season": "Haute saison : <strong>{highSeason}</strong>. Réservez votre voiture tôt.",
     "tip_title": "Conseil local :",
     "routes_title": "Trajets fréquents depuis {cityName}",
@@ -3143,10 +3143,10 @@
     "service_title": "À {cityName}, concrètement",
     "service": {
       "airport_transfer": "À {cityName}, la plupart de nos transferts partent de <strong>{mainAirport}</strong> : comptez {airportTime} jusqu'au centre, avec suivi de votre vol et chauffeur qui vous attend aux arrivées.",
-      "hourly_chauffeur": "À l'heure à {cityName}, votre chauffeur vous conduit d'une adresse à l'autre dans {keyDistricts} et vous attend, sans place à chercher.",
-      "private_chauffeur": "Votre chauffeur privé à {cityName} connaît les entrées de {keyHotels} et les itinéraires les plus rapides dans {keyDistricts}.",
-      "luxury_vtc": "Notre service de VTC de luxe couvre tout {cityName}, de {keyDistricts} jusqu'à <strong>{mainAirport}</strong> ({airportTime}).",
-      "wedding_chauffeur": "Pour un mariage à {cityName}, nous prévoyons les horaires selon la haute saison (<strong>{highSeason}</strong>) et l'accès à {keyHotels}."
+      "hourly_chauffeur": "À l'heure à {cityName}, votre chauffeur vous conduit d'une adresse à l'autre ({keyDistricts}) et vous attend, sans place à chercher.",
+      "private_chauffeur": "Votre chauffeur privé à {cityName} connaît les entrées des grands hôtels ({keyHotels}) et les itinéraires les plus rapides entre les quartiers ({keyDistricts}).",
+      "luxury_vtc": "Notre service de VTC de luxe couvre tout {cityName} ({keyDistricts}) jusqu'à <strong>{mainAirport}</strong> ({airportTime}).",
+      "wedding_chauffeur": "Pour un mariage à {cityName}, nous prévoyons les horaires selon la haute saison (<strong>{highSeason}</strong>) et l'accès aux lieux de réception ({keyHotels})."
     }
   }
 }
