@@ -227,6 +227,13 @@ Comme les CGV : sur chaque circuit et sur la page des tours, la partie d’une l
 - Bouton « Réserver à ce tarif » → `/contact?service=hourly&city=Paris&vehicle=e-class&hours=10` : le formulaire se pré-remplit (service, véhicule, récapitulatif), le prix est recalculé depuis la grille.
 - Nouvelle langue : traduire l’espace de messages `HourlyCalculator` et les clés `ContactPage.prefill_title`, `ContactPage.prefill_hourly` (récapitulatif) et `ContactPage.prefill_message` (message poli « Bonjour, je souhaite réserver… », demandé par Yann le 20/12).
 
+## Calculateur de prix d’un trajet (22/12/2026)
+- Composant `src/app/components/pricing/TripCalculator.jsx`, sous la flotte des pages « VTC de luxe » et « Chauffeur privé ». Pas de calculateur pour les mariages : sur devis (Yann, 22/12).
+- Calculs dans `src/app/lib/pricing/trip.js` : prix = kilomètres × tarif au km (`TRIP_KILOMETRE_RATES`), jamais moins que le prix de transfert de la grille (`rates.js`) pour la ville proche du départ ou de l’arrivée (Paris ailleurs).
+- Adresses et distances : service public gratuit de l’IGN (Géoplateforme, sans clé, France seulement), appelé par notre serveur (`src/app/api/trip/`). S’il ne répond pas, le bloc propose un devis.
+- « Réserver à ce tarif » → `/contact?service=trip` : les adresses passent par la mémoire du navigateur, jamais par l’adresse de la page.
+- Nouvelle langue : traduire `TripCalculator`, `ContactPage.prefill_trip` et `ContactPage.prefill_trip_message`. Vérification : `node --test tests/trip-calculator.test.mjs`.
+
 ## Grille tarifaire (PDF) d'une nouvelle langue
 
 La page tarifs et les pages véhicules proposent la grille complète (4 pages) et la grille Alpes hiver (1 page).

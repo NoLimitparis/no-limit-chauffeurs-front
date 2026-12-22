@@ -282,6 +282,8 @@
   },
   "ContactPage": {
     "prefill_title": "Votre tarif :",
+    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} TVA incluse",
+    "prefill_trip_message": "Bonjour, je souhaite réserver un trajet avec chauffeur de {from} à {to} ({km} km) : {vehicle}, au tarif de {price} TVA incluse. Merci de me recontacter pour confirmer. Cordialement,",
     "prefill_hourly": "Chauffeur à l’heure à {city} · {vehicle} · {hours} h · {price} TVA incluse · {km} km inclus",
     "prefill_message": "Bonjour, je souhaite réserver un chauffeur à l’heure à {city} : {vehicle}, pendant {hours} heures, au tarif de {price} TVA incluse ({km} km inclus). Merci de me recontacter pour confirmer. Cordialement,",
     "prefill_tour": "{kind, select, wine {Circuit œnologique} other {Circuit privé}} « {tour} » · {vehicle} · départ : {departure} · {price} TVA incluse",
@@ -3112,6 +3114,27 @@
   },
   "Common": {
     "request_quote": "Demander un devis sur mesure"
+  },
+  "TripCalculator": {
+    "title": "Calculez le prix de votre trajet",
+    "lead": "Indiquez votre départ et votre arrivée en France : le prix de chaque voiture s’affiche aussitôt.",
+    "step_trip": "1. Votre trajet",
+    "from": "Départ",
+    "to": "Arrivée",
+    "placeholder": "Adresse, gare, aéroport…",
+    "no_place": "Aucun lieu trouvé en France. Essayez l’adresse complète.",
+    "step_vehicle": "2. Votre voiture",
+    "per_km": "{rate} / km",
+    "waiting": "Indiquez les deux adresses et choisissez-les dans la liste pour voir votre prix.",
+    "loading": "Calcul du trajet…",
+    "error": "Le calcul est indisponible pour ce trajet. Demandez-nous un devis, nous vous répondons rapidement.",
+    "quote_cta": "Demander un devis",
+    "summary": "{vehicle} avec chauffeur, aller simple",
+    "distance": "{km} km par la route",
+    "minimum": "Prix minimum d’une course appliqué",
+    "notes": "Prix calculé sur l’itinéraire routier le plus rapide, pour un aller simple en France sans arrêt. Pour un trajet vers l’étranger ou avec des étapes, demandez-nous un devis.",
+    "hourly_question": "Besoin de votre chauffeur pendant plusieurs heures ?",
+    "hourly_link": "Voir la mise à disposition"
   },
   "HourlyCalculator": {
     "title": "Calculez votre tarif",

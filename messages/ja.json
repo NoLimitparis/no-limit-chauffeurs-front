@@ -283,6 +283,8 @@
   },
   "ContactPage": {
     "prefill_title": "料金：",
+    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price}（税込）",
+    "prefill_trip_message": "こんにちは。ドライバー付きの移動を予約したいです。出発地：{from}。到着地：{to}（{km}km）。{vehicle}、料金{price}（税込）。確認のためご連絡いただけますか。よろしくお願いいたします。",
     "prefill_hourly": "{city}の時間制ハイヤー・{vehicle}・{hours}時間・{price}（税込）・{km}km込み",
     "prefill_message": "こんにちは。{city}で時間制ハイヤーを予約したいです：{vehicle}、{hours}時間、料金{price}（税込、{km}km込み）。確認のためご連絡いただけますか。よろしくお願いいたします。",
     "prefill_tour": "{kind, select, wine {ワインツアー} other {貸切ツアー}}「{tour}」・{vehicle}・{departure}発・{price}（税込）",
@@ -3119,6 +3121,27 @@
   },
   "Common": {
     "request_quote": "お見積もりを依頼する"
+  },
+  "TripCalculator": {
+    "title": "移動料金を計算する",
+    "lead": "フランス国内の出発地と到着地を入力すると、車種ごとの料金がすぐに表示されます。",
+    "step_trip": "1. 移動区間",
+    "from": "出発地",
+    "to": "到着地",
+    "placeholder": "住所、駅、空港…",
+    "no_place": "フランス国内に該当する場所がありません。フランス語で住所をすべて入力してください。",
+    "step_vehicle": "2. 車種",
+    "per_km": "{rate} / km",
+    "waiting": "両方の住所を入力し、リストから選択すると料金が表示されます。",
+    "loading": "区間を計算中…",
+    "error": "この区間の料金は計算できません。お見積もりをご依頼ください。すぐにご返信いたします。",
+    "quote_cta": "見積もりを依頼する",
+    "summary": "{vehicle}（ドライバー付き）、片道",
+    "distance": "走行距離 {km}km",
+    "minimum": "最低料金を適用",
+    "notes": "最速の道路ルートに基づく、フランス国内・途中停車なしの片道料金です。国外への移動や立ち寄りがある場合は、お見積もりをご依頼ください。",
+    "hourly_question": "数時間ドライバーが必要ですか？",
+    "hourly_link": "時間制ハイヤーを見る"
   },
   "HourlyCalculator": {
     "title": "料金を計算する",

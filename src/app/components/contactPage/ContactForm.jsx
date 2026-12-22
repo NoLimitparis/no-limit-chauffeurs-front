@@ -15,6 +15,7 @@ import { Link } from "@/i18n/nvavigation";
 import cgv from "@/app/lib/legal/cgv-version.json";
 import { cgvDownloads } from "@/app/lib/legal/cgvDownloads";
 import { hourlyQuote, matchBookingVehicle } from "@/app/lib/pricing/hourly";
+import { readTrip, tripQuotes } from "@/app/lib/pricing/trip";
 import { label, euroFor } from "@/app/lib/i18n/label";
 import { tourPrices } from "@/app/lib/pricing/tours";
 import { wineTours } from "@/app/lib/tours/destinations";
@@ -63,6 +64,7 @@ export default function ContactForm({ vehicles }) {
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     if (params.get("service") === "tour") return prefillTour(params);
+    if (params.get("service") === "trip") return prefillTrip();
     if (params.get("service") !== "hourly") return;
     const quote = hourlyQuote(params.get("city"), params.get("vehicle"), params.get("hours"));
     if (!quote) return;
@@ -81,6 +83,28 @@ export default function ContactForm({ vehicles }) {
     setQuoteSummary(summary);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  // Coming from the trip price calculator (?service=trip): the addresses are read from the browser's
+  // session storage and the price is computed again from the price grid.
+  function prefillTrip() {
+    const trip = readTrip();
+    const quote = trip && tripQuotes(trip.from, trip.to, trip.km);
+    const vehicle = quote?.vehicles.find((v) => v.id === trip.vehicle);
+    if (!vehicle) return;
+    const values = {
+      from: trip.from.label,
+      to: trip.to.label,
+      vehicle: label(td, "names", vehicle.name),
+      km: quote.km,
+      price: euroFor(locale)(vehicle.price),
+    };
+    setServiceType("Private chauffeur");
+    setPickupLocation(trip.from.label);
+    setDestination(trip.to.label);
+    setVehicleType(matchBookingVehicle(vehicles, vehicle.id));
+    setDetails(t("prefill_trip_message", values));
+    setQuoteSummary(t("prefill_trip", values));
+  }
 
   // Coming from a price on a France tour page (?service=tour&tour=bordeaux&vehicle=e-class):
   // the price is read again from the tours price grid, the tour name is the translated card title.

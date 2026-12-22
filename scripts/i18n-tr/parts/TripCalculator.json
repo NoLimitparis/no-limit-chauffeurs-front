@@ -1,0 +1,21 @@
+{
+  "title": "Yolculuğunuzun fiyatını hesaplayın",
+  "lead": "Fransa’daki kalkış ve varış noktanızı girin: her aracın fiyatı hemen görünür.",
+  "step_trip": "1. Yolculuğunuz",
+  "from": "Kalkış",
+  "to": "Varış",
+  "placeholder": "Adres, gar, havalimanı…",
+  "no_place": "Fransa’da yer bulunamadı. Tam adresi yazmayı deneyin.",
+  "step_vehicle": "2. Aracınız",
+  "per_km": "{rate} / km",
+  "waiting": "Fiyatınızı görmek için iki adresi de girip listeden seçin.",
+  "loading": "Yolculuk hesaplanıyor…",
+  "error": "Bu yolculuk için fiyat hesaplanamıyor. Bizden teklif isteyin, hızla yanıtlayalım.",
+  "quote_cta": "Teklif isteyin",
+  "summary": "Şoförlü {vehicle}, tek yön",
+  "distance": "Karayoluyla {km} km",
+  "minimum": "Asgari yolculuk ücreti uygulandı",
+  "notes": "Fiyat, Fransa içinde duraksız tek yön yolculuk için en hızlı karayolu güzergâhına göre hesaplanır. Yurt dışına veya duraklı yolculuklar için bizden teklif isteyin.",
+  "hourly_question": "Şoförünüze birkaç saat mi ihtiyacınız var?",
+  "hourly_link": "Saatlik şoför hizmetini görün"
+}

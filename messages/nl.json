@@ -282,6 +282,8 @@
   },
   "ContactPage": {
     "prefill_title": "Uw prijs:",
+    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} incl. btw",
+    "prefill_trip_message": "Goedendag, ik wil graag een rit met chauffeur boeken. Van: {from}. Naar: {to} ({km} km). {vehicle}, tegen de prijs van {price} incl. btw. Wilt u contact met mij opnemen om te bevestigen? Met vriendelijke groet,",
     "prefill_hourly": "Chauffeur per uur in {city} · {vehicle} · {hours} uur · {price} incl. btw · {km} km inbegrepen",
     "prefill_message": "Goedendag, ik wil graag een chauffeur per uur in {city} boeken: {vehicle}, voor {hours} uur, tegen de prijs van {price} incl. btw ({km} km inbegrepen). Wilt u contact met mij opnemen om te bevestigen? Met vriendelijke groet,",
     "prefill_tour": "{kind, select, wine {Wijntour} other {Privétour}} ‘{tour}’ · {vehicle} · vertrek vanuit {departure} · {price} incl. btw",
@@ -3120,6 +3122,27 @@
   },
   "Common": {
     "request_quote": "Persoonlijke offerte aanvragen"
+  },
+  "TripCalculator": {
+    "title": "Bereken de prijs van uw rit",
+    "lead": "Vul uw vertrek en aankomst in Frankrijk in: de prijs van elke auto verschijnt meteen.",
+    "step_trip": "1. Uw rit",
+    "from": "Van",
+    "to": "Naar",
+    "placeholder": "Adres, station, luchthaven…",
+    "no_place": "Geen plaats gevonden in Frankrijk. Probeer het volledige adres.",
+    "step_vehicle": "2. Uw auto",
+    "per_km": "{rate} / km",
+    "waiting": "Vul beide adressen in en kies ze uit de lijst om uw prijs te zien.",
+    "loading": "Rit wordt berekend…",
+    "error": "Voor deze rit kan geen prijs worden berekend. Vraag een offerte aan, wij antwoorden snel.",
+    "quote_cta": "Offerte aanvragen",
+    "summary": "{vehicle} met chauffeur, enkele rit",
+    "distance": "{km} km over de weg",
+    "minimum": "Minimumprijs per rit toegepast",
+    "notes": "Prijs op basis van de snelste route, voor een enkele rit in Frankrijk zonder tussenstops. Voor ritten naar het buitenland of met tussenstops kunt u een offerte aanvragen.",
+    "hourly_question": "Heeft u uw chauffeur meerdere uren nodig?",
+    "hourly_link": "Bekijk de chauffeur per uur"
   },
   "HourlyCalculator": {
     "title": "Bereken uw prijs",

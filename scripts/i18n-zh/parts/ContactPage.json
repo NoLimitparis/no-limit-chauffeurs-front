@@ -1,5 +1,7 @@
 {
  "prefill_title": "您的价格：",
+ "prefill_trip": "{from} → {to} · {vehicle} · {km} 公里 · {price}（含增值税）",
+ "prefill_trip_message": "您好，我想预订一次专车行程。出发地：{from}。目的地：{to}（{km} 公里）。{vehicle}，价格 {price}（含增值税）。请与我联系确认。谢谢！",
  "prefill_hourly": "{city}按小时包车 · {vehicle} · {hours} 小时 · {price}（含增值税）· 含 {km} 公里",
  "prefill_message": "您好，我想预订{city}的按小时包车服务：{vehicle}，{hours} 小时，价格 {price}（含增值税，含 {km} 公里）。请与我联系确认。谢谢！",
  "metadata": {
