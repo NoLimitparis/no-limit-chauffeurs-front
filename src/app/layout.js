@@ -9,9 +9,12 @@ import Script from "next/script";
 // <html lang>: Portuguese is written for Brazil, Chinese in simplified characters, /en-in/ in Indian English.
 const HTML_LANG = { pt: "pt-BR", zh: "zh-Hans", "en-in": "en-IN", ja: "ja" };
 
-// Proof of ownership for Yandex Webmaster (Yann's account), on every page.
+// Proof of ownership for Yandex Webmaster and Google Search Console (Yann's accounts), on every page.
 export const metadata = {
-  verification: { yandex: "b38910054477c393" },
+  verification: {
+    google: "CxtU5j1xZIFLm-ttgPcE7TWLgA0P7ASsIIchBn2Pu0s",
+    yandex: "b38910054477c393",
+  },
 };
 
 export default async function RootLayout({ children }) {
