@@ -376,7 +376,7 @@
       "per_hour": "{km} km por hora reservada",
       "notes": "Ejemplo: una reserva de 4 horas incluye 80 km. El kilometraje se lee en el cuentakilómetros al inicio y al final del servicio. Tiempo adicional: 15 minutos de cortesía y después se factura por cada media hora iniciada."
     },
-    "waiting_notes": "Los traslados al aeropuerto incluyen recepción con cartel con su nombre, aparcamiento, seguimiento del vuelo y 60 minutos de espera tras el aterrizaje real. Espera adicional: 60 €/hora (Clase E, Clase V) o 90 €/hora (Clase S, Range Rover, Maybach), por cada cuarto de hora iniciado. Se aplica un recargo del 20 % de noche (de 22:00 a 6:00), los domingos y festivos; no se acumula con el recargo de temporada alta.",
+    "waiting_notes": "Los traslados al aeropuerto incluyen recepción con cartel con su nombre, aparcamiento durante 1 h 30, seguimiento del vuelo y 60 minutos de espera tras el aterrizaje real. Espera adicional: 60 €/hora (Clase E, Clase V) o 90 €/hora (Clase S, Range Rover, Maybach), por cada cuarto de hora iniciado. Se aplica un recargo del 20 % de noche (de 22:00 a 6:00), los domingos y festivos; no se acumula con el recargo de temporada alta.",
     "quote_title": "¿Un viaje a medida?",
     "quote_text": "Largas distancias, eventos o peticiones especiales: le responderemos con un presupuesto personalizado.",
     "quote_button": "Solicite su presupuesto personalizado",
@@ -802,7 +802,7 @@
   "SalesTerms": {
     "metadata": {
       "title": "Condiciones generales de venta | No Limit Chauffeur",
-      "description": "Consulte las condiciones generales de venta de No Limit Chauffeur: versión 3 del 9 de diciembre de 2026, actualizada el 17 de diciembre de 2026."
+      "description": "Consulte las condiciones generales de venta de No Limit Chauffeur: versión 3 del 9 de diciembre de 2026, actualizada el 22 de diciembre de 2026."
     },
     "download": "Descargar el PDF (español)",
     "download_original": "Descargar el PDF (inglés)",

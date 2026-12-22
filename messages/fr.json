@@ -373,7 +373,7 @@
       "per_hour": "{km} km par heure réservée",
       "notes": "Exemple : une réservation de 4 heures inclut 80 km. Le kilométrage est relevé au compteur au début et à la fin de la prestation. Dépassement : 15 minutes de tolérance, puis facturation par tranche de 30 minutes entamée."
     },
-    "waiting_notes": "Les transferts aéroport comprennent l’accueil avec pancarte nominative, le parking, le suivi du vol et 60 minutes d’attente après l’atterrissage réel. Attente supplémentaire : 60 €/heure (Classe E, Classe V) ou 90 €/heure (Classe S, Range Rover, Maybach), par tranche de 15 minutes entamée. Une majoration de 20 % s’applique la nuit (22 h–6 h), le dimanche et les jours fériés ; elle ne se cumule pas avec la majoration haute saison.",
+    "waiting_notes": "Les transferts aéroport comprennent l’accueil avec pancarte nominative, le parking pendant 1 h 30, le suivi du vol et 60 minutes d’attente après l’atterrissage réel. Attente supplémentaire : 60 €/heure (Classe E, Classe V) ou 90 €/heure (Classe S, Range Rover, Maybach), par tranche de 15 minutes entamée. Une majoration de 20 % s’applique la nuit (22 h–6 h), le dimanche et les jours fériés ; elle ne se cumule pas avec la majoration haute saison.",
     "quote_title": "Un trajet sur mesure ?",
     "quote_text": "Longue distance, événements ou demandes particulières : nous vous répondons avec un devis personnalisé.",
     "quote_button": "Demander un devis sur mesure",
@@ -797,7 +797,7 @@
   "SalesTerms": {
     "metadata": {
       "title": "Conditions Générales de Vente | No Limit Chauffeur",
-      "description": "Consultez les Conditions Générales de Vente de No Limit Chauffeur : version 3 du 9 décembre 2026, mise à jour le 17 décembre 2026."
+      "description": "Consultez les Conditions Générales de Vente de No Limit Chauffeur : version 3 du 9 décembre 2026, mise à jour le 22 décembre 2026."
     },
     "download": "Télécharger le PDF (anglais)",
     "download_original": "Télécharger le PDF original (français)",

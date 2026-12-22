@@ -376,7 +376,7 @@
       "per_hour": "{km} km por hora reservada",
       "notes": "Exemplo: uma reserva de 4 horas inclui 80 km. A quilometragem é lida no hodômetro no início e no fim do serviço. Hora extra: 15 minutos de tolerância e depois cobrança por fração de 30 minutos iniciada."
     },
-    "waiting_notes": "Os transfers de aeroporto incluem recepção com placa com o seu nome, estacionamento, acompanhamento do voo e 60 minutos de espera após o pouso real. Espera adicional: € 60/hora (Classe E, Classe V) ou € 90/hora (Classe S, Range Rover, Maybach), por fração de 15 minutos iniciada. Acréscimo de 20% à noite (22h–6h), aos domingos e feriados; não se soma ao acréscimo de alta temporada.",
+    "waiting_notes": "Os transfers de aeroporto incluem recepção com placa com o seu nome, estacionamento por 1h30, acompanhamento do voo e 60 minutos de espera após o pouso real. Espera adicional: € 60/hora (Classe E, Classe V) ou € 90/hora (Classe S, Range Rover, Maybach), por fração de 15 minutos iniciada. Acréscimo de 20% à noite (22h–6h), aos domingos e feriados; não se soma ao acréscimo de alta temporada.",
     "quote_title": "Uma viagem sob medida?",
     "quote_text": "Longas distâncias, eventos ou pedidos especiais: respondemos com um orçamento personalizado.",
     "quote_button": "Pedir orçamento",
@@ -802,7 +802,7 @@
   "SalesTerms": {
     "metadata": {
       "title": "Condições gerais de venda | No Limit Chauffeur",
-      "description": "Consulte as condições gerais de venda da No Limit Chauffeur: versão 3 de 9 de dezembro de 2026, atualizada em 17 de dezembro de 2026."
+      "description": "Consulte as condições gerais de venda da No Limit Chauffeur: versão 3 de 9 de dezembro de 2026, atualizada em 22 de dezembro de 2026."
     },
     "download": "Baixar o PDF (português)",
     "download_original": "Baixar o PDF (inglês)",

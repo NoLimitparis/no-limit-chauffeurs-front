@@ -376,7 +376,7 @@
       "per_hour": "{km} km pro gebuchter Stunde",
       "notes": "Beispiel: Eine Buchung von 4 Stunden enthält 80 km. Die Kilometer werden zu Beginn und am Ende der Fahrt am Tacho abgelesen. Mehrzeit: 15 Minuten Kulanz, danach Abrechnung pro angefangene 30 Minuten."
     },
-    "waiting_notes": "Flughafentransfers beinhalten Empfang mit Namensschild, Parkgebühren, Flugüberwachung und 60 Minuten Wartezeit nach der tatsächlichen Landung. Zusätzliche Wartezeit: 60 €/Std. (E-Klasse, V-Klasse) oder 90 €/Std. (S-Klasse, Range Rover, Maybach), pro angefangene 15 Minuten. Nachts (22–6 Uhr), sonntags und an Feiertagen gilt ein Zuschlag von 20 %; er wird nicht mit dem Hochsaisonzuschlag kumuliert.",
+    "waiting_notes": "Flughafentransfers beinhalten Empfang mit Namensschild, 1 Stunde 30 Minuten Parken, Flugüberwachung und 60 Minuten Wartezeit nach der tatsächlichen Landung. Zusätzliche Wartezeit: 60 €/Std. (E-Klasse, V-Klasse) oder 90 €/Std. (S-Klasse, Range Rover, Maybach), pro angefangene 15 Minuten. Nachts (22–6 Uhr), sonntags und an Feiertagen gilt ein Zuschlag von 20 %; er wird nicht mit dem Hochsaisonzuschlag kumuliert.",
     "quote_title": "Eine individuelle Reise?",
     "quote_text": "Lange Strecken, Events oder besondere Wünsche: Sie erhalten ein persönliches Angebot.",
     "quote_button": "Persönliches Angebot anfordern",
@@ -802,7 +802,7 @@
   "SalesTerms": {
     "metadata": {
       "title": "AGB – Allgemeine Geschäftsbedingungen | No Limit Chauffeur",
-      "description": "Allgemeine Geschäftsbedingungen von No Limit Chauffeur: Version 3 vom 9. Dezember 2026, aktualisiert am 17. Dezember 2026."
+      "description": "Allgemeine Geschäftsbedingungen von No Limit Chauffeur: Version 3 vom 9. Dezember 2026, aktualisiert am 22. Dezember 2026."
     },
     "download": "PDF herunterladen (Deutsch)",
     "download_original": "PDF herunterladen (Englisch)",

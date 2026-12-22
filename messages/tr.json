@@ -377,7 +377,7 @@
       "per_hour": "Rezerve edilen saat başına {km} km",
       "notes": "Örnek: 4 saatlik bir rezervasyona 80 km dahildir. Kilometre, hizmetin başında ve sonunda kilometre sayacından okunur. Ek süre: 15 dakika tolerans, ardından başlayan her 30 dakika ücretlendirilir."
     },
-    "waiting_notes": "Havalimanı transferlerine isim tabelasıyla karşılama, otopark, uçuş takibi ve gerçek iniş saatinden sonra 60 dakika bekleme dahildir. Ek bekleme: 60 €/saat (E-Serisi, V-Serisi) veya 90 €/saat (S-Serisi, Range Rover, Maybach), başlayan her 15 dakika için. Gece (22.00–06.00), pazar günleri ve resmî tatillerde %20 ek ücret uygulanır; yüksek sezon ek ücretiyle birlikte uygulanmaz.",
+    "waiting_notes": "Havalimanı transferlerine isim tabelasıyla karşılama, 1 saat 30 dakika otopark, uçuş takibi ve gerçek iniş saatinden sonra 60 dakika bekleme dahildir. Ek bekleme: 60 €/saat (E-Serisi, V-Serisi) veya 90 €/saat (S-Serisi, Range Rover, Maybach), başlayan her 15 dakika için. Gece (22.00–06.00), pazar günleri ve resmî tatillerde %20 ek ücret uygulanır; yüksek sezon ek ücretiyle birlikte uygulanmaz.",
     "quote_title": "Size özel bir yolculuk mu?",
     "quote_text": "Uzun mesafe, etkinlikler veya özel istekler: size özel bir teklifle yanıt veririz.",
     "quote_button": "Size özel teklifinizi isteyin",
@@ -803,7 +803,7 @@
   "SalesTerms": {
     "metadata": {
       "title": "Genel Satış Koşulları | No Limit Chauffeur",
-      "description": "No Limit Chauffeur Genel Satış Koşulları: 9 Aralık 2026 tarihli Sürüm 3, 17 Aralık 2026 tarihinde güncellendi."
+      "description": "No Limit Chauffeur Genel Satış Koşulları: 9 Aralık 2026 tarihli Sürüm 3, 22 Aralık 2026 tarihinde güncellendi."
     },
     "download": "PDF'yi indir (Türkçe)",
     "download_original": "PDF'yi indir (İngilizce)",

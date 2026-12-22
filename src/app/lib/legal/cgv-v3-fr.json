@@ -1,8 +1,8 @@
 {
   "title": "Conditions générales de vente",
   "version": "V3",
-  "effectiveDate": "2026-12-17",
-  "versionLabel": "Version 3 · 9 décembre 2026 · mise à jour le 17 décembre 2026",
+  "effectiveDate": "2026-12-22",
+  "versionLabel": "Version 3 · 9 décembre 2026 · mise à jour le 22 décembre 2026",
   "sections": [
     {
       "title": "Article 1 – Identification du prestataire",
@@ -107,7 +107,7 @@
       "title": "Article 6 – Transfert aéroport, gare et toute adresse",
       "blocks": [
         "6.1. Prix forfaitaire. Le prix d'un transfert est forfaitaire. Il ne varie pas selon la circulation, sauf arrêt, détour ou changement d'adresse demandé par le Client.",
-        "6.2. Suivi du vol ou du train. No Limit Chauffeur suit l'heure d'arrivée réelle du vol ou du train indiqué par le Client et adapte l'heure de prise en charge sans frais. Un numéro erroné ou non communiqué fait courir l'attente à partir de l'heure réservée.",
+        "6.2. Suivi du vol ou du train. No Limit Chauffeur suit l'heure d'arrivée réelle du vol ou du train indiqué par le Client et adapte l'heure de prise en charge sans frais. Un numéro erroné ou non communiqué fait courir l'attente à partir de l'heure réservée. Le chauffeur est sur place 30 minutes avant l'arrivée du vol. Dès l'atterrissage, il écrit au Passager sur WhatsApp avec toutes les informations utiles.",
         "6.3. Attente incluse.",
         {
           "headers": [
@@ -129,13 +129,14 @@
             ]
           ]
         },
-        "Au-delà, l'attente est facturée 60 € TTC par heure en Berline et en Van (Classe E, Classe V) et 90 € TTC par heure en Prestige (Classe S, Range Rover, Maybach), par tranche de 15 minutes entamée.",
+        "Au-delà, l'attente est facturée 60 € TTC par heure en Berline et en Van (Classe E, Classe V) et 90 € TTC par heure en Prestige (Classe S, Range Rover, Maybach), par tranche de 15 minutes entamée. Le tarif d'attente comprend le stationnement.",
         "L'attente incluse commence à l'heure d'atterrissage ou d'arrivée réelle, ou à l'heure de prise en charge réservée si celle-ci est plus tardive. L'arrivée du chauffeur avant cette heure n'est jamais facturée. La durée du trajet est comprise dans le prix forfaitaire (article 6.1) et ne constitue pas une attente.",
         "6.4. Passager introuvable (no-show). Si le Passager ne se présente pas à la fin de l'attente incluse, le chauffeur l'appelle au moins deux fois et lui écrit par WhatsApp, et prend une photo datée de sa présence au point de rendez-vous. Sans réponse, il peut partir. La course est alors due en totalité (article 9.2).",
-        "6.5. Vol annulé ou dérouté. Le Client prévient No Limit Chauffeur dès qu'il apprend l'annulation ou le déroutement de son vol. Si le chauffeur n'est pas encore parti vers l'aéroport, la course est reportée sans frais, selon les disponibilités. Si le chauffeur est déjà parti ou sur place, la course est due en totalité, comme un no-show (article 9.2).",
-        "6.6. Stationnement. L'accueil avec pancarte nominative et le stationnement à l'aéroport ou à la gare nécessaire à cet accueil sont inclus dans le prix du transfert.",
+        "6.5. Vol annulé ou dérouté. Le Client prévient No Limit Chauffeur dès qu'il apprend l'annulation ou le déroutement de son vol. Si le chauffeur n'est pas encore parti vers l'aéroport, la course est reportée sans frais, selon les disponibilités. Si le chauffeur est déjà parti ou sur place, la course est due en totalité, comme un no-show (article 9.2). Si le Passager n'a pas pris son vol, que No Limit Chauffeur n'a pas été prévenue et que le chauffeur est sur place, la course est due en totalité, comme un no-show.",
+        "6.6. Stationnement. Le chauffeur attend au point d'arrivée avec une pancarte au nom du Passager. À l'aéroport, le stationnement est inclus pendant 1 h 30 : 30 minutes avant l'arrivée du vol et 60 minutes après. Au-delà, il est compris dans le tarif d'attente. À la gare, le stationnement nécessaire à l'accueil est inclus.",
         "6.7. Départ vers un aéroport ou une gare. Le Client choisit une heure de prise en charge qui lui laisse le temps d'arriver au moins 2 heures avant un vol européen et 3 heures avant un vol international. No Limit Chauffeur ne répond pas d'un vol ou d'un train manqué à cause d'une heure de départ trop tardive choisie par le Client, ou d'un retard dû à la circulation. En cas de faute du chauffeur, sa responsabilité envers un Client professionnel est limitée au prix de la course.",
-        "6.8. Justification des suppléments. Tout supplément (attente, dépassement, arrêt, kilomètres) est facturé par No Limit Chauffeur seule, sur la base d'éléments vérifiables : heure d'atterrissage réelle du vol, heure d'arrivée du chauffeur et heure de prise en charge horodatées (message WhatsApp, photo). Le détail est envoyé au Client dans les 48 heures suivant la prestation. Un supplément non justifié de cette façon n'est pas dû."
+        "6.8. Justification des suppléments. Tout supplément (attente, dépassement, arrêt, kilomètres) est facturé par No Limit Chauffeur seule, sur la base d'éléments vérifiables : heure d'atterrissage réelle du vol, heure d'arrivée du chauffeur et heure de prise en charge horodatées (message WhatsApp, photo). Le détail est envoyé au Client dans les 48 heures suivant la prestation. Un supplément non justifié de cette façon n'est pas dû.",
+        "6.9. Incidents à l'aéroport. No Limit Chauffeur n'est pas responsable des retards d'avion, des problèmes techniques de l'aéroport, de la livraison des bagages ni de tout autre incident à l'aéroport. Au-delà de l'attente incluse (article 6.3), l'attente est facturée, quelle qu'en soit la cause."
       ]
     },
     {

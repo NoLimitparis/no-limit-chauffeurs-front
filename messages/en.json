@@ -413,7 +413,7 @@
       "per_hour": "{km} km per booked hour",
       "notes": "Example: a 4-hour booking includes 80 km. Mileage is read from the odometer at the start and end of the service. Overtime: 15-minute grace period, then billed per commenced 30 minutes."
     },
-    "waiting_notes": "Airport transfers include meet and greet with a name sign, parking, flight tracking and 60 minutes of waiting time after actual landing. Additional waiting: €60/hour (E-Class, V-Class) or €90/hour (S-Class, Range Rover, Maybach), per commenced 15 minutes. A 20% surcharge applies at night (10 p.m.–6 a.m.), on Sundays and public holidays; it does not stack with the high-season surcharge.",
+    "waiting_notes": "Airport transfers include meet and greet with a name sign, 1 hour 30 minutes of parking, flight tracking and 60 minutes of waiting time after actual landing. Additional waiting: €60/hour (E-Class, V-Class) or €90/hour (S-Class, Range Rover, Maybach), per commenced 15 minutes. A 20% surcharge applies at night (10 p.m.–6 a.m.), on Sundays and public holidays; it does not stack with the high-season surcharge.",
     "quote_title": "A tailored journey?",
     "quote_text": "Long distance, events or special requests: we will reply with a personalized quote.",
     "quote_button": "Request your personalized quote",
@@ -894,7 +894,7 @@
   "SalesTerms": {
     "metadata": {
       "title": "General Terms and Conditions of Sale | No Limit Chauffeur",
-      "description": "Read No Limit Chauffeur’s Terms and Conditions of Sale: Version 3 of 9 December 2026, updated on 17 December 2026."
+      "description": "Read No Limit Chauffeur’s Terms and Conditions of Sale: Version 3 of 9 December 2026, updated on 22 December 2026."
     },
     "download": "Download PDF (English)",
     "download_original": "Download original PDF (French)",
