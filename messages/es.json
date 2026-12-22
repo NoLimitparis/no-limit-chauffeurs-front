@@ -282,7 +282,7 @@
   },
   "ContactPage": {
     "prefill_title": "Su tarifa:",
-    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} IVA incluido",
+    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} IVA incluido · peajes no incluidos",
     "prefill_trip_message": "Buenos días, quisiera reservar un trayecto con chófer. Salida: {from}. Llegada: {to} ({km} km). {vehicle}, a la tarifa de {price} IVA incluido. ¿Podrían ponerse en contacto conmigo para confirmar? Atentamente,",
     "prefill_hourly": "Chófer por horas en {city} · {vehicle} · {hours} h · {price} IVA incluido · {km} km incluidos",
     "prefill_message": "Buenos días, quisiera reservar un chófer por horas en {city}: {vehicle}, durante {hours} horas, a la tarifa de {price} IVA incluido ({km} km incluidos). ¿Podrían ponerse en contacto conmigo para confirmar? Atentamente,",
@@ -3146,6 +3146,8 @@
     "summary": "{vehicle} con chófer, solo ida",
     "distance": "{km} km por carretera",
     "minimum": "Precio mínimo por trayecto aplicado",
+    "included": "Incluido: chófer, seguro, botellas de agua, cables y cargadores",
+    "extras": "No incluido: peajes y compras realizadas a petición suya",
     "notes": "Precio calculado según la ruta por carretera más rápida, para un trayecto de ida en Francia sin paradas. Para un viaje al extranjero o con paradas, pídanos un presupuesto.",
     "hourly_question": "¿Necesita a su chófer durante varias horas?",
     "hourly_link": "Ver el chófer por horas"

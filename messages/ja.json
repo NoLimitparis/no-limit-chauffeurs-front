@@ -283,7 +283,7 @@
   },
   "ContactPage": {
     "prefill_title": "料金：",
-    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price}（税込）",
+    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price}（税込） · 有料道路料金別",
     "prefill_trip_message": "こんにちは。ドライバー付きの移動を予約したいです。出発地：{from}。到着地：{to}（{km}km）。{vehicle}、料金{price}（税込）。確認のためご連絡いただけますか。よろしくお願いいたします。",
     "prefill_hourly": "{city}の時間制ハイヤー・{vehicle}・{hours}時間・{price}（税込）・{km}km込み",
     "prefill_message": "こんにちは。{city}で時間制ハイヤーを予約したいです：{vehicle}、{hours}時間、料金{price}（税込、{km}km込み）。確認のためご連絡いただけますか。よろしくお願いいたします。",
@@ -3145,6 +3145,8 @@
     "summary": "{vehicle}（ドライバー付き）、片道",
     "distance": "走行距離 {km}km",
     "minimum": "最低料金を適用",
+    "included": "込み：ドライバー、保険、ボトル入りの水、ケーブル、充電器",
+    "extras": "別途：有料道路料金、ご依頼によるお買い物の代金",
     "notes": "最速の道路ルートに基づく、フランス国内・途中停車なしの片道料金です。国外への移動や立ち寄りがある場合は、お見積もりをご依頼ください。",
     "hourly_question": "数時間ドライバーが必要ですか？",
     "hourly_link": "時間制ハイヤーを見る"

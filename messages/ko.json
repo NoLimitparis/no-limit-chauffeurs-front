@@ -282,7 +282,7 @@
   },
   "ContactPage": {
     "prefill_title": "고객님의 요금:",
-    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} 부가세 포함",
+    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} 부가세 포함 · 통행료 별도",
     "prefill_trip_message": "안녕하세요. 기사 포함 차량 이동을 예약하고 싶습니다. 출발지: {from}. 도착지: {to} ({km}km). {vehicle}, 요금 {price}(부가세 포함). 확인을 위해 연락 부탁드립니다. 감사합니다.",
     "prefill_hourly": "{city} 시간제 대절 · {vehicle} · {hours}시간 · {price} 부가세 포함 · {km}km 포함",
     "prefill_message": "안녕하세요. {city}에서 시간제 차량 대절을 예약하고 싶습니다: {vehicle}, {hours}시간, 요금 {price}(부가세 포함, {km}km 포함). 확인을 위해 연락 부탁드립니다. 감사합니다.",
@@ -3146,6 +3146,8 @@
     "summary": "{vehicle} 기사 포함, 편도",
     "distance": "도로 거리 {km}km",
     "minimum": "최소 요금 적용",
+    "included": "포함: 기사, 보험, 생수, 케이블 및 충전기",
+    "extras": "별도: 통행료 및 고객 요청에 따른 구매 비용",
     "notes": "가장 빠른 도로 경로 기준이며, 프랑스 내 경유지 없는 편도 요금입니다. 해외 이동이나 경유지가 있는 경우 견적을 요청해 주세요.",
     "hourly_question": "기사가 여러 시간 필요하신가요?",
     "hourly_link": "시간제 차량 대절 보기"

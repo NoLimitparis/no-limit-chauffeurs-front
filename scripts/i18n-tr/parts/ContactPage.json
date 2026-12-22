@@ -1,6 +1,6 @@
 {
   "prefill_title": "Fiyatınız:",
-  "prefill_trip": "{from} → {to} · {vehicle} · {km} km · KDV dahil {price}",
+  "prefill_trip": "{from} → {to} · {vehicle} · {km} km · KDV dahil {price} · otoyol geçiş ücretleri hariç",
   "prefill_trip_message": "Merhaba, şoförlü bir yolculuk ayırtmak istiyorum. Kalkış: {from}. Varış: {to} ({km} km). {vehicle}, KDV dahil {price} fiyatla. Onaylamak için benimle iletişime geçebilir misiniz? Saygılarımla,",
   "prefill_hourly": "{city} için saatlik şoför · {vehicle} · {hours} saat · KDV dahil {price} · {km} km dahil",
   "prefill_message": "Merhaba, {city} için saatlik şoför ayırtmak istiyorum: {vehicle}, {hours} saat, KDV dahil {price} fiyatla ({km} km dahil). Onaylamak için benimle iletişime geçebilir misiniz? Saygılarımla,",

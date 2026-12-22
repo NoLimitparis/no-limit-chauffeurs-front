@@ -131,6 +131,8 @@ export default function TripCalculator() {
                 <li>{t("distance", { km: quote.km })}</li>
                 {vehicle.isMinimum && <li>{t("minimum")}</li>}
                 <li>{th("vat", { rate: label(td, "vat", quote.vat) })}</li>
+                <li>{t("included")}</li>
+                <li className={styles.extras}>{t("extras")}</li>
                 {quote.seasons.map((season) => (
                   <li key={season}>
                     {tp("high_season")} {label(td, "season", season)}

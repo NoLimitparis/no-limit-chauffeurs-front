@@ -282,7 +282,7 @@
   },
   "ContactPage": {
     "prefill_title": "Votre tarif :",
-    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} TVA incluse",
+    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} TVA incluse · péages en supplément",
     "prefill_trip_message": "Bonjour, je souhaite réserver un trajet avec chauffeur de {from} à {to} ({km} km) : {vehicle}, au tarif de {price} TVA incluse. Merci de me recontacter pour confirmer. Cordialement,",
     "prefill_hourly": "Chauffeur à l’heure à {city} · {vehicle} · {hours} h · {price} TVA incluse · {km} km inclus",
     "prefill_message": "Bonjour, je souhaite réserver un chauffeur à l’heure à {city} : {vehicle}, pendant {hours} heures, au tarif de {price} TVA incluse ({km} km inclus). Merci de me recontacter pour confirmer. Cordialement,",
@@ -3138,6 +3138,8 @@
     "summary": "{vehicle} avec chauffeur, aller simple",
     "distance": "{km} km par la route",
     "minimum": "Prix minimum d’une course appliqué",
+    "included": "Inclus : chauffeur, assurance, bouteilles d’eau, câbles et chargeurs",
+    "extras": "En supplément : péages et achats faits à votre demande",
     "notes": "Prix calculé sur l’itinéraire routier le plus rapide, pour un aller simple en France sans arrêt. Pour un trajet vers l’étranger ou avec des étapes, demandez-nous un devis.",
     "hourly_question": "Besoin de votre chauffeur pendant plusieurs heures ?",
     "hourly_link": "Voir la mise à disposition"

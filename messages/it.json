@@ -282,7 +282,7 @@
   },
   "ContactPage": {
     "prefill_title": "La vostra tariffa:",
-    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} IVA inclusa",
+    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} IVA inclusa · pedaggi esclusi",
     "prefill_trip_message": "Buongiorno, vorrei prenotare un tragitto con autista. Partenza: {from}. Arrivo: {to} ({km} km). {vehicle}, alla tariffa di {price} IVA inclusa. Potete ricontattarmi per la conferma? Cordiali saluti,",
     "prefill_hourly": "Autista a disposizione a {city} · {vehicle} · {hours} h · {price} IVA inclusa · {km} km inclusi",
     "prefill_message": "Buongiorno, vorrei prenotare un autista a disposizione a {city}: {vehicle}, per {hours} ore, alla tariffa di {price} IVA inclusa ({km} km inclusi). Potete ricontattarmi per la conferma? Cordiali saluti,",
@@ -3145,6 +3145,8 @@
     "summary": "{vehicle} con autista, sola andata",
     "distance": "{km} km su strada",
     "minimum": "Prezzo minimo della corsa applicato",
+    "included": "Inclusi: autista, assicurazione, bottiglie d’acqua, cavi e caricabatterie",
+    "extras": "Esclusi: pedaggi e acquisti fatti su vostra richiesta",
     "notes": "Prezzo calcolato sul percorso stradale più veloce, per una sola andata in Francia senza soste. Per un viaggio all’estero o con tappe, chiedeteci un preventivo.",
     "hourly_question": "Vi serve l’autista per più ore?",
     "hourly_link": "Scoprite l’autista a disposizione"

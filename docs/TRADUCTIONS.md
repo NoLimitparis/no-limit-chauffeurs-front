@@ -229,7 +229,7 @@ Comme les CGV : sur chaque circuit et sur la page des tours, la partie d’une l
 
 ## Calculateur de prix d’un trajet (22/12/2026)
 - Composant `src/app/components/pricing/TripCalculator.jsx`, sous la flotte des pages « VTC de luxe » et « Chauffeur privé ». Pas de calculateur pour les mariages : sur devis (Yann, 22/12).
-- Calculs dans `src/app/lib/pricing/trip.js` : prix = kilomètres × tarif au km (`TRIP_KILOMETRE_RATES`), jamais moins que le prix de transfert de la grille (`rates.js`) pour la ville proche du départ ou de l’arrivée (Paris ailleurs).
+- Calculs dans `src/app/lib/pricing/trip.js` : prix = kilomètres × tarif au km (`TRIP_KILOMETRE_RATES`), jamais moins que le prix de transfert de la grille (`rates.js`) pour la ville proche du départ ou de l’arrivée (Paris ailleurs). Écrit sous le prix (Yann, 22/12) : chauffeur, assurance, eau, câbles et chargeurs inclus ; péages et achats demandés par le client refacturés en plus.
 - Adresses et distances : service public gratuit de l’IGN (Géoplateforme, sans clé, France seulement), appelé par notre serveur (`src/app/api/trip/`). S’il ne répond pas, le bloc propose un devis.
 - « Réserver à ce tarif » → `/contact?service=trip` : les adresses passent par la mémoire du navigateur, jamais par l’adresse de la page.
 - Nouvelle langue : traduire `TripCalculator`, `ContactPage.prefill_trip` et `ContactPage.prefill_trip_message`. Vérification : `node --test tests/trip-calculator.test.mjs`.

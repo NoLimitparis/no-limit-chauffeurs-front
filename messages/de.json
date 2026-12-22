@@ -282,7 +282,7 @@
   },
   "ContactPage": {
     "prefill_title": "Ihr Preis:",
-    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} inkl. MwSt.",
+    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} inkl. MwSt. · zzgl. Maut",
     "prefill_trip_message": "Guten Tag, ich möchte eine Fahrt mit Chauffeur buchen. Start: {from}. Ziel: {to} ({km} km). {vehicle}, zum Preis von {price} inkl. MwSt. Bitte kontaktieren Sie mich zur Bestätigung. Mit freundlichen Grüßen",
     "prefill_hourly": "Chauffeur stundenweise in {city} · {vehicle} · {hours} Std. · {price} inkl. MwSt. · {km} km inklusive",
     "prefill_message": "Guten Tag, ich möchte einen Chauffeur stundenweise in {city} buchen: {vehicle}, für {hours} Stunden, zum Preis von {price} inkl. MwSt. ({km} km inklusive). Bitte kontaktieren Sie mich zur Bestätigung. Mit freundlichen Grüßen",
@@ -3146,6 +3146,8 @@
     "summary": "{vehicle} mit Chauffeur, einfache Fahrt",
     "distance": "{km} km Fahrstrecke",
     "minimum": "Mindestpreis pro Fahrt berechnet",
+    "included": "Inklusive: Chauffeur, Versicherung, Wasser, Kabel und Ladegeräte",
+    "extras": "Nicht inklusive: Maut und Einkäufe auf Ihren Wunsch",
     "notes": "Preis auf Basis der schnellsten Route, für eine einfache Fahrt in Frankreich ohne Zwischenstopp. Für Fahrten ins Ausland oder mit Zwischenstopps fragen Sie bitte ein Angebot an.",
     "hourly_question": "Sie brauchen Ihren Chauffeur mehrere Stunden?",
     "hourly_link": "Chauffeur stundenweise ansehen"

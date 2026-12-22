@@ -1,6 +1,6 @@
 {
  "prefill_title": "Ваша цена:",
- "prefill_trip": "{from} → {to} · {vehicle} · {km} км · {price} с НДС",
+ "prefill_trip": "{from} → {to} · {vehicle} · {km} км · {price} с НДС · платные дороги отдельно",
  "prefill_trip_message": "Здравствуйте! Я хотел(а) бы заказать поездку с водителем. Откуда: {from}. Куда: {to} ({km} км). {vehicle}, по цене {price} с НДС. Пожалуйста, свяжитесь со мной для подтверждения. С уважением,",
  "prefill_hourly": "Водитель на час ⟦v:city⟧ · {vehicle} · {hours} ч · {price} с НДС · {km} км включено",
  "metadata": {

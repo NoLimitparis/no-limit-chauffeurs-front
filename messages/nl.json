@@ -282,7 +282,7 @@
   },
   "ContactPage": {
     "prefill_title": "Uw prijs:",
-    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} incl. btw",
+    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} incl. btw · exclusief tol",
     "prefill_trip_message": "Goedendag, ik wil graag een rit met chauffeur boeken. Van: {from}. Naar: {to} ({km} km). {vehicle}, tegen de prijs van {price} incl. btw. Wilt u contact met mij opnemen om te bevestigen? Met vriendelijke groet,",
     "prefill_hourly": "Chauffeur per uur in {city} · {vehicle} · {hours} uur · {price} incl. btw · {km} km inbegrepen",
     "prefill_message": "Goedendag, ik wil graag een chauffeur per uur in {city} boeken: {vehicle}, voor {hours} uur, tegen de prijs van {price} incl. btw ({km} km inbegrepen). Wilt u contact met mij opnemen om te bevestigen? Met vriendelijke groet,",
@@ -3146,6 +3146,8 @@
     "summary": "{vehicle} met chauffeur, enkele rit",
     "distance": "{km} km over de weg",
     "minimum": "Minimumprijs per rit toegepast",
+    "included": "Inbegrepen: chauffeur, verzekering, flesjes water, kabels en opladers",
+    "extras": "Niet inbegrepen: tol en aankopen op uw verzoek",
     "notes": "Prijs op basis van de snelste route, voor een enkele rit in Frankrijk zonder tussenstops. Voor ritten naar het buitenland of met tussenstops kunt u een offerte aanvragen.",
     "hourly_question": "Heeft u uw chauffeur meerdere uren nodig?",
     "hourly_link": "Bekijk de chauffeur per uur"

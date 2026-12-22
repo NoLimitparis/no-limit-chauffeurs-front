@@ -282,7 +282,7 @@
   },
   "ContactPage": {
     "prefill_title": "Your price:",
-    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} VAT included",
+    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} VAT included · tolls not included",
     "prefill_trip_message": "Namaste, I would like to book a chauffeured trip from {from} to {to} ({km} km): {vehicle}, at the price of {price} VAT included. Could you please contact me to confirm? Dhanyavaad,",
     "prefill_hourly": "Hourly chauffeur in {city} · {vehicle} · {hours} h · {price} VAT included · {km} km included",
     "prefill_message": "Namaste, I would like to book an hourly chauffeur in {city}: {vehicle}, for {hours} hours, at the price of {price} VAT included ({km} km included). Could you please contact me to confirm? Dhanyavaad,",
@@ -3141,6 +3141,8 @@
     "summary": "{vehicle} with chauffeur, one way",
     "distance": "{km} km by road",
     "minimum": "Minimum fare applied",
+    "included": "Included: chauffeur, insurance, bottled water, cables and chargers",
+    "extras": "Not included: tolls and purchases made at your request",
     "notes": "Price based on the fastest road route, for a one-way trip in France without stops. For a trip abroad or with stops, ask us for a quote.",
     "hourly_question": "Need your chauffeur for several hours?",
     "hourly_link": "See our hourly service"

@@ -38,6 +38,7 @@
 .suggestions .empty { cursor: default; color: #cfcfcf; background: none; }
 
 .trip { font-size: 14px; line-height: 1.5; color: #cfcfcf; overflow-wrap: anywhere; }
+li.extras.extras::before { content: "+"; }
 .waiting { margin: 6px 0 0; font-size: 16px; line-height: 1.6; color: #e6e6e6; }
 
 .hourly { margin: 18px 0 0; font-size: 15px; line-height: 1.6; }

@@ -282,7 +282,7 @@
   },
   "ContactPage": {
     "prefill_title": "Seu preço:",
-    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} IVA incluído",
+    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} IVA incluído · pedágios não incluídos",
     "prefill_trip_message": "Olá, gostaria de reservar um trajeto com motorista. Partida: {from}. Chegada: {to} ({km} km). {vehicle}, pelo preço de {price} com IVA incluído. Vocês poderiam entrar em contato comigo para confirmar? Atenciosamente,",
     "prefill_hourly": "Motorista à disposição em {city} · {vehicle} · {hours} h · {price} IVA incluído · {km} km incluídos",
     "prefill_message": "Olá, gostaria de reservar um motorista à disposição em {city}: {vehicle}, por {hours} horas, pelo preço de {price} com IVA incluído ({km} km incluídos). Vocês poderiam entrar em contato comigo para confirmar? Atenciosamente,",
@@ -3146,6 +3146,8 @@
     "summary": "{vehicle} com motorista, só ida",
     "distance": "{km} km por estrada",
     "minimum": "Preço mínimo por trajeto aplicado",
+    "included": "Incluído: motorista, seguro, garrafas de água, cabos e carregadores",
+    "extras": "Não incluído: pedágios e compras feitas a seu pedido",
     "notes": "Preço calculado pela rota mais rápida, para um trajeto só de ida na França, sem paradas. Para viagens ao exterior ou com paradas, peça um orçamento.",
     "hourly_question": "Precisa do motorista por várias horas?",
     "hourly_link": "Ver o motorista à disposição"
