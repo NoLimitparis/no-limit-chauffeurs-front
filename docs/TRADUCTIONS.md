@@ -227,6 +227,12 @@ Comme les CGV : sur chaque circuit et sur la page des tours, la partie d’une l
 - Bouton « Réserver à ce tarif » → `/contact?service=hourly&city=Paris&vehicle=e-class&hours=10` : le formulaire se pré-remplit (service, véhicule, récapitulatif), le prix est recalculé depuis la grille.
 - Nouvelle langue : traduire l’espace de messages `HourlyCalculator` et les clés `ContactPage.prefill_title`, `ContactPage.prefill_hourly` (récapitulatif) et `ContactPage.prefill_message` (message poli « Bonjour, je souhaite réserver… », demandé par Yann le 20/12).
 
+## Calculateur de transfert aéroport (Charles de Gaulle, Orly, Le Bourget, 22/12/2026)
+- Composant `src/app/components/pricing/TransferCalculator.jsx` (même style que le calculateur à l’heure), calculs dans `src/app/lib/pricing/transfer.js` : prix = transfert aéroport de la grille (`rates.js`), identique dans les deux sens. Aucun prix écrit à la main.
+- Placé sous la flotte des trois pages aéroport de Paris. Autre aéroport = une ligne dans `TRANSFER_AIRPORTS` (seulement si le transfert de référence de la ville le couvre) + le composant dans sa page + son nom dans `PricingData.names`.
+- Bouton « Réserver à ce tarif » → `/contact?service=transfer&airport=orly&direction=from&vehicle=e-class` : service, véhicule, aéroport et message poli pré-remplis.
+- Nouvelle langue : traduire l’espace `TransferCalculator`, les clés `ContactPage.prefill_transfer`, `prefill_transfer_message`, `prefill_airport` et les trois noms d’aéroport dans `PricingData.names`. La note sous le calculateur est `PricingPage.waiting_notes`.
+
 ## Grille tarifaire (PDF) d'une nouvelle langue
 
 La page tarifs et les pages véhicules proposent la grille complète (4 pages) et la grille Alpes hiver (1 page).

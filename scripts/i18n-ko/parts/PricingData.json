@@ -31,7 +31,10 @@
   "v-class": "V클래스",
   "s-class": "S클래스",
   "range-rover": "레인지로버",
-  "maybach": "마이바흐"
+  "maybach": "마이바흐",
+  "charles-de-gaulle": "샤를 드 골",
+  "orly": "오를리",
+  "le-bourget": "르 부르제"
  },
  "routes": {
   "airport-ibiza-town": "공항 ↔ 이비자 타운",

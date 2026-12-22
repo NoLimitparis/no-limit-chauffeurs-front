@@ -9,7 +9,7 @@
   text-align: center;
 }
 .calculator h2 { font-size: 44px; font-weight: 400; margin: 0 0 16px; }
-.lead { max-width: 760px; font-size: 17px; line-height: 1.6; color: #e6e6e6; margin: 0 0 40px; }
+.calculator .lead { max-width: 760px; font-size: 17px; line-height: 1.6; color: #e6e6e6; margin: 0 0 40px; }
 
 .panel {
   width: 100%;
@@ -40,6 +40,7 @@
 }
 
 .vehicles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.directions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .vehicle {
   font: inherit;
   cursor: pointer;
@@ -61,7 +62,7 @@
 .vehicleName { font-size: 15px; font-weight: 500; overflow-wrap: anywhere; }
 .vehicleRate { font-size: 13px; color: #cfcfcf; }
 .selected .vehicleRate { color: #ffc151; }
-.details { margin: 12px 0 0; font-size: 13px; color: #9a9a9a; }
+.calculator .details { margin: 12px 0 0; font-size: 13px; color: #9a9a9a; }
 
 .stepper { display: flex; align-items: center; gap: 18px; }
 .stepper button {
@@ -98,7 +99,8 @@
 .summary { font-size: 16px; color: #fff; }
 .facts { list-style: none; margin: 10px 0 8px; padding: 14px 0 0; border-top: 1px solid #ffffff26; display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #e6e6e6; }
 .facts li::before { content: "✓"; color: #ffc151; margin-right: 10px; }
-.cta {
+/* ".calculator" in front: the airport pages style their own links and paragraphs. */
+.calculator .cta {
   margin-top: auto;
   display: block;
   text-align: center;
@@ -113,7 +115,7 @@
 }
 .cta:hover { background: #fff; }
 
-.notes { max-width: 1000px; margin: 26px 0 0; font-size: 13px; line-height: 1.6; color: #9a9a9a; }
+.calculator .notes { max-width: 1000px; margin: 26px 0 0; font-size: 13px; line-height: 1.6; color: #9a9a9a; }
 
 @media screen and (max-width: 900px) {
   .panel { grid-template-columns: 1fr; }

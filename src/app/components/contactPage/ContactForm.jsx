@@ -15,6 +15,7 @@ import { Link } from "@/i18n/nvavigation";
 import cgv from "@/app/lib/legal/cgv-version.json";
 import { cgvDownloads } from "@/app/lib/legal/cgvDownloads";
 import { hourlyQuote, matchBookingVehicle } from "@/app/lib/pricing/hourly";
+import { transferQuote, transferRoute } from "@/app/lib/pricing/transfer";
 import { label, euroFor } from "@/app/lib/i18n/label";
 import { tourPrices } from "@/app/lib/pricing/tours";
 import { wineTours } from "@/app/lib/tours/destinations";
@@ -63,6 +64,7 @@ export default function ContactForm({ vehicles }) {
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     if (params.get("service") === "tour") return prefillTour(params);
+    if (params.get("service") === "transfer") return prefillTransfer(params);
     if (params.get("service") !== "hourly") return;
     const quote = hourlyQuote(params.get("city"), params.get("vehicle"), params.get("hours"));
     if (!quote) return;
@@ -102,6 +104,32 @@ export default function ContactForm({ vehicles }) {
     setVehicleType(matchBookingVehicle(vehicles, choice.vehicle.id));
     setDetails(t("prefill_tour_message", values));
     setQuoteSummary(t("prefill_tour", values));
+  }
+
+  // Coming from the calculator of an airport page (?service=transfer&airport=orly&direction=from&vehicle=e-class):
+  // the price is read again from the price grid and the airport goes in the pickup or destination field.
+  function prefillTransfer(params) {
+    const quote = transferQuote(params.get("airport"), params.get("vehicle"), params.get("direction"));
+    if (!quote) return;
+    const { direction } = quote;
+    const { id } = quote.airport;
+    const airport = label(td, "names", quote.airport.name);
+    const city = label(td, "names", quote.airport.city);
+    const values = {
+      id,
+      airport,
+      city,
+      direction,
+      route: transferRoute(direction, airport, city),
+      vehicle: label(td, "names", quote.vehicle.name),
+      price: euroFor(locale)(quote.price),
+    };
+    const setAirportField = direction === "to" ? setDestination : setPickupLocation;
+    setAirportField(t("prefill_airport", { id, airport }));
+    setServiceType("Airport transfer");
+    setVehicleType(matchBookingVehicle(vehicles, quote.vehicle.id));
+    setDetails(t("prefill_transfer_message", values));
+    setQuoteSummary(t("prefill_transfer", values));
   }
 
   const handleSubmit = async (e) => {

@@ -4,6 +4,9 @@
  "prefill_message": "こんにちは。{city}で時間制ハイヤーを予約したいです：{vehicle}、{hours}時間、料金{price}（税込、{km}km込み）。確認のためご連絡いただけますか。よろしくお願いいたします。",
  "prefill_tour": "{kind, select, wine {ワインツアー} other {貸切ツアー}}「{tour}」・{vehicle}・{departure}発・{price}（税込）",
  "prefill_tour_message": "こんにちは。{departure}発の{kind, select, wine {貸切ワインツアー} other {貸切ツアー}}「{tour}」を予約したいです：{vehicle}、料金{price}（税込）。確認のためご連絡いただけますか。よろしくお願いいたします。",
+ "prefill_transfer": "空港送迎・{route}・{vehicle}・{price}（税込）",
+ "prefill_transfer_message": "こんにちは。{direction, select, to {{city}から{airport}空港まで} other {{airport}空港から{city}まで}}の送迎を予約したいです：{vehicle}、料金{price}（税込）。確認のためご連絡いただけますか。よろしくお願いいたします。",
+ "prefill_airport": "{airport}空港",
  "metadata": {
   "title": "No Limit Chauffeur｜お見積もり依頼",
   "description": "お客様に合わせたお見積もりをご依頼ください"
