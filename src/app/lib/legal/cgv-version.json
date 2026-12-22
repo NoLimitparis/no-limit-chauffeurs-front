@@ -1,51 +1,51 @@
 {
-  "version": "V3-2026-12-22-r1",
+  "version": "V3-2026-12-22-r2",
   "effectiveDate": "2026-12-22",
   "language": "en",
-  "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r1-en.pdf",
-  "sha256": "551914e0d5c3312c7e049ea271361ab8e6f889173366143b1f23438dc900b79a",
-  "originalFilename": "no-limit-chauffeur-cgv-v3-2026-12-22-r1-fr.pdf",
-  "originalSha256": "a776f1d6ad4dd8565211f9c5bf7167bdaeb52d75317bd01c37e5f1268d3a2f15",
+  "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r2-en.pdf",
+  "sha256": "e783d6a0d6a0989622322ef9490312c3625c756d2c7b80129b18d4ceecec8701",
+  "originalFilename": "no-limit-chauffeur-cgv-v3-2026-12-22-r2-fr.pdf",
+  "originalSha256": "3574247c76605d5474542e591849f40a1a614fb0c2f53d3a7de5009d6fc4abda",
   "translations": {
     "it": {
-      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r1-it.pdf",
-      "sha256": "d2596c699b32d74ac63005f491dc0d294b3e5c385dc8bf13b4f756e739db6fe4"
+      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r2-it.pdf",
+      "sha256": "7b173ff1a75a3792b601d7aa0ed8541bc23e156f8659eac1cd3fa451f6efe503"
     },
     "es": {
-      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r1-es.pdf",
-      "sha256": "0082489e0113c2a8b6350887d98189dd49a2ef51e78dbfd08fbce3a6ce285a93"
+      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r2-es.pdf",
+      "sha256": "c1849e9842bdc8bc87804f09204816a7731a33b138d07f0efa99ca1a70370876"
     },
     "pt": {
-      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r1-pt.pdf",
-      "sha256": "ebb68694355c875f06fe7b1ac0c2b9d17d8955b5682630279cae7028fe9daddc"
+      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r2-pt.pdf",
+      "sha256": "bba067711fbf841d3b47b84bf0e4eeced852b877b402321b04b235b7e0823895"
     },
     "de": {
-      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r1-de.pdf",
-      "sha256": "d73cad63e4db101a0840b13bdffd73d296d91b3efd1d191f8cc4a2ccb48723e5"
+      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r2-de.pdf",
+      "sha256": "78e1b943b5905806d9ff7a8327df1921999b22610892cc9dcde7bffd65fb9f3d"
     },
     "nl": {
-      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r1-nl.pdf",
-      "sha256": "45a16b252115eab29b9b9f752da1b5103dc91fe0f4d8b5706a1c0af3a01b6324"
+      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r2-nl.pdf",
+      "sha256": "ede3b5c0f26032e16df0a5414f0ae876f9d5662c44842e46618dfa111222e4aa"
     },
     "ru": {
-      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r1-ru.pdf",
-      "sha256": "c5d093894274ad175bba00b50755e790dff03671f69bf21f619ad6fa659e551a"
+      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r2-ru.pdf",
+      "sha256": "7ac4241e95454d9b14824631f9c315296be83798b962488fe2866aaa2bbc5469"
     },
     "zh": {
-      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r1-zh.pdf",
-      "sha256": "4a1d974b1b9fbf98df4caf3680df2a336681c5277ef6d7a7550a112092c509b1"
+      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r2-zh.pdf",
+      "sha256": "fca9cb6e4f848261c4d9db53de66954c906750d1bfbc1f32bc6e980b93f01f8a"
     },
     "ko": {
-      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r1-ko.pdf",
-      "sha256": "3c3bf212f9d78a7639fdd5be8f1dd40995f514b87c193bcb77500a153164daf1"
+      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r2-ko.pdf",
+      "sha256": "c3970c00b72b1dcc7d90b6da73487429293c562554c4e66891f79d4a19362985"
     },
     "ja": {
-      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r1-ja.pdf",
-      "sha256": "cdda33f56975ee626562af57510310369254a9e0e781fc3e37d5e40ae35a8ba0"
+      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r2-ja.pdf",
+      "sha256": "fac16190bda52a82750ff502830f24f763167bbdbb067eb492449cb0721bd30a"
     },
     "tr": {
-      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r1-tr.pdf",
-      "sha256": "e2d252ad4e845b2b0185bb9541aad7ff4f2c1caf36a577f6a5f317793d9d03b7"
+      "filename": "no-limit-chauffeur-cgv-v3-2026-12-22-r2-tr.pdf",
+      "sha256": "2b7ddd97f229e1d37353647cdc429e72f7834d542960053b4e92174ba5c9e7a0"
     }
   }
 }

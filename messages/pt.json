@@ -3172,12 +3172,13 @@
     "waiting": "60 minutos de espera após o pouso estão incluídos",
     "extra": "Espera além dos 60 minutos incluídos",
     "full_hour": "Acima de 15 minutos de excedente, a hora é cobrada por inteiro.",
+    "each_hour": "A mesma regra vale para cada hora de espera adicional: acima de 15 minutos de excedente, a hora seguinte é cobrada por inteiro.",
     "extra_parking": "O estacionamento está incluído no preço da espera.",
     "surcharge": "Acréscimo de 20% à noite (22h–6h), aos domingos e feriados.",
     "liability_title": "Espera e imprevistos no aeroporto",
     "liability": "A No Limit Chauffeur não é responsável por atrasos de voos, problemas técnicos do aeroporto, duração dos controles de polícia e alfândega, entrega de bagagens nem qualquer outro imprevisto no aeroporto. Seu motorista está no local: após os 60 minutos incluídos a partir do pouso real e os 15 minutos de tolerância, a espera é cobrada, seja qual for a causa.",
-    "no_show_title": "Voo não embarcado (no-show)",
-    "no_show": "Se você não embarcou no voo, não nos avisou e o motorista está no local, o transfer é considerado no-show e é cobrado a 100%.",
+    "no_show_title": "Voo perdido ou não embarcado (no-show)",
+    "no_show": "Se você perdeu o voo ou não embarcou, por qualquer motivo que não dependa de nós, avise-nos por escrito (e-mail ou WhatsApp). 48 horas ou mais antes da busca, o reembolso é integral. Entre 48 e 24 horas antes, 50% do preço é devido. Menos de 24 horas antes, ou sem mensagem, o transfer é um no-show e é cobrado a 100%.",
     "download": "Baixar as condições do transfer (PDF)"
   },
   "HourlyCalculator": {

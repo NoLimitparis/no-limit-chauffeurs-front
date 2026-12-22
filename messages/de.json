@@ -3172,12 +3172,13 @@
     "waiting": "60 Minuten Wartezeit nach der Landung sind inklusive",
     "extra": "Wartezeit nach den 60 inklusiven Minuten",
     "full_hour": "Ab mehr als 15 Minuten Überschreitung wird die volle Stunde berechnet.",
+    "each_hour": "Dieselbe Regel gilt für jede weitere Wartestunde: Ab mehr als 15 Minuten Überschreitung wird die nächste Stunde voll berechnet.",
     "extra_parking": "Das Parken ist im Wartezeitpreis enthalten.",
     "surcharge": "Nachts (22–6 Uhr), sonntags und an Feiertagen gilt ein Zuschlag von 20 %.",
     "liability_title": "Wartezeit und Zwischenfälle am Flughafen",
     "liability": "No Limit Chauffeur haftet nicht für Flugverspätungen, technische Probleme am Flughafen, die Dauer von Polizei- und Zollkontrollen, die Gepäckausgabe oder sonstige Zwischenfälle am Flughafen. Ihr Chauffeur ist vor Ort: Nach den 60 inklusiven Minuten ab der tatsächlichen Landung und den 15 Minuten Kulanz wird die Wartezeit berechnet, unabhängig von der Ursache.",
-    "no_show_title": "Flug nicht angetreten (No-Show)",
-    "no_show": "Wenn Sie Ihren Flug nicht angetreten und uns nicht informiert haben und der Chauffeur vor Ort ist, gilt der Transfer als No-Show und wird zu 100 % berechnet.",
+    "no_show_title": "Flug verpasst oder nicht angetreten (No-Show)",
+    "no_show": "Wenn Sie Ihren Flug verpasst oder nicht angetreten haben, aus einem Grund, der nicht bei uns liegt, informieren Sie uns bitte schriftlich (E-Mail oder WhatsApp). 48 Stunden oder mehr vor der Abholung erhalten Sie den vollen Preis zurück. Zwischen 48 und 24 Stunden vorher sind 50 % des Preises fällig. Weniger als 24 Stunden vorher oder ohne Mitteilung gilt der Transfer als No-Show und wird zu 100 % berechnet.",
     "download": "Transferbedingungen herunterladen (PDF)"
   },
   "HourlyCalculator": {

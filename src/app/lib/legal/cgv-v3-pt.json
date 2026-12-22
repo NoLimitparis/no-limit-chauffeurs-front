@@ -2,8 +2,8 @@
   "title": "Condições gerais de venda",
   "version": "V3",
   "effectiveDate": "2026-12-22",
-  "revision": "r1",
-  "versionLabel": "Versão 3 · 9 de dezembro de 2026 · atualizada em 22 de dezembro de 2026 · r1",
+  "revision": "r2",
+  "versionLabel": "Versão 3 · 9 de dezembro de 2026 · atualizada em 22 de dezembro de 2026 · r2",
   "sections": [
     {
       "title": "Artigo 1 – Identificação do prestador",
@@ -130,14 +130,22 @@
             ]
           ]
         },
-        "Além disso, cada hora de espera adicional é cobrada a € 60, impostos incluídos, nas categorias Sedã e Van (Classe E, Classe V) e a € 90, impostos incluídos, na categoria Prestige (Classe S, Range Rover, Maybach). O Cliente tem uma tolerância de 15 minutos, gratuita: acima de 15 minutos de excedente, a hora é cobrada por inteiro. A tarifa de espera inclui o estacionamento.",
+        "Além disso, cada hora de espera adicional é cobrada a € 60, impostos incluídos, nas categorias Sedã e Van (Classe E, Classe V) e a € 90, impostos incluídos, na categoria Prestige (Classe S, Range Rover, Maybach). O Cliente tem uma tolerância de 15 minutos, gratuita: acima de 15 minutos de excedente, a hora é cobrada por inteiro. A mesma regra vale para cada hora de espera adicional: acima de 15 minutos de excedente, a hora seguinte é cobrada por inteiro. A tarifa de espera inclui o estacionamento.",
         "A espera incluída começa no horário real de pouso ou de chegada, ou no horário de busca reservado, se este for mais tarde. A chegada do motorista antes desse horário nunca é cobrada. A duração do trajeto está incluída no preço fixo (artigo 6.1) e não é considerada espera.",
         "6.4. Passageiro não encontrado (no-show). Se o Passageiro não aparecer ao fim da espera incluída, o motorista liga para ele pelo menos duas vezes, escreve pelo WhatsApp e tira uma foto datada da sua presença no ponto de encontro. Sem resposta, ele pode ir embora. A corrida é então devida integralmente (artigo 9.2).",
-        "6.5. Voo cancelado ou desviado. O Cliente avisa a No Limit Chauffeur assim que souber do cancelamento ou do desvio do voo. Se o motorista ainda não tiver saído para o aeroporto, a corrida é remarcada sem custo, conforme a disponibilidade. Se o motorista já tiver saído ou estiver no local, a corrida é devida integralmente, como um no-show (artigo 9.2). Se o Passageiro não embarcou no voo, a No Limit Chauffeur não foi avisada e o motorista está no local, a corrida é devida integralmente, como um no-show.",
+        "6.5. Voo cancelado ou desviado. O Cliente avisa a No Limit Chauffeur assim que souber do cancelamento ou do desvio do voo pela companhia aérea. Se o motorista ainda não tiver saído para o aeroporto, a corrida é remarcada sem custo, conforme a disponibilidade. Se o motorista já tiver saído ou estiver no local, a corrida é devida integralmente, como um no-show (artigo 9.2).",
         "6.6. Estacionamento. O motorista espera no ponto de chegada com uma placa com o nome do Passageiro. No aeroporto, o estacionamento está incluído por 1h30: 30 minutos antes da chegada do voo e 60 minutos depois. Além disso, ele está compreendido na tarifa de espera. Na estação de trem, o estacionamento necessário para a recepção está incluído.",
         "6.7. Ida para um aeroporto ou estação. O Cliente escolhe um horário de busca que lhe permita chegar pelo menos 2 horas antes de um voo europeu e 3 horas antes de um voo internacional. A No Limit Chauffeur não responde por voo ou trem perdido por causa de um horário de saída tardio demais escolhido pelo Cliente, ou de um atraso causado pelo trânsito. Em caso de falha do motorista, sua responsabilidade perante um Cliente profissional fica limitada ao preço da corrida.",
         "6.8. Comprovação dos adicionais. Todo adicional (espera, horas extras, parada, quilômetros) é faturado somente pela No Limit Chauffeur, com base em elementos verificáveis: horário real de pouso do voo, horário de chegada do motorista e horário de busca registrados com data e hora (mensagem de WhatsApp, foto). O detalhamento é enviado ao Cliente em até 48 horas após o serviço. Um adicional não comprovado dessa forma não é devido.",
-        "6.9. Incidentes no aeroporto. A No Limit Chauffeur não é responsável por atrasos de voo, problemas técnicos do aeroporto, duração dos controles de polícia e alfândega, entrega de bagagens nem por qualquer outro incidente no aeroporto. Além da espera incluída e da tolerância (artigo 6.3), a espera é cobrada, seja qual for a causa."
+        "6.9. Incidentes no aeroporto. A No Limit Chauffeur não é responsável por atrasos de voo, problemas técnicos do aeroporto, duração dos controles de polícia e alfândega, entrega de bagagens nem por qualquer outro incidente no aeroporto. Além da espera incluída e da tolerância (artigo 6.3), a espera é cobrada, seja qual for a causa.",
+        "6.10. Voo perdido ou não embarcado. Se o Passageiro perdeu o voo ou não embarcou, por qualquer motivo não imputável à No Limit Chauffeur, o Cliente deve avisar por escrito (e-mail ou WhatsApp). O prazo é contado entre o recebimento dessa mensagem e o horário de busca previsto:",
+        {
+          "list": [
+            "48 horas ou mais antes: reembolso integral;",
+            "entre 48 e 24 horas antes: 50% do preço é devido;",
+            "menos de 24 horas antes, ou sem mensagem: a corrida é um no-show, cobrada a 100%."
+          ]
+        }
       ]
     },
     {
@@ -198,7 +206,7 @@
           ],
           "rows": [
             [
-              "Mais de 48 horas",
+              "48 horas ou mais",
               "Nenhuma",
               "100% dos valores pagos"
             ],
