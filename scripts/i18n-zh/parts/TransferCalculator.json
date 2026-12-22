@@ -4,6 +4,6 @@
   "from_airport": "从机场出发",
   "to_airport": "前往机场",
   "summary": "{vehicle}（含司机），{route}",
-  "extra_waiting": "超时等候：{rate}，每开始 15 分钟计费",
+  "extra_waiting": "额外等候：每小时 {rate}",
   "download": "下载{vehicle}等候价目表（PDF）"
 }

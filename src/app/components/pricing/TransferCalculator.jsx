@@ -31,7 +31,6 @@ export default function TransferCalculator({ airports }) {
   const { id, name, city: cityName } = TRANSFER_AIRPORTS[slug];
   const airport = label(td, "names", name);
   const city = label(td, "names", cityName);
-  const waitingRate = th("per_hour", { rate: euro(vehicle.waitingRate) });
 
   return (
     <section className={`${styles.calculator} ${montserrat.className}`} aria-labelledby="transfer-calculator-title">
@@ -112,7 +111,8 @@ export default function TransferCalculator({ airports }) {
                 <li>{tr("welcome")}</li>
                 <li className={styles.strong}>{tr("parking")}</li>
                 <li>{tr("waiting")}</li>
-                <li className={styles.strong}>{t("extra_waiting", { rate: waitingRate })}</li>
+                <li className={styles.strong}>{t("extra_waiting", { rate: euro(vehicle.waitingRate) })}</li>
+                <li>{tr("full_hour")}</li>
               </>
             )}
             <li>{th("vat", { rate: label(td, "vat", quote.vat) })}</li>

@@ -4,6 +4,6 @@
   "from_airport": "공항에서 출발",
   "to_airport": "공항으로 이동",
   "summary": "전용 기사 포함 {vehicle}, {route}",
-  "extra_waiting": "추가 대기: {rate}, 15분 단위로 청구",
+  "extra_waiting": "추가 대기: 시간당 {rate}",
   "download": "{vehicle} 대기 요금표 다운로드 (PDF)"
 }

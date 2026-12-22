@@ -4,6 +4,6 @@
   "from_airport": "Havalimanından",
   "to_airport": "Havalimanına",
   "summary": "Şoförlü {vehicle}, {route}",
-  "extra_waiting": "Ek bekleme: {rate}, başlayan her 15 dakika için",
+  "extra_waiting": "Ek bekleme saati: saat başı {rate}",
   "download": "{vehicle} bekleme ücretlerini indirin (PDF)"
 }

@@ -4,6 +4,6 @@
   "from_airport": "空港から",
   "to_airport": "空港へ",
   "summary": "{vehicle}（運転手付き）、{route}",
-  "extra_waiting": "追加の待機：{rate}、15分単位",
+  "extra_waiting": "追加の待機：1時間{rate}",
   "download": "{vehicle}の待機料金表をダウンロード（PDF）"
 }

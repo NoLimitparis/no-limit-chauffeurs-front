@@ -219,7 +219,8 @@ export const EXTRA_KILOMETRE_RATES = [2.50, 3.00, 3.50, 5.00, 6.00];
 export const INCLUDED_KM_PER_HOUR = 20;
 
 // Airport transfers: 60 minutes of waiting are included after the actual landing, then waiting is
-// charged per commenced 15 minutes at these hourly rates, VAT included (terms of sale, article 6.3).
+// charged by the full hour at these rates, VAT included, once the overrun exceeds a free 15 minutes
+// (Yann, 22/12/2026; terms of sale, article 6.3).
 export const WAITING_RATES = [60, 60, 90, 90, 90];
 
 // Lowest starting prices across every city, used in the pricing texts

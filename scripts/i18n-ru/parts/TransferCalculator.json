@@ -4,6 +4,6 @@
   "from_airport": "Из аэропорта",
   "to_airport": "В аэропорт",
   "summary": "{vehicle} с водителем, {route}",
-  "extra_waiting": "Дополнительное ожидание: {rate}, за каждые начатые 15 минут",
+  "extra_waiting": "Дополнительный час ожидания: {rate} в час",
   "download": "Скачать тарифы ожидания: {vehicle} (PDF)"
 }
