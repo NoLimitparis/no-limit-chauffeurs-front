@@ -843,7 +843,7 @@
       },
       "CookiesPlaced": {
         "title": "6. Gesetzte Cookies",
-        "paragraph": "Google Analytics (GA4) <br></br> Zweck: Erhebung anonymer Statistiken darüber, wie Besucher unsere Website nutzen <br></br> Art: Statistik-Cookies <br></br> Speicherdauer: bis zu 2 Jahre"
+        "paragraph": "Google Analytics (GA4) <br></br> Zweck: Erhebung anonymer Statistiken darüber, wie Besucher unsere Website nutzen <br></br> Art: Statistik-Cookies <br></br> Speicherdauer: bis zu 2 Jahre <br></br> <br></br> Metricool <br></br> Zweck: Messung der Besuche auf unserer Website und der Ergebnisse unserer Social-Media-Aktivitäten <br></br> Art: Statistik-Cookies"
       },
       "Consent": {
         "title": "7. Einwilligung",
@@ -930,7 +930,7 @@
       "Cookies": {
         "title": "Cookies",
         "title_list": "Beim Surfen können automatisch Cookies installiert werden, um:<br></br>",
-        "li1": "die Besucherzahlen der Website zu messen (Google Analytics)",
+        "li1": "die Besucherzahlen der Website zu messen (Google Analytics, Metricool)",
         "li2": "Ihnen die Navigation zu erleichtern",
         "li3": "die Nutzererfahrung zu verbessern",
         "end": "<br></br><br></br>Bei Ihrem ersten Besuch können Sie Ihre Einwilligung über ein Informationsbanner verwalten. Sie können Ihre Einstellungen auch in Ihrem Browser ändern."

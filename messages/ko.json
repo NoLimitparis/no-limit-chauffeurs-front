@@ -843,7 +843,7 @@
       },
       "CookiesPlaced": {
         "title": "6. 설치되는 쿠키",
-        "paragraph": "Google Analytics (GA4) <br></br> 목적: 방문자의 웹사이트 이용 방식에 관한 익명 통계 수집 <br></br> 종류: 통계 쿠키 <br></br> 보관 기간: 최대 2년"
+        "paragraph": "Google Analytics (GA4) <br></br> 목적: 방문자의 웹사이트 이용 방식에 관한 익명 통계 수집 <br></br> 종류: 통계 쿠키 <br></br> 보관 기간: 최대 2년 <br></br> <br></br> Metricool <br></br> 목적: 웹사이트 방문과 소셜 미디어 활동 성과 측정 <br></br> 종류: 통계 쿠키"
       },
       "Consent": {
         "title": "7. 동의",
@@ -930,7 +930,7 @@
       "Cookies": {
         "title": "쿠키",
         "title_list": "다음 목적을 위해 웹사이트 이용 중 쿠키가 자동으로 설치될 수 있습니다:<br></br>",
-        "li1": "웹사이트 방문자 측정(Google Analytics)",
+        "li1": "웹사이트 방문자 측정(Google Analytics, Metricool)",
         "li2": "편리한 탐색",
         "li3": "사용자 경험 개선",
         "end": "<br></br><br></br>처음 방문하실 때 안내 배너에서 동의 여부를 관리하실 수 있습니다. 브라우저 설정에서도 언제든 변경하실 수 있습니다."

@@ -12,10 +12,14 @@ export default function PopUp() {
   const { isOpenPopUp, setIsOpenPopUp } = usePopUp();
 
   useEffect(() => {
-    if (isOpenPopUp === true) {
-      document.body.style.height = "100svh";
-      document.body.style.overflow = "hidden";
-    }
+    if (!isOpenPopUp) return;
+    // The page behind stays still while the pop-up is open, and scrolls again once it is closed.
+    document.body.style.height = "100svh";
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.height = "";
+      document.body.style.overflow = "";
+    };
   }, [isOpenPopUp]);
 
   return (

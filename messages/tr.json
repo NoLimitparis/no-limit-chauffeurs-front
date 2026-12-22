@@ -844,7 +844,7 @@
       },
       "CookiesPlaced": {
         "title": "6. Yerleştirilen çerezler",
-        "paragraph": "Google Analytics (GA4) <br></br> Amaç: Ziyaretçilerin web sitemizi nasıl kullandığına dair anonim istatistikler toplamak <br></br> Tür: İstatistik çerezleri <br></br> Saklama süresi: En fazla 2 yıl"
+        "paragraph": "Google Analytics (GA4) <br></br> Amaç: Ziyaretçilerin web sitemizi nasıl kullandığına dair anonim istatistikler toplamak <br></br> Tür: İstatistik çerezleri <br></br> Saklama süresi: En fazla 2 yıl <br></br> <br></br> Metricool <br></br> Amaç: Web sitemize yapılan ziyaretleri ve sosyal medya çalışmalarımızın sonuçlarını ölçmek <br></br> Tür: İstatistik çerezleri"
       },
       "Consent": {
         "title": "7. Onay",
@@ -931,7 +931,7 @@
       "Cookies": {
         "title": "Çerezler",
         "title_list": "Gezinmeniz sırasında şu amaçlarla otomatik olarak çerezler yüklenebilir:<br></br>",
-        "li1": "Web sitesi trafiğini ölçmek (Google Analytics)",
+        "li1": "Web sitesi trafiğini ölçmek (Google Analytics, Metricool)",
         "li2": "Gezinmenizi kolaylaştırmak",
         "li3": "Kullanıcı deneyimini iyileştirmek",
         "end": "<br></br><br></br>İlk ziyaretinizde gösterilen bir bilgilendirme bandı, onayınızı yönetmenizi sağlar. Tercihlerinizi tarayıcı ayarlarınızdan da değiştirebilirsiniz."

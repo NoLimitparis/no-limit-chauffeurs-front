@@ -104,7 +104,7 @@
         "description_city": "Discover {cityName} in comfort with our private chauffeur service. Ideal for business trips, daily rides or private occasions.",
         "alt": "Private chauffeur icon showing a driver with a cap and glasses",
         "button_cta": "Private chauffeur service",
-        "button_cta_city": "Private chauffeur city in {city}"
+        "button_cta_city": "Private chauffeur in {city}"
       },
       "LuxuryVtcService": {
         "title": "Limousine service",
@@ -130,7 +130,7 @@
     "AboutUs": {
       "title": "Swagat hai: travel without limits <br></br> with No Limit Chauffeur",
       "paragraph": "Namaste! <link>At No Limit Chauffeur</link>, we offer more than just a ride: we plan your whole yatra in Europe.<br></br><br></br>We believe in <strong>Atithi Devo Bhava</strong>, the guest is god: it shows in the way you are welcomed, driven and cared for, from the first airport pickup to the last drop-off.<br></br><br></br>Whether you are travelling with the full parivaar, on your honeymoon, for a family shaadi or for business, our mission is to turn every journey into a <strong>tailored experience</strong>: a spacious Mercedes for elderly parents and children, room for all the luggage, and no rushing between monuments.<br></br><br></br>Our chauffeurs are <strong>professionals devoted to excellence</strong>. Fluent in English, they know where to find pure veg and Jain-friendly restaurants, the nearest mandir and the best shopping streets.<br></br><br></br>From Paris to the Swiss Alps, Lake Como, London and Barcelona, one chauffeur can follow your family from country to country. Shubh yatra!",
-      "paragraph_city": "<link>At No Limit Chauffeur</link>, we offer more than a transfer we create experiences in {cityName}, {citySlogan}.<br></br><br></br>We believe true {cityAdjective} elegance lies in the details: in the way you’re welcomed, driven, and cared for.<br></br><br></br>Whether you’re visiting {cityName} for {localEvent}, business meetings, or leisure, every journey becomes a tailored experience where comfort, discretion, and punctuality meet.<br></br><br></br>Our chauffeurs are more than drivers they are trained professionals fluent in English, attentive to your needs, and ambassadors of {cityName}’s {cityAmbiance}.<br></br><br></br>From <strong>{iconicPlace}</strong> to hidden streets known only to locals, we ensure your travel reflects the sophistication and serenity of {cityName}.",
+      "paragraph_city": "<link>At No Limit Chauffeur</link>, we offer more than a transfer: we create experiences in {cityName}, {citySlogan}.<br></br><br></br>We believe true {cityAdjective} elegance lies in the details: in the way you’re welcomed, driven, and cared for.<br></br><br></br>Whether you’re visiting {cityName} for {localEvent}, business meetings, or leisure, every journey becomes a tailored experience where comfort, discretion, and punctuality meet.<br></br><br></br>Our chauffeurs are more than drivers, they are trained professionals fluent in English, attentive to your needs, and ambassadors of {cityName}’s {cityAmbiance}.<br></br><br></br>From <strong>{iconicPlace}</strong> to hidden streets known only to locals, we ensure your travel reflects the sophistication and serenity of {cityName}.",
       "paragraph_country": "<link>At No Limit Chauffeur</link>, we offer more than just a ride: we craft experiences across {country}.<br></br><br></br>We believe true <strong>{countryAdjective} luxury lies in the details</strong>: in the way you are welcomed, driven and cared for.<br></br><br></br>Whether you’re travelling in {country} for business or leisure, our mission is to transform every trip into <strong>a tailored experience</strong>, where time, comfort and discretion come together seamlessly.<br></br><br></br>Our chauffeurs are more than drivers, they are trained <strong>professionals devoted to excellence.</strong> Fluent in English and attentive to every request, they deliver a personalised service that reflects the sophistication and spirit of {country}.<br></br><br></br>From its vibrant cities to its scenic landscapes, we ensure your journeys in {country} are as refined and serene as your destination itself."
     },
     "Safety": {
@@ -183,7 +183,7 @@
     "ProfessionnalsCards": {
       "label_button": "Learn more about our services ",
       "title_wedding_planners": "Wedding Planners",
-      "description_wedding_planners": "Offer to your clients an unforgettable experience with elegant chauffeur services designed for weddings and private celebrations, ensuring flawless timing and style.",
+      "description_wedding_planners": "Offer your clients an unforgettable experience with elegant chauffeur services designed for weddings and private celebrations, ensuring flawless timing and style.",
       "description_wedding_planners_city": "Offer your clients an unforgettable experience with elegant chauffeur services crafted for weddings and private celebrations across {cityName}, ensuring flawless timing, comfort, and style.",
       "button_text_wedding_planners": "for wedding planners",
       "title_event_organizers": "Event Organisers",
@@ -192,7 +192,7 @@
       "button_text_event_organizers": "for event organisers",
       "title_travel_agencies": "Travel Agencies",
       "description_travel_agencies": "Enhance your premium travel offerings with personalised transfers, multilingual chauffeurs and high-end vehicles, ensuring comfort and peace of mind for your customers.",
-      "description_travel_agencies_city": "Enhance your premium travel packages in {country} with personalised transfers, multilingual chauffeurs, and luxury vehicles. Offer to your clients the best of {cityAdjective} hospitality and peace of mind.",
+      "description_travel_agencies_city": "Enhance your premium travel packages in {country} with personalised transfers, multilingual chauffeurs, and luxury vehicles. Offer your clients the best of {cityAdjective} hospitality and peace of mind.",
       "button_text_travel_agencies": "for travel agencies",
       "title_conciergeries": "Conciergeries",
       "description_conciergeries": "Trust our team to deliver discreet, flexible chauffeur services that extend the standards of your concierge experience and meet the expectations of your most demanding clients.",
@@ -203,7 +203,7 @@
       "title": "Contact No Limit Chauffeur",
       "description": "Every yatra begins with a conversation. Share your plans with us, by form or on WhatsApp, and we’ll take care of every detail, from pickup to arrival. Namaste!",
       "button_cta": "Request your personalised quote",
-      "title_country": "How to book your chauffeur in {country} ?",
+      "title_country": "How to book your chauffeur in {country}?",
       "description_country": "Namaste! Whether you’re ready to book or simply planning your family trip to {country}, our team is here to help.<br></br><br></br>Fill out the form below with your travel details: dates, number of people, suitcases, any elderly parents or small children. The more we know, the better we can tailor <strong>your {countryAdjective} chauffeur experience.</strong> We’ll get back to you promptly with a personalised quote.<br></br><br></br>For urgent requests, message us directly on WhatsApp, +91 numbers welcome.",
       "title_city": "How to book your chauffeur in {cityName}?",
       "description_city": "Namaste! Whether you’re ready to book or simply planning your family trip to {cityName}, our team is here to help.<br></br><br></br>Fill out the form below with your travel details: dates, number of people, suitcases, any elderly parents or small children. The more we know, the better we can tailor <strong>your {cityAdjective} chauffeur experience.</strong> We’ll get back to you promptly with a personalised quote.<br></br><br></br>For urgent requests, message us directly on WhatsApp, +91 numbers welcome."
@@ -225,7 +225,7 @@
       },
       "subMenu": {
         "social": {
-          "title": "Our social medias",
+          "title": "Our social media",
           "alt_insta": "Instagram logo",
           "alt_fb": "Facebook logo",
           "alt_snap": "SnapChat logo",
@@ -249,8 +249,8 @@
         }
       },
       "Address": {
-        "paris_address": "<strong>No Limit Chauffeur : Paris office</strong><br></br>5 Rue Guy De Maupassant<br></br>Paris, 75016",
-        "riviera_address": "<strong>No Limit Chauffeur : French Riviera office</strong><br></br>Le Forum, 33 boulevard du Général Leclerc, <br></br>06240 Beausoleil"
+        "paris_address": "<strong>No Limit Chauffeur: Paris office</strong><br></br>5 Rue Guy De Maupassant<br></br>Paris, 75016",
+        "riviera_address": "<strong>No Limit Chauffeur: French Riviera office</strong><br></br>Le Forum, 33 boulevard du Général Leclerc, <br></br>06240 Beausoleil"
       }
     }
   },
@@ -411,8 +411,8 @@
       },
       "About": {
         "title": "Travel without limits with No Limit Chauffeur",
-        "paragraph": "At <strong>No Limit Chauffeur</strong>, we offer more than just a ride : we craft experiences.<br></br><br></br>We believe <strong>luxury lies in the details</strong> : in the way you are welcomed, driven and cared for.<br></br><br></br>Whether you’re travelling for business or leisure, our mission is to transform every journey into <strong>a tailored experience</strong>, where time, comfort and discretion come together seamlessly.<br></br><br></br>Our chauffeurs are more than <strong>VTC driver</strong>, they are <strong>professionals devoted to excellence</strong>. Fluent in English and attentive to every request, they deliver a refined, personalised service from start to finish.<br></br><br></br>From Paris to Europe’s most prestigious destinations, we ensure that every mile reflect the same refinement and peace of mind as your destination itself.",
-        "paragraph_city": "At <link>No Limit Chauffeur</link>, we offer more than a transfer we create experiences in {cityName}, {citySlogan}.<br></br><br></br>We believe true {cityAdjective} elegance lies in the details: in the way you’re welcomed, driven, and cared for.<br></br><br></br>Whether you’re visiting {cityName} for {localEvent}, business meetings, or leisure, <strong>every journey becomes a tailored experience</strong> where comfort, discretion, and punctuality meet.<br></br><br></br>Our chauffeurs are more than drivers they are <strong>trained professionals fluent in English</strong>, attentive to your needs, and ambassadors of {cityName}’s {cityAmbiance}.<br></br><br></br>From <strong>{iconicPlace}</strong> to hidden streets known only to locals, we ensure your travel reflects the sophistication and serenity of {cityName}."
+        "paragraph": "At <strong>No Limit Chauffeur</strong>, we offer more than just a ride: we craft experiences.<br></br><br></br>We believe <strong>luxury lies in the details</strong>: in the way you are welcomed, driven and cared for.<br></br><br></br>Whether you’re travelling for business or leisure, our mission is to transform every journey into <strong>a tailored experience</strong>, where time, comfort and discretion come together seamlessly.<br></br><br></br>Our chauffeurs are more than <strong>VTC drivers</strong>, they are <strong>professionals devoted to excellence</strong>. Fluent in English and attentive to every request, they deliver a refined, personalised service from start to finish.<br></br><br></br>From Paris to Europe’s most prestigious destinations, we ensure that every mile reflects the same refinement and peace of mind as your destination itself.",
+        "paragraph_city": "At <link>No Limit Chauffeur</link>, we offer more than a transfer: we create experiences in {cityName}, {citySlogan}.<br></br><br></br>We believe true {cityAdjective} elegance lies in the details: in the way you’re welcomed, driven, and cared for.<br></br><br></br>Whether you’re visiting {cityName} for {localEvent}, business meetings, or leisure, <strong>every journey becomes a tailored experience</strong> where comfort, discretion, and punctuality meet.<br></br><br></br>Our chauffeurs are more than drivers, they are <strong>trained professionals fluent in English</strong>, attentive to your needs, and ambassadors of {cityName}’s {cityAmbiance}.<br></br><br></br>From <strong>{iconicPlace}</strong> to hidden streets known only to locals, we ensure your travel reflects the sophistication and serenity of {cityName}."
       },
       "Safety": {
         "title": "Your safety, handled by a security-trained chauffeur",
@@ -457,16 +457,16 @@
           "alt_icon_pricing": "Icon representing transparent and tailored pricing"
         },
         "why-pre-book": {
-          "title": "Why pre-book your airport transfer ?",
-          "title_city": "Why pre-book your airport transfer in {cityName} ?",
+          "title": "Why pre-book your airport transfer?",
+          "title_city": "Why pre-book your airport transfer in {cityName}?",
           "paragraph": "Pre-booking your airport transfer service <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.<br></br><br></br>By booking in advance, you also gain <strong>access to our luxury vehicle options</strong>, flexible booking policies and customer support. For frequent travellers, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>.",
           "paragraph_city": "Pre-booking your airport transfer service in {cityName} <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.<br></br><br></br>By booking in advance, you also gain <strong>access to our luxury vehicle options</strong>, flexible booking policies and customer support. For frequent travellers to {cityName}, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>.",
           "alt_icon_booking": "Icon representing a flying airplane in a computer screen"
         }
       },
       "Cta": {
-        "title": "How to book your airport transfer ?",
-        "title_city": "How to book your airport transfer in {cityName} ?",
+        "title": "How to book your airport transfer?",
+        "title_city": "How to book your airport transfer in {cityName}?",
         "paragraph": "Booking your airport transfer with No Limit Chauffeur is simple. Simply <strong>fill out our form with your travel details</strong> (route, vehicle, and pickup time) and <strong>our team will confirm your reservation promptly</strong>.<br></br><br></br>For urgent inquiries, you can also <strong>contact us directly via WhatsApp</strong>.",
         "paragraph_city": "Booking your airport transfer in {cityName} with No Limit Chauffeur is simple. Simply <strong>fill out our form with your travel details</strong> (route, vehicle, and pickup time) and <strong>our team will confirm your reservation promptly</strong>.<br></br><br></br>For urgent inquiries, you can also <strong>contact us directly via WhatsApp</strong>.",
         "cta": "Request your personalised quote"
@@ -489,8 +489,8 @@
       },
       "About": {
         "title": "Travel without limits with No Limit Chauffeur",
-        "paragraph": "At <strong>No Limit Chauffeur</strong>, we offer more than just a ride : we craft experiences.<br></br><br></br>We believe <strong>luxury lies in the details</strong> : in the way you are welcomed, driven and cared for.<br></br><br></br>Whether you’re travelling for business or leisure, our mission is to transform every journey into <strong>a tailored experience</strong>, where time, comfort and discretion come together seamlessly.<br></br><br></br>Our chauffeurs are more than <strong>VTC driver</strong>, they are <strong>professionals devoted to excellence</strong>. Fluent in English and attentive to every request, they deliver a refined, personalised service from start to finish.<br></br><br></br>From Paris to Europe’s most prestigious destinations, we ensure that every mile reflect the same refinement and peace of mind as your destination itself.",
-        "paragraph_city": "At <link>No Limit Chauffeur</link>, we offer more than a transfer we create experiences in {cityName}, {citySlogan}.<br></br><br></br>We believe true {cityAdjective} elegance lies in the details: in the way you’re welcomed, driven, and cared for.<br></br><br></br>Whether you’re visiting {cityName} for {localEvent}, business meetings, or leisure, <strong>every journey becomes a tailored experience</strong> where comfort, discretion, and punctuality meet.<br></br><br></br>Our chauffeurs are more than drivers they are <strong>trained professionals fluent in English</strong>, attentive to your needs, and ambassadors of {cityName}’s {cityAmbiance}.<br></br><br></br>From <strong>{iconicPlace}</strong> to hidden streets known only to locals, we ensure your travel reflects the sophistication and serenity of {cityName}."
+        "paragraph": "At <strong>No Limit Chauffeur</strong>, we offer more than just a ride: we craft experiences.<br></br><br></br>We believe <strong>luxury lies in the details</strong>: in the way you are welcomed, driven and cared for.<br></br><br></br>Whether you’re travelling for business or leisure, our mission is to transform every journey into <strong>a tailored experience</strong>, where time, comfort and discretion come together seamlessly.<br></br><br></br>Our chauffeurs are more than <strong>VTC drivers</strong>, they are <strong>professionals devoted to excellence</strong>. Fluent in English and attentive to every request, they deliver a refined, personalised service from start to finish.<br></br><br></br>From Paris to Europe’s most prestigious destinations, we ensure that every mile reflects the same refinement and peace of mind as your destination itself.",
+        "paragraph_city": "At <link>No Limit Chauffeur</link>, we offer more than a transfer: we create experiences in {cityName}, {citySlogan}.<br></br><br></br>We believe true {cityAdjective} elegance lies in the details: in the way you’re welcomed, driven, and cared for.<br></br><br></br>Whether you’re visiting {cityName} for {localEvent}, business meetings, or leisure, <strong>every journey becomes a tailored experience</strong> where comfort, discretion, and punctuality meet.<br></br><br></br>Our chauffeurs are more than drivers, they are <strong>trained professionals fluent in English</strong>, attentive to your needs, and ambassadors of {cityName}’s {cityAmbiance}.<br></br><br></br>From <strong>{iconicPlace}</strong> to hidden streets known only to locals, we ensure your travel reflects the sophistication and serenity of {cityName}."
       },
       "Safety": {
         "title": "Your safety, handled by a security-trained chauffeur",
@@ -513,7 +513,7 @@
         "alt": "Icon representing premium complementary services"
       },
       "Booking": {
-        "title": "How to book your private chauffeur ?",
+        "title": "How to book your private chauffeur?",
         "paragraph": "Whether you’re planning your trip or ready to confirm your private chauffeur service, <strong>our team is here to help</strong>.<br></br><br></br>Share your travel details and preferences using the form below. It allows us to <strong>create a tailored travel experience</strong> that meets your needs.<br></br><br></br>You’ll receive a quick, personalised reply from our team, with flexible booking options and professional chauffeur services suited to your schedule.<br></br><br></br>For urgent requests, <strong>contact us directly on WhatsApp</strong> to arrange your luxury transportation without delay.",
         "alt_icon_booking": "Icon represeting a computer screen who show a booking page"
       }
@@ -556,12 +556,12 @@
         "paragraph_complementary_city": "To further elevate your journeys in {cityName}, our limousine service can be complemented by a <strong>selection of premium options</strong> designed to ensure absolute ease at every stage of your travel. From professional meet-and-greet assistance upon arrival at airports, train stations, or hotels to seamless coordination and luggage handling, each transition is handled with precision and discretion, setting the tone for a refined experience across {iconicPlace}.<br></br><br></br>For clients who value added comfort and simplicity, our <strong>personal service concierge</strong> is available to oversee travel details and adapt arrangements in real time, allowing you to focus entirely on your agenda.<br></br><br></br>When heightened security is required, <strong>discreet and highly trained protection personnel</strong> work in perfect harmony with your chauffeur, delivering confidential transportation aligned with the highest executive standards.<br></br><br></br>These complementary services are equally suited to corporate travel, private engagements, or exceptional moments such as weddings, with our <link>wedding chauffeur service in {cityName}</link> ensuring flawless timing and complete peace of mind on your most important day, all while reflecting the {cityAmbiance} that defines {cityName}."
       },
       "HowToBook": {
-        "title_limousine": "Why choose our limousine service ?",
-        "title_limousine_city": "Why choose our limousine service in {cityName} ?",
+        "title_limousine": "Why choose our limousine service?",
+        "title_limousine_city": "Why choose our limousine service in {cityName}?",
         "paragraph_limousine": "Choosing our <strong>limousine service</strong> means benefiting from a level of comfort, reliability, and professionalism that goes far beyond standard transportation. You travel in <strong>luxury vehicles</strong> driven by <strong>professional chauffeurs</strong> trained to deliver a discreet, smooth, and personalised experience.<br></br><br></br>Every detail is handled with the same high standards, from real-time coordination to tailored pickup and drop-off solutions.<br></br><br></br>Our fleet offers the refinement of <strong>executive car service</strong>, while our client-focused approach ensures <strong>comfortable travel</strong>, <strong>convenient bookings</strong>, and complete peace of mind.<br></br><br></br>With <strong>24/7 availability</strong>, a <strong>personal service concierge</strong>, and transportation expertise trusted for both business and leisure, our limousine service provides a premium, reliable, and elegant way to move across the city or throughout Europe.",
-        "paragraph_limousine_city": "Opting for our limousine service in {cityName} means <strong>choosing a level of comfort, reliability, and professionalism</strong> that naturally exceeds conventional transportation standards, fully aligned with the expectations of an international clientele.<br></br><br></br>You travel in refined luxury vehicles driven by experienced chauffeurs trained to deliver a discreet, fluid, and genuinely personalised experience, whether navigating key business districts or moving between {iconicPlace}. Every aspect of your journey is <strong>managed with precision</strong>, from real-time coordination to carefully adapted pickup and drop-off arrangements, ensuring your schedule remains seamless.<br></br><br></br>Our executive fleet is complemented by a client-centric approach that prioritizes ease of booking, consistent comfort, and total peace of mind, while flexible solutions such as our <link>Hourly chauffeur service in {cityName}</link> provide complete freedom as your plans evolve.<br></br><br></br>Available and <strong>supported by a dedicated personal service concierge</strong>, our limousine service offers an elegant, dependable way to move across {cityName} or travel throughout Europe, always reflecting the {cityAmbiance} that defines the city.",
-        "title_howto": "How to book your limousine service ?",
-        "title_howto_city": "How to book your limousine service in {cityName} ?",
+        "paragraph_limousine_city": "Opting for our limousine service in {cityName} means <strong>choosing a level of comfort, reliability, and professionalism</strong> that naturally exceeds conventional transportation standards, fully aligned with the expectations of an international clientele.<br></br><br></br>You travel in refined luxury vehicles driven by experienced chauffeurs trained to deliver a discreet, fluid, and genuinely personalised experience, whether navigating key business districts or heading to {iconicPlace}. Every aspect of your journey is <strong>managed with precision</strong>, from real-time coordination to carefully adapted pickup and drop-off arrangements, ensuring your schedule remains seamless.<br></br><br></br>Our executive fleet is complemented by a client-centric approach that prioritizes ease of booking, consistent comfort, and total peace of mind, while flexible solutions such as our <link>Hourly chauffeur service in {cityName}</link> provide complete freedom as your plans evolve.<br></br><br></br>Available and <strong>supported by a dedicated personal service concierge</strong>, our limousine service offers an elegant, dependable way to move across {cityName} or travel throughout Europe, always reflecting the {cityAmbiance} that defines the city.",
+        "title_howto": "How to book your limousine service?",
+        "title_howto_city": "How to book your limousine service in {cityName}?",
         "paragraph_howto": "Whether you already know your schedule or are still planning your journey, booking your <strong>limousine service</strong> is quick and straightforward.<br></br><br></br>Share your itinerary, preferred vehicle, and any specific requests through the form below. This helps us shape a <strong>tailored transportation experience</strong> that fits your needs perfectly.<br></br><br></br>Our team will get back to you promptly with a personalised proposal, including clear pricing and booking options that match your plans.<br></br><br></br>If you require immediate assistance, simply reach out via WhatsApp and we’ll arrange your <strong>chauffeur-driven limousine</strong> without delay.",
         "paragraph_howto_city": "Booking your limousine service in {cityName} is designed to be seamless, whether your itinerary is fully defined or still taking shape. By <strong>sharing your travel details, preferred vehicle, and any specific expectations</strong> through the form below, our team is able to curate a transportation experience precisely aligned with your schedule and the standards you expect in {cityName}.<br></br><br></br>You will receive a <strong>prompt, personalised proposal</strong> with transparent pricing and flexible booking options, allowing you to confirm with complete confidence. For more time-sensitive requests or last-minute adjustments, our team remains available via WhatsApp to arrange your <strong>chauffeur-driven limousine</strong> without delay, ensuring a smooth and efficient experience from the very first contact.",
         "button_howto": "Request your personalised quote",
@@ -571,26 +571,26 @@
       "Faq": {
         "title": "Frequently Asked Questions",
         "Question1": {
-          "title": "What vehicles are available ?",
-          "title_city": "What vehicles are available in {cityName} ?",
+          "title": "What vehicles are available?",
+          "title_city": "What vehicles are available in {cityName}?",
           "paragraph": "Our limousine service includes a curated selection of luxury vehicles, from executive sedans to premium SUVs and high-end models suited for VIP transportation. Each vehicle meets strict quality and comfort standards to ensure a smooth, elegant journey. You can choose the model that best matches your travel needs, event, or business requirements.",
           "paragraph_city": "Our limousine service in {cityName} offers a carefully curated fleet of luxury vehicles, ranging from executive sedans to premium SUVs and high-end models designed for VIP transportation. Each vehicle is selected to meet strict standards of comfort, elegance, and performance, ensuring a smooth and refined journey through {iconicPlace} and beyond."
         },
         "Question2": {
-          "title": "Is a professional chauffeur included ?",
-          "title_city": "Is a professional chauffeur included in {cityName} ?",
-          "paragraph": "Yes ! Every booking includes a trained, chauffeur-driven service with experienced, discreet, and fully insured professional drivers. Your chauffeur ensures safe, comfortable travel while adapting to your schedule and preferences.",
+          "title": "Is a professional chauffeur included?",
+          "title_city": "Is a professional chauffeur included in {cityName}?",
+          "paragraph": "Yes! Every booking includes a trained, chauffeur-driven service with experienced, discreet, and fully insured professional drivers. Your chauffeur ensures safe, comfortable travel while adapting to your schedule and preferences.",
           "paragraph_city": "Every booking includes a professional, chauffeur-driven service delivered by experienced, discreet, and fully insured drivers with in-depth local knowledge of {cityName}. Your chauffeur adapts seamlessly to your schedule and preferences, ensuring safe, comfortable, and fluid travel at every stage of your journey."
         },
         "Question3": {
-          "title": "How far in advance should I book ?",
-          "title_city": "How far in advance should I book in {cityName} ?",
+          "title": "How far in advance should I book?",
+          "title_city": "How far in advance should I book in {cityName}?",
           "paragraph": "We recommend booking your limousine rental as early as possible to secure your preferred vehicle and driver, especially during busy periods or major events. However, we handle last-minute requests whenever availability allows. Our team offers 24/7 service availability to support your travel plans.",
           "paragraph_city": "To secure your preferred vehicle and chauffeur, booking your limousine service in {cityName} as early as possible is recommended, particularly during peak travel periods or when major events take place. That said, our team remains flexible and responsive, handling last-minute requests whenever availability allows."
         },
         "Question4": {
-          "title": "Can I book for events or weddings ?",
-          "title_city": "Can I book a limousine for events or weddings in {cityName} ?",
+          "title": "Can I book for events or weddings?",
+          "title_city": "Can I book a limousine for events or weddings in {cityName}?",
           "paragraph": "Absolutely, our limousine service is ideal for special events, corporate functions, and wedding transportation. We tailor every detail to match the tone and timing of your day, ensuring reliability, comfort, and a refined arrival. Whether for guests, VIPs, or the couple, we provide elegant event transportation solutions.",
           "paragraph_city": "Our limousine service is perfectly suited for events, corporate functions, and weddings in {cityName}, where timing, discretion, and presentation are essential. Every detail is tailored to match the rhythm and importance of your occasion, ensuring elegant arrivals and smooth transitions throughout the day."
         }
@@ -606,8 +606,8 @@
       "Hero": {
         "title": "Hourly chauffeur service",
         "title_city": "Hourly chauffeur service in {cityName}",
-        "title_paragraph1": "What is our hourly chauffeur service ?",
-        "title_paragraph1_city": "What is our hourly chauffeur service in {cityName} ?",
+        "title_paragraph1": "What is our hourly chauffeur service?",
+        "title_paragraph1_city": "What is our hourly chauffeur service in {cityName}?",
         "paragraph1": "Our hourly chauffeur service gives you the flexibility of having a <strong>professional driver by the hour</strong>, ready to accompany you wherever your schedule takes you. This service is ideal for business meetings, private events, <strong>multi-stop city tours</strong>, or a day of leisure where timing and comfort matter. With flexible hourly booking, your chauffeur-driven vehicle remains at your disposal, allowing you to adjust your plans freely without worrying about delays or logistics.<br></br><br></br>Every journey is designed as a personalised chauffeur service, combining <strong>luxury transportation, punctual and reliable service</strong>, and expert local knowledge. You can rely on our multilingual chauffeurs for smooth coordination, whether it’s for <strong>airport transfers, corporate travel, or special occasions</strong>. With transparent pricing and no hidden fees, this by-the-hour car service ensures total peace of mind.",
         "paragraph1_city": "Designed to match the rhythm of {cityName}, our <strong>hourly chauffeur service gives you a car with driver</strong> entirely at your disposal, by the hour or for the full day. Whether you’re attending {localEvent}, shopping, or visiting {iconicPlace} with the family, your chauffeur remains on standby: no taxis to find, no metro stairs for elderly parents, and all your shopping bags stay safe in the car.<br></br><br></br>Ask your chauffeur for the best pure veg or Jain-friendly restaurant on the way, or a quick chai break. Every journey is crafted as a bespoke experience, combining luxury vehicles, punctual chauffeurs fluent in English, and a deep understanding of the city’s {cityAmbiance}, from a premium <link1>chauffeur service in {cityName}</link1>.<br></br><br></br>From seamless <link2>airport transfers in {cityName}</link2> to family functions or special occasions, coordination is handled with clarity and transparency, allowing you to enjoy total peace of mind throughout your time in {cityName}.",
         "title_paragraph2": "The advantages of our hourly chauffeur service",
@@ -616,17 +616,17 @@
       },
       "About": {
         "title": "Travel without limits with No Limit Chauffeur",
-        "paragraph": "At <strong>No Limit Chauffeur</strong>, we offer more than just a ride : we craft experiences.<br></br><br></br>We believe <strong>luxury lies in the details</strong> : in the way you are welcomed, driven and cared for.<br></br><br></br>Whether you’re travelling for business or leisure, our mission is to transform every journey into a <strong>tailored experience</strong>, where time, comfort and discretion come together seamlessly.<br></br><br></br>Our chauffeurs are more than driver, they are <strong>professionals devoted to excellence</strong>. Fluent in English and attentive to every request, they deliver a refined, personalised service from start to finish.<br></br><br></br>From Paris to Europe’s most prestigious destinations, we ensure that every mile reflect the same refinement and peace of mind as your destination itself.",
+        "paragraph": "At <strong>No Limit Chauffeur</strong>, we offer more than just a ride: we craft experiences.<br></br><br></br>We believe <strong>luxury lies in the details</strong>: in the way you are welcomed, driven and cared for.<br></br><br></br>Whether you’re travelling for business or leisure, our mission is to transform every journey into a <strong>tailored experience</strong>, where time, comfort and discretion come together seamlessly.<br></br><br></br>Our chauffeurs are more than driver, they are <strong>professionals devoted to excellence</strong>. Fluent in English and attentive to every request, they deliver a refined, personalised service from start to finish.<br></br><br></br>From Paris to Europe’s most prestigious destinations, we ensure that every mile reflects the same refinement and peace of mind as your destination itself.",
         "paragraph_city": "At <link><strong>No Limit Chauffeur</strong></link>, we offer more than transportation in {cityName}. We craft experiences shaped around your time, comfort, and expectations. True luxury reveals itself in the details: in the quality of the welcome, the smoothness of each drive, and the care given to every moment of your journey.<br></br><br></br>Whether your stay in {cityName} is driven by business, leisure, or a special occasion such as {localEvent}, <strong>each ride is designed as a tailored experience</strong> where discretion and efficiency come together naturally.<br></br><br></br>Our chauffeurs are not simply drivers but seasoned professionals, <strong>fluent in English and deeply attentive</strong>, reflecting the {cityAmbiance} atmosphere that defines the city. From the streets surrounding {iconicPlace} to onward journeys across {country}, every mile is delivered with the same sense of refinement, calm, and peace of mind that defines No Limit Chauffeur."
       },
       "Safety": {
         "title": "Your safety, handled by a security-trained chauffeur",
         "paragraph": "Our chauffeurs have completed specialised training in <strong>executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation.<br></br><br></br>Trained to manage stress and adapt to unexpected conditions, they <strong>combine security awareness with the calm</strong> precision of a professional chauffeur.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind.",
-        "optional_title": "How our hourly chauffeur service works ?",
+        "optional_title": "How our hourly chauffeur service works",
         "optional_paragraph": "Our <strong>hourly chauffeur service</strong> is built around flexibility and simplicity: you choose the number of hours you need, and a <link><strong>private chauffeur</strong></link> remains at your disposal for the entire duration. Your <strong>professional driver by the hour</strong> arrives at the agreed time with a premium vehicle from our <strong>luxury fleet</strong>, ready to follow your itinerary.<br></br><br></br><strong>Waiting time is included</strong>, allowing you to move at your own pace without added stress. You can adjust your schedule at any moment, as our chauffeurs handle <strong>last-minute itinerary changes</strong> and ensure <strong>seamless transitions</strong> between each stop.<br></br><br></br>With <strong>transparent pricing</strong>, <strong>predictable hourly rates</strong>, and <strong>no hidden fees</strong>, you enjoy a fully <strong>on-demand chauffeur</strong> service designed to support your day with comfort, discretion, and efficiency.",
         "title_city": "Your safety in {cityName}, handled by a security-trained chauffeur",
         "paragraph_city": "Your safety during your journeys in <strong>{cityName}</strong> is our highest priority.<br></br><br></br>Our chauffeurs have completed <strong>specialised training in executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation in {cityName}.<br></br><br></br>Trained to manage stress and adapt to unexpected conditions, our <strong>{cityAdjective} chauffeurs</strong> combine security awareness with the calm precision of seasoned professionals.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind throughout {cityName}.",
-        "optional_title_city": "How our hourly chauffeur service in {cityName} works ?",
+        "optional_title_city": "How our hourly chauffeur service in {cityName} works",
         "optional_paragraph_city": "Built around flexibility and ease, our hourly chauffeur service in {cityName} allows you to <strong>define the number of hours required</strong> while a dedicated <link>private {cityAdjective}'s chauffeur in {cityName}</link> remains entirely at your disposal throughout the service.<br></br><br></br>Your chauffeur arrives at the agreed time with a premium vehicle from our luxury fleet, <strong>ready to follow your itinerary</strong> and adapt naturally to the rhythm of your day. Waiting time is included, giving you the freedom to move at your own pace and adjust plans as needed, whether between meetings, appointments, or moments of leisure near <strong>{iconicPlace}</strong>.<br></br><br></br>Last-minute changes are handled smoothly, without disruption or pressure. With <strong>transparent pricing, predictable hourly rates, and no hidden fees</strong>, this on-demand service offers a refined way to experience {cityName}, combining discretion, efficiency, and the calm confidence expected from a premium chauffeur experience."
       },
       "Complementary": {
@@ -636,7 +636,7 @@
         "alt": "Icon representing premium complementary services"
       },
       "WhoIs": {
-        "title": "Who is our hourly chauffeur service for ?",
+        "title": "Who is our hourly chauffeur service for?",
         "Argument1": {
           "title": "Business travellers",
           "paragraph": "For professionals with tight schedules, our hourly chauffeur service provides a private chauffeur who adapts to meetings, last-minute changes, and multi-stop days. You benefit from reliable and punctual service that keeps your agenda running smoothly.",
@@ -658,8 +658,8 @@
         }
       },
       "howTo": {
-        "title": "How to book your hourly chauffeur service ?",
-        "title_city": "How to book your hourly chauffeur service in {cityName} ?",
+        "title": "How to book your hourly chauffeur service?",
+        "title_city": "How to book your hourly chauffeur service in {cityName}?",
         "paragraph": "Booking your <strong>hourly chauffeur service</strong> is simple and quick.<br></br><br></br>Just send us your schedule, preferred pickup point, and the number of hours you need using the form below. This helps us shape a <strong>personalised chauffeur service</strong> that fits your day perfectly.<br></br><br></br>You’ll receive a fast, tailored response with clear rates, <strong>flexible hourly booking</strong>, and the option to choose from our luxury fleet of vehicles.<br></br><br></br>If you need urgent assistance or last-minute availability, you can reach us instantly on WhatsApp, our team will arrange your <strong>professional driver by the hour</strong> and organise your journey without delay.",
         "paragraph_city": "Arranging your <strong>hourly chauffeur service in {cityName}</strong> is designed to be effortless and efficient.<br></br><br></br>By simply <strong>sharing your schedule, preferred pickup location, and the number of hours required</strong>, our team can tailor a chauffeur experience perfectly aligned with your day.<br></br><br></br>You will receive a prompt and personalised response detailing clear rates, flexible hourly options, and access to our luxury fleet, ensuring full transparency from the outset.<br></br><br></br>For urgent requests or <strong>last-minute needs, direct contact via WhatsApp</strong> allows us to quickly assign a professional chauffeur and organise your journey without delay, so you can move through {cityName} with confidence, comfort, and complete peace of mind.",
         "button": "Request your personalised quote",
@@ -668,15 +668,15 @@
       "Faq": {
         "title": "Frequently Asked Questions",
         "Question1": {
-          "title": "What is the minimum booking duration ?",
+          "title": "What is the minimum booking duration?",
           "paragraph": "The minimum duration for our hourly chauffeur service is 2 hours with an E-Class (4 hours with a V-Class or S-Class, 6 hours with a Range Rover or Maybach), which ensures you have a fully dedicated driver at your disposal. This fixed duration allows us to deliver a smooth, reliable service for business needs, events, or even a <link>wedding chauffeur service.</link>"
         },
         "Question2": {
-          "title": "Can I change my itinerary during the service ?",
-          "paragraph": "Yes !  you decide, and your chauffeur executes. You can adjust your itinerary at any time, add stops, or change plans as needed, as long as it remains compatible with the duration and general feasibility of the service. There are no extra conditions unless the changes significantly alter time or distance."
+          "title": "Can I change my itinerary during the service?",
+          "paragraph": "Yes! You decide, and your chauffeur executes. You can adjust your itinerary at any time, add stops, or change plans as needed, as long as it remains compatible with the duration and general feasibility of the service. There are no extra conditions unless the changes significantly alter time or distance."
         },
         "Question3": {
-          "title": "Can I extend my booking in real time ?",
+          "title": "Can I extend my booking in real time?",
           "paragraph": "Yes, you can extend your booking at any moment. Additional hours are simply added to the final invoice, as long as the chauffeur is available to continue. You can start with 2 hours and keep the service for as long as you need. Your comfort and flexibility come first."
         }
       }
@@ -691,7 +691,7 @@
       "Hero": {
         "title": "Indian wedding chauffeur in Europe",
         "title_city": "Wedding chauffeur car rental in {cityName}",
-        "title_paragraph": "What our wedding chauffeur service includes ?",
+        "title_paragraph": "What does our wedding chauffeur service include?",
         "title_paragraph_city": "What our wedding chauffeur service in {cityName} includes",
         "paragraph": "Our <strong>wedding chauffeur service</strong> is designed for destination shaadis in Europe, from Paris and Chantilly to Cannes, Lake Como and Mallorca.<br></br><br></br>Each booking includes chauffeur-driven luxury vehicles, experienced drivers trained in premium service standards, and coordination across every function: mehndi, sangeet, the wedding day and the reception.<br></br><br></br>Whether you need an elegant car for the couple, a luxury or vintage car for the baraat, or a <link>hourly chauffeur service</link> for your guests, every detail is tailored to your schedule and your wedding planner’s timeline.<br></br><br></br>With Mercedes S-Class, V-Class and Sprinter, real-time logistics and flexible booking, our wedding chauffeur service handles 20 guests or 200 with the same discretion and care.<br></br><br></br>From the arrival of the dulha and dulhan to the last guest departure, every moment is handled to ensure a smooth, elegant celebration.",
         "paragraph_city": "Designed to reflect the pace and expectations of {cityName}, {citySlogan}, our wedding chauffeur service delivers a seamless, elegant transportation experience combining comfort, discretion, and flawless coordination for your special day.<br></br><br></br>Every booking includes a chauffeur-driven luxury vehicle, an experienced driver trained to premium service standards, and fully personalised support from ceremony to reception. Whether you require elegant bridal car transportation, a <link>hourly chauffeur service in {cityName}</link> for your wedding guests, or seamless photo shoot and destination transfers, each service is carefully tailored to your schedule and the {cityAmbiance} atmosphere that defines {cityName}.<br></br><br></br>Supported by a fleet of prestigious vehicles, real-time coordination, and flexible booking options, our wedding chauffeur service in {cityName} adapts naturally to intimate ceremonies, grand celebrations, or destination weddings. From the bride and groom’s arrival near {iconicPlace} to the last guest departure, every moment is managed with precision and care."
@@ -756,25 +756,25 @@
       "Faq": {
         "title": "Frequently Asked Questions",
         "Question1": {
-          "title": "What vehicles are available for weddings ?",
+          "title": "What vehicles are available for weddings?",
           "title_city": "What vehicles are available for weddings in {cityName}?",
           "paragraph": "Our premium fleet includes Mercedes-Benz E-Class and S-Class sedans, the spacious V-Class for groups, the prestigious Mercedes-Maybach, and the refined Range Rover. Looking for vintage wedding car rental? While our fleet focuses on modern luxury, we can also help source vintage and classic cars, including Porsche coupé or cabriolet models, through our trusted partners.",
           "paragraph_city": "Our premium fleet in {cityName} includes Mercedes-Benz E-Class and S-Class sedans, the spacious V-Class for groups, the prestigious Mercedes-Maybach, and the refined Range Rover. Looking for vintage wedding car rental? While our fleet focuses on modern luxury, we can help source vintage and classic cars through our trusted {cityAdjective} partners."
         },
         "Question2": {
-          "title": "How far in advance should I book for my wedding ?",
+          "title": "How far in advance should I book for my wedding?",
           "title_city": "How far in advance should I book for my wedding in {cityName}?",
           "paragraph": "We recommend booking at least two to three months ahead, especially for peak wedding season or destination celebrations. Early booking ensures availability of your preferred vehicle and gives us time to coordinate all details.<br></br>Last-minute requests? Reach out anyway, we'll do our best to accommodate your needs.",
           "paragraph_city": "We recommend booking at least two to three months ahead, especially during peak wedding season or when major events like {localEvent} take place in {cityName}. Early booking ensures availability of your preferred vehicle and gives us time to coordinate all details. Last-minute requests? Reach out anyway, we'll do our best to accommodate your needs."
         },
         "Question3": {
-          "title": "Can you transport both the couple and guests ?",
+          "title": "Can you transport both the couple and guests?",
           "title_city": "Can you transport both the couple and guests in {cityName}?",
           "paragraph": "Absolutely. Beyond bridal car service, we offer shuttle solutions for your entire wedding party. Our <link>limousine service</link> allows you to rent multiple vehicles and coordinate guest transfers between ceremony, reception, and accommodations. Our team handles all logistics so arrivals and departures run smoothly throughout the day.",
           "paragraph_city": "Absolutely. Beyond bridal car service, we offer shuttle solutions for your entire wedding party in {cityName}. <link>Our {cityAdjective} limousine service</link> allows you to rent multiple vehicles and coordinate guest transfers between ceremony, reception, and accommodations. Our team handles all logistics so arrivals and departures run smoothly throughout the day."
         },
         "Question4": {
-          "title": "Is car decoration included in the service ?",
+          "title": "Is car decoration included in the service?",
           "paragraph": "Car decoration is available as a premium add-on. Choose from elegant floral arrangements, ribbons, and personalised touches tailored to your wedding theme. Simply share your preferences when booking, and we'll prepare everything in advance. Champagne service on board is also available to complete the experience."
         }
       }
@@ -841,7 +841,7 @@
       },
       "CookiesPlaced": {
         "title": "6. Cookies placed",
-        "paragraph": "Google Analytics (GA4) <br></br> Purpose: To collect anonymous statistics about how visitors use our website <br></br> Type: Statistical cookies <br></br> Retention period: Up to 2 years"
+        "paragraph": "Google Analytics (GA4) <br></br> Purpose: To collect anonymous statistics about how visitors use our website <br></br> Type: Statistical cookies <br></br> Retention period: Up to 2 years <br></br> <br></br> Metricool <br></br> Purpose: To measure visits to our website and the results of our social media activity <br></br> Type: Statistical cookies"
       },
       "Consent": {
         "title": "7. Consent",
@@ -928,7 +928,7 @@
       "Cookies": {
         "title": "Cookies",
         "title_list": "Cookies may be automatically installed during your browsing in order to:<br></br>",
-        "li1": "Measure website traffic (Google Analytics)",
+        "li1": "Measure website traffic (Google Analytics, Metricool)",
         "li2": "Facilitate your navigation",
         "li3": "Improve user experience",
         "end": "<br></br><br></br>An information banner allows you to manage your consent upon your first visit. You may also modify your preferences in your browser settings."
@@ -986,9 +986,9 @@
       },
       "Complementary": {
         "title1": "Why choose No Limit Chauffeur for wedding event transport?",
-        "paragraph1": "As an independent provider,  we brings the agility and personal attention that larger operators cannot match. Your wedding logistics are yours to shape: we <strong>tailor every detail</strong> to your specifications, from vehicle selection to the final guest departure. Whether you also work with <link1>travel agencies,</link1> or <link2>concierge services</link2>, we integrate seamlessly into your workflow. <br></br><br></br>Our chauffeurs embody <strong>courtesy, discretion, and professionalism,</strong> ensuring your guests travel in comfort while we handle the road. With multilingual service, security-trained professionals, and coverage from Paris to the Riviera, from Bordeaux to Courchevel, your only concern is delivering the perfect celebration.",
+        "paragraph1": "As an independent provider, we bring the agility and personal attention that larger operators cannot match. Your wedding logistics are yours to shape: we <strong>tailor every detail</strong> to your specifications, from vehicle selection to the final guest departure. Whether you also work with <link1>travel agencies,</link1> or <link2>concierge services</link2>, we integrate seamlessly into your workflow. <br></br><br></br>Our chauffeurs embody <strong>courtesy, discretion, and professionalism,</strong> ensuring your guests travel in comfort while we handle the road. With multilingual service, security-trained professionals, and coverage from Paris to the Riviera, from Bordeaux to Courchevel, your only concern is delivering the perfect celebration.",
         "alt1": "Icon representing a wedding ring",
-        "title2": "How to book your chauffeur for a wedding event ?",
+        "title2": "How to book your chauffeur for a wedding event?",
         "paragraph2": "Every partnership begins with a conversation. Share your wedding date, venue locations, guest numbers, and any specific requirements through our form. Our team responds promptly with a <strong>personalised proposal</strong>, including vehicle options, chauffeur assignments, decoration supplements, and flexible pricing tailored to your event. Package options adapt to every scale, from an intimate ceremony transfer to a full-day multi-venue operation. <br></br><br></br>For celebrations requiring a <link>wedding chauffeur</link> for the couple alongside full guest transport logistics, we prepare a comprehensive plan covering every transfer of the day. For immediate assistance, reach out via WhatsApp. We respond with clear pricing, flexible scheduling, and a transport plan designed entirely around your event.",
         "alt2": "Icon representing a limousine in a screen computer",
         "cta": "Request your personalised quote"
@@ -1262,10 +1262,10 @@
         "paragraph3": "Our chauffeurs have completed specialised training in executive protection driving, with defensive and anticipatory techniques for every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind across the vineyards of Bordeaux."
       },
       "Complementary": {
-        "title1": "Why choose No Limit Chauffeur for your Bordeaux wine tour ?",
+        "title1": "Why choose No Limit Chauffeur for your Bordeaux wine tour?",
         "paragraph1": "Behind every journey through Bordeaux lies a team that listens, anticipates, and adapts. Your Bordeaux wine tour is yours to shape: we <strong>tailor every detail</strong> to your preferences, from the châteaux you visit to the pace of your tastings. Our chauffeurs embody courtesy, discretion, and professionalism, ensuring you travel in comfort while they handle the road.<br></br><br></br>With multilingual service, security-trained professionals, and seamless coverage across France and Europe, your chauffeur adapts to every profile: collectors seeking grands crus at classified estates, visitors exploring wine workshops and food pairing sessions, or groups on gourmet experiences across the Right Bank.",
         "alt1": "Icon representing a limo with a wine bottle",
-        "title2": "How to book your chauffeur for a Bordeaux wine tour ?",
+        "title2": "How to book your chauffeur for a Bordeaux wine tour?",
         "paragraph2": "Every journey begins with a conversation. Share your preferred villages, travel dates, and any special requests through our form, and our team will respond promptly with a personalised proposal, including vehicle, chauffeur, and pricing tailored to your Bordeaux trip.<br></br><br></br>For immediate assistance, reach out via WhatsApp. We respond promptly with clear pricing, vehicle options, and a flexible itinerary designed around you.",
         "alt2": "Icon representing chauffeur booking",
         "cta": "Request your personalised quote"
@@ -1299,10 +1299,10 @@
         "paragraph3": "Our chauffeurs have completed specialised training in <strong>executive protection driving</strong>, with defensive and anticipatory techniques for every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind throughout Burgundy's vineyard landscapes."
       },
       "Complementary": {
-        "title1": "Why choose No Limit Chauffeur for your Burgundy wine tour ?",
+        "title1": "Why choose No Limit Chauffeur for your Burgundy wine tour?",
         "paragraph1": "Behind every journey through Burgundy lies a team that listens, anticipates, and adapts. Your Burgundy wine tour is yours to shape: we <strong>tailor every detail</strong> to your preferences, from the domaines you visit to the pace of your tastings. Our chauffeurs embody courtesy, discretion, and professionalism, ensuring you travel in comfort while they handle the road.<br></br><br></br>With multilingual service, security-trained professionals, and seamless coverage across France and Europe, your chauffeur adapts to every profile: wine collectors seeking rare vintages, visitors discovering traditional wine estates, and groups exploring Burgundy's exceptional gastronomy and vineyard heritage.",
         "alt1": "Icon representing a luxury limousine with a wine bottle",
-        "title2": "How to book your chauffeur for a Burgundy wine tour ?",
+        "title2": "How to book your chauffeur for a Burgundy wine tour?",
         "paragraph2": "Every journey begins with a conversation. Share your preferred villages, travel dates, and any special requests through our form, and our team will respond promptly with a personalised proposal, including vehicle, chauffeur, and pricing tailored to your Burgundy experience.<br></br><br></br>For immediate assistance, reach out via WhatsApp. We respond promptly with clear pricing, vehicle options, and a flexible itinerary designed around you.",
         "alt2": "Icon representing chauffeur booking",
         "cta": "Request your personalised quote"
@@ -1338,7 +1338,7 @@
         "paragraph3": "Our chauffeurs have completed specialised training in <strong>executive protection driving</strong>, with defensive and anticipatory techniques for every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.<br></br><br></br>This expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete <strong>confidence and peace of mind</strong> across the Champagne vineyards and historical landmarks."
       },
       "Complementary": {
-        "title1": "Why choose No Limit Chauffeur for your Bordeaux wine tour ?",
+        "title1": "Why choose No Limit Chauffeur for your Champagne wine tour?",
         "paragraph1": "Behind every journey through Champagne lies a team that listens, anticipates, and adapts. Your Champagne wine tour is yours to shape: we <strong>tailor every detail</strong> to your preferences, from the Maisons you visit to the pace of each tasting. Our chauffeurs embody <strong>courtesy, discretion, and professionalism</strong>, ensuring you travel in comfort while they handle the road.<br></br><br></br>With multilingual service, security-trained professionals, and seamless coverage across France and Europe, your chauffeur adapts to every profile: collectors seeking exclusive Champagne experiences at iconic Maisons, couples on culinary journeys in Champagne, or small groups exploring scenic views of vineyards along the Montagne de Reims.",
         "alt1": "Icon representing a limo with a wine bottle",
         "title2": "How to book your chauffeur for a Burgundy wine tour",
@@ -1633,9 +1633,9 @@
         "paragraph": "Our chauffeurs have completed specialised training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence throughout Normandy's D-Day sites and beyond."
       },
       "Complementary": {
-        "title1": "Why Choose No Limit Chauffeur for Normandy D-Day Tours ?",
+        "title1": "Why Choose No Limit Chauffeur for Normandy D-Day Tours?",
         "paragraph1": "Behind every journey through Normandy with <home>No Limit Chauffeur</home> lies a team that listens, anticipates, and adapts. Backed by exceptional tour reviews and ratings from travellers across the world, we <strong>tailor every detail</strong> to your preferences: from departure time to the order of your visits.\n\nOur chauffeurs embody <strong>courtesy, discretion, and professionalism</strong>, ensuring you travel in comfort while they handle the road. With multilingual service, security-trained professionals, and seamless coverage from Paris to Normandy and across Europe, your only concern is honouring the history before you.",
-        "title2": "How to Book Your Chauffeur for Normandy D-Day Tours ?",
+        "title2": "How to Book Your Chauffeur for Normandy D-Day Tours?",
         "paragraph2": "Every journey begins with a conversation. Share your preferred dates, departure point, and the sites you wish to visit, and our team will respond promptly with a <strong>personalised proposal</strong>, including vehicle, chauffeur, and tailored itineraries designed around your preferences.\n\nFor immediate assistance, reach out via WhatsApp. We respond promptly with clear pricing, vehicle options, and a flexible plan shaped around you.",
         "cta": "Request your personalised quote"
       }
@@ -1677,9 +1677,9 @@
         "paragraph": "Our chauffeurs have completed specialised training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence throughout Normandy's D-Day sites and beyond."
       },
       "Complementary": {
-        "title1": "Why choose No Limit Chauffeur for your Utah Beach tour ?",
+        "title1": "Why choose No Limit Chauffeur for your Utah Beach tour?",
         "paragraph1": "Behind every day at Utah Beach with No Limit Chauffeur lies a team that listens, anticipates, and adapts. Your Utah Beach experiences are yours to shape: we <strong>tailor every detail</strong> to your preferences, from the departure hour to the order of the sites.\n\nOur chauffeurs embody <strong>courtesy, discretion, and professionalism</strong>, ensuring you travel in comfort while they handle the road. With multilingual service, security-trained professionals, and seamless coverage across Normandy, your only concern is the history of D-Day itself.",
-        "title2": "How to book your chauffeur for your Utah Beach tour ?",
+        "title2": "How to book your chauffeur for your Utah Beach tour?",
         "paragraph2": "Every journey begins with a conversation. Share your preferred date, departure point, and the memorial sites that matter most to you, and our team will respond promptly with a <strong>personalised proposal</strong>: vehicle, chauffeur, and transparent pricing tailored to your day.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you.",
         "cta": "Request your personalised quote"
       }
@@ -1713,9 +1713,9 @@
         "paragraph": "Our chauffeurs have completed specialised training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence throughout Normandy's D-Day sites and beyond."
       },
       "Complementary": {
-        "title1": "Why choose No Limit Chauffeur for your Gold Beach tour ?",
+        "title1": "Why choose No Limit Chauffeur for your Gold Beach tour?",
         "paragraph1": "Behind every day on the British beaches with No Limit Chauffeur lies a team that listens, anticipates, and adapts. Among WWII history tours, yours alone is written around you: <strong>we tailor every detail</strong>, and our chauffeurs bring <strong>courtesy, discretion, and professionalism</strong> to every kilometre of the Normandy beaches and memorials.",
-        "title2": "How to book your chauffeur for your Gold Beach tour ?",
+        "title2": "How to book your chauffeur for your Gold Beach tour?",
         "paragraph2": "Every journey begins with a conversation. Share your date, departure point, and the beach excursions you have in mind, and our team will respond promptly with a <strong>personalised proposal</strong>: vehicle, chauffeur, and pricing tailored to your day.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you.",
         "cta": "Request your personalised quote"
       }
@@ -1757,7 +1757,7 @@
         "paragraph": "Our chauffeurs have completed specialised training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence throughout Normandy's D-Day sites and beyond."
       },
       "Complementary": {
-        "title1": "Why choose No Limit Chauffeur for your American Cemetery visit ?",
+        "title1": "Why choose No Limit Chauffeur for your American Cemetery visit?",
         "paragraph1": "Behind every visit with <home>No Limit Chauffeur</home> lies a team that listens, anticipates, and adapts. Your day is yours to shape: we <strong>tailor every detail</strong> to your wishes.\n\nOur chauffeurs embody <strong>courtesy, discretion, and professionalism,</strong> ensuring you travel in comfort while they handle the road. With multilingual service, security-trained professionals, and seamless coverage from Paris to Normandy, your only concern is the moment itself.\n",
         "title2": "How to book your chauffeur for your American Cemetery visit",
         "paragraph2": "Every journey begins with a conversation. Share your preferred dates, departure point, and the sites you wish to include, and our team will respond promptly with a <strong>personalised proposal</strong>: vehicle, chauffeur, and pricing tailored to your day.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you.",
@@ -1813,9 +1813,9 @@
         "paragraph": "Our chauffeurs have completed specialised training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence on every road between Paris and the Normandy coast."
       },
       "Complementary": {
-        "title1": "Why choose No Limit Chauffeur for your Normandy tour from Paris ?",
+        "title1": "Why choose No Limit Chauffeur for your Normandy tour from Paris?",
         "paragraph1": "Behind every day trip with <home>No Limit Chauffeur</home> lies a team that listens, anticipates, and adapts. Your Normandy beaches WWII experience is yours to shape: we tailor every detail to your preferences, down to the order of the beaches.\n\nOur chauffeurs embody <strong>courtesy, discretion, and professionalism</strong>, ensuring you travel in comfort while they handle the road. They speak several languages and are trained in security driving, so your only concern is the history in front of you.",
-        "title2": "How to book your chauffeur for a Normandy day trip ?",
+        "title2": "How to book your chauffeur for a Normandy day trip?",
         "paragraph2": "Every journey begins with a conversation. Share your preferred date, pickup address, and the historical sites Normandy holds that matter most to you, and our team will respond promptly with a <strong>personalised proposal</strong>: vehicle, chauffeur, and transparent pricing tailored to your day, with no hidden fees.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you. For customizable private tours, a short call often settles the whole plan.",
         "cta": "Request your personalised quote"
       }
@@ -1837,7 +1837,7 @@
         "paragraph": "Your chauffeur drives whatever custom Normandy excursions you have in mind: the landing beaches at dawn, the D-Day memorials at Colleville-sur-Mer, the Normandy countryside of the Pays d'Auge with its Normandy vineyards of cider and Calvados, or Mont Saint Michel. The scenic landscapes in between become part of the day rather than a blur behind a coach window.\n\nOff-the-beaten-path requests are where a private day earns its keep. The quieter western sector rewards dedicated <utahBeach>utah beach tours</utahBeach> around Sainte-Mère-Église, while the British story unfolds on <goldBeach>gold beach tours</goldBeach> at Arromanches: two chapters most fixed itineraries skip entirely."
       },
       "PrivateOrGroupTours": {
-        "title": "What makes a private day different from a group tour ?",
+        "title": "What makes a private day different from a group tour?",
         "paragraph": "Where shared group tours and the shuttle service Normandy visitors often settle for run on fixed seats and fixed clocks, a private day inverts every constraint. Historic sites private tours usually rush through get the hour they deserve; lunch becomes one of the local cuisine experiences the region does best; and the personal stories that brought you here set the order of the day. This is the hassle-free travel Normandy deserves, <strong>with no meeting point and no waiting.</strong>\n\nExpertise stays where it belongs. At the memorials and museums, expert local guides and the guided tours Normandy institutions provide carry the historical narratives and local insights, while your chauffeur handles every kilometre between them. Cruise passengers arrange shore excursions Normandy ports rarely serve well, collected at Le Havre or Cherbourg and returned before boarding; others build Normandy landmarks tours into day trips from Paris."
       },
       "Includes": {
@@ -1853,7 +1853,7 @@
         "paragraph": "Our chauffeurs have completed specialised training in executive protection driving, mastering defensive and anticipatory techniques to ensure total control in every situation. This expertise guarantees a seamless travel experience, smooth, discreet, and reassuring, on every road in Normandy."
       },
       "Complementary": {
-        "title1": "Why choose No Limit Chauffeur for your private Normandy tour ?",
+        "title1": "Why choose No Limit Chauffeur for your private Normandy tour?",
         "paragraph1": "Behind every private day with <home>No Limit Chauffeur</home> lies a team that listens, anticipates, and adapts. Your Normandy travel itineraries are yours to shape: we tailor every detail, down to the very last stop.\n\nOur chauffeurs embody courtesy, discretion, and professionalism, ensuring you travel in comfort while they handle the road. They speak several languages and are trained in security driving, so your only concern is the day itself.",
         "title2": "How to book your chauffeur for your private Normandy tour",
         "paragraph2": "Every journey begins with a conversation. Share your dates, your departure point, and the places that matter to you, and our team will respond promptly with a <strong>personalised proposal</strong>: vehicle, chauffeur, and transparent pricing tailored to your itinerary.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you.",
@@ -1903,7 +1903,7 @@
       "Complementary": {
         "title1": "Why choose No Limit Chauffeur for your Omaha Beach tour?",
         "paragraph1": "Behind every day at Omaha with <home>No Limit Chauffeur</home> lies a team that listens, anticipates, and adapts. Among the historical tours Normandy offers, your Omaha Beach experience is the one shaped around you: we <strong>tailor every detail</strong>, from the departure hour to the order of the sites.\n\nOur chauffeurs embody <strong>courtesy, discretion, and professionalism</strong>, ensuring you travel in comfort while they handle the road. They speak English, they are trained in security driving, and they know every road behind the beach, so your attention stays on the beach itself.",
-        "title2": "How to book your chauffeur for your Omaha Beach tour ?",
+        "title2": "How to book your chauffeur for your Omaha Beach tour?",
         "paragraph2": "Every journey begins with a conversation. Share your preferred date, departure point, and the sites that matter most to you, and our team will respond promptly with a <strong>personalised proposal</strong>: vehicle, chauffeur, and transparent pricing tailored to your day.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you.",
         "cta": "Request your personalised quote"
       }
@@ -2023,7 +2023,7 @@
       },
       "PreBook": {
         "title": "Why pre-book your Sabadell airport transfer?",
-        "paragraph": "Pre-booking your Sabadell  Airport transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through Sabadell, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
+        "paragraph": "Pre-booking your Sabadell Airport transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through Sabadell, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
       },
       "Booking": {
         "title": "How to book your Sabadell airport transfer?",
@@ -2147,7 +2147,7 @@
       },
       "PreBook": {
         "title": "Why pre-book your Malpensa airport transfer?",
-        "paragraph": "Pre-booking your Milan Malpensa Airport  transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through Malpensa, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
+        "paragraph": "Pre-booking your Milan Malpensa Airport transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through Malpensa, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
       },
       "Booking": {
         "title": "How to book your Malpensa airport transfer?",
@@ -2209,7 +2209,7 @@
       },
       "PreBook": {
         "title": "Why pre-book your Luton airport transfer?",
-        "paragraph": "Pre-booking your London Luton Airport  transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through Luton, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
+        "paragraph": "Pre-booking your London Luton Airport transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through Luton, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
       },
       "Booking": {
         "title": "How to book your Luton airport transfer?",
@@ -2271,7 +2271,7 @@
       },
       "PreBook": {
         "title": "Why pre-book your London City airport transfer?",
-        "paragraph": "Pre-booking your London City Airport  transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through London City, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
+        "paragraph": "Pre-booking your London City Airport transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through London City, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
       },
       "Booking": {
         "title": "How to book your London City airport transfer?",
@@ -2333,7 +2333,7 @@
       },
       "PreBook": {
         "title": "Why pre-book your Linate airport transfer?",
-        "paragraph": "Pre-booking your Milan Linate Airport  transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through Linate, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
+        "paragraph": "Pre-booking your Milan Linate Airport transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through Linate, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
       },
       "Booking": {
         "title": "How to book your Linate airport transfer?",
@@ -2395,7 +2395,7 @@
       },
       "PreBook": {
         "title": "Why pre-book your Le Bourget airport transfer?",
-        "paragraph": "Pre-booking your Paris-Le Bourget Airport  transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through Le Bourget, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
+        "paragraph": "Pre-booking your Paris-Le Bourget Airport transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through Le Bourget, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
       },
       "Booking": {
         "title": "How to book your Le Bourget airport transfer?",
@@ -2457,7 +2457,7 @@
       },
       "PreBook": {
         "title": "Why pre-book your Heathrow airport transfer?",
-        "paragraph": "Pre-booking your London Heathrow Airport  transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through Heathrow, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
+        "paragraph": "Pre-booking your London Heathrow Airport transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through Heathrow, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
       },
       "Booking": {
         "title": "How to book your Heathrow airport transfer?",
@@ -2519,7 +2519,7 @@
       },
       "PreBook": {
         "title": "Why pre-book your Gatwick airport transfer?",
-        "paragraph": "Pre-booking your London Gatwick Airport  transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through Gatwick, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
+        "paragraph": "Pre-booking your London Gatwick Airport transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through Gatwick, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
       },
       "Booking": {
         "title": "How to book your Gatwick airport transfer?",
@@ -2581,7 +2581,7 @@
       },
       "PreBook": {
         "title": "Why pre-book your Fiumicino airport transfer?",
-        "paragraph": "Pre-booking your Rome Fiumicino Airport  transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through Fiumicino, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
+        "paragraph": "Pre-booking your Rome Fiumicino Airport transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through Fiumicino, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
       },
       "Booking": {
         "title": "How to book your Fiumicino airport transfer?",
@@ -2643,7 +2643,7 @@
       },
       "PreBook": {
         "title": "Why pre-book your El Prat airport transfer?",
-        "paragraph": "Pre-booking your Barcelona-El Prat Airport  transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through El Prat, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
+        "paragraph": "Pre-booking your Barcelona-El Prat Airport transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through El Prat, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
       },
       "Booking": {
         "title": "How to book your El Prat airport transfer?",
@@ -2705,7 +2705,7 @@
       },
       "PreBook": {
         "title": "Why pre-book your Ciampino airport transfer?",
-        "paragraph": "Pre-booking your Rome Ciampino Airport  transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through Ciampino, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
+        "paragraph": "Pre-booking your Rome Ciampino Airport transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travellers through Ciampino, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
       },
       "Booking": {
         "title": "How to book your Ciampino airport transfer?",

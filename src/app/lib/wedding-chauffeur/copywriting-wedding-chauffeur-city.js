@@ -56,8 +56,11 @@ export const getElements = (t, city) => ({
     title: t.rich("Options.title_city", {
       cityName: city.nom_ville,
     }),
-    paragraph: t.rich("Options.paragraph", {
+    paragraph: t.rich("Options.paragraph_city", {
       br: () => <br />,
+      cityName: city.nom_ville,
+      cityAdjective: city.adjectif_ville,
+      iconicPlace: city.lieu_emblematique,
     }),
     alt: t("Options.alt_icon_wedding"),
 

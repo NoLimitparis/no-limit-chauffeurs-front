@@ -32,25 +32,28 @@ export default async function RootLayout({ children }) {
             )}
             {children}
           </MobileMenuContextProvider>
-          <Script id="metricool-tracker" strategy="afterInteractive">
-            {`
-            (function() {
-              var script = document.createElement("script");
-              script.src = "https://tracker.metricool.com/resources/be.js";
-              script.async = true;
+          {/* Audience measurement: only once the visitor has accepted cookies, like Google Analytics. */}
+          {consent === "true" && (
+            <Script id="metricool-tracker" strategy="afterInteractive">
+              {`
+              (function() {
+                var script = document.createElement("script");
+                script.src = "https://tracker.metricool.com/resources/be.js";
+                script.async = true;
 
-              script.onload = function() {
-                if (typeof beTracker !== "undefined") {
-                  beTracker.t({
-                    hash: "b1c40d04e1af8c8072be1cbff22fa10a"
-                  });
-                }
-              };
+                script.onload = function() {
+                  if (typeof beTracker !== "undefined") {
+                    beTracker.t({
+                      hash: "b1c40d04e1af8c8072be1cbff22fa10a"
+                    });
+                  }
+                };
 
-              document.head.appendChild(script);
-            })();
-          `}
-          </Script>
+                document.head.appendChild(script);
+              })();
+            `}
+            </Script>
+          )}
         </body>
       </html>
     </NextIntlClientProvider>

@@ -19,7 +19,7 @@ export default async function Contact({ variant, finalData }) {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
       cityName: finalData.nom_ville,
-      cityAdjective: finalData.adjectif_pays,
+      cityAdjective: finalData.adjectif_ville,
     });
   } else {
     paragraph = t.rich("description", {

@@ -38,14 +38,14 @@ export default async function page() {
       <JsonLd data={jsonLd} />
       <main>
         <Hero
-          background={"/pages-b2b/wedding-chauffeur/hero-bg.png"}
+          background={"/pages-b2b/wedding-chauffeur/hero-bg.webp"}
           title={traduction.Hero.title}
           paragraph={traduction.Hero.paragraph}
           beforeCta={traduction.Hero.beforeCta}
           cta={traduction.Hero.cta}
         />
         <About
-          background={"/pages-b2b/wedding-chauffeur/about-bg.png"}
+          background={"/pages-b2b/wedding-chauffeur/about-bg.webp"}
           mainTitle={traduction.About.title1}
           mainParagraph={traduction.About.paragraph1}
           title2={traduction.About.title2}

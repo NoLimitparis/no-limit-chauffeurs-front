@@ -41,6 +41,7 @@ Apostrophes : utiliser ’ (typographique) ; une apostrophe droite devant `{` ca
 4. Créer les variantes Strapi : adapter `scripts/i18n-fr/fr_content.json` (italien : `scripts/i18n-it/it_content.json`) puis lancer `STRAPI_TOKEN=… python3 scripts/i18n-<langue>/push_strapi.py` (recopie slugs, prix, images et relations depuis l’anglais). **Sans ces variantes, les pages pays, villes et flotte de la langue sont en 404** : les créer avant de mettre la langue en ligne.
 5. Vérifier la mise en page : `python3 scripts/i18n-fr/layout_scan.py http://localhost:3000 <liste_de_chemins> scan.json <langue>` puis `python3 scripts/i18n-fr/layout_report.py scan.json <langue>` (compare la langue à l’anglais : textes recouverts, coupés, boutons sur 2 lignes ; `<langue>` vaut `fr` par défaut).
 6. Raccourcir dans la traduction les textes qui cassent la mise en page.
+7. Calendrier du formulaire : ajouter la langue dans `CALENDAR_LOCALES` (`src/app/components/contactPage/DateInput.jsx`). E-mail reçu par le client : ajouter la langue dans `src/api/message/emails/customer-receipt.json` du dépôt backend (sinon il part en anglais).
 
 ## Historique : demandes et corrections du 19/12/2026 (Yann, Arthur, Claude)
 

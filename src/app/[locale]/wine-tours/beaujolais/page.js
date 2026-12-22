@@ -36,7 +36,7 @@ export default async function BeaujolaisPage() {
       <JsonLd data={jsonLd} />
       <main>
         <Hero
-          background={"/vineyards/beaujolais/hero-bg.png"}
+          background={"/vineyards/beaujolais/hero-bg.webp"}
           title={traduction.Hero.title}
           paragraph={traduction.Hero.paragraph}
           beforeCta={traduction.Hero.beforeCta}
@@ -44,7 +44,7 @@ export default async function BeaujolaisPage() {
         />
 
         <About
-          background={"/vineyards/beaujolais/about-bg.png"}
+          background={"/vineyards/beaujolais/about-bg.webp"}
           mainTitle={traduction.About.title1}
           mainParagraph={traduction.About.paragraph1}
         />

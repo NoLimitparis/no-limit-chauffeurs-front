@@ -36,7 +36,7 @@ export default async function LoireValleyPage() {
       <JsonLd data={jsonLd} />
       <main>
         <Hero
-          background={"/vineyards/loire-valley/hero-bg.png"}
+          background={"/vineyards/loire-valley/hero-bg.webp"}
           title={traduction.Hero.title}
           paragraph={traduction.Hero.paragraph}
           beforeCta={traduction.Hero.beforeCta}
@@ -44,7 +44,7 @@ export default async function LoireValleyPage() {
         />
 
         <About
-          background={"/vineyards/loire-valley/about-bg.png"}
+          background={"/vineyards/loire-valley/about-bg.webp"}
           mainTitle={traduction.About.title1}
           mainParagraph={traduction.About.paragraph1}
         />

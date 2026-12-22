@@ -843,7 +843,7 @@
       },
       "CookiesPlaced": {
         "title": "6. 已放置的 Cookie",
-        "paragraph": "Google Analytics（GA4）<br></br> 目的：收集访客使用本网站情况的匿名统计数据 <br></br> 类型：统计类 Cookie <br></br> 保存期限：最长 2 年"
+        "paragraph": "Google Analytics（GA4）<br></br> 目的：收集访客使用本网站情况的匿名统计数据 <br></br> 类型：统计类 Cookie <br></br> 保存期限：最长 2 年 <br></br> <br></br> Metricool <br></br> 目的：统计本网站的访问情况和我们社交媒体的效果 <br></br> 类型：统计类 Cookie"
       },
       "Consent": {
         "title": "7. 同意",
@@ -930,7 +930,7 @@
       "Cookies": {
         "title": "Cookie",
         "title_list": "您浏览时可能会自动安装 Cookie，用于：<br></br>",
-        "li1": "统计网站流量（Google Analytics）",
+        "li1": "统计网站流量（Google Analytics、Metricool）",
         "li2": "方便您浏览",
         "li3": "改善用户体验",
         "end": "<br></br><br></br>首次访问时，信息横幅可让您管理同意设置。您也可以在浏览器设置中修改偏好。"

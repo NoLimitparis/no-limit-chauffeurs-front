@@ -843,7 +843,7 @@
       },
       "CookiesPlaced": {
         "title": "6. Cookie installati",
-        "paragraph": "Google Analytics (GA4) <br></br> Finalità: raccogliere statistiche anonime sul modo in cui i visitatori utilizzano il nostro sito <br></br> Tipo: cookie statistici <br></br> Durata di conservazione: fino a 2 anni"
+        "paragraph": "Google Analytics (GA4) <br></br> Finalità: raccogliere statistiche anonime sul modo in cui i visitatori utilizzano il nostro sito <br></br> Tipo: cookie statistici <br></br> Durata di conservazione: fino a 2 anni <br></br> <br></br> Metricool <br></br> Finalità: misurare le visite al nostro sito e i risultati dei nostri social network <br></br> Tipo: cookie statistici"
       },
       "Consent": {
         "title": "7. Consenso",
@@ -930,7 +930,7 @@
       "Cookies": {
         "title": "Cookie",
         "title_list": "Durante la navigazione possono essere installati automaticamente dei cookie per:<br></br>",
-        "li1": "Misurare il traffico del sito (Google Analytics)",
+        "li1": "Misurare il traffico del sito (Google Analytics, Metricool)",
         "li2": "Facilitare la navigazione",
         "li3": "Migliorare l’esperienza utente",
         "end": "<br></br><br></br>Un banner informativo vi permette di gestire il vostro consenso alla prima visita. Potete anche modificare le vostre preferenze nelle impostazioni del browser."
@@ -1340,7 +1340,7 @@
         "paragraph3": "I nostri autisti hanno seguito una formazione specifica nella <strong>guida per la protezione di personalità</strong>, con tecniche di guida difensiva e preventiva per ogni situazione. Formati a gestire lo stress e ad adattarsi agli imprevisti, uniscono l’attenzione alla sicurezza alla calma precisione di un autista professionista.<br></br><br></br>Questa competenza garantisce un’esperienza fluida, discreta e rassicurante, per viaggiare in totale <strong>fiducia e tranquillità</strong> tra i vigneti e i luoghi storici della Champagne."
       },
       "Complementary": {
-        "title1": "Perché scegliere No Limit Chauffeur per il vostro tour del vino a Bordeaux?",
+        "title1": "Perché scegliere No Limit Chauffeur per il vostro tour del vino in Champagne?",
         "paragraph1": "Dietro ogni viaggio nella Champagne c’è un team che ascolta, anticipa e si adatta. Il vostro tour dello Champagne lo decidete voi: <strong>adattiamo ogni dettaglio</strong> alle vostre preferenze, dalle Maisons da visitare al ritmo di ogni degustazione. I nostri autisti incarnano <strong>cortesia, discrezione e professionalità</strong>, perché viaggiate comodi mentre loro pensano alla strada.<br></br><br></br>Con un servizio multilingue, professionisti formati alla sicurezza e una copertura completa in Francia e in Europa, il vostro autista si adatta a ogni profilo: collezionisti in cerca di esperienze esclusive nelle Maisons iconiche, coppie in viaggio gastronomico nella Champagne o piccoli gruppi alla scoperta dei panorami sui vigneti della Montagne de Reims.",
         "alt1": "Icona di un’auto di lusso con una bottiglia di vino",
         "title2": "Come prenotare il vostro autista per un tour dello Champagne",
