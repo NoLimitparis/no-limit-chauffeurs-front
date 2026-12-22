@@ -2,8 +2,8 @@
   "title": "Genel satış koşulları",
   "version": "V3",
   "effectiveDate": "2026-12-22",
-  "revision": "r1",
-  "versionLabel": "Sürüm 3 · 9 Aralık 2026 · 22 Aralık 2026 tarihinde güncellendi · r1",
+  "revision": "r2",
+  "versionLabel": "Sürüm 3 · 9 Aralık 2026 · 22 Aralık 2026 tarihinde güncellendi · r2",
   "sections": [
     {
       "title": "Madde 1 – Hizmet sağlayıcının kimliği",
@@ -130,14 +130,22 @@
             ]
           ]
         },
-        "Bu sürenin ötesinde her ek bekleme saati, Sedan ve Van’da (E-Serisi, V-Serisi) tüm vergiler dahil 60 €, Prestij’de (S-Serisi, Range Rover, Maybach) tüm vergiler dahil 90 € olarak faturalandırılır. Müşteriye ücretsiz 15 dakikalık tolerans tanınır: 15 dakikayı aşan ek beklemede saatin tamamı faturalandırılır. Bekleme ücretine park dahildir.",
+        "Bu sürenin ötesinde her ek bekleme saati, Sedan ve Van’da (E-Serisi, V-Serisi) tüm vergiler dahil 60 €, Prestij’de (S-Serisi, Range Rover, Maybach) tüm vergiler dahil 90 € olarak faturalandırılır. Müşteriye ücretsiz 15 dakikalık tolerans tanınır: 15 dakikayı aşan ek beklemede saatin tamamı faturalandırılır. Aynı kural her ek bekleme saati için geçerlidir: 15 dakikayı aşan ek beklemede bir sonraki saatin tamamı ücretlendirilir. Bekleme ücretine park dahildir.",
         "Dahil bekleme süresi, gerçek iniş veya varış saatinde, rezerve edilen karşılama saati daha geçse o saatte başlar. Şoförün bu saatten önce gelmesi hiçbir zaman faturalandırılmaz. Yolculuk süresi sabit fiyata dahildir (madde 6.1) ve bekleme sayılmaz.",
         "6.4. Bulunamayan Yolcu (no-show). Yolcu dahil bekleme süresinin sonunda gelmezse şoför onu en az iki kez arar, WhatsApp üzerinden yazar ve buluşma noktasında bulunduğunu gösteren tarihli bir fotoğraf çeker. Yanıt alınamazsa ayrılabilir. Bu durumda yolculuk ücretinin tamamı ödenir (madde 9.2).",
-        "6.5. İptal edilen veya rotası değiştirilen uçuş. Müşteri, uçuşunun iptal edildiğini veya rotasının değiştirildiğini öğrenir öğrenmez No Limit Chauffeur’ü bilgilendirir. Şoför henüz havalimanına doğru yola çıkmadıysa yolculuk, müsaitliğe göre ücretsiz olarak ertelenir. Şoför yola çıkmışsa veya oradaysa yolculuk ücretinin tamamı, no-show durumunda olduğu gibi ödenir (madde 9.2). Yolcu uçuşuna binmemişse, No Limit Chauffeur bilgilendirilmemişse ve şoför oradaysa yolculuk ücretinin tamamı, no-show durumunda olduğu gibi ödenir.",
+        "6.5. İptal edilen veya rotası değiştirilen uçuş. Müşteri, uçuşunun havayolu tarafından iptal edildiğini veya rotasının değiştirildiğini öğrenir öğrenmez No Limit Chauffeur’ü bilgilendirir. Şoför henüz havalimanına doğru yola çıkmadıysa yolculuk, müsaitliğe göre ücretsiz olarak ertelenir. Şoför yola çıkmışsa veya oradaysa yolculuk ücretinin tamamı, no-show durumunda olduğu gibi ödenir (madde 9.2).",
         "6.6. Park. Şoför, varış noktasında Yolcunun adının yazılı olduğu bir tabelayla bekler. Havalimanında park 1 saat 30 dakika boyunca dahildir: uçuşun varışından önce 30 dakika ve sonra 60 dakika. Bunun ötesinde park, bekleme ücretine dahildir. İstasyonda, karşılama için gereken park dahildir.",
         "6.7. Havalimanına veya istasyona gidiş. Müşteri, Avrupa içi bir uçuştan en az 2 saat, uluslararası bir uçuştan en az 3 saat önce varmasına imkân verecek bir karşılama saati seçer. No Limit Chauffeur, Müşterinin seçtiği çok geç bir hareket saati veya trafikten kaynaklanan bir gecikme nedeniyle kaçırılan bir uçuştan veya trenden sorumlu değildir. Şoförün kusuru hâlinde, kurumsal Müşteriye karşı sorumluluğu yolculuk fiyatıyla sınırlıdır.",
         "6.8. Ek ücretlerin belgelendirilmesi. Her ek ücret (bekleme, süre aşımı, durak, kilometre) yalnızca No Limit Chauffeur tarafından, doğrulanabilir verilere dayanarak faturalandırılır: uçuşun gerçek iniş saati, şoförün varış saati ve zaman damgalı karşılama saati (WhatsApp mesajı, fotoğraf). Ayrıntı, hizmetten sonraki 48 saat içinde Müşteriye gönderilir. Bu şekilde belgelendirilmeyen bir ek ücret ödenmez.",
-        "6.9. Havalimanındaki aksaklıklar. No Limit Chauffeur; uçuş gecikmelerinden, havalimanının teknik sorunlarından, polis ve gümrük kontrollerinin uzun sürmesinden, bagaj tesliminden ve havalimanındaki diğer her türlü aksaklıktan sorumlu değildir. Dahil bekleme süresinin ve toleransın (madde 6.3) ötesinde bekleme, nedeni ne olursa olsun faturalandırılır."
+        "6.9. Havalimanındaki aksaklıklar. No Limit Chauffeur; uçuş gecikmelerinden, havalimanının teknik sorunlarından, polis ve gümrük kontrollerinin uzun sürmesinden, bagaj tesliminden ve havalimanındaki diğer her türlü aksaklıktan sorumlu değildir. Dahil bekleme süresinin ve toleransın (madde 6.3) ötesinde bekleme, nedeni ne olursa olsun faturalandırılır.",
+        "6.10. Kaçırılan veya binilmeyen uçuş. Yolcu, No Limit Chauffeur’den kaynaklanmayan herhangi bir nedenle uçuşunu kaçırmışsa veya uçuşuna binmemişse, Müşteri bunu yazılı olarak (e-posta veya WhatsApp) bildirmelidir. Süre, bu mesajın alındığı an ile planlanan karşılama saati arasında hesaplanır:",
+        {
+          "list": [
+            "48 saat veya daha fazla önce: tam iade;",
+            "48 ile 24 saat arası: fiyatın %50’si ödenir;",
+            "24 saatten az önce veya mesaj gönderilmeden: yolculuk no-show sayılır ve %100 faturalandırılır."
+          ]
+        }
       ]
     },
     {
@@ -198,7 +206,7 @@
           ],
           "rows": [
             [
-              "48 saatten fazla",
+              "48 saat veya daha fazla",
               "Yok",
               "Ödenen tutarların %100’ü"
             ],

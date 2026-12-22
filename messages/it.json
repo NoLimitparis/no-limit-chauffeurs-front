@@ -3171,12 +3171,13 @@
     "waiting": "60 minuti di attesa sono inclusi dopo l’atterraggio",
     "extra": "Attesa oltre i 60 minuti inclusi",
     "full_hour": "Oltre 15 minuti di superamento, l’ora viene addebitata per intero.",
+    "each_hour": "La stessa regola vale per ogni ora di attesa aggiuntiva: oltre 15 minuti di superamento, l’ora successiva viene addebitata per intero.",
     "extra_parking": "Il parcheggio è compreso nella tariffa di attesa.",
     "surcharge": "Supplemento del 20% di notte (22:00–6:00), la domenica e nei giorni festivi.",
     "liability_title": "Attesa e imprevisti in aeroporto",
     "liability": "No Limit Chauffeur non è responsabile dei ritardi dei voli, dei problemi tecnici dell’aeroporto, della durata dei controlli di polizia e doganali, della riconsegna dei bagagli né di qualsiasi altro imprevisto in aeroporto. Il vostro autista è sul posto: oltre i 60 minuti inclusi dopo l’atterraggio effettivo e i 15 minuti di tolleranza, l’attesa viene addebitata, qualunque ne sia la causa.",
-    "no_show_title": "Volo non preso (no-show)",
-    "no_show": "Se non avete preso il volo senza avvisarci e l’autista è sul posto, il transfer è considerato un no-show e viene addebitato al 100%.",
+    "no_show_title": "Volo perso o non preso (no-show)",
+    "no_show": "Se avete perso il volo o non lo avete preso, per qualsiasi motivo che non dipende da noi, avvisateci per iscritto (e-mail o WhatsApp). 48 ore o più prima della presa in carico, il rimborso è totale. Tra 48 e 24 ore prima, è dovuto il 50% del prezzo. Meno di 24 ore prima, o senza messaggio, il transfer è un no-show e viene addebitato al 100%.",
     "download": "Scaricare le condizioni di transfer (PDF)"
   },
   "HourlyCalculator": {

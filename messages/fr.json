@@ -3164,12 +3164,13 @@
     "waiting": "60 minutes d’attente sont incluses après l’atterrissage",
     "extra": "Attente au-delà des 60 minutes incluses",
     "full_hour": "Au-delà de 15 minutes de dépassement, l’heure est facturée en entier.",
+    "each_hour": "La même règle s’applique à chaque heure d’attente supplémentaire : au-delà de 15 minutes de dépassement, l’heure suivante est facturée en entier.",
     "extra_parking": "Le parking est compris dans le tarif d’attente.",
     "surcharge": "Une majoration de 20 % s’applique la nuit (22 h–6 h), le dimanche et les jours fériés.",
     "liability_title": "Attente et incidents à l’aéroport",
     "liability": "No Limit Chauffeur n’est pas responsable des retards d’avion, des problèmes techniques de l’aéroport, de la durée des contrôles de police et de douane, de la livraison des bagages ni de tout autre incident à l’aéroport. Votre chauffeur est sur place : au-delà des 60 minutes incluses après l’atterrissage réel et des 15 minutes de tolérance, l’attente est facturée, quelle qu’en soit la cause.",
-    "no_show_title": "Vol non pris (no-show)",
-    "no_show": "Si vous n’avez pas pris votre vol sans nous prévenir et que le chauffeur est sur place, le transfert est un no-show : il est facturé à 100 %.",
+    "no_show_title": "Vol manqué ou non pris (no-show)",
+    "no_show": "Si vous avez manqué votre vol ou ne l’avez pas pris, pour toute raison qui ne vient pas de nous, prévenez-nous par écrit (e-mail ou WhatsApp). 48 heures ou plus avant la prise en charge, vous êtes remboursé en totalité. Entre 48 et 24 heures avant, 50 % du prix est dû. Moins de 24 heures avant, ou sans message, le transfert est un no-show : il est facturé à 100 %.",
     "download": "Télécharger les conditions de transfert (PDF)"
   },
   "HourlyCalculator": {

@@ -2,8 +2,8 @@
   "title": "Allgemeine Geschäftsbedingungen",
   "version": "V3",
   "effectiveDate": "2026-12-22",
-  "revision": "r1",
-  "versionLabel": "Version 3 · 9. Dezember 2026 · aktualisiert am 22. Dezember 2026 · r1",
+  "revision": "r2",
+  "versionLabel": "Version 3 · 9. Dezember 2026 · aktualisiert am 22. Dezember 2026 · r2",
   "sections": [
     {
       "title": "Artikel 1 – Angaben zum Anbieter",
@@ -130,14 +130,22 @@
             ]
           ]
         },
-        "Darüber hinaus wird jede zusätzliche Wartestunde mit 60 € brutto für Limousine und Van (E-Klasse, V-Klasse) und 90 € brutto für Prestige (S-Klasse, Range Rover, Maybach) berechnet. Dem Kunden wird eine kostenlose Kulanzzeit von 15 Minuten gewährt: Ab mehr als 15 Minuten Überschreitung wird die volle Stunde berechnet. Das Parken ist im Wartezeitpreis enthalten.",
+        "Darüber hinaus wird jede zusätzliche Wartestunde mit 60 € brutto für Limousine und Van (E-Klasse, V-Klasse) und 90 € brutto für Prestige (S-Klasse, Range Rover, Maybach) berechnet. Dem Kunden wird eine kostenlose Kulanzzeit von 15 Minuten gewährt: Ab mehr als 15 Minuten Überschreitung wird die volle Stunde berechnet. Dieselbe Regel gilt für jede weitere Wartestunde: Ab mehr als 15 Minuten Überschreitung wird die nächste Stunde voll berechnet. Das Parken ist im Wartezeitpreis enthalten.",
         "Die inbegriffene Wartezeit beginnt mit der tatsächlichen Landung oder Ankunft oder mit der gebuchten Abholzeit, wenn diese später liegt. Eine frühere Ankunft des Chauffeurs wird nie berechnet. Die Fahrzeit ist im Pauschalpreis enthalten (Artikel 6.1) und gilt nicht als Wartezeit.",
         "6.4. Fahrgast nicht auffindbar (No-Show). Erscheint der Fahrgast bis zum Ende der inbegriffenen Wartezeit nicht, ruft der Chauffeur ihn mindestens zweimal an, schreibt ihm per WhatsApp und macht ein datiertes Foto als Nachweis seiner Anwesenheit am Treffpunkt. Ohne Antwort darf er abfahren. Die Fahrt ist dann vollständig zu bezahlen (Artikel 9.2).",
-        "6.5. Annullierter oder umgeleiteter Flug. Der Kunde informiert No Limit Chauffeur, sobald er von der Annullierung oder Umleitung seines Flugs erfährt. Ist der Chauffeur noch nicht zum Flughafen aufgebrochen, wird die Fahrt je nach Verfügbarkeit kostenlos verschoben. Ist der Chauffeur bereits unterwegs oder vor Ort, ist die Fahrt wie bei einem No-Show vollständig zu bezahlen (Artikel 9.2). Hat der Fahrgast seinen Flug nicht angetreten, wurde No Limit Chauffeur nicht informiert und ist der Chauffeur vor Ort, ist die Fahrt wie bei einem No-Show vollständig zu bezahlen.",
+        "6.5. Annullierter oder umgeleiteter Flug. Der Kunde informiert No Limit Chauffeur, sobald er von der Annullierung oder Umleitung seines Flugs durch die Fluggesellschaft erfährt. Ist der Chauffeur noch nicht zum Flughafen aufgebrochen, wird die Fahrt je nach Verfügbarkeit kostenlos verschoben. Ist der Chauffeur bereits unterwegs oder vor Ort, ist die Fahrt wie bei einem No-Show vollständig zu bezahlen (Artikel 9.2).",
         "6.6. Parken. Der Chauffeur wartet am Ankunftspunkt mit einem Schild mit dem Namen des Fahrgasts. Am Flughafen ist das Parken für 1 Stunde 30 Minuten inbegriffen: 30 Minuten vor Ankunft des Flugs und 60 Minuten danach. Darüber hinaus ist es im Wartezeitpreis enthalten. Am Bahnhof ist das für den Empfang nötige Parken inbegriffen.",
         "6.7. Fahrt zu einem Flughafen oder Bahnhof. Der Kunde wählt eine Abholzeit, die ihm genug Zeit lässt, mindestens 2 Stunden vor einem Europaflug und 3 Stunden vor einem internationalen Flug anzukommen. No Limit Chauffeur haftet nicht für einen verpassten Flug oder Zug wegen einer vom Kunden zu spät gewählten Abfahrtszeit oder wegen Verkehrsverzögerungen. Bei Verschulden des Chauffeurs ist die Haftung gegenüber gewerblichen Kunden auf den Fahrpreis begrenzt.",
         "6.8. Nachweis der Zuschläge. Jeder Zuschlag (Wartezeit, Überschreitung, Halt, Kilometer) wird allein von No Limit Chauffeur berechnet, auf Grundlage überprüfbarer Angaben: tatsächliche Landezeit des Flugs, Ankunftszeit des Chauffeurs und Abholzeit mit Zeitstempel (WhatsApp-Nachricht, Foto). Die Aufstellung wird dem Kunden innerhalb von 48 Stunden nach der Leistung zugesandt. Ein nicht auf diese Weise nachgewiesener Zuschlag ist nicht geschuldet.",
-        "6.9. Zwischenfälle am Flughafen. No Limit Chauffeur haftet nicht für Flugverspätungen, technische Probleme am Flughafen, die Dauer von Polizei- und Zollkontrollen, die Gepäckausgabe oder sonstige Zwischenfälle am Flughafen. Über die inbegriffene Wartezeit und die Kulanzzeit (Artikel 6.3) hinaus wird die Wartezeit berechnet, unabhängig von der Ursache."
+        "6.9. Zwischenfälle am Flughafen. No Limit Chauffeur haftet nicht für Flugverspätungen, technische Probleme am Flughafen, die Dauer von Polizei- und Zollkontrollen, die Gepäckausgabe oder sonstige Zwischenfälle am Flughafen. Über die inbegriffene Wartezeit und die Kulanzzeit (Artikel 6.3) hinaus wird die Wartezeit berechnet, unabhängig von der Ursache.",
+        "6.10. Verpasster oder nicht angetretener Flug. Hat der Fahrgast seinen Flug verpasst oder nicht angetreten, aus welchem Grund auch immer, sofern dieser nicht von No Limit Chauffeur zu vertreten ist, muss der Kunde dies schriftlich mitteilen (E-Mail oder WhatsApp). Die Frist berechnet sich zwischen dem Eingang dieser Mitteilung und der geplanten Abholzeit:",
+        {
+          "list": [
+            "48 Stunden oder mehr vorher: vollständige Rückerstattung;",
+            "zwischen 48 und 24 Stunden vorher: 50 % des Preises sind fällig;",
+            "weniger als 24 Stunden vorher oder ohne Mitteilung: Die Fahrt gilt als No-Show und wird zu 100 % berechnet."
+          ]
+        }
       ]
     },
     {
@@ -198,7 +206,7 @@
           ],
           "rows": [
             [
-              "Mehr als 48 Stunden",
+              "48 Stunden oder mehr",
               "Keine",
               "100 % der gezahlten Beträge"
             ],
