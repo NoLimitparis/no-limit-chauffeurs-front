@@ -1,0 +1,210 @@
+{
+ "fr": {
+  "title": "Transfert aéroport & attente",
+  "price": "Prix du transfert",
+  "both_ways": "Même prix dans les deux sens. {vat}.",
+  "columns": [
+   "Attente supplémentaire",
+   "Prix TTC"
+  ],
+  "times": [
+   "15 minutes",
+   "30 minutes",
+   "1 heure",
+   "2 heures"
+  ],
+  "footer": "Chauffeur privé à Paris depuis 2008"
+ },
+ "en": {
+  "title": "Airport transfer & waiting",
+  "price": "Transfer price",
+  "both_ways": "Same price both ways. {vat}.",
+  "columns": [
+   "Additional waiting",
+   "Price incl. VAT"
+  ],
+  "times": [
+   "15 minutes",
+   "30 minutes",
+   "1 hour",
+   "2 hours"
+  ],
+  "footer": "Private chauffeur in Paris since 2008"
+ },
+ "de": {
+  "title": "Flughafentransfer & Wartezeit",
+  "price": "Preis des Transfers",
+  "both_ways": "Gleicher Preis in beide Richtungen. {vat}.",
+  "columns": [
+   "Zusätzliche Wartezeit",
+   "Preis inkl. MwSt."
+  ],
+  "times": [
+   "15 Minuten",
+   "30 Minuten",
+   "1 Stunde",
+   "2 Stunden"
+  ],
+  "footer": "Privatchauffeur in Paris seit 2008"
+ },
+ "es": {
+  "title": "Traslado al aeropuerto y espera",
+  "price": "Precio del traslado",
+  "both_ways": "Mismo precio en ambos sentidos. {vat}.",
+  "columns": [
+   "Espera adicional",
+   "Precio con IVA"
+  ],
+  "times": [
+   "15 minutos",
+   "30 minutos",
+   "1 hora",
+   "2 horas"
+  ],
+  "footer": "Chófer privado en París desde 2008"
+ },
+ "it": {
+  "title": "Transfer aeroporto e attesa",
+  "price": "Prezzo del transfer",
+  "both_ways": "Stesso prezzo in entrambe le direzioni. {vat}.",
+  "columns": [
+   "Attesa aggiuntiva",
+   "Prezzo IVA inclusa"
+  ],
+  "times": [
+   "15 minuti",
+   "30 minuti",
+   "1 ora",
+   "2 ore"
+  ],
+  "footer": "Autista privato a Parigi dal 2008"
+ },
+ "nl": {
+  "title": "Luchthaventransfer & wachttijd",
+  "price": "Prijs van de transfer",
+  "both_ways": "Dezelfde prijs in beide richtingen. {vat}.",
+  "columns": [
+   "Extra wachttijd",
+   "Prijs incl. btw"
+  ],
+  "times": [
+   "15 minuten",
+   "30 minuten",
+   "1 uur",
+   "2 uur"
+  ],
+  "footer": "Privéchauffeur in Parijs sinds 2008"
+ },
+ "pt": {
+  "title": "Transfer aeroporto e espera",
+  "price": "Preço do transfer",
+  "both_ways": "Mesmo preço nos dois sentidos. {vat}.",
+  "columns": [
+   "Espera adicional",
+   "Preço com IVA"
+  ],
+  "times": [
+   "15 minutos",
+   "30 minutos",
+   "1 hora",
+   "2 horas"
+  ],
+  "footer": "Motorista particular em Paris desde 2008"
+ },
+ "ru": {
+  "title": "Трансфер и ожидание",
+  "price": "Цена трансфера",
+  "both_ways": "Одинаковая цена в обе стороны. {vat}.",
+  "columns": [
+   "Дополнительное ожидание",
+   "Цена с НДС"
+  ],
+  "times": [
+   "15 минут",
+   "30 минут",
+   "1 час",
+   "2 часа"
+  ],
+  "footer": "Личный водитель в Париже с 2008 года"
+ },
+ "tr": {
+  "title": "Havalimanı transferi ve bekleme",
+  "price": "Transfer fiyatı",
+  "both_ways": "Her iki yönde aynı fiyat. {vat}.",
+  "columns": [
+   "Ek bekleme",
+   "KDV dahil fiyat"
+  ],
+  "times": [
+   "15 dakika",
+   "30 dakika",
+   "1 saat",
+   "2 saat"
+  ],
+  "footer": "2008’den beri Paris’te özel şoför"
+ },
+ "zh": {
+  "title": "机场接送与等候",
+  "price": "接送价格",
+  "both_ways": "往返同价。{vat}。",
+  "columns": [
+   "额外等候",
+   "含税价格"
+  ],
+  "times": [
+   "15 分钟",
+   "30 分钟",
+   "1 小时",
+   "2 小时"
+  ],
+  "footer": "自 2008 年起的巴黎私人司机"
+ },
+ "ko": {
+  "title": "공항 픽업·샌딩 및 대기",
+  "price": "이동 요금",
+  "both_ways": "양방향 동일 요금. {vat}.",
+  "columns": [
+   "추가 대기",
+   "부가세 포함 요금"
+  ],
+  "times": [
+   "15분",
+   "30분",
+   "1시간",
+   "2시간"
+  ],
+  "footer": "2008년부터 파리의 전용 기사"
+ },
+ "ja": {
+  "title": "空港送迎・待機料金",
+  "price": "送迎料金",
+  "both_ways": "往復どちらも同じ料金です。{vat}。",
+  "columns": [
+   "追加の待機",
+   "税込料金"
+  ],
+  "times": [
+   "15分",
+   "30分",
+   "1時間",
+   "2時間"
+  ],
+  "footer": "2008年からパリのハイヤー"
+ },
+ "en-in": {
+  "title": "Airport transfer & waiting",
+  "price": "Transfer price",
+  "both_ways": "Same price both ways. {vat}.",
+  "columns": [
+   "Additional waiting",
+   "Price incl. VAT"
+  ],
+  "times": [
+   "15 minutes",
+   "30 minutes",
+   "1 hour",
+   "2 hours"
+  ],
+  "footer": "Private chauffeur in Paris since 2008"
+ }
+}

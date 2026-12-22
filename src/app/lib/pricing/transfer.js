@@ -1,6 +1,6 @@
 // Airport transfer quote, read from the price grid in rates.js (never typed by hand):
 // price = transfer price of the vehicle in the airport's city, VAT included, either way.
-import { VEHICLES } from "./rates";
+import { VEHICLES, WAITING_RATES } from "./rates";
 import { findCity } from "./hourly";
 
 // Airports with a price calculator: slug → city of rates.js whose reference transfer covers that
@@ -17,7 +17,7 @@ export function transferVehicles(airportSlug) {
   if (!found) return [];
   return VEHICLES.map((vehicle, i) => {
     const prices = found.city.prices[i];
-    return prices && { ...vehicle, price: prices[0] };
+    return prices && { ...vehicle, price: prices[0], waitingRate: WAITING_RATES[i] };
   }).filter(Boolean);
 }
 
@@ -37,6 +37,15 @@ export function transferQuote(airportSlug, vehicleId, direction) {
     season: city.season,
   };
 }
+
+// One-page PDF of a vehicle (transfer price, what is included, waiting rates), made by
+// scripts/transfer-card/transfer_card_pdf.py: run it again when a price changes.
+export const transferCard = (vehicleId, locale) =>
+  `/transfers/no-limit-chauffeur-airport-transfer-paris-${vehicleId}-${locale}.pdf`;
+
+// One-page PDF of the transfer conditions alone, valid for every airport (same script).
+export const transferConditions = (locale) =>
+  `/transfers/no-limit-chauffeur-airport-transfer-conditions-${locale}.pdf`;
 
 // "Orly → Paris" or "Paris → Orly", with the names already translated.
 export const transferRoute = (direction, airport, city) =>

@@ -10,6 +10,7 @@ import ComplementaryCard from "@/app/components/services-page/ComplementaryCard"
 import Argument from "@/app/components/services-page/Argument";
 import DdayParagraph from "@/app/components/dday-pages/DdayParagraph";
 import TransferCalculator from "@/app/components/pricing/TransferCalculator";
+import TransferRules from "@/app/components/pricing/TransferRules";
 import AirportPhoto from "@/app/components/airports/AirportPhoto";
 import { getTraduction } from "@/app/lib/airports/le-bourget/copywriting-le-bourget";
 import styles from "@/app/components/airports/airports.module.css";
@@ -74,7 +75,8 @@ export default async function LeBourgetPage() {
 
         <Fleet variant="dday" />
         {/* Transfer price calculator, under the fleet like on the hourly chauffeur page (Yann, 22/12/2026). */}
-        <TransferCalculator airport="le-bourget" />
+        <TransferCalculator airports={["le-bourget"]} />
+        <TransferRules />
 
         <section className={styles.complementary}>
           <ComplementaryCard {...traduction.Complementary}

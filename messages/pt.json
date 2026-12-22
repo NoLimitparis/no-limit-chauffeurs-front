@@ -376,7 +376,7 @@
       "per_hour": "{km} km por hora reservada",
       "notes": "Exemplo: uma reserva de 4 horas inclui 80 km. A quilometragem é lida no hodômetro no início e no fim do serviço. Hora extra: 15 minutos de tolerância e depois cobrança por fração de 30 minutos iniciada."
     },
-    "waiting_notes": "Os transfers de aeroporto incluem recepção com placa com o seu nome, estacionamento, acompanhamento do voo e 60 minutos de espera após o pouso real. Espera adicional: € 60/hora (Classe E, Classe V) ou € 90/hora (Classe S, Range Rover, Maybach), por fração de 15 minutos iniciada. Acréscimo de 20% à noite (22h–6h), aos domingos e feriados; não se soma ao acréscimo de alta temporada.",
+    "waiting_notes": "Os transfers de aeroporto incluem recepção com placa com o seu nome, estacionamento por 1h30, acompanhamento do voo e 60 minutos de espera após o pouso real. Espera adicional: € 60/hora (Classe E, Classe V) ou € 90/hora (Classe S, Range Rover, Maybach), por fração de 15 minutos iniciada. Acréscimo de 20% à noite (22h–6h), aos domingos e feriados; não se soma ao acréscimo de alta temporada.",
     "quote_title": "Uma viagem sob medida?",
     "quote_text": "Longas distâncias, eventos ou pedidos especiais: respondemos com um orçamento personalizado.",
     "quote_button": "Pedir orçamento",
@@ -802,7 +802,7 @@
   "SalesTerms": {
     "metadata": {
       "title": "Condições gerais de venda | No Limit Chauffeur",
-      "description": "Consulte as condições gerais de venda da No Limit Chauffeur: versão 3 de 9 de dezembro de 2026, atualizada em 17 de dezembro de 2026."
+      "description": "Consulte as condições gerais de venda da No Limit Chauffeur: versão 3 de 9 de dezembro de 2026, atualizada em 22 de dezembro de 2026."
     },
     "download": "Baixar o PDF (português)",
     "download_original": "Baixar o PDF (inglês)",
@@ -3133,8 +3133,27 @@
     "from_airport": "Saindo do aeroporto",
     "to_airport": "Para o aeroporto",
     "summary": "{vehicle} com motorista, {route}",
-    "included_welcome": "Recepção com placa, estacionamento e acompanhamento do voo incluídos",
-    "included_waiting": "60 minutos de espera incluídos após o pouso"
+    "extra_waiting": "Espera adicional: {rate}, por fração de 15 minutos iniciada",
+    "download": "Baixar os preços de espera {vehicle} (PDF)"
+  },
+  "TransferRules": {
+    "title": "Regras dos transfers de aeroporto",
+    "included": "Incluído na sua chegada",
+    "early": "Motorista no local 30 minutos antes da chegada do voo",
+    "whatsapp": "Assim que você pousa, o motorista escreve pelo WhatsApp com todas as informações úteis",
+    "welcome": "Motorista no ponto de chegada com uma placa com o seu nome",
+    "tracking": "Acompanhamento do voo incluído: em caso de atraso, o horário é ajustado sem custo",
+    "parking": "Estacionamento incluído por 1h30",
+    "waiting": "60 minutos de espera incluídos após o pouso",
+    "extra": "Espera além dos 60 minutos incluídos",
+    "quarter": "Cada fração de 15 minutos iniciada é cobrada.",
+    "extra_parking": "O estacionamento está incluído no preço da espera.",
+    "surcharge": "Acréscimo de 20% à noite (22h–6h), aos domingos e feriados.",
+    "liability_title": "Espera e imprevistos no aeroporto",
+    "liability": "A No Limit Chauffeur não é responsável por atrasos de voos, problemas técnicos do aeroporto, entrega de bagagens nem qualquer outro imprevisto no aeroporto. Seu motorista está no local: após os 60 minutos incluídos a partir do pouso real, a espera é cobrada, seja qual for a causa.",
+    "no_show_title": "Voo não embarcado (no-show)",
+    "no_show": "Se você não embarcou no voo, não nos avisou e o motorista está no local, o transfer é considerado no-show e é cobrado a 100%.",
+    "download": "Baixar as condições do transfer (PDF)"
   },
   "HourlyCalculator": {
     "title": "Calcule o seu preço",

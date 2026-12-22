@@ -2,6 +2,7 @@ import CityServiceLocal from "@/app/components/city-local/CityServiceLocal";
 import { alternatesFor } from "@/app/lib/i18n/alternates";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { cityServiceJsonLd } from "@/app/lib/structured-data/pages/services";
+import TransferRules from "@/app/components/pricing/TransferRules";
 import Fleet from "@/app/components/fleet/Fleet";
 import About from "@/app/components/services-page/About";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
@@ -92,6 +93,7 @@ export default async function AirportTransferCityPage({ params }) {
           paragraph={elements.Safety.paragraph}
         />
         <Fleet />
+        <TransferRules />
 
         <section className={styles.complementarySingleCardContainer}>
           <ComplementaryCard

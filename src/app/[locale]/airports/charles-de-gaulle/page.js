@@ -10,6 +10,7 @@ import ComplementaryCard from "@/app/components/services-page/ComplementaryCard"
 import Argument from "@/app/components/services-page/Argument";
 import DdayParagraph from "@/app/components/dday-pages/DdayParagraph";
 import TransferCalculator from "@/app/components/pricing/TransferCalculator";
+import TransferRules from "@/app/components/pricing/TransferRules";
 import AirportPhoto from "@/app/components/airports/AirportPhoto";
 import { getTraduction } from "@/app/lib/airports/charles-de-gaulle/copywriting-charles-de-gaulle";
 import styles from "@/app/components/airports/airports.module.css";
@@ -74,7 +75,8 @@ export default async function CharlesDeGaullePage() {
 
         <Fleet variant="dday" />
         {/* Transfer price calculator, under the fleet like on the hourly chauffeur page (Yann, 22/12/2026). */}
-        <TransferCalculator airport="charles-de-gaulle" />
+        <TransferCalculator airports={["charles-de-gaulle"]} />
+        <TransferRules />
 
         <section className={styles.complementary}>
           <ComplementaryCard {...traduction.Complementary}

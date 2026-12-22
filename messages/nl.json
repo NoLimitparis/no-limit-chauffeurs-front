@@ -376,7 +376,7 @@
       "per_hour": "{km} km per geboekt uur",
       "notes": "Voorbeeld: een boeking van 4 uur omvat 80 km. De kilometers worden aan het begin en het einde van de rit op de teller afgelezen. Extra tijd: 15 minuten coulance, daarna per begonnen half uur gerekend."
     },
-    "waiting_notes": "Luchthaventransfers omvatten ontvangst met naambord, parkeerkosten, vluchtbewaking en 60 minuten wachttijd na de werkelijke landing. Extra wachttijd: € 60/uur (E-Klasse, V-Klasse) of € 90/uur (S-Klasse, Range Rover, Maybach), per begonnen kwartier. ’s Nachts (22–6 uur), op zondagen en feestdagen geldt een toeslag van 20%; deze wordt niet gecombineerd met de hoogseizoentoeslag.",
+    "waiting_notes": "Luchthaventransfers omvatten ontvangst met naambord, 1,5 uur parkeren, vluchtbewaking en 60 minuten wachttijd na de werkelijke landing. Extra wachttijd: € 60/uur (E-Klasse, V-Klasse) of € 90/uur (S-Klasse, Range Rover, Maybach), per begonnen kwartier. ’s Nachts (22–6 uur), op zondagen en feestdagen geldt een toeslag van 20%; deze wordt niet gecombineerd met de hoogseizoentoeslag.",
     "quote_title": "Een reis op maat?",
     "quote_text": "Lange ritten, evenementen of bijzondere wensen: u ontvangt een persoonlijke offerte.",
     "quote_button": "Persoonlijke offerte aanvragen",
@@ -802,7 +802,7 @@
   "SalesTerms": {
     "metadata": {
       "title": "Algemene voorwaarden | No Limit Chauffeur",
-      "description": "Algemene voorwaarden van No Limit Chauffeur: versie 3 van 9 december 2026, bijgewerkt op 17 december 2026."
+      "description": "Algemene voorwaarden van No Limit Chauffeur: versie 3 van 9 december 2026, bijgewerkt op 22 december 2026."
     },
     "download": "Pdf downloaden (Nederlands)",
     "download_original": "Pdf downloaden (Engels)",
@@ -3133,8 +3133,27 @@
     "from_airport": "Vanaf de luchthaven",
     "to_airport": "Naar de luchthaven",
     "summary": "{vehicle} met chauffeur, {route}",
-    "included_welcome": "Ontvangst met naambord, parkeren en vluchtbewaking inbegrepen",
-    "included_waiting": "60 minuten wachttijd na de landing inbegrepen"
+    "extra_waiting": "Extra wachttijd: {rate}, per begonnen kwartier",
+    "download": "Wachttarieven {vehicle} downloaden (PDF)"
+  },
+  "TransferRules": {
+    "title": "Regels voor luchthaventransfers",
+    "included": "Inbegrepen bij uw aankomst",
+    "early": "Chauffeur 30 minuten voor aankomst van de vlucht ter plaatse",
+    "whatsapp": "Zodra u landt, stuurt de chauffeur u een WhatsApp-bericht met alle nuttige informatie",
+    "welcome": "Chauffeur op het aankomstpunt met een bord met uw naam",
+    "tracking": "Vluchtbewaking inbegrepen: bij vertraging wordt de ophaaltijd kosteloos aangepast",
+    "parking": "Parkeren inbegrepen gedurende 1,5 uur",
+    "waiting": "60 minuten wachttijd na de landing inbegrepen",
+    "extra": "Wachttijd na de 60 inbegrepen minuten",
+    "quarter": "Elk begonnen kwartier wordt berekend.",
+    "extra_parking": "Parkeren is inbegrepen in het wachttarief.",
+    "surcharge": "’s Nachts (22–6 uur), op zondagen en feestdagen geldt een toeslag van 20%.",
+    "liability_title": "Wachttijd en incidenten op de luchthaven",
+    "liability": "No Limit Chauffeur is niet verantwoordelijk voor vluchtvertragingen, technische problemen op de luchthaven, de bagageafhandeling of andere incidenten op de luchthaven. Uw chauffeur is ter plaatse: na de 60 inbegrepen minuten vanaf de werkelijke landing wordt de wachttijd berekend, ongeacht de oorzaak.",
+    "no_show_title": "Vlucht niet genomen (no-show)",
+    "no_show": "Hebt u uw vlucht niet genomen zonder ons te informeren en is de chauffeur ter plaatse, dan geldt de transfer als no-show en wordt 100% in rekening gebracht.",
+    "download": "Transfervoorwaarden downloaden (PDF)"
   },
   "HourlyCalculator": {
     "title": "Bereken uw prijs",

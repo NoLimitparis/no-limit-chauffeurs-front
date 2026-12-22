@@ -1,8 +1,8 @@
 {
   "title": "Condizioni generali di vendita",
   "version": "V3",
-  "effectiveDate": "2026-12-17",
-  "versionLabel": "Versione 3 · 9 dicembre 2026 · aggiornata il 17 dicembre 2026",
+  "effectiveDate": "2026-12-22",
+  "versionLabel": "Versione 3 · 9 dicembre 2026 · aggiornata il 22 dicembre 2026",
   "sections": [
     {
       "title": "Articolo 1 – Identificazione del prestatore",
@@ -107,7 +107,7 @@
       "title": "Articolo 6 – Transfer da aeroporto, stazione e qualsiasi indirizzo",
       "blocks": [
         "6.1. Prezzo forfettario. Il prezzo di un transfer è forfettario. Non varia in base al traffico, salvo fermata, deviazione o cambio di indirizzo richiesti dal Cliente.",
-        "6.2. Monitoraggio del volo o del treno. No Limit Chauffeur segue l’orario di arrivo effettivo del volo o del treno indicato dal Cliente e adatta l’orario di presa in carico senza costi. Un numero errato o non comunicato fa decorrere l’attesa dall’orario prenotato.",
+        "6.2. Monitoraggio del volo o del treno. No Limit Chauffeur segue l’orario di arrivo effettivo del volo o del treno indicato dal Cliente e adatta l’orario di presa in carico senza costi. Un numero errato o non comunicato fa decorrere l’attesa dall’orario prenotato. L’autista è sul posto 30 minuti prima dell’arrivo del volo. Appena il volo atterra, scrive al Passeggero su WhatsApp con tutte le informazioni utili.",
         "6.3. Attesa inclusa.",
         {
           "headers": [
@@ -129,13 +129,14 @@
             ]
           ]
         },
-        "Oltre tale limite, l’attesa è fatturata 60 € IVA inclusa all’ora in Berlina e in Van (Classe E, Classe V) e 90 € IVA inclusa all’ora in Prestige (Classe S, Range Rover, Maybach), per ogni frazione di 15 minuti iniziata.",
+        "Oltre tale limite, l’attesa è fatturata 60 € IVA inclusa all’ora in Berlina e in Van (Classe E, Classe V) e 90 € IVA inclusa all’ora in Prestige (Classe S, Range Rover, Maybach), per ogni frazione di 15 minuti iniziata. La tariffa di attesa comprende la sosta.",
         "L’attesa inclusa decorre dall’orario di atterraggio o di arrivo effettivo, oppure dall’orario di presa in carico prenotato se successivo. L’arrivo dell’autista prima di tale orario non è mai fatturato. La durata del tragitto è compresa nel prezzo forfettario (articolo 6.1) e non costituisce attesa.",
         "6.4. Passeggero non presente (no-show). Se il Passeggero non si presenta al termine dell’attesa inclusa, l’autista lo chiama almeno due volte, gli scrive via WhatsApp e scatta una foto datata della propria presenza al punto d’incontro. In assenza di risposta, può ripartire. La corsa è allora dovuta per intero (articolo 9.2).",
-        "6.5. Volo cancellato o dirottato. Il Cliente avvisa No Limit Chauffeur non appena viene a conoscenza della cancellazione o del dirottamento del suo volo. Se l’autista non è ancora partito verso l’aeroporto, la corsa è rinviata senza costi, secondo disponibilità. Se l’autista è già partito o sul posto, la corsa è dovuta per intero, come un no-show (articolo 9.2).",
-        "6.6. Sosta. L’accoglienza con cartello nominativo e la sosta in aeroporto o in stazione necessaria a tale accoglienza sono incluse nel prezzo del transfer.",
+        "6.5. Volo cancellato o dirottato. Il Cliente avvisa No Limit Chauffeur non appena viene a conoscenza della cancellazione o del dirottamento del suo volo. Se l’autista non è ancora partito verso l’aeroporto, la corsa è rinviata senza costi, secondo disponibilità. Se l’autista è già partito o sul posto, la corsa è dovuta per intero, come un no-show (articolo 9.2). Se il Passeggero non ha preso il volo, No Limit Chauffeur non è stata avvisata e l’autista è sul posto, la corsa è dovuta per intero, come un no-show.",
+        "6.6. Sosta. L’autista attende al punto di arrivo con un cartello con il nome del Passeggero. In aeroporto la sosta è inclusa per 1 ora e 30 minuti: 30 minuti prima dell’arrivo del volo e 60 minuti dopo. Oltre, è compresa nella tariffa di attesa. In stazione, la sosta necessaria all’accoglienza è inclusa.",
         "6.7. Partenza verso un aeroporto o una stazione. Il Cliente sceglie un orario di presa in carico che gli consenta di arrivare almeno 2 ore prima di un volo europeo e 3 ore prima di un volo internazionale. No Limit Chauffeur non risponde di un volo o di un treno perso a causa di un orario di partenza troppo tardivo scelto dal Cliente, o di un ritardo dovuto al traffico. In caso di colpa dell’autista, la sua responsabilità verso un Cliente professionale è limitata al prezzo della corsa.",
-        "6.8. Giustificazione dei supplementi. Ogni supplemento (attesa, superamento d’orario, fermata, chilometri) è fatturato esclusivamente da No Limit Chauffeur, sulla base di elementi verificabili: orario di atterraggio effettivo del volo, orario di arrivo dell’autista e orario di presa in carico con marca temporale (messaggio WhatsApp, foto). Il dettaglio è inviato al Cliente entro 48 ore dal servizio. Un supplemento non giustificato in questo modo non è dovuto."
+        "6.8. Giustificazione dei supplementi. Ogni supplemento (attesa, superamento d’orario, fermata, chilometri) è fatturato esclusivamente da No Limit Chauffeur, sulla base di elementi verificabili: orario di atterraggio effettivo del volo, orario di arrivo dell’autista e orario di presa in carico con marca temporale (messaggio WhatsApp, foto). Il dettaglio è inviato al Cliente entro 48 ore dal servizio. Un supplemento non giustificato in questo modo non è dovuto.",
+        "6.9. Inconvenienti in aeroporto. No Limit Chauffeur non è responsabile dei ritardi dei voli, dei problemi tecnici dell’aeroporto, della riconsegna dei bagagli né di qualsiasi altro inconveniente in aeroporto. Oltre l’attesa inclusa (articolo 6.3), l’attesa è fatturata, qualunque ne sia la causa."
       ]
     },
     {
