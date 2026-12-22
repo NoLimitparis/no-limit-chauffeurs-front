@@ -286,6 +286,9 @@
     "prefill_message": "안녕하세요. {city}에서 시간제 차량 대절을 예약하고 싶습니다: {vehicle}, {hours}시간, 요금 {price}(부가세 포함, {km}km 포함). 확인을 위해 연락 부탁드립니다. 감사합니다.",
     "prefill_tour": "{kind, select, wine {와인 투어} other {프라이빗 투어}} “{tour}” · {vehicle} · {departure} 출발 · {price} 부가세 포함",
     "prefill_tour_message": "안녕하세요. {departure} 출발 {kind, select, wine {프라이빗 와인 투어} other {프라이빗 투어}} “{tour}”를 예약하고 싶습니다: {vehicle}, 요금 {price}(부가세 포함). 확인을 위해 연락 부탁드립니다. 감사합니다.",
+    "prefill_transfer": "공항 픽업·샌딩 · {route} · {vehicle} · {price} 부가세 포함",
+    "prefill_transfer_message": "안녕하세요. {direction, select, to {{city}에서 {airport} 공항까지} other {{airport} 공항에서 {city}까지}} 이동하는 차량을 예약하고 싶습니다: {vehicle}, 요금 {price}(부가세 포함). 확인을 위해 연락 부탁드립니다. 감사합니다.",
+    "prefill_airport": "{airport} 공항",
     "metadata": {
       "title": "맞춤 견적 요청 | No Limit Chauffeur",
       "description": "유럽 전용 기사 차량 서비스의 맞춤 견적을 요청하십시오. 공항 픽업, 시간제 대절, 프라이빗 투어."
@@ -3046,7 +3049,10 @@
       "v-class": "V클래스",
       "s-class": "S클래스",
       "range-rover": "레인지로버",
-      "maybach": "마이바흐"
+      "maybach": "마이바흐",
+      "charles-de-gaulle": "샤를 드 골",
+      "orly": "오를리",
+      "le-bourget": "르 부르제"
     },
     "routes": {
       "airport-ibiza-town": "공항 ↔ 이비자 타운",
@@ -3120,6 +3126,15 @@
   },
   "Common": {
     "request_quote": "맞춤 견적 요청하기"
+  },
+  "TransferCalculator": {
+    "lead": "{airport} 공항과 {city} 간 이동: 차량을 선택하시면 요금이 바로 표시됩니다.",
+    "step_direction": "2. 이동 경로",
+    "from_airport": "공항에서 출발",
+    "to_airport": "공항으로 이동",
+    "summary": "전용 기사 포함 {vehicle}, {route}",
+    "included_welcome": "이름 보드 픽업, 주차비, 항공편 추적 포함",
+    "included_waiting": "착륙 후 60분 대기 포함"
   },
   "HourlyCalculator": {
     "title": "요금 계산하기",

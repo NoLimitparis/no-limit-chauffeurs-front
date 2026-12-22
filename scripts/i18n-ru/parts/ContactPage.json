@@ -58,5 +58,8 @@
   "text": "Спасибо за запрос. Ваше сообщение отправлено.",
   "alt": "Значок конверта",
   "cta": "Закрыть"
- }
+ },
+ "prefill_transfer": "Трансфер · {route} · {vehicle} · {price} с НДС",
+ "prefill_transfer_message": "Здравствуйте! Я хотел(а) бы заказать трансфер {direction, select, to {в аэропорт {airport}} other {из аэропорта {airport}}} ({route}): {vehicle}, по цене {price} с НДС. Пожалуйста, свяжитесь со мной для подтверждения. С уважением,",
+ "prefill_airport": "Аэропорт {airport}"
 }

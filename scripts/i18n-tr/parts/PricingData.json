@@ -31,7 +31,10 @@
     "v-class": "V-Serisi",
     "s-class": "S-Serisi",
     "range-rover": "Range Rover",
-    "maybach": "Maybach"
+    "maybach": "Maybach",
+    "charles-de-gaulle": "Charles de Gaulle",
+    "orly": "Orly",
+    "le-bourget": "Le Bourget"
   },
   "routes": {
     "airport-ibiza-town": "Havalimanı ↔ İbiza şehir merkezi",

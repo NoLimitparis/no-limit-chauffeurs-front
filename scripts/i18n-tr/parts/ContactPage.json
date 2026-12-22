@@ -4,6 +4,9 @@
   "prefill_message": "Merhaba, {city} için saatlik şoför ayırtmak istiyorum: {vehicle}, {hours} saat, KDV dahil {price} fiyatla ({km} km dahil). Onaylamak için benimle iletişime geçebilir misiniz? Saygılarımla,",
   "prefill_tour": "{kind, select, wine {Şarap turu} other {Özel tur}} “{tour}” · {vehicle} · kalkış: {departure} · KDV dahil {price}",
   "prefill_tour_message": "Merhaba, {departure} çıkışlı “{tour}” {kind, select, wine {özel şarap turunu} other {özel turunu}} ayırtmak istiyorum: {vehicle}, KDV dahil {price} fiyatla. Onaylamak için benimle iletişime geçebilir misiniz? Saygılarımla,",
+  "prefill_transfer": "Havalimanı transferi · {route} · {vehicle} · KDV dahil {price}",
+  "prefill_transfer_message": "Merhaba, {route} güzergâhı için havalimanı transferi ayırtmak istiyorum: {vehicle}, KDV dahil {price} fiyatla. Onaylamak için benimle iletişime geçebilir misiniz? Saygılarımla,",
+  "prefill_airport": "{airport} Havalimanı",
   "metadata": {
     "title": "Size özel teklifinizi isteyin | No Limit Chauffeur",
     "description": "Özel şoför, VIP transfer veya havalimanı transferi için size özel teklifinizi isteyin. Ekibimiz kısa sürede yanıt verir."

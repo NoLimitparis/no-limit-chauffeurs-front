@@ -1,0 +1,9 @@
+{
+ "lead": "{airport}空港と{city}間の送迎：車種を選ぶと、料金がすぐに表示されます。",
+ "step_direction": "2. ご利用区間",
+ "from_airport": "空港から",
+ "to_airport": "空港へ",
+ "summary": "{vehicle}（運転手付き）、{route}",
+ "included_welcome": "お名前入りボードでのお出迎え、駐車料金、フライト追跡込み",
+ "included_waiting": "着陸後60分の待機込み"
+}

@@ -31,7 +31,10 @@
   "v-class": "V级",
   "s-class": "S级",
   "range-rover": "揽胜",
-  "maybach": "迈巴赫"
+  "maybach": "迈巴赫",
+  "charles-de-gaulle": "戴高乐",
+  "orly": "奥利",
+  "le-bourget": "勒布尔歇"
  },
  "routes": {
   "airport-ibiza-town": "机场 ↔ 伊维萨镇",

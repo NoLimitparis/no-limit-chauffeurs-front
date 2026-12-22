@@ -287,6 +287,9 @@
     "prefill_message": "Merhaba, {city} için saatlik şoför ayırtmak istiyorum: {vehicle}, {hours} saat, KDV dahil {price} fiyatla ({km} km dahil). Onaylamak için benimle iletişime geçebilir misiniz? Saygılarımla,",
     "prefill_tour": "{kind, select, wine {Şarap turu} other {Özel tur}} “{tour}” · {vehicle} · kalkış: {departure} · KDV dahil {price}",
     "prefill_tour_message": "Merhaba, {departure} çıkışlı “{tour}” {kind, select, wine {özel şarap turunu} other {özel turunu}} ayırtmak istiyorum: {vehicle}, KDV dahil {price} fiyatla. Onaylamak için benimle iletişime geçebilir misiniz? Saygılarımla,",
+    "prefill_transfer": "Havalimanı transferi · {route} · {vehicle} · KDV dahil {price}",
+    "prefill_transfer_message": "Merhaba, {route} güzergâhı için havalimanı transferi ayırtmak istiyorum: {vehicle}, KDV dahil {price} fiyatla. Onaylamak için benimle iletişime geçebilir misiniz? Saygılarımla,",
+    "prefill_airport": "{airport} Havalimanı",
     "metadata": {
       "title": "Size özel teklifinizi isteyin | No Limit Chauffeur",
       "description": "Özel şoför, VIP transfer veya havalimanı transferi için size özel teklifinizi isteyin. Ekibimiz kısa sürede yanıt verir."
@@ -3047,7 +3050,10 @@
       "v-class": "V-Serisi",
       "s-class": "S-Serisi",
       "range-rover": "Range Rover",
-      "maybach": "Maybach"
+      "maybach": "Maybach",
+      "charles-de-gaulle": "Charles de Gaulle",
+      "orly": "Orly",
+      "le-bourget": "Le Bourget"
     },
     "routes": {
       "airport-ibiza-town": "Havalimanı ↔ İbiza şehir merkezi",
@@ -3121,6 +3127,15 @@
   },
   "Common": {
     "request_quote": "Size özel teklifinizi isteyin"
+  },
+  "TransferCalculator": {
+    "lead": "{airport} Havalimanı ile {city} arasında transfer: aracınızı seçin, fiyatınız anında görünsün.",
+    "step_direction": "2. Güzergâhınız",
+    "from_airport": "Havalimanından",
+    "to_airport": "Havalimanına",
+    "summary": "Şoförlü {vehicle}, {route}",
+    "included_welcome": "İsim tabelasıyla karşılama, otopark ve uçuş takibi dahil",
+    "included_waiting": "İnişten sonra 60 dakika bekleme dahil"
   },
   "HourlyCalculator": {
     "title": "Fiyatınızı hesaplayın",

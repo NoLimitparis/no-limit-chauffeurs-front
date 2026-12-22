@@ -31,7 +31,10 @@
   "v-class": "V-класс",
   "s-class": "S-класс",
   "range-rover": "Range Rover",
-  "maybach": "Maybach"
+  "maybach": "Maybach",
+  "charles-de-gaulle": "Шарль-де-Голль",
+  "orly": "Орли",
+  "le-bourget": "Ле Бурже"
  },
  "routes": {
   "airport-ibiza-town": "Аэропорт ↔ город Ибица",

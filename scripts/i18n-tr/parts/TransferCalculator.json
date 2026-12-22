@@ -1,0 +1,9 @@
+{
+  "lead": "{airport} Havalimanı ile {city} arasında transfer: aracınızı seçin, fiyatınız anında görünsün.",
+  "step_direction": "2. Güzergâhınız",
+  "from_airport": "Havalimanından",
+  "to_airport": "Havalimanına",
+  "summary": "Şoförlü {vehicle}, {route}",
+  "included_welcome": "İsim tabelasıyla karşılama, otopark ve uçuş takibi dahil",
+  "included_waiting": "İnişten sonra 60 dakika bekleme dahil"
+}

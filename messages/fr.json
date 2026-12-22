@@ -286,6 +286,9 @@
     "prefill_message": "Bonjour, je souhaite réserver un chauffeur à l’heure à {city} : {vehicle}, pendant {hours} heures, au tarif de {price} TVA incluse ({km} km inclus). Merci de me recontacter pour confirmer. Cordialement,",
     "prefill_tour": "{kind, select, wine {Circuit œnologique} other {Circuit privé}} « {tour} » · {vehicle} · départ : {departure} · {price} TVA incluse",
     "prefill_tour_message": "Bonjour, je souhaite réserver le {kind, select, wine {circuit œnologique privé} other {circuit privé}} « {tour} » (départ : {departure}) : {vehicle}, au tarif de {price} TVA incluse. Merci de me recontacter pour confirmer. Cordialement,",
+    "prefill_transfer": "Transfert aéroport · {route} · {vehicle} · {price} TVA incluse",
+    "prefill_transfer_message": "Bonjour, je souhaite réserver un transfert {direction, select, to {de {city} vers l’aéroport {id, select, orly {d’Orly} lebourget {du Bourget} other {de Roissy Charles-de-Gaulle}}} other {de l’aéroport {id, select, orly {d’Orly} lebourget {du Bourget} other {de Roissy Charles-de-Gaulle}} vers {city}}} : {vehicle}, au tarif de {price} TVA incluse. Merci de me recontacter pour confirmer. Cordialement,",
+    "prefill_airport": "Aéroport {id, select, orly {d’Orly} lebourget {du Bourget} other {Charles-de-Gaulle}}",
     "metadata": {"title": "Contact et devis chauffeur privé | No Limit Chauffeur", "description": "Demandez votre devis personnalisé pour un chauffeur privé, un transfert aéroport ou une mise à disposition à Paris et en Europe. Réponse rapide par e-mail ou WhatsApp."},
     "title": "Nous contacter",
     "label_firstname": "Nom complet*",
@@ -3039,7 +3042,10 @@
       "v-class": "Classe V",
       "s-class": "Classe S",
       "range-rover": "Range Rover",
-      "maybach": "Maybach"
+      "maybach": "Maybach",
+      "charles-de-gaulle": "Roissy Charles-de-Gaulle",
+      "orly": "Orly",
+      "le-bourget": "Le Bourget"
     },
     "routes": {
       "airport-ibiza-town": "Aéroport ↔ Ibiza ville",
@@ -3112,6 +3118,15 @@
   },
   "Common": {
     "request_quote": "Demander un devis sur mesure"
+  },
+  "TransferCalculator": {
+    "lead": "Transfert entre l’aéroport {id, select, orly {d’Orly} lebourget {du Bourget} other {de Roissy Charles-de-Gaulle}} et {city} : choisissez la voiture, votre prix s’affiche aussitôt.",
+    "step_direction": "2. Votre trajet",
+    "from_airport": "Depuis l’aéroport",
+    "to_airport": "Vers l’aéroport",
+    "summary": "{vehicle} avec chauffeur, {route}",
+    "included_welcome": "Accueil avec pancarte, parking et suivi du vol inclus",
+    "included_waiting": "60 minutes d’attente incluses après l’atterrissage"
   },
   "HourlyCalculator": {
     "title": "Calculez votre tarif",
