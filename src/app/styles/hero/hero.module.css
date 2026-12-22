@@ -15,6 +15,7 @@
 
   h1 {
     font-size: 50px;
+    text-wrap: balance;
   }
 
   h2 {

@@ -1,0 +1,45 @@
+{
+  "countries": {
+    "france": {
+      "meta_title": "Chauffeur Service in France – Private Driver, Paris & Riviera",
+      "meta_description": "Luxury chauffeur service in France: private driver in Paris, Cannes, Monaco, Saint-Tropez, Bordeaux, Courchevel and Megève. Airport transfers and hourly hire."
+    }
+  },
+  "cities": {
+    "city-paris": {
+      "meta_title": "Paris Chauffeur Service – Private Driver by the Hour or Day",
+      "meta_description": "Luxury chauffeur service in Paris, France: English-speaking private driver, CDG and Orly transfers, hourly hire, Fashion Week. Mercedes S-Class and V-Class.",
+      "description_ville": "Your private driver in Paris, from Charles de Gaulle, Orly or Le Bourget to the palace hotels, Avenue Montaigne and Le Marais. Luxury chauffeur service by the hour or by the day, for business, shopping and trips to Versailles or Champagne."
+    },
+    "city-cannes": {
+      "meta_title": "Cannes Chauffeur Service – Private Driver & Nice Transfers",
+      "meta_description": "Chauffeur service in Cannes: private driver from Nice airport, hourly hire on La Croisette, Film Festival, Cannes Lions and MIPIM. Luxury car and limo service.",
+      "description_ville": "Your private driver in Cannes, from Nice airport or the Cannes-Mandelieu jet terminal to La Croisette, the Palais des Festivals and Cap d’Antibes. Chauffeur service by the hour during the Film Festival, Cannes Lions and MIPIM."
+    },
+    "city-monaco": {
+      "meta_title": "Chauffeur Service Monaco – Private Driver & Hourly Hire",
+      "meta_description": "Private driver in Monaco: Nice airport transfers, hourly chauffeur service, Grand Prix and Yacht Show. Limousine and luxury car service, S-Class and Maybach.",
+      "description_ville": "Your private driver in Monaco, from Nice airport to the Hôtel de Paris, the Monte-Carlo Casino and Port Hercule. Hourly chauffeur service for meetings, shopping in the Carré d’Or and evenings out, with routes planned around the Grand Prix closures."
+    },
+    "city-saint-tropez": {
+      "meta_title": "Chauffeur Service Saint-Tropez – Private Driver by the Hour",
+      "meta_description": "Private driver in Saint-Tropez: Nice or Toulon-Hyères airport transfers, hourly chauffeur for Pampelonne, Ramatuelle and villas. Luxury car and limo service.",
+      "description_ville": "Your private driver in Saint-Tropez, from Nice or Toulon-Hyères airport to your villa, the Old Port and the Pampelonne beach clubs. An hourly chauffeur who knows the back roads through Gassin and Ramatuelle."
+    },
+    "city-bordeaux": {
+      "meta_title": "Bordeaux Chauffeur Service – Luxury Car with Private Driver",
+      "meta_description": "Luxury car with chauffeur in Bordeaux: Mérignac airport and Saint-Jean station transfers, hourly hire, wine châteaux in Saint-Émilion and the Médoc, weddings.",
+      "description_ville": "Your private driver in Bordeaux, from Mérignac airport or Saint-Jean station to the Golden Triangle and the châteaux of Saint-Émilion, Margaux and Pauillac. A luxury car with chauffeur who waits during every tasting."
+    },
+    "city-courchevel": {
+      "meta_title": "Courchevel Chauffeur Service – Private Driver & Transfers",
+      "meta_description": "Private driver in Courchevel 1850: luxury airport transfers from Geneva and Lyon, Moûtiers station, evenings in the resort. Mercedes V-Class equipped for snow.",
+      "description_ville": "Your private driver in Courchevel, from Geneva or Lyon airport to your chalet or hotel in Courchevel 1850, Moriond or Le Praz. Chauffeur service in cars equipped for snow, for transfers, dinners and days in Méribel or Val d’Isère."
+    },
+    "city-megeve": {
+      "meta_title": "Megève Chauffeur Service – Private Driver & Transfers",
+      "meta_description": "Chauffeur service in Megève: private driver from Geneva airport in about 1 h 15, chalet and Mont d’Arbois transfers, trips to Chamonix. Cars equipped for snow.",
+      "description_ville": "Your private driver in Megève, from Geneva airport or Sallanches station to your chalet, Mont d’Arbois and Rochebrune. Chauffeur service in cars equipped for snow, with day trips to Chamonix, Annecy and Lake Geneva."
+    }
+  }
+}

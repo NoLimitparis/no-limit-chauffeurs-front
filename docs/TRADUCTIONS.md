@@ -67,6 +67,14 @@ Tout est fusionné dans main (dernier commit du guide : bf7be49). Le déploiemen
 - **Balises de partage** : image par défaut `public/og/no-limit-chauffeur.jpg` et `og:locale` dans `src/app/[locale]/layout.js`. Une page qui définit son propre `openGraph` remplace entièrement celui du layout : y mettre `...ogBase(locale)` (`src/app/lib/i18n/alternates.js`), sinon `og:locale` disparaît.
 - **Villes** : les titres et descriptions des pages ville viennent de Strapi (`meta_title`, `meta_description`) ; propositions prêtes dans `scripts/i18n-fr/fr_content.json`.
 
+## Anglais (22/12/2026) : ciblé France, sans oublier l’Europe
+
+- **Mots-clés** (Search Console) : « chauffeur service » et « private driver » + ville, puis « hourly », « limousine / limo service », « luxury car with chauffeur ». Éviter « VTC » et « luxury transportation », que personne ne tape.
+- **Qui vise quoi** : l’accueil et les pages service générales = Paris, France & Europe ; les pages ville = leur ville seulement, pour ne pas se concurrencer.
+- **Accueil** : `Home.AboutUs.paragraph` peut lier les villes françaises avec `<paris>…</paris>`, `<cannes>`, `<monaco>`, `<sainttropez>`, `<bordeaux>`, `<courchevel>`, `<megeve>`.
+- **France et villes** : titres et descriptions dans `scripts/seo-en/content.json`, à envoyer dans Strapi avec `scripts/seo-en/push_strapi.py` (`--dry-run` pour voir avant / après).
+- Après une modification de `en.json`, relancer `scripts/i18n-en-in/build_en_in.py` (version indienne).
+
 ## Points d’attention connus
 
 - Les cartes pays sous la section « sécurité » remontent de 300 px : la marge sous le texte est gérée par `.cardsBelow` dans `safety.module.css`.

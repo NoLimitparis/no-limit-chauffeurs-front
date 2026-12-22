@@ -3,6 +3,26 @@ import { montserrat400_700 as montserrat, notoSerifDisplay700 as noto } from "@/
 import { Link } from "@/i18n/nvavigation";
 import { getTranslations } from "next-intl/server";
 
+// City pages the home text can link to: <paris>Paris</paris>, <cannes>Cannes</cannes>…
+const CITY_LINKS = {
+  paris: "/france/city-paris",
+  cannes: "/france/city-cannes",
+  monaco: "/france/city-monaco",
+  sainttropez: "/france/city-saint-tropez",
+  bordeaux: "/france/city-bordeaux",
+  courchevel: "/france/city-courchevel",
+  megeve: "/france/city-megeve",
+};
+
+const cityLinks = Object.fromEntries(
+  Object.entries(CITY_LINKS).map(([tag, href]) => [
+    tag,
+    function CityLink(chunks) {
+      return <Link href={href}>{chunks}</Link>;
+    },
+  ]),
+);
+
 export default async function AboutUs({ variant, finalData }) {
   const t = await getTranslations("Home.AboutUs");
 
@@ -30,6 +50,7 @@ export default async function AboutUs({ variant, finalData }) {
     });
   } else {
     paragraph = t.rich("paragraph", {
+      ...cityLinks,
       years: new Date().getFullYear() - 2008,
       link: (chunks) => <Link href={"/"}>{chunks}</Link>,
       br: () => <br />,

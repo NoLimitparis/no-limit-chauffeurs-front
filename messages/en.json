@@ -1,8 +1,8 @@
 {
   "Home": {
     "metadata": {
-      "metadescription": "Experience the luxury of a private chauffeur service across Europe. Professional drivers, luxury vehicles and bespoke service across Europe!",
-      "metatitle": "No Limit Chauffeur: Luxury Private Driver Services Across Europe "
+      "metadescription": "Private driver in Paris, Cannes, Monaco, Saint-Tropez, Bordeaux and the Alps, and across Europe. Airport transfers and hourly chauffeur service since 2008.",
+      "metatitle": "Luxury Chauffeur Service in Paris, France & Europe | No Limit"
     },
 
     "Cookies": {
@@ -63,8 +63,8 @@
     },
 
     "Hero": {
-      "title": "Luxury transportation",
-      "subtitle": "designed around people"
+      "title": "Luxury chauffeur service in Paris",
+      "subtitle": "across France & Europe"
     },
 
     "Partners": {
@@ -145,7 +145,7 @@
 
     "AboutUs": {
       "title": "Travel without limits with <br></br> No Limit Chauffeur",
-      "paragraph": "<link>At No Limit Chauffeur</link>, we offer more than just a ride: we craft experiences.<br></br><br></br>We believe <strong>luxury lies in the details</strong>: in the way you are welcomed, driven and cared for.<br></br><br></br>Whether you’re traveling for business or leisure, our mission is to transform every journey into a <strong>tailored experience</strong>, where time, comfort and discretion come together seamlessly.<br></br><br></br>Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence</strong>. Fluent in English and attentive to every request, they deliver a refined, personalized service from start to finish.<br></br><br></br>From Paris to Europe’s most prestigious destinations, we ensure that every mile reflects the same refinement and peace of mind as your destination itself.",
+      "paragraph": "Since 2008, <link>No Limit Chauffeur</link> has been driving business and international travelers in Paris and across Europe: {years} years of experience and a network of chauffeurs in France, in <paris>Paris</paris>, <cannes>Cannes</cannes>, <monaco>Monaco</monaco>, <sainttropez>Saint-Tropez</sainttropez>, <bordeaux>Bordeaux</bordeaux>, <courchevel>Courchevel</courchevel> and <megeve>Megève</megeve>.<br></br><br></br>Airport transfer, chauffeur by the hour, event or wedding: your private driver meets you in a Mercedes E-Class, S-Class, V-Class or Range Rover, with <strong>the discretion and punctuality of a luxury chauffeur service</strong>.<br></br><br></br>Our chauffeurs are more than drivers, they are <strong>professionals devoted to excellence</strong>. Fluent in English and attentive to every request, they deliver a refined, personalized service from start to finish.<br></br><br></br>From Paris to Europe’s most prestigious destinations, we ensure that every mile reflects the same refinement and peace of mind as your destination itself.",
       "paragraph_city": "<link>At No Limit Chauffeur</link>, we offer more than a transfer: we create experiences in {cityName}, {citySlogan}.<br></br><br></br>We believe true {cityAdjective} elegance lies in the details: in the way you’re welcomed, driven, and cared for.<br></br><br></br>Whether you’re visiting {cityName} for {localEvent}, business meetings, or leisure, every journey becomes a tailored experience where comfort, discretion, and punctuality meet.<br></br><br></br>Our chauffeurs are more than drivers, they are trained professionals fluent in English, attentive to your needs, and ambassadors of {cityName}’s {cityAmbiance}.<br></br><br></br>From <strong>{iconicPlace}</strong> to hidden streets known only to locals, we ensure your travel reflects the sophistication and serenity of {cityName}.",
       "paragraph_country": "<link>At No Limit Chauffeur</link>, we offer more than just a ride: we craft experiences across {country}.<br></br><br></br>We believe true <strong>{countryAdjective} luxury lies in the details</strong>: in the way you are welcomed, driven and cared for.<br></br><br></br>Whether you’re traveling in {country} for business or leisure, our mission is to transform every trip into <strong>a tailored experience</strong>, where time, comfort and discretion come together seamlessly.<br></br><br></br>Our chauffeurs are more than drivers, they are trained <strong>professionals devoted to excellence.</strong> Fluent in English and attentive to every request, they deliver a personalized service that reflects the sophistication and spirit of {country}.<br></br><br></br>From its vibrant cities to its scenic landscapes, we ensure your journeys in {country} are as refined and serene as your destination itself."
     },
@@ -328,7 +328,7 @@
     "prefill_transfer": "Airport transfer · {route} · {vehicle} · {price} VAT included",
     "prefill_transfer_message": "Hello, I would like to book a transfer {direction, select, to {from {city} to {airport} airport} other {from {airport} airport to {city}}}: {vehicle}, at the price of {price} VAT included. Could you please contact me to confirm? Kind regards,",
     "prefill_airport": "{airport} airport",
-    "metadata": {"title": "No Limit Chauffeurs | Request your personnalized quote", "description": "Request your personnalized quote"},
+    "metadata": {"title": "Book a Chauffeur in Paris, France & Europe | No Limit", "description": "Request your personalized quote for a private driver, an airport transfer or an hourly chauffeur in Paris, on the French Riviera, in the Alps or in Europe."},
     "title": "Contact us",
     "label_firstname": "Fullname*",
     "label_phone": "Phone*",
@@ -388,7 +388,7 @@
   },
 
   "PricingPage": {
-    "metatitle": "Chauffeur Service Pricing in Europe | No Limit Chauffeur",
+    "metatitle": "Chauffeur Service Prices in Paris, France & Europe",
     "metadescription": "Starting prices for airport transfers and hourly chauffeur service in Paris, the French Riviera, the Alps, Switzerland, Spain, Italy and the United Kingdom. VAT included.",
     "title": "Our pricing",
     "subtitle": "clear rates across Europe",
@@ -439,10 +439,10 @@
   "Services": {
     "Airport-transfer": {
       "metadata": {
-        "metatitle": "Airport Transfer – Luxury Car & Private Driver",
-        "metadescription": "No Limit Chauffeur offers premium airport transfers with luxury vehicles and professional drivers. Punctual, comfortable, stress-free travel to and from airport.",
+        "metatitle": "Luxury Airport Transfers in France & Europe – Private Driver",
+        "metadescription": "Private airport transfers in Paris (CDG, Orly, Le Bourget), Nice and Europe: name sign, flight tracking, 60 min waiting included. From {airportFrom} in Paris.",
         "metatitle_city": "{cityName} Airport Transfer – Luxury Car & Private Driver",
-        "metadescription_city": "A No Limit Chauffeur service is the most comfortable way to travel to or from {cityName} Airport. Book your private transfer today and enjoy peace of mind."
+        "metadescription_city": "Private airport transfer in {cityName} with a professional chauffeur: name sign on arrival, flight tracking, 60 minutes of waiting included, luxury Mercedes."
       },
 
       "Hero": {
@@ -529,8 +529,8 @@
 
     "Private-chauffeur": {
       "metadata": {
-        "metatitle": "Private Chauffeur – Luxury Car & Private Driver",
-        "metadescription": "Book your private chauffeur with No Limit Chauffeur. Discretion, comfort and flexibility for business, city tours or any journey requiring personal attention.",
+        "metatitle": "Private Chauffeur Service in France & Europe – Driver Hire",
+        "metadescription": "Hire a private chauffeur in Paris, Cannes, Monaco, Saint-Tropez or Bordeaux, and across Europe. English-speaking drivers for business, shopping, city tours.",
         "metatitle_city": "Private Chauffeur {cityName} – Luxury Car & Private Driver",
         "metadescription_city": "Discover {cityName} with No Limit Chauffeur, your private driver service offering comfort, discretion, and flexibility for every journey, from meetings to leisure rides."
       },
@@ -582,8 +582,8 @@
 
     "LuxuryVtc": {
       "metadata": {
-        "metatitle": "Limousine Service – Luxury Car & Private Driver",
-        "metadescription": "Experience refined limousine service with No Limit Chauffeur. Premium vehicles and professional drivers for corporate events, galas or executive travel.",
+        "metatitle": "Limousine Service in France & Europe – S-Class & Maybach",
+        "metadescription": "Limousine service with chauffeur in Paris, on the French Riviera and across Europe: Mercedes S-Class, Maybach and Range Rover for business, galas and events.",
         "metatitle_city": "Limousine Service {cityName} – Luxury Car & Private Driver",
         "metadescription_city": "Discover refined limousine service in {cityName} with luxury vehicles, professional chauffeurs, and seamless comfort for business, events, or VIP travel."
       },
@@ -672,8 +672,8 @@
 
     "Hourly_Chauffeur": {
       "metadata": {
-        "metatitle": "Hourly Chauffeur Service – Luxury Car & Private Driver",
-        "metadescription": "Hire a chauffeur by the hour with No Limit Chauffeur. Luxury vehicles at your disposal for business appointments, shopping trips or VIP transport needs.",
+        "metatitle": "Hourly Chauffeur Service in France & Europe – Private Driver",
+        "metadescription": "A car and private driver by the hour or day in Paris, Monaco, Cannes and Europe. From {hourlyFrom} per hour in Paris, {includedKm} km included per hour.",
         "metatitle_city": "Hourly Private Chauffeur {cityName} – Luxury Car & Private Driver",
         "metadescription_city": "Experience flexible, luxury travel with our hourly chauffeur service in {cityName}. Ideal for business, leisure, or VIP needs."
       },
@@ -771,8 +771,8 @@
     },
     "Wedding-chauffeur": {
       "metadata": {
-        "metatitle": "Wedding Chauffeur Car Rental – Luxury Car & Private Driver",
-        "metadescription": "Arrive in style on your wedding day with No Limit Chauffeur. Elegant vehicles, attentive drivers and seamless coordination for an unforgettable celebration.",
+        "metatitle": "Wedding Chauffeur Service in France & Europe – Luxury Cars",
+        "metadescription": "Wedding cars with chauffeur in Paris, Bordeaux, Cannes, Saint-Tropez and across Europe: S-Class, Range Rover or Maybach for the couple, shuttles for guests.",
         "metatitle_city": "Wedding Chauffeur Car Rental {cityName} – Luxury Car & Private Driver",
         "metadescription_city": "Make your {cityName} wedding unforgettable with elegant chauffeur service. Luxury vehicles, attentive drivers, and seamless coordination for your special day."
       },
@@ -1498,8 +1498,8 @@
 
     "Champagne": {
       "metadata": {
-        "title": "Luxury Wine Tours in Champagne – Private Chauffeur & Luxury Car",
-        "description": "Book a chauffeured luxury wine tour in Champagne with VIP tastings, prestigious house cellars, and Michelin-starred gastronomy from Reims to Épernay."
+        "title": "Champagne Tour from Paris – Private Driver & Luxury Car",
+        "description": "Private day trip to Champagne from Paris with chauffeur: Reims, Épernay and the great champagne houses at your own pace. From {champagneFrom} per vehicle."
       },
       "Hero": {
         "title": "Luxury Wine Tours in Champagne with a Private Chauffeur and Luxury Car",
@@ -1955,8 +1955,8 @@
     "NormandyToursFromParis": {
       "metadata": {
         "breadcrumb": "Normandy Tours from Paris",
-        "title": "Normandy Tours from Paris with a Private Chauffeur",
-        "description": "The D-Day coast lies three hours from your hotel door, yet most Normandy tours from Paris begin at a meeting point, on someone else's schedule. With a private chauffeur, the day starts at your door and follows your choices: Omaha Beach first, or the American Cemetery Colleville at opening, you decide where the day leads."
+        "title": "Normandy D-Day Tour from Paris – Private Driver & Car",
+        "description": "Private day trip from Paris to the D-Day beaches with chauffeur: Omaha Beach, Pointe du Hoc, American Cemetery. From {ddayFrom} per vehicle, tolls included."
       },
       "Hero": {
         "title": "Normandy Tours from Paris with a Private Chauffeur",
@@ -2224,8 +2224,8 @@
     },
     "Orly": {
       "metadata": {
-        "title": "Paris-Orly Airport Transfer Service",
-        "description": "From the moment you land at Paris-Orly Airport (ORY), your journey to Paris should feel effortless.",
+        "title": "Orly Airport Transfer & Car Service to Paris – Private Driver",
+        "description": "Private transfer from Paris-Orly airport with chauffeur: name sign, flight tracking, 60 min waiting included, luxury Mercedes. From {airportFrom} per vehicle.",
         "breadcrumb": "Paris-Orly Airport"
       },
       "Hero": {
@@ -2236,7 +2236,7 @@
         "paragraph": "From the moment you land at <strong>Paris-Orly Airport (ORY)</strong>, your journey to Paris should feel effortless.\n\nWith No Limit Chauffeur, every detail is handled with care and precision. Our professional chauffeurs ensure your comfort and punctuality, while our real-time flight monitoring system automatically adjusts your pickup time in case of delays.\n\nLocated <strong>14 km from Paris city center</strong>, Orly typically requires <strong>25-40 minutes</strong> by private transfer. Whether you're traveling alone, with family, or for business, you'll enjoy a <strong>stress-free airport pickup</strong> that lets you focus on what truly matters.\n\nAs <strong>Paris's closest major airport to the city center</strong>, Orly serves <strong>European travelers and domestic business passengers</strong>. Our chauffeurs know every terminal and access point, ensuring <strong>faster transfers to central Paris with our local route expertise</strong>.\n\nOnce in Paris, continue your travels in style with our <PrivateChauffeur>Private Chauffeur Service in Paris</PrivateChauffeur>"
       },
       "Navigation": {
-        "title": "Navigating Paris-Orly Airport Airport with Ease",
+        "title": "Navigating Paris-Orly Airport with Ease",
         "paragraph": "<strong>Paris-Orly Airport</strong> features <strong>4 terminal(s):</strong> Orly 1, Orly 2, Orly 3, Orly 4.\n\nMajor airlines operating from Orly include <strong>Transavia, Vueling, EasyJet, TAP Portugal</strong>, welcoming <strong>33 million passengers</strong> each year.\n\nOur chauffeurs coordinate pickups across all terminals with precision. Share your flight details, and we'll meet you exactly where you need us.\n\n<strong>Local tip:</strong> Orly offers quicker access to Left Bank destinations than CDG"
       },
       "Travel": {
@@ -2245,7 +2245,7 @@
       },
       "Safety": {
         "title": "Your safety from Orly, handled by a security-trained chauffeur",
-        "paragraph": "Your safety during your journeys from Paris-Orly Airport Airport is our highest priority.\nOur chauffeurs have completed <strong>specialized training in executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation in Paris.\n\nTrained to manage stress and adapt to unexpected conditions, our Parisian <strong>chauffeurs</strong> combine security awareness with the calm precision of seasoned professionals.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind from Orly to anywhere in Paris."
+        "paragraph": "Your safety during your journeys from Paris-Orly Airport is our highest priority.\nOur chauffeurs have completed <strong>specialized training in executive protection driving</strong>, mastering defensive and anticipatory techniques to ensure total control in every situation in Paris.\n\nTrained to manage stress and adapt to unexpected conditions, our Parisian <strong>chauffeurs</strong> combine security awareness with the calm precision of seasoned professionals.\n\nThis expertise guarantees a smooth, discreet, and reassuring experience, allowing you to travel with complete confidence and peace of mind from Orly to anywhere in Paris."
       },
       "Complementary": {
         "title": "Complementary premium services",
@@ -2272,7 +2272,7 @@
         "paragraph": "Our pricing <strong>reflects the bespoke nature of every journey from Orly</strong>. While we provide general guidance to help you plan your budget, <strong>each service is unique</strong>, shaped by distance, duration, vehicle category, location and any additional requests. As a result, every quote is fully tailored to your specific needs.\n\nWe believe in <strong>clear and transparent communication</strong>. There are no hidden fees, only a premium service calibrated to the level of comfort, privacy and attention you deserve.\n\nFor any request about your Orly transfer, we invite you to reach out through our <contact>quote form</contact> or via WhatsApp. <strong>Our team will respond promptly</strong> with a personalized proposal."
       },
       "PreBook": {
-        "title": "Why pre-book your Sabadell airport transfer?",
+        "title": "Why pre-book your Orly airport transfer?",
         "paragraph": "Pre-booking your Paris-Orly Airport transfer <strong>ensures a smooth and reliable start to your journey</strong>. Instead of waiting in long taxi lines or comparing last-minute options, you can rely on a professional driver who will be there on time, ready to assist with your luggage and take you directly to your destination. With fixed rate transfers, you avoid unexpected costs and enjoy complete peace of mind from pickup to drop-off.\n\nBy booking in advance, you also gain <strong>access to our luxury vehicle</strong> options, flexible booking policies and customer support.\n\nFor frequent travelers through Orly, advanced booking discounts and priority scheduling make pre-booking the <strong>smartest way to travel efficiently and comfortably</strong>."
       },
       "Booking": {
@@ -2534,8 +2534,8 @@
     },
     "LeBourget": {
       "metadata": {
-        "title": "Paris-Le Bourget Airport Transfer Service",
-        "description": "From the moment you land at Paris-Le Bourget Airport (LBG), your journey to Paris should feel effortless.",
+        "title": "Le Bourget Airport Chauffeur – Private Jet Transfers to Paris",
+        "description": "Private driver at Paris-Le Bourget for your private jet: name sign, flight tracking, discreet transfer to Paris in a luxury Mercedes. From {airportFrom}.",
         "breadcrumb": "Paris-Le Bourget Airport"
       },
       "Hero": {
@@ -2906,8 +2906,8 @@
     },
     "CharlesDeGaulle": {
       "metadata": {
-        "title": "Paris-Charles de Gaulle Airport Transfer Service",
-        "description": "From the moment you land at Paris-Charles de Gaulle Airport (CDG), your journey to Paris should feel effortless.",
+        "title": "CDG Airport Transfer & Car Service to Paris – Private Driver",
+        "description": "Private transfer from Charles de Gaulle airport with chauffeur: name sign, flight tracking, 60 min waiting included, luxury Mercedes. From {airportFrom}.",
         "breadcrumb": "Paris-Charles de Gaulle Airport"
       },
       "Hero": {
