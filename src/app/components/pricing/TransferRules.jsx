@@ -41,7 +41,7 @@ export default async function TransferRules() {
               </div>
             ))}
           </dl>
-          <p>{t("quarter")}</p>
+          <p>{t("full_hour")}</p>
           <p>{t("extra_parking")}</p>
           <p>{t("surcharge")}</p>
         </div>

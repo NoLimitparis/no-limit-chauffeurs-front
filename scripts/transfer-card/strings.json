@@ -8,12 +8,12 @@
    "Prix TTC"
   ],
   "times": [
-   "15 minutes",
-   "30 minutes",
+   "Jusqu’à 15 minutes",
    "1 heure",
    "2 heures"
   ],
-  "footer": "Chauffeur privé à Paris depuis 2008"
+  "footer": "Chauffeur privé à Paris depuis 2008",
+  "free": "Offert"
  },
  "en": {
   "title": "Airport transfer & waiting",
@@ -24,12 +24,12 @@
    "Price incl. VAT"
   ],
   "times": [
-   "15 minutes",
-   "30 minutes",
+   "Up to 15 minutes",
    "1 hour",
    "2 hours"
   ],
-  "footer": "Private chauffeur in Paris since 2008"
+  "footer": "Private chauffeur in Paris since 2008",
+  "free": "Free"
  },
  "de": {
   "title": "Flughafentransfer & Wartezeit",
@@ -40,12 +40,12 @@
    "Preis inkl. MwSt."
   ],
   "times": [
-   "15 Minuten",
-   "30 Minuten",
+   "Bis 15 Minuten",
    "1 Stunde",
    "2 Stunden"
   ],
-  "footer": "Privatchauffeur in Paris seit 2008"
+  "footer": "Privatchauffeur in Paris seit 2008",
+  "free": "Kostenlos"
  },
  "es": {
   "title": "Traslado al aeropuerto y espera",
@@ -56,12 +56,12 @@
    "Precio con IVA"
   ],
   "times": [
-   "15 minutos",
-   "30 minutos",
+   "Hasta 15 minutos",
    "1 hora",
    "2 horas"
   ],
-  "footer": "Chófer privado en París desde 2008"
+  "footer": "Chófer privado en París desde 2008",
+  "free": "Gratis"
  },
  "it": {
   "title": "Transfer aeroporto e attesa",
@@ -72,12 +72,12 @@
    "Prezzo IVA inclusa"
   ],
   "times": [
-   "15 minuti",
-   "30 minuti",
+   "Fino a 15 minuti",
    "1 ora",
    "2 ore"
   ],
-  "footer": "Autista privato a Parigi dal 2008"
+  "footer": "Autista privato a Parigi dal 2008",
+  "free": "Gratuito"
  },
  "nl": {
   "title": "Luchthaventransfer & wachttijd",
@@ -88,12 +88,12 @@
    "Prijs incl. btw"
   ],
   "times": [
-   "15 minuten",
-   "30 minuten",
+   "Tot 15 minuten",
    "1 uur",
    "2 uur"
   ],
-  "footer": "Privéchauffeur in Parijs sinds 2008"
+  "footer": "Privéchauffeur in Parijs sinds 2008",
+  "free": "Gratis"
  },
  "pt": {
   "title": "Transfer aeroporto e espera",
@@ -104,12 +104,12 @@
    "Preço com IVA"
   ],
   "times": [
-   "15 minutos",
-   "30 minutos",
+   "Até 15 minutos",
    "1 hora",
    "2 horas"
   ],
-  "footer": "Motorista particular em Paris desde 2008"
+  "footer": "Motorista particular em Paris desde 2008",
+  "free": "Grátis"
  },
  "ru": {
   "title": "Трансфер и ожидание",
@@ -120,12 +120,12 @@
    "Цена с НДС"
   ],
   "times": [
-   "15 минут",
-   "30 минут",
+   "До 15 минут",
    "1 час",
    "2 часа"
   ],
-  "footer": "Личный водитель в Париже с 2008 года"
+  "footer": "Личный водитель в Париже с 2008 года",
+  "free": "Бесплатно"
  },
  "tr": {
   "title": "Havalimanı transferi ve bekleme",
@@ -136,12 +136,12 @@
    "KDV dahil fiyat"
   ],
   "times": [
-   "15 dakika",
-   "30 dakika",
+   "15 dakikaya kadar",
    "1 saat",
    "2 saat"
   ],
-  "footer": "2008’den beri Paris’te özel şoför"
+  "footer": "2008’den beri Paris’te özel şoför",
+  "free": "Ücretsiz"
  },
  "zh": {
   "title": "机场接送与等候",
@@ -152,12 +152,12 @@
    "含税价格"
   ],
   "times": [
-   "15 分钟",
-   "30 分钟",
+   "15 分钟以内",
    "1 小时",
    "2 小时"
   ],
-  "footer": "自 2008 年起的巴黎私人司机"
+  "footer": "自 2008 年起的巴黎私人司机",
+  "free": "免费"
  },
  "ko": {
   "title": "공항 픽업·샌딩 및 대기",
@@ -168,12 +168,12 @@
    "부가세 포함 요금"
   ],
   "times": [
-   "15분",
-   "30분",
+   "15분까지",
    "1시간",
    "2시간"
   ],
-  "footer": "2008년부터 파리의 전용 기사"
+  "footer": "2008년부터 파리의 전용 기사",
+  "free": "무료"
  },
  "ja": {
   "title": "空港送迎・待機料金",
@@ -184,12 +184,12 @@
    "税込料金"
   ],
   "times": [
-   "15分",
-   "30分",
+   "15分まで",
    "1時間",
    "2時間"
   ],
-  "footer": "2008年からパリのハイヤー"
+  "footer": "2008年からパリのハイヤー",
+  "free": "無料"
  },
  "en-in": {
   "title": "Airport transfer & waiting",
@@ -200,11 +200,11 @@
    "Price incl. VAT"
   ],
   "times": [
-   "15 minutes",
-   "30 minutes",
+   "Up to 15 minutes",
    "1 hour",
    "2 hours"
   ],
-  "footer": "Private chauffeur in Paris since 2008"
+  "footer": "Private chauffeur in Paris since 2008",
+  "free": "Free"
  }
 }

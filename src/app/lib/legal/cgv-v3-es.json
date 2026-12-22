@@ -2,7 +2,8 @@
   "title": "Condiciones generales de venta",
   "version": "V3",
   "effectiveDate": "2026-12-22",
-  "versionLabel": "Versión 3 · 9 de diciembre de 2026 · actualizada el 22 de diciembre de 2026",
+  "revision": "r1",
+  "versionLabel": "Versión 3 · 9 de diciembre de 2026 · actualizada el 22 de diciembre de 2026 · r1",
   "sections": [
     {
       "title": "Artículo 1 – Identificación del prestador",
@@ -129,14 +130,14 @@
             ]
           ]
         },
-        "Más allá, la espera se factura a 60 € IVA incluido por hora en Berlina y Van (Clase E, Clase V) y a 90 € IVA incluido por hora en Prestige (Clase S, Range Rover, Maybach), por fracción de 15 minutos iniciada. La tarifa de espera incluye el estacionamiento.",
+        "Más allá, cada hora de espera adicional se factura a 60 € IVA incluido en Berlina y Van (Clase E, Clase V) y a 90 € IVA incluido en Prestige (Clase S, Range Rover, Maybach). El Cliente dispone de una tolerancia de 15 minutos, sin coste: si se superan los 15 minutos de exceso, se factura la hora completa. La tarifa de espera incluye el estacionamiento.",
         "La espera incluida empieza a la hora de aterrizaje o de llegada real, o a la hora de recogida reservada si esta es posterior. La llegada del chófer antes de esa hora nunca se factura. La duración del trayecto está incluida en el precio cerrado (artículo 6.1) y no constituye espera.",
         "6.4. Pasajero no presentado (no-show). Si el Pasajero no se presenta al final de la espera incluida, el chófer le llama al menos dos veces, le escribe por WhatsApp y toma una foto fechada de su presencia en el punto de encuentro. Si no obtiene respuesta, puede marcharse. El servicio se abona entonces en su totalidad (artículo 9.2).",
         "6.5. Vuelo cancelado o desviado. El Cliente avisa a No Limit Chauffeur en cuanto conoce la cancelación o el desvío de su vuelo. Si el chófer aún no ha salido hacia el aeropuerto, el servicio se aplaza sin coste, según disponibilidad. Si el chófer ya ha salido o está en el lugar, el servicio se abona en su totalidad, como un no-show (artículo 9.2). Si el Pasajero no ha tomado su vuelo, No Limit Chauffeur no ha sido avisada y el chófer está en el lugar, el servicio se abona en su totalidad, como un no-show.",
         "6.6. Estacionamiento. El chófer espera en el punto de llegada con un cartel con el nombre del Pasajero. En el aeropuerto, el estacionamiento está incluido durante 1 h 30: 30 minutos antes de la llegada del vuelo y 60 minutos después. Más allá, está comprendido en la tarifa de espera. En la estación, el estacionamiento necesario para la recepción está incluido.",
         "6.7. Salida hacia un aeropuerto o una estación. El Cliente elige una hora de recogida que le permita llegar al menos 2 horas antes de un vuelo europeo y 3 horas antes de un vuelo internacional. No Limit Chauffeur no responde de un vuelo o un tren perdido por una hora de salida demasiado tardía elegida por el Cliente o por un retraso debido al tráfico. En caso de culpa del chófer, su responsabilidad frente a un Cliente profesional se limita al precio del servicio.",
         "6.8. Justificación de los suplementos. Todo suplemento (espera, exceso de horario, parada, kilómetros) lo factura únicamente No Limit Chauffeur, sobre la base de elementos verificables: hora de aterrizaje real del vuelo, hora de llegada del chófer y hora de recogida con registro horario (mensaje de WhatsApp, foto). El detalle se envía al Cliente en las 48 horas siguientes al servicio. Un suplemento no justificado de este modo no es exigible.",
-        "6.9. Incidentes en el aeropuerto. No Limit Chauffeur no se hace responsable de los retrasos de los vuelos, de los problemas técnicos del aeropuerto, de la entrega de equipajes ni de cualquier otro incidente en el aeropuerto. Más allá de la espera incluida (artículo 6.3), la espera se factura, sea cual sea la causa."
+        "6.9. Incidentes en el aeropuerto. No Limit Chauffeur no se hace responsable de los retrasos de los vuelos, de los problemas técnicos del aeropuerto, de la duración de los controles de policía y aduana, de la entrega de equipajes ni de cualquier otro incidente en el aeropuerto. Más allá de la espera incluida y de la tolerancia (artículo 6.3), la espera se factura, sea cual sea la causa."
       ]
     },
     {

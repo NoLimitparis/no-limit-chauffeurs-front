@@ -20,7 +20,7 @@ data = json.loads(subprocess.check_output(["node", str(here / "prices.mjs"), str
 logo = base64.b64encode((repo / "public/logo-conciergerie.svg").read_bytes()).decode()
 FONTS = Path(os.environ.get("CJK_FONTS_DIR", Path.home() / ".cache/cjkfonts"))
 CJK = {"zh": ("sc", "SC", "zh-Hans"), "ko": ("kr", "KR", "ko"), "ja": ("jp", "JP", "ja")}
-QUARTERS = [1, 2, 4, 8]  # rows of the waiting table, in strings.json "times" order
+HOURS = (0, 1, 2)  # hours charged for each line of the waiting table: up to 15 minutes over = free
 esc = html.escape
 
 def money(lang, v):
@@ -51,8 +51,8 @@ def page(lang, v):
                  f'{esc(airports)} ↔ {esc(names["paris"])}<div class="small">{esc(s["both_ways"].replace("{vat}", vat))}</div></div>'
                  f'<b>{money(lang, v["price"])}</b></div>')
         rate = f"<span>{esc(per_hour(v['waitingRate']))}</span>"
-        rows = "".join(f"<tr><td>{esc(t)}</td><td>{money(lang, v['waitingRate'] * q / 4)}</td></tr>"
-                       for q, t in zip(QUARTERS, s["times"]))
+        rows = "".join(f"<tr><td>{esc(t)}</td><td>{esc(s['free']) if h == 0 else money(lang, v['waitingRate'] * h)}</td></tr>"
+                       for h, t in zip(HOURS, s["times"]))
         table = (f'<thead><tr><th>{esc(s["columns"][0])}</th><th>{esc(s["columns"][1])}</th></tr></thead>'
                  f'<tbody>{rows}</tbody>')
     else:
@@ -100,7 +100,7 @@ footer b {{ color: #f0b43c; font-weight: 400; }}
 <h2>{esc(rules["included"])}</h2><ul>{included}</ul>
 <h2>{esc(rules["extra"])}{rate}</h2>
 <table>{table}</table>
-<p class="small">{esc(rules["quarter"])} {esc(rules["extra_parking"])}</p><p class="small">{esc(rules["surcharge"])}</p>
+<p class="small">{esc(rules["full_hour"])} {esc(rules["extra_parking"])}</p><p class="small">{esc(rules["surcharge"])}</p>
 <div class="liability"><strong>{esc(rules["liability_title"])}</strong>{esc(rules["liability"])}<br>{esc(rules["no_show"])}</div></main>
 <footer><span><b>No Limit Chauffeur</b> · {esc(s["footer"])}</span><span>nolimitchauffeur.com · contact@nls.cab</span></footer>
 </div></body></html>"""
