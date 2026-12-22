@@ -1,14 +1,15 @@
 import styles from "@/app/styles/services/services.module.css";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { montserrat400_700 as montserrat, notoSerifDisplay400_700 as noto } from "@/app/fonts";
 import Image from "next/image";
 import ServiceCard from "./ServiceCard";
+import { euroFor } from "@/app/lib/i18n/label";
 import { getStartingPrices } from "@/app/lib/pricing/rates";
 
 export default async function Services({ variant, finalData }) {
   const t = await getTranslations("Home.Services");
   const tCards = await getTranslations("Home.ServicesCards");
-  const prices = variant === "pricing" ? getStartingPrices() : {};
+  const prices = variant === "pricing" ? getStartingPrices(euroFor(await getLocale())) : {};
 
   return (
     <section

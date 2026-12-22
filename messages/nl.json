@@ -843,7 +843,7 @@
       },
       "CookiesPlaced": {
         "title": "6. Geplaatste cookies",
-        "paragraph": "Google Analytics (GA4) <br></br> Doel: anonieme statistieken verzamelen over hoe bezoekers onze website gebruiken <br></br> Soort: statistische cookies <br></br> Bewaartermijn: tot 2 jaar"
+        "paragraph": "Google Analytics (GA4) <br></br> Doel: anonieme statistieken verzamelen over hoe bezoekers onze website gebruiken <br></br> Soort: statistische cookies <br></br> Bewaartermijn: tot 2 jaar <br></br> <br></br> Metricool <br></br> Doel: de bezoeken aan onze website en de resultaten van onze sociale media meten <br></br> Soort: statistische cookies"
       },
       "Consent": {
         "title": "7. Toestemming",
@@ -930,7 +930,7 @@
       "Cookies": {
         "title": "Cookies",
         "title_list": "Tijdens het surfen kunnen automatisch cookies worden geplaatst om:<br></br>",
-        "li1": "het aantal bezoekers van de website te meten (Google Analytics)",
+        "li1": "het aantal bezoekers van de website te meten (Google Analytics, Metricool)",
         "li2": "uw navigatie te vergemakkelijken",
         "li3": "de gebruikerservaring te verbeteren",
         "end": "<br></br><br></br>Bij uw eerste bezoek kunt u uw toestemming beheren via een informatiebanner. U kunt uw voorkeuren ook in uw browser wijzigen."

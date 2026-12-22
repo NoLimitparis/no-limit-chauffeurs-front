@@ -36,7 +36,7 @@ export default async function BurgundyPage() {
       <JsonLd data={jsonLd} />
       <main>
         <Hero
-          background={"/vineyards/burgundy/hero-bg.png"}
+          background={"/vineyards/burgundy/hero-bg.webp"}
           title={traduction.Hero.title}
           paragraph={traduction.Hero.paragraph}
           beforeCta={traduction.Hero.beforeCta}
@@ -44,7 +44,7 @@ export default async function BurgundyPage() {
         />
 
         <About
-          background={"/vineyards/burgundy/about-bg.png"}
+          background={"/vineyards/burgundy/about-bg.webp"}
           mainTitle={traduction.About.title1}
           mainParagraph={traduction.About.paragraph1}
           title2={traduction.About.title2}

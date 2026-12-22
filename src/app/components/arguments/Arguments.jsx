@@ -26,11 +26,10 @@ export default async function Arguments({ variant, finalData }) {
       }
     );
   } else if (variant === "city") {
-    paragraphPricing = t.rich("paragraph_pricing_country", {
+    paragraphPricing = t.rich("paragraph_pricing_city", {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
       cityName: finalData.nom_ville,
-      country: finalData.country.nom_pays,
     });
 
     paragraphComplementary = t.rich("paragraph_complementary_services_city", {

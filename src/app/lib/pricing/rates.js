@@ -235,12 +235,13 @@ const ALL = VEHICLES.map((v) => v.id);
 
 export const formatEuro = (value) => `€${value.toLocaleString("en-GB")}`;
 
-export function getStartingPrices() {
+// Pass euroFor(locale) to write the amounts the way the page's language does ("120 €" in French).
+export function getStartingPrices(euro = formatEuro) {
   return {
-    airportFrom: formatEuro(lowest(ALL, 0)),
-    hourlyFrom: formatEuro(lowest(ALL, 1)),
-    sClassFrom: formatEuro(lowest(["s-class"], 0)),
-    rangeRoverFrom: formatEuro(lowest(["range-rover"], 0)),
-    maybachFrom: formatEuro(lowest(["maybach"], 0)),
+    airportFrom: euro(lowest(ALL, 0)),
+    hourlyFrom: euro(lowest(ALL, 1)),
+    sClassFrom: euro(lowest(["s-class"], 0)),
+    rangeRoverFrom: euro(lowest(["range-rover"], 0)),
+    maybachFrom: euro(lowest(["maybach"], 0)),
   };
 }

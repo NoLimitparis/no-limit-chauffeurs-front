@@ -29,7 +29,7 @@ export const getTraduction = (t) => ({
     secondParagraph: t.rich("Safety.paragraph2", {
       br: () => <br />,
       strong: (chunks) => <strong>{chunks}</strong>,
-      link: (chunks) => <Link href={"/wine-tours"}>{chunks}</Link>,
+      link: (chunks) => <Link href={"/tours-in-france"}>{chunks}</Link>,
     }),
     thirdTitle: t("Safety.title3"),
     thirdParagraph: t.rich("Safety.paragraph3", {

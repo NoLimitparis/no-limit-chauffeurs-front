@@ -843,7 +843,7 @@
       },
       "CookiesPlaced": {
         "title": "6. Cookies utilizadas",
-        "paragraph": "Google Analytics (GA4) <br></br> Finalidad: recoger estadísticas anónimas sobre el uso de nuestro sitio por los visitantes <br></br> Tipo: cookies estadísticas <br></br> Plazo de conservación: hasta 2 años"
+        "paragraph": "Google Analytics (GA4) <br></br> Finalidad: recoger estadísticas anónimas sobre el uso de nuestro sitio por los visitantes <br></br> Tipo: cookies estadísticas <br></br> Plazo de conservación: hasta 2 años <br></br> <br></br> Metricool <br></br> Finalidad: medir las visitas a nuestro sitio y los resultados de nuestras redes sociales <br></br> Tipo: cookies estadísticas"
       },
       "Consent": {
         "title": "7. Consentimiento",
@@ -930,7 +930,7 @@
       "Cookies": {
         "title": "Cookies",
         "title_list": "Durante su navegación pueden instalarse cookies automáticamente para:<br></br>",
-        "li1": "Medir la audiencia del sitio (Google Analytics)",
+        "li1": "Medir la audiencia del sitio (Google Analytics, Metricool)",
         "li2": "Facilitar su navegación",
         "li3": "Mejorar la experiencia de usuario",
         "end": "<br></br><br></br>Un banner informativo le permite gestionar su consentimiento en su primera visita. También puede cambiar sus preferencias en la configuración de su navegador."

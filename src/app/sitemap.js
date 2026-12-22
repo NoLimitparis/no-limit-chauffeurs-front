@@ -175,11 +175,6 @@ export default async function sitemap() {
         url: `${SITE_URL}/${locale}/wine-tours/bordeaux`,
         lastModified: new Date(),
       },
-
-      {
-        url: `${SITE_URL}/${locale}/wine-tours/bordeaux`,
-        lastModified: new Date(),
-      },
       {
         url: `${SITE_URL}/${locale}/wine-tours/burgundy`,
         lastModified: new Date(),

@@ -63,6 +63,11 @@ const nextConfig = {
       { source: "/\\$", destination: "/", permanent: true },
       { source: "/&", destination: "/", permanent: true },
       {
+        source: "/:locale/wine-tours",
+        destination: "/:locale/tours-in-france",
+        permanent: true,
+      },
+      {
         source: "/:locale/tours",
         destination: "/:locale/tours-in-france",
         permanent: true,

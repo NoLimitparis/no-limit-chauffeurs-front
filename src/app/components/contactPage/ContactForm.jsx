@@ -46,6 +46,8 @@ export default function ContactForm({ vehicles }) {
   const [numberOfLuggage, setNumberOfLuggage] = useState("");
   const [serviceType, setServiceType] = useState("");
   const [vehicleType, setVehicleType] = useState("");
+  // The Sprinter seats up to 19 passengers, every other vehicle 7 at most.
+  const maxPassengers = !vehicleType || /sprinter/i.test(vehicleType) ? 19 : 7;
   const validService = serviceOptions.some((option) => option.value === serviceType);
   // Airport and train-station transfers need the flight/train number and the destination;
   // hourly, private and wedding bookings do not.
@@ -151,6 +153,8 @@ export default function ContactForm({ vehicles }) {
           type_service: serviceType,
           modele_vehicule: vehicleType,
           details,
+          // Language of the confirmation e-mail sent to the client.
+          locale,
           cgvAccepted: accepted,
           cgvVersion: cgv.version,
           cgvSha256: cgv.sha256,
@@ -271,7 +275,7 @@ export default function ContactForm({ vehicles }) {
           <Input
             value={numberOfPassengers}
             min={1}
-            max={7}
+            max={maxPassengers}
             onChange={(e) => setNumberOfPassengers(e.target.value)}
             type={"number"}
             label={t("label_passengers")}
