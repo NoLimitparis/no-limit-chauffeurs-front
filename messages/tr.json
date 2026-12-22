@@ -3173,12 +3173,13 @@
     "waiting": "İnişten sonra 60 dakika bekleme dahildir",
     "extra": "Dahil olan 60 dakikadan sonraki bekleme",
     "full_hour": "15 dakikayı aşan ek beklemede saatin tamamı ücretlendirilir.",
+    "each_hour": "Aynı kural her ek bekleme saati için geçerlidir: 15 dakikayı aşan ek beklemede bir sonraki saatin tamamı ücretlendirilir.",
     "extra_parking": "Otopark, bekleme ücretine dahildir.",
     "surcharge": "Gece (22.00–06.00), pazar günleri ve resmî tatillerde %20 ek ücret uygulanır.",
     "liability_title": "Havalimanında bekleme ve aksaklıklar",
     "liability": "No Limit Chauffeur; uçuş gecikmelerinden, havalimanındaki teknik sorunlardan, polis ve gümrük kontrollerinin uzun sürmesinden, bagaj tesliminden veya havalimanındaki diğer aksaklıklardan sorumlu değildir. Şoförünüz havalimanındadır: gerçek inişten sonra dahil olan 60 dakikanın ve 15 dakikalık toleransın ardından bekleme, nedeni ne olursa olsun ücretlendirilir.",
-    "no_show_title": "Binilmeyen uçuş (no-show)",
-    "no_show": "Uçağınıza binmediyseniz, bize haber vermediyseniz ve şoför havalimanındaysa transfer no-show sayılır ve %100 ücretlendirilir.",
+    "no_show_title": "Kaçırılan veya binilmeyen uçuş (no-show)",
+    "no_show": "Bizden kaynaklanmayan herhangi bir nedenle uçağınızı kaçırdıysanız veya binmediyseniz, bize yazılı olarak (e-posta veya WhatsApp) haber verin. Karşılama saatinden 48 saat veya daha fazla önce ücretin tamamı iade edilir. 48 ile 24 saat arasında fiyatın %50’si ödenir. 24 saatten az kala veya mesaj gönderilmezse transfer no-show sayılır ve %100 ücretlendirilir.",
     "download": "Transfer koşullarını indirin (PDF)"
   },
   "HourlyCalculator": {

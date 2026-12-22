@@ -3172,12 +3172,13 @@
     "waiting": "60 minuten wachttijd na de landing zijn inbegrepen",
     "extra": "Wachttijd na de 60 inbegrepen minuten",
     "full_hour": "Bij meer dan 15 minuten overschrijding wordt het volledige uur berekend.",
+    "each_hour": "Dezelfde regel geldt voor elk extra wachtuur: bij meer dan 15 minuten overschrijding wordt het volgende uur volledig berekend.",
     "extra_parking": "Parkeren is inbegrepen in het wachttarief.",
     "surcharge": "’s Nachts (22–6 uur), op zondagen en feestdagen geldt een toeslag van 20%.",
     "liability_title": "Wachttijd en incidenten op de luchthaven",
     "liability": "No Limit Chauffeur is niet verantwoordelijk voor vluchtvertragingen, technische problemen op de luchthaven, de duur van politie- en douanecontroles, de bagageafhandeling of andere incidenten op de luchthaven. Uw chauffeur is ter plaatse: na de 60 inbegrepen minuten vanaf de werkelijke landing en de 15 minuten tolerantie wordt de wachttijd berekend, ongeacht de oorzaak.",
-    "no_show_title": "Vlucht niet genomen (no-show)",
-    "no_show": "Hebt u uw vlucht niet genomen zonder ons te informeren en is de chauffeur ter plaatse, dan geldt de transfer als no-show en wordt 100% in rekening gebracht.",
+    "no_show_title": "Vlucht gemist of niet genomen (no-show)",
+    "no_show": "Hebt u uw vlucht gemist of niet genomen, om een reden die niet bij ons ligt, laat het ons dan schriftelijk weten (e-mail of WhatsApp). 48 uur of meer voor het ophalen krijgt u alles terugbetaald. Tussen 48 en 24 uur vooraf is 50% van de prijs verschuldigd. Minder dan 24 uur vooraf, of zonder bericht, geldt de transfer als no-show en wordt 100% in rekening gebracht.",
     "download": "Transfervoorwaarden downloaden (PDF)"
   },
   "HourlyCalculator": {

@@ -3350,12 +3350,13 @@
     "waiting": "60 minutes of waiting are included after landing",
     "extra": "Waiting beyond the 60 minutes included",
     "full_hour": "Beyond 15 extra minutes, the full hour is charged.",
+    "each_hour": "The same rule applies to every additional waiting hour: beyond 15 extra minutes, the next hour is charged in full.",
     "extra_parking": "Parking is included in the waiting rate.",
     "surcharge": "A 20% surcharge applies at night (10 p.m.–6 a.m.), on Sundays and public holidays.",
     "liability_title": "Waiting and incidents at the airport",
     "liability": "No Limit Chauffeur is not responsible for flight delays, technical problems at the airport, the length of police and customs checks, baggage delivery or any other incident at the airport. Your chauffeur is on site: beyond the 60 minutes included after the actual landing and the 15-minute grace period, waiting is charged, whatever the cause.",
-    "no_show_title": "Flight not taken (no-show)",
-    "no_show": "If you did not take your flight, did not let us know and the chauffeur is on site, the transfer is a no-show and is charged at 100%.",
+    "no_show_title": "Flight missed or not taken (no-show)",
+    "no_show": "If you missed or did not take your flight, for any reason not caused by us, please let us know in writing (e-mail or WhatsApp). 48 hours or more before pick-up, you are refunded in full. Between 48 and 24 hours before, 50% of the price is due. Less than 24 hours before, or without any message, the transfer is a no-show and is charged at 100%.",
     "download": "Download the transfer conditions (PDF)"
   },
   "HourlyCalculator": {

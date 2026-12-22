@@ -72,26 +72,27 @@ body {{ margin: 0; font-family: {family}, sans-serif; color: #333; font-size: 11
 header {{ background: #000; height: 28mm; display: flex; align-items: center; justify-content: space-between; gap: 10mm; padding: 0 16mm; }}
 header img {{ width: 40mm; }}
 header div {{ color: #f0b43c; text-align: right; font-size: 12pt; line-height: 1.35; }}
-main {{ padding: 7mm 16mm 0; }}
-h1 {{ margin: 0; font-weight: 300; font-size: 30pt; line-height: 1.15; color: #111; }}
+main {{ padding: 5mm 16mm 0; }}
+h1 {{ margin: 0; font-weight: 300; font-size: 28pt; line-height: 1.15; color: #111; }}
 .details {{ color: #777; margin: 1mm 0 5mm; }}
-.price {{ background: #faf3e3; border-left: 1.2mm solid #f0b43c; padding: 6mm 8mm; display: flex; justify-content: space-between; align-items: center; gap: 8mm; }}
+.price {{ background: #faf3e3; border-left: 1.2mm solid #f0b43c; padding: 4mm 8mm; display: flex; justify-content: space-between; align-items: center; gap: 8mm; }}
 .price b {{ font-size: 28pt; font-weight: 600; color: #000; white-space: nowrap; }}
 .price strong {{ color: #111; font-weight: 600; display: block; }}
 .small {{ font-size: 9.5pt; color: #666; }}
-h2 {{ font-weight: 600; color: #111; font-size: 13pt; margin: 5mm 0 1.5mm; padding-bottom: 2mm; border-bottom: 0.4mm solid #f0b43c; display: flex; justify-content: space-between; gap: 6mm; }}
+h2 {{ font-weight: 600; color: #111; font-size: 13pt; margin: 4mm 0 1mm; padding-bottom: 1.5mm; border-bottom: 0.4mm solid #f0b43c; display: flex; justify-content: space-between; gap: 6mm; }}
 h2 span {{ white-space: nowrap; }}
 ul {{ margin: 0; padding: 0; list-style: none; }}
-li {{ padding: 0.8mm 0 1.2mm 7mm; position: relative; }}
-li::before {{ content: ""; position: absolute; left: 0.5mm; top: 2.6mm; width: 2.4mm; height: 2.4mm; border-radius: 50%; background: #f0b43c; }}
-table {{ width: 100%; border-collapse: collapse; margin-bottom: 3mm; }}
+li {{ padding: 0.5mm 0 0.8mm 7mm; position: relative; }}
+li::before {{ content: ""; position: absolute; left: 0.5mm; top: 2.3mm; width: 2.4mm; height: 2.4mm; border-radius: 50%; background: #f0b43c; }}
+table {{ width: 100%; border-collapse: collapse; margin-bottom: 2mm; }}
 th {{ text-align: left; font-size: 9pt; font-weight: 600; color: #777; padding: 1mm 0 2mm; }}
-td {{ padding: 1.4mm 0; border-top: 0.2mm solid #ddd; }}
+td {{ padding: 1.1mm 0; border-top: 0.2mm solid #ddd; }}
 th:last-child, td:last-child {{ text-align: right; }}
 td:last-child {{ font-weight: 600; color: #000; }}
 p {{ margin: 0 0 1mm; }}
-.liability {{ margin-top: 4mm; padding: 4mm 6mm; border: 0.4mm solid #f0b43c; font-size: 9pt; color: #111; }}
+.liability {{ margin-top: 3mm; padding: 3mm 6mm; border: 0.4mm solid #f0b43c; font-size: 9pt; line-height: 1.38; color: #111; }}
 .liability strong {{ display: block; font-weight: 600; margin-bottom: 1mm; }}
+.liability .next {{ margin-top: 1.5mm; }}
 footer {{ position: absolute; left: 0; right: 0; bottom: 0; height: 13mm; background: #000; color: #ddd; display: flex; align-items: center; justify-content: space-between; padding: 0 16mm; font-size: 8.5pt; }}
 footer b {{ color: #f0b43c; font-weight: 400; }}
 </style></head><body><div class="page">
@@ -100,8 +101,8 @@ footer b {{ color: #f0b43c; font-weight: 400; }}
 <h2>{esc(rules["included"])}</h2><ul>{included}</ul>
 <h2>{esc(rules["extra"])}{rate}</h2>
 <table>{table}</table>
-<p class="small">{esc(rules["full_hour"])} {esc(rules["extra_parking"])}</p><p class="small">{esc(rules["surcharge"])}</p>
-<div class="liability"><strong>{esc(rules["liability_title"])}</strong>{esc(rules["liability"])}<br>{esc(rules["no_show"])}</div></main>
+<p class="small">{esc(rules["full_hour"])} {esc(rules["each_hour"])} {esc(rules["extra_parking"])}</p><p class="small">{esc(rules["surcharge"])}</p>
+<div class="liability"><strong>{esc(rules["liability_title"])}</strong>{esc(rules["liability"])}<strong class="next">{esc(rules["no_show_title"])}</strong>{esc(rules["no_show"])}</div></main>
 <footer><span><b>No Limit Chauffeur</b> · {esc(s["footer"])}</span><span>nolimitchauffeur.com · contact@nls.cab</span></footer>
 </div></body></html>"""
 
