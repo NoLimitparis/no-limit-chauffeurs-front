@@ -282,6 +282,8 @@
   },
   "ContactPage": {
     "prefill_title": "La vostra tariffa:",
+    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} IVA inclusa · pedaggi esclusi",
+    "prefill_trip_message": "Buongiorno, vorrei prenotare un tragitto con autista. Partenza: {from}. Arrivo: {to} ({km} km). {vehicle}, alla tariffa di {price} IVA inclusa. Potete ricontattarmi per la conferma? Cordiali saluti,",
     "prefill_hourly": "Autista a disposizione a {city} · {vehicle} · {hours} h · {price} IVA inclusa · {km} km inclusi",
     "prefill_message": "Buongiorno, vorrei prenotare un autista a disposizione a {city}: {vehicle}, per {hours} ore, alla tariffa di {price} IVA inclusa ({km} km inclusi). Potete ricontattarmi per la conferma? Cordiali saluti,",
     "prefill_tour": "{kind, select, wine {Tour enologico} other {Tour privato}} «{tour}» · {vehicle} · partenza da {departure} · {price} IVA inclusa",
@@ -3125,6 +3127,29 @@
   },
   "Common": {
     "request_quote": "Richiedete un preventivo"
+  },
+  "TripCalculator": {
+    "title": "Calcolate il prezzo del vostro tragitto",
+    "lead": "Indicate partenza e arrivo in Francia: il prezzo di ogni auto appare subito.",
+    "step_trip": "1. Il vostro tragitto",
+    "from": "Partenza",
+    "to": "Arrivo",
+    "placeholder": "Indirizzo, stazione, aeroporto…",
+    "no_place": "Nessun luogo trovato in Francia. Provate con l’indirizzo completo.",
+    "step_vehicle": "2. La vostra auto",
+    "per_km": "{rate} / km",
+    "waiting": "Indicate i due indirizzi e sceglieteli dall’elenco per vedere il prezzo.",
+    "loading": "Calcolo del tragitto…",
+    "error": "Il calcolo non è disponibile per questo tragitto. Chiedeteci un preventivo, vi risponderemo rapidamente.",
+    "quote_cta": "Richiedi un preventivo",
+    "summary": "{vehicle} con autista, sola andata",
+    "distance": "{km} km su strada",
+    "minimum": "Prezzo minimo della corsa applicato",
+    "included": "Inclusi: autista, assicurazione, bottiglie d’acqua, cavi e caricabatterie",
+    "extras": "Esclusi: pedaggi e acquisti fatti su vostra richiesta",
+    "notes": "Prezzo calcolato sul percorso stradale più veloce, per una sola andata in Francia senza soste. Per un viaggio all’estero o con tappe, chiedeteci un preventivo.",
+    "hourly_question": "Vi serve l’autista per più ore?",
+    "hourly_link": "Scoprite l’autista a disposizione"
   },
   "TransferCalculator": {
     "lead": "Transfer tra l’aeroporto di {airport} e {city}: scegliete l’auto, il prezzo appare subito.",

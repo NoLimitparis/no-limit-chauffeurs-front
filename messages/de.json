@@ -282,6 +282,8 @@
   },
   "ContactPage": {
     "prefill_title": "Ihr Preis:",
+    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} inkl. MwSt. · zzgl. Maut",
+    "prefill_trip_message": "Guten Tag, ich möchte eine Fahrt mit Chauffeur buchen. Start: {from}. Ziel: {to} ({km} km). {vehicle}, zum Preis von {price} inkl. MwSt. Bitte kontaktieren Sie mich zur Bestätigung. Mit freundlichen Grüßen",
     "prefill_hourly": "Chauffeur stundenweise in {city} · {vehicle} · {hours} Std. · {price} inkl. MwSt. · {km} km inklusive",
     "prefill_message": "Guten Tag, ich möchte einen Chauffeur stundenweise in {city} buchen: {vehicle}, für {hours} Stunden, zum Preis von {price} inkl. MwSt. ({km} km inklusive). Bitte kontaktieren Sie mich zur Bestätigung. Mit freundlichen Grüßen",
     "prefill_tour": "{kind, select, wine {Weintour} other {Private Tour}} „{tour}“ · {vehicle} · ab {departure} · {price} inkl. MwSt.",
@@ -3126,6 +3128,29 @@
   },
   "Common": {
     "request_quote": "Persönliches Angebot anfordern"
+  },
+  "TripCalculator": {
+    "title": "Fahrpreis berechnen",
+    "lead": "Geben Sie Start und Ziel in Frankreich ein: Der Preis für jedes Fahrzeug erscheint sofort.",
+    "step_trip": "1. Ihre Fahrt",
+    "from": "Start",
+    "to": "Ziel",
+    "placeholder": "Adresse, Bahnhof, Flughafen…",
+    "no_place": "Kein Ort in Frankreich gefunden. Versuchen Sie es mit der vollständigen Adresse.",
+    "step_vehicle": "2. Ihr Fahrzeug",
+    "per_km": "{rate} / km",
+    "waiting": "Geben Sie beide Adressen ein und wählen Sie sie aus der Liste, um den Preis zu sehen.",
+    "loading": "Fahrt wird berechnet…",
+    "error": "Für diese Fahrt ist keine Berechnung möglich. Fragen Sie ein Angebot an, wir antworten Ihnen schnell.",
+    "quote_cta": "Angebot anfragen",
+    "summary": "{vehicle} mit Chauffeur, einfache Fahrt",
+    "distance": "{km} km Fahrstrecke",
+    "minimum": "Mindestpreis pro Fahrt berechnet",
+    "included": "Inklusive: Chauffeur, Versicherung, Wasser, Kabel und Ladegeräte",
+    "extras": "Nicht inklusive: Maut und Einkäufe auf Ihren Wunsch",
+    "notes": "Preis auf Basis der schnellsten Route, für eine einfache Fahrt in Frankreich ohne Zwischenstopp. Für Fahrten ins Ausland oder mit Zwischenstopps fragen Sie bitte ein Angebot an.",
+    "hourly_question": "Sie brauchen Ihren Chauffeur mehrere Stunden?",
+    "hourly_link": "Chauffeur stundenweise ansehen"
   },
   "TransferCalculator": {
     "lead": "Transfer zwischen dem Flughafen {airport} und {city}: Wählen Sie Ihr Fahrzeug, der Preis erscheint sofort.",

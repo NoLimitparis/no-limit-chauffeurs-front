@@ -1,0 +1,49 @@
+/* Address fields and trip details; everything else comes from hourly-calculator.module.css. */
+.places { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.place { position: relative; min-width: 0; }
+.place label { display: block; margin-bottom: 8px; font-size: 14px; }
+.place input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 50px;
+  padding: 0 16px;
+  font: inherit;
+  font-size: 16px; /* smaller text makes iPhones zoom in on the field */
+  color: #fff;
+  background: transparent;
+  border: 1px solid #ffffff33;
+  border-radius: 14px;
+  text-overflow: ellipsis;
+}
+.place input::placeholder { color: #9a9a9a; }
+.place input:focus { outline: none; border-color: #ffc151; }
+
+.suggestions {
+  position: absolute;
+  z-index: 5;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: #141414;
+  border: 1px solid #ffc151;
+  border-radius: 14px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+.suggestions li { padding: 11px 12px; border-radius: 9px; font-size: 14px; line-height: 1.4; cursor: pointer; overflow-wrap: anywhere; }
+.suggestions li:hover, .suggestions .active { background: #ffc15126; }
+.suggestions .empty { cursor: default; color: #cfcfcf; background: none; }
+
+.trip { font-size: 14px; line-height: 1.5; color: #cfcfcf; overflow-wrap: anywhere; }
+li.extras.extras::before { content: "+"; }
+.waiting { margin: 6px 0 0; font-size: 16px; line-height: 1.6; color: #e6e6e6; }
+
+.hourly { margin: 18px 0 0; font-size: 15px; line-height: 1.6; }
+.hourly a { color: #ffc151; text-decoration: underline; text-underline-offset: 4px; }
+
+@media screen and (max-width: 768px) {
+  .places { grid-template-columns: 1fr; }
+}

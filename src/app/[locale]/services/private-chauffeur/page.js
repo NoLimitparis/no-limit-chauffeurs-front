@@ -1,6 +1,7 @@
 import { alternatesFor } from "@/app/lib/i18n/alternates";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { serviceJsonLd } from "@/app/lib/structured-data/pages/services";
+import TripCalculator from "@/app/components/pricing/TripCalculator";
 import Fleet from "@/app/components/fleet/Fleet";
 import About from "@/app/components/services-page/About";
 import Hero from "@/app/components/services-page/Hero";
@@ -59,6 +60,8 @@ export default async function PrivateChauffeurPage() {
           optionalTitle={elements.SafetyService.optionalTitle}
         />
         <Fleet />
+        {/* Price of a trip from address to address, right under the fleet (Yann, 22/12/2026). */}
+        <TripCalculator />
         <section className={styles.destinations}>
           <ComplementaryCard
             image={"/pages-services/airport-transfer/europe-icon.svg"}

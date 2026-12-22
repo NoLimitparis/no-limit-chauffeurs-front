@@ -1,5 +1,7 @@
 {
  "prefill_title": "料金：",
+ "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price}（税込） · 有料道路料金別",
+ "prefill_trip_message": "こんにちは。ドライバー付きの移動を予約したいです。出発地：{from}。到着地：{to}（{km}km）。{vehicle}、料金{price}（税込）。確認のためご連絡いただけますか。よろしくお願いいたします。",
  "prefill_hourly": "{city}の時間制ハイヤー・{vehicle}・{hours}時間・{price}（税込）・{km}km込み",
  "prefill_message": "こんにちは。{city}で時間制ハイヤーを予約したいです：{vehicle}、{hours}時間、料金{price}（税込、{km}km込み）。確認のためご連絡いただけますか。よろしくお願いいたします。",
  "prefill_tour": "{kind, select, wine {ワインツアー} other {貸切ツアー}}「{tour}」・{vehicle}・{departure}発・{price}（税込）",

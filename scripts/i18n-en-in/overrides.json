@@ -17,6 +17,7 @@
   "ContactPage.metadata.title": "Book a Chauffeur in Europe from India | No Limit Chauffeur",
   "ContactPage.metadata.description": "Namaste! Request your personalised quote for a private car with driver in Paris, Switzerland, Italy, London or Spain. Reply on WhatsApp, +91 numbers welcome.",
   "ContactPage.prefill_message": "Namaste, I would like to book an hourly chauffeur in {city}: {vehicle}, for {hours} hours, at the price of {price} VAT included ({km} km included). Could you please contact me to confirm? Dhanyavaad,",
+  "ContactPage.prefill_trip_message": "Namaste, I would like to book a chauffeured trip from {from} to {to} ({km} km): {vehicle}, at the price of {price} VAT included. Could you please contact me to confirm? Dhanyavaad,",
   "ContactPage.prefill_tour_message": "Namaste, I would like to book the {kind, select, wine {private wine tour} other {private tour}} “{tour}” departing from {departure}: {vehicle}, at the price of {price} VAT included. Could you please contact me to confirm? Dhanyavaad,",
   "ContactPage.prefill_transfer_message": "Namaste, I would like to book a transfer {direction, select, to {from {city} to {airport} airport} other {from {airport} airport to {city}}}: {vehicle}, at the price of {price} VAT included. Could you please contact me to confirm? Dhanyavaad,",
   "PricingPage.metatitle": "Chauffeur Service Prices in Europe, in Euros | No Limit",

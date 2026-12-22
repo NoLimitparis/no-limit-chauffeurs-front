@@ -319,6 +319,8 @@
 
   "ContactPage": {
     "prefill_title": "Your price:",
+    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} VAT included · tolls not included",
+    "prefill_trip_message": "Hello, I would like to book a chauffeured trip from {from} to {to} ({km} km): {vehicle}, at the price of {price} VAT included. Could you please contact me to confirm? Kind regards,",
     "prefill_hourly": "Hourly chauffeur in {city} · {vehicle} · {hours} h · {price} VAT included · {km} km included",
     "prefill_message": "Hello, I would like to book an hourly chauffeur in {city}: {vehicle}, for {hours} hours, at the price of {price} VAT included ({km} km included). Could you please contact me to confirm? Kind regards,",
     "prefill_tour": "{kind, select, wine {Wine tour} other {Private tour}} “{tour}” · {vehicle} · from {departure} · {price} VAT included",
@@ -3304,6 +3306,29 @@
   },
   "Common": {
     "request_quote": "Request your personalized quote"
+  },
+  "TripCalculator": {
+    "title": "Calculate the price of your trip",
+    "lead": "Enter your departure and arrival in France: the price of each car appears at once.",
+    "step_trip": "1. Your trip",
+    "from": "From",
+    "to": "To",
+    "placeholder": "Address, station, airport…",
+    "no_place": "No place found in France. Try the full address.",
+    "step_vehicle": "2. Your car",
+    "per_km": "{rate} / km",
+    "waiting": "Enter both addresses and pick them from the list to see your price.",
+    "loading": "Calculating your trip…",
+    "error": "The price cannot be calculated for this trip. Ask us for a quote and we will reply quickly.",
+    "quote_cta": "Request a quote",
+    "summary": "{vehicle} with chauffeur, one way",
+    "distance": "{km} km by road",
+    "minimum": "Minimum fare applied",
+    "included": "Included: chauffeur, insurance, bottled water, cables and chargers",
+    "extras": "Not included: tolls and purchases made at your request",
+    "notes": "Price based on the fastest road route, for a one-way trip in France without stops. For a trip abroad or with stops, ask us for a quote.",
+    "hourly_question": "Need your chauffeur for several hours?",
+    "hourly_link": "See our hourly service"
   },
   "TransferCalculator": {
     "lead": "Transfer between {airport} airport and {city}: choose your car and your price appears instantly.",

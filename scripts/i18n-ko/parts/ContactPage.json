@@ -1,5 +1,7 @@
 {
  "prefill_title": "고객님의 요금:",
+ "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} 부가세 포함 · 통행료 별도",
+ "prefill_trip_message": "안녕하세요. 기사 포함 차량 이동을 예약하고 싶습니다. 출발지: {from}. 도착지: {to} ({km}km). {vehicle}, 요금 {price}(부가세 포함). 확인을 위해 연락 부탁드립니다. 감사합니다.",
  "prefill_hourly": "{city} 시간제 대절 · {vehicle} · {hours}시간 · {price} 부가세 포함 · {km}km 포함",
  "prefill_message": "안녕하세요. {city}에서 시간제 차량 대절을 예약하고 싶습니다: {vehicle}, {hours}시간, 요금 {price}(부가세 포함, {km}km 포함). 확인을 위해 연락 부탁드립니다. 감사합니다.",
  "prefill_tour": "{kind, select, wine {와인 투어} other {프라이빗 투어}} “{tour}” · {vehicle} · {departure} 출발 · {price} 부가세 포함",

@@ -282,6 +282,8 @@
   },
   "ContactPage": {
     "prefill_title": "Su tarifa:",
+    "prefill_trip": "{from} → {to} · {vehicle} · {km} km · {price} IVA incluido · peajes no incluidos",
+    "prefill_trip_message": "Buenos días, quisiera reservar un trayecto con chófer. Salida: {from}. Llegada: {to} ({km} km). {vehicle}, a la tarifa de {price} IVA incluido. ¿Podrían ponerse en contacto conmigo para confirmar? Atentamente,",
     "prefill_hourly": "Chófer por horas en {city} · {vehicle} · {hours} h · {price} IVA incluido · {km} km incluidos",
     "prefill_message": "Buenos días, quisiera reservar un chófer por horas en {city}: {vehicle}, durante {hours} horas, a la tarifa de {price} IVA incluido ({km} km incluidos). ¿Podrían ponerse en contacto conmigo para confirmar? Atentamente,",
     "prefill_tour": "{kind, select, wine {Tour enológico} other {Tour privado}} «{tour}» · {vehicle} · salida desde {departure} · {price} IVA incluido",
@@ -3126,6 +3128,29 @@
   },
   "Common": {
     "request_quote": "Solicite su presupuesto personalizado"
+  },
+  "TripCalculator": {
+    "title": "Calcule el precio de su trayecto",
+    "lead": "Indique su salida y su llegada en Francia: el precio de cada coche aparece al instante.",
+    "step_trip": "1. Su trayecto",
+    "from": "Salida",
+    "to": "Llegada",
+    "placeholder": "Dirección, estación, aeropuerto…",
+    "no_place": "Ningún lugar encontrado en Francia. Pruebe con la dirección completa.",
+    "step_vehicle": "2. Su coche",
+    "per_km": "{rate} / km",
+    "waiting": "Indique las dos direcciones y elíjalas en la lista para ver su precio.",
+    "loading": "Calculando el trayecto…",
+    "error": "El cálculo no está disponible para este trayecto. Pídanos un presupuesto y le responderemos rápidamente.",
+    "quote_cta": "Pedir un presupuesto",
+    "summary": "{vehicle} con chófer, solo ida",
+    "distance": "{km} km por carretera",
+    "minimum": "Precio mínimo por trayecto aplicado",
+    "included": "Incluido: chófer, seguro, botellas de agua, cables y cargadores",
+    "extras": "No incluido: peajes y compras realizadas a petición suya",
+    "notes": "Precio calculado según la ruta por carretera más rápida, para un trayecto de ida en Francia sin paradas. Para un viaje al extranjero o con paradas, pídanos un presupuesto.",
+    "hourly_question": "¿Necesita a su chófer durante varias horas?",
+    "hourly_link": "Ver el chófer por horas"
   },
   "TransferCalculator": {
     "lead": "Traslado entre el aeropuerto de {airport} y {city}: elija el coche y el precio aparece al instante.",
