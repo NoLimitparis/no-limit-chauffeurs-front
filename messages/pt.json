@@ -288,6 +288,9 @@
     "prefill_message": "Olá, gostaria de reservar um motorista à disposição em {city}: {vehicle}, por {hours} horas, pelo preço de {price} com IVA incluído ({km} km incluídos). Vocês poderiam entrar em contato comigo para confirmar? Atenciosamente,",
     "prefill_tour": "{kind, select, wine {Tour enológico} other {Tour privado}} “{tour}” · {vehicle} · saída de {departure} · {price} IVA incluído",
     "prefill_tour_message": "Olá, gostaria de reservar o {kind, select, wine {tour enológico privado} other {tour privado}} “{tour}” com saída de {departure}: {vehicle}, pelo preço de {price} com IVA incluído. Vocês poderiam entrar em contato comigo para confirmar? Atenciosamente,",
+    "prefill_transfer": "Transfer aeroporto · {route} · {vehicle} · {price} IVA incluído",
+    "prefill_transfer_message": "Olá, gostaria de reservar um transfer {direction, select, to {de {city} para o aeroporto de {airport}} other {do aeroporto de {airport} para {city}}}: {vehicle}, pelo preço de {price} com IVA incluído. Vocês poderiam entrar em contato comigo para confirmar? Atenciosamente,",
+    "prefill_airport": "Aeroporto de {airport}",
     "metadata": {
       "title": "Reserve seu motorista – No Limit Chauffeur",
       "description": "Peça seu orçamento de motorista particular em Paris, na Costa Azul, na Itália, na Espanha e em toda a Europa. Resposta rápida por e-mail ou WhatsApp."
@@ -3048,7 +3051,10 @@
       "v-class": "Classe V",
       "s-class": "Classe S",
       "range-rover": "Range Rover",
-      "maybach": "Maybach"
+      "maybach": "Maybach",
+      "charles-de-gaulle": "Charles de Gaulle",
+      "orly": "Orly",
+      "le-bourget": "Le Bourget"
     },
     "routes": {
       "airport-ibiza-town": "Aeroporto ↔ centro de Ibiza",
@@ -3143,6 +3149,15 @@
     "notes": "Preço calculado pela rota mais rápida, para um trajeto só de ida na França, sem paradas. Para viagens ao exterior ou com paradas, peça um orçamento.",
     "hourly_question": "Precisa do motorista por várias horas?",
     "hourly_link": "Ver o motorista à disposição"
+  },
+  "TransferCalculator": {
+    "lead": "Transfer entre o aeroporto de {airport} e {city}: escolha o carro e o preço aparece na hora.",
+    "step_direction": "2. Seu trajeto",
+    "from_airport": "Saindo do aeroporto",
+    "to_airport": "Para o aeroporto",
+    "summary": "{vehicle} com motorista, {route}",
+    "included_welcome": "Recepção com placa, estacionamento e acompanhamento do voo incluídos",
+    "included_waiting": "60 minutos de espera incluídos após o pouso"
   },
   "HourlyCalculator": {
     "title": "Calcule o seu preço",

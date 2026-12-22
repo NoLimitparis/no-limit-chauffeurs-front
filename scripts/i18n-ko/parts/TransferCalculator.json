@@ -1,0 +1,9 @@
+{
+ "lead": "{airport} 공항과 {city} 간 이동: 차량을 선택하시면 요금이 바로 표시됩니다.",
+ "step_direction": "2. 이동 경로",
+ "from_airport": "공항에서 출발",
+ "to_airport": "공항으로 이동",
+ "summary": "전용 기사 포함 {vehicle}, {route}",
+ "included_welcome": "이름 보드 픽업, 주차비, 항공편 추적 포함",
+ "included_waiting": "착륙 후 60분 대기 포함"
+}

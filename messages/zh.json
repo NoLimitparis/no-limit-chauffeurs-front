@@ -345,7 +345,10 @@
       "cta": "关闭"
     },
     "prefill_tour": "{kind, select, wine {葡萄酒之旅} other {私人包车游览}}“{tour}” · {vehicle} · {departure}出发 · {price}（含税）",
-    "prefill_tour_message": "您好，我想预订{departure}出发的{kind, select, wine {私人葡萄酒之旅} other {私人包车游览}}“{tour}”：{vehicle}，价格 {price}（含税）。请与我联系确认，谢谢！"
+    "prefill_tour_message": "您好，我想预订{departure}出发的{kind, select, wine {私人葡萄酒之旅} other {私人包车游览}}“{tour}”：{vehicle}，价格 {price}（含税）。请与我联系确认，谢谢！",
+    "prefill_transfer": "机场接送 · {route} · {vehicle} · {price}（含增值税）",
+    "prefill_transfer_message": "您好，我想预订{direction, select, to {从{city}到{airport}机场} other {从{airport}机场到{city}}}的接送服务：{vehicle}，价格 {price}（含增值税）。请与我联系确认。谢谢！",
+    "prefill_airport": "{airport}机场"
   },
   "PricingPage": {
     "metatitle": "欧洲包车与机场接送价格 | No Limit Chauffeur",
@@ -3048,7 +3051,10 @@
       "v-class": "V级",
       "s-class": "S级",
       "range-rover": "揽胜",
-      "maybach": "迈巴赫"
+      "maybach": "迈巴赫",
+      "charles-de-gaulle": "戴高乐",
+      "orly": "奥利",
+      "le-bourget": "勒布尔歇"
     },
     "routes": {
       "airport-ibiza-town": "机场 ↔ 伊维萨镇",
@@ -3143,6 +3149,15 @@
     "notes": "价格按最快公路路线计算，适用于法国境内无中途停靠的单程。如需前往国外或中途停靠，请向我们询价。",
     "hourly_question": "需要司机服务数小时？",
     "hourly_link": "查看按小时包车"
+  },
+  "TransferCalculator": {
+    "lead": "{airport}机场与{city}之间的接送：选择车型，价格即时显示。",
+    "step_direction": "2. 选择行程",
+    "from_airport": "从机场出发",
+    "to_airport": "前往机场",
+    "summary": "{vehicle}（含司机），{route}",
+    "included_welcome": "含举牌接机、停车费和航班追踪",
+    "included_waiting": "含航班落地后 60 分钟等候"
   },
   "HourlyCalculator": {
     "title": "计算您的价格",

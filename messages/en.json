@@ -325,6 +325,9 @@
     "prefill_message": "Hello, I would like to book an hourly chauffeur in {city}: {vehicle}, for {hours} hours, at the price of {price} VAT included ({km} km included). Could you please contact me to confirm? Kind regards,",
     "prefill_tour": "{kind, select, wine {Wine tour} other {Private tour}} “{tour}” · {vehicle} · from {departure} · {price} VAT included",
     "prefill_tour_message": "Hello, I would like to book the {kind, select, wine {private wine tour} other {private tour}} “{tour}” departing from {departure}: {vehicle}, at the price of {price} VAT included. Could you please contact me to confirm? Kind regards,",
+    "prefill_transfer": "Airport transfer · {route} · {vehicle} · {price} VAT included",
+    "prefill_transfer_message": "Hello, I would like to book a transfer {direction, select, to {from {city} to {airport} airport} other {from {airport} airport to {city}}}: {vehicle}, at the price of {price} VAT included. Could you please contact me to confirm? Kind regards,",
+    "prefill_airport": "{airport} airport",
     "metadata": {"title": "No Limit Chauffeurs | Request your personnalized quote", "description": "Request your personnalized quote"},
     "title": "Contact us",
     "label_firstname": "Fullname*",
@@ -3227,7 +3230,10 @@
       "v-class": "V-Class",
       "s-class": "S-Class",
       "range-rover": "Range Rover",
-      "maybach": "Maybach"
+      "maybach": "Maybach",
+      "charles-de-gaulle": "Charles de Gaulle",
+      "orly": "Orly",
+      "le-bourget": "Le Bourget"
     },
     "routes": {
       "airport-ibiza-town": "Airport ↔ Ibiza Town",
@@ -3321,6 +3327,15 @@
     "notes": "Price based on the fastest road route, for a one-way trip in France without stops. For a trip abroad or with stops, ask us for a quote.",
     "hourly_question": "Need your chauffeur for several hours?",
     "hourly_link": "See our hourly service"
+  },
+  "TransferCalculator": {
+    "lead": "Transfer between {airport} airport and {city}: choose your car and your price appears instantly.",
+    "step_direction": "2. Your journey",
+    "from_airport": "From the airport",
+    "to_airport": "To the airport",
+    "summary": "{vehicle} with chauffeur, {route}",
+    "included_welcome": "Name-sign welcome, parking and flight tracking included",
+    "included_waiting": "60 minutes of waiting included after landing"
   },
   "HourlyCalculator": {
     "title": "Calculate your price",

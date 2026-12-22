@@ -288,6 +288,9 @@
     "prefill_message": "Guten Tag, ich möchte einen Chauffeur stundenweise in {city} buchen: {vehicle}, für {hours} Stunden, zum Preis von {price} inkl. MwSt. ({km} km inklusive). Bitte kontaktieren Sie mich zur Bestätigung. Mit freundlichen Grüßen",
     "prefill_tour": "{kind, select, wine {Weintour} other {Private Tour}} „{tour}“ · {vehicle} · ab {departure} · {price} inkl. MwSt.",
     "prefill_tour_message": "Guten Tag, ich möchte {kind, select, wine {die private Weintour} other {die private Tour}} „{tour}“ ab {departure} buchen: {vehicle}, zum Preis von {price} inkl. MwSt. Bitte kontaktieren Sie mich zur Bestätigung. Mit freundlichen Grüßen",
+    "prefill_transfer": "Flughafentransfer · {route} · {vehicle} · {price} inkl. MwSt.",
+    "prefill_transfer_message": "Guten Tag, ich möchte einen Transfer {direction, select, to {von {city} zum Flughafen {airport}} other {vom Flughafen {airport} nach {city}}} buchen: {vehicle}, zum Preis von {price} inkl. MwSt. Bitte kontaktieren Sie mich zur Bestätigung. Mit freundlichen Grüßen",
+    "prefill_airport": "Flughafen {airport}",
     "metadata": {
       "title": "Privatchauffeur buchen – No Limit Chauffeur",
       "description": "Fordern Sie Ihr persönliches Angebot an: Flughafentransfer, Chauffeur stundenweise, Hochzeit oder Privattour in Paris und ganz Europa. Antwort per E-Mail oder WhatsApp."
@@ -3048,7 +3051,10 @@
       "v-class": "V-Klasse",
       "s-class": "S-Klasse",
       "range-rover": "Range Rover",
-      "maybach": "Maybach"
+      "maybach": "Maybach",
+      "charles-de-gaulle": "Charles de Gaulle",
+      "orly": "Orly",
+      "le-bourget": "Le Bourget"
     },
     "routes": {
       "airport-ibiza-town": "Flughafen ↔ Ibiza-Stadt",
@@ -3143,6 +3149,15 @@
     "notes": "Preis auf Basis der schnellsten Route, für eine einfache Fahrt in Frankreich ohne Zwischenstopp. Für Fahrten ins Ausland oder mit Zwischenstopps fragen Sie bitte ein Angebot an.",
     "hourly_question": "Sie brauchen Ihren Chauffeur mehrere Stunden?",
     "hourly_link": "Chauffeur stundenweise ansehen"
+  },
+  "TransferCalculator": {
+    "lead": "Transfer zwischen dem Flughafen {airport} und {city}: Wählen Sie Ihr Fahrzeug, der Preis erscheint sofort.",
+    "step_direction": "2. Ihre Strecke",
+    "from_airport": "Ab Flughafen",
+    "to_airport": "Zum Flughafen",
+    "summary": "{vehicle} mit Chauffeur, {route}",
+    "included_welcome": "Empfang mit Namensschild, Parken und Flugüberwachung inklusive",
+    "included_waiting": "60 Minuten Wartezeit nach der Landung inklusive"
   },
   "HourlyCalculator": {
     "title": "Preis berechnen",

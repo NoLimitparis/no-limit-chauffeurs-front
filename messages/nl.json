@@ -288,6 +288,9 @@
     "prefill_message": "Goedendag, ik wil graag een chauffeur per uur in {city} boeken: {vehicle}, voor {hours} uur, tegen de prijs van {price} incl. btw ({km} km inbegrepen). Wilt u contact met mij opnemen om te bevestigen? Met vriendelijke groet,",
     "prefill_tour": "{kind, select, wine {Wijntour} other {Privétour}} ‘{tour}’ · {vehicle} · vertrek vanuit {departure} · {price} incl. btw",
     "prefill_tour_message": "Goedendag, ik wil graag {kind, select, wine {de privé-wijntour} other {de privétour}} ‘{tour}’ vanuit {departure} boeken: {vehicle}, tegen de prijs van {price} incl. btw. Wilt u contact met mij opnemen om te bevestigen? Met vriendelijke groet,",
+    "prefill_transfer": "Luchthaventransfer · {route} · {vehicle} · {price} incl. btw",
+    "prefill_transfer_message": "Goedendag, ik wil graag een transfer {direction, select, to {van {city} naar luchthaven {airport}} other {van luchthaven {airport} naar {city}}} boeken: {vehicle}, tegen de prijs van {price} incl. btw. Wilt u contact met mij opnemen om te bevestigen? Met vriendelijke groet,",
+    "prefill_airport": "Luchthaven {airport}",
     "metadata": {
       "title": "Privéchauffeur boeken – No Limit Chauffeur",
       "description": "Vraag uw persoonlijke offerte aan: luchthaventransfer, chauffeur per uur, bruiloft of privétour in Parijs en heel Europa. Antwoord per e-mail of WhatsApp."
@@ -3048,7 +3051,10 @@
       "v-class": "V-Klasse",
       "s-class": "S-Klasse",
       "range-rover": "Range Rover",
-      "maybach": "Maybach"
+      "maybach": "Maybach",
+      "charles-de-gaulle": "Charles de Gaulle",
+      "orly": "Orly",
+      "le-bourget": "Le Bourget"
     },
     "routes": {
       "airport-ibiza-town": "Luchthaven ↔ Ibiza-stad",
@@ -3143,6 +3149,15 @@
     "notes": "Prijs op basis van de snelste route, voor een enkele rit in Frankrijk zonder tussenstops. Voor ritten naar het buitenland of met tussenstops kunt u een offerte aanvragen.",
     "hourly_question": "Heeft u uw chauffeur meerdere uren nodig?",
     "hourly_link": "Bekijk de chauffeur per uur"
+  },
+  "TransferCalculator": {
+    "lead": "Transfer tussen luchthaven {airport} en {city}: kies uw auto en uw prijs verschijnt meteen.",
+    "step_direction": "2. Uw traject",
+    "from_airport": "Vanaf de luchthaven",
+    "to_airport": "Naar de luchthaven",
+    "summary": "{vehicle} met chauffeur, {route}",
+    "included_welcome": "Ontvangst met naambord, parkeren en vluchtbewaking inbegrepen",
+    "included_waiting": "60 minuten wachttijd na de landing inbegrepen"
   },
   "HourlyCalculator": {
     "title": "Bereken uw prijs",

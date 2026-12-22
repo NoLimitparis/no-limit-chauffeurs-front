@@ -63,5 +63,8 @@
   "cta": "关闭"
  },
  "prefill_tour": "{kind, select, wine {葡萄酒之旅} other {私人包车游览}}“{tour}” · {vehicle} · {departure}出发 · {price}（含税）",
- "prefill_tour_message": "您好，我想预订{departure}出发的{kind, select, wine {私人葡萄酒之旅} other {私人包车游览}}“{tour}”：{vehicle}，价格 {price}（含税）。请与我联系确认，谢谢！"
+ "prefill_tour_message": "您好，我想预订{departure}出发的{kind, select, wine {私人葡萄酒之旅} other {私人包车游览}}“{tour}”：{vehicle}，价格 {price}（含税）。请与我联系确认，谢谢！",
+ "prefill_transfer": "机场接送 · {route} · {vehicle} · {price}（含增值税）",
+ "prefill_transfer_message": "您好，我想预订{direction, select, to {从{city}到{airport}机场} other {从{airport}机场到{city}}}的接送服务：{vehicle}，价格 {price}（含增值税）。请与我联系确认。谢谢！",
+ "prefill_airport": "{airport}机场"
 }

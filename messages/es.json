@@ -288,6 +288,9 @@
     "prefill_message": "Buenos días, quisiera reservar un chófer por horas en {city}: {vehicle}, durante {hours} horas, a la tarifa de {price} IVA incluido ({km} km incluidos). ¿Podrían ponerse en contacto conmigo para confirmar? Atentamente,",
     "prefill_tour": "{kind, select, wine {Tour enológico} other {Tour privado}} «{tour}» · {vehicle} · salida desde {departure} · {price} IVA incluido",
     "prefill_tour_message": "Buenos días, quisiera reservar el {kind, select, wine {tour enológico privado} other {tour privado}} «{tour}» con salida desde {departure}: {vehicle}, a la tarifa de {price} IVA incluido. ¿Podrían ponerse en contacto conmigo para confirmar? Atentamente,",
+    "prefill_transfer": "Traslado al aeropuerto · {route} · {vehicle} · {price} IVA incluido",
+    "prefill_transfer_message": "Buenos días, quisiera reservar un traslado {direction, select, to {de {city} al aeropuerto de {airport}} other {del aeropuerto de {airport} a {city}}}: {vehicle}, a la tarifa de {price} IVA incluido. ¿Podrían ponerse en contacto conmigo para confirmar? Atentamente,",
+    "prefill_airport": "Aeropuerto de {airport}",
     "metadata": {
       "title": "No Limit Chauffeur | Solicite su presupuesto personalizado",
       "description": "Solicite su presupuesto personalizado de chófer privado en Madrid, Barcelona, Marbella, Ibiza y toda Europa. Respuesta rápida por correo o WhatsApp."
@@ -3048,7 +3051,10 @@
       "v-class": "Clase V",
       "s-class": "Clase S",
       "range-rover": "Range Rover",
-      "maybach": "Maybach"
+      "maybach": "Maybach",
+      "charles-de-gaulle": "Charles de Gaulle",
+      "orly": "Orly",
+      "le-bourget": "Le Bourget"
     },
     "routes": {
       "airport-ibiza-town": "Aeropuerto ↔ Ibiza ciudad",
@@ -3143,6 +3149,15 @@
     "notes": "Precio calculado según la ruta por carretera más rápida, para un trayecto de ida en Francia sin paradas. Para un viaje al extranjero o con paradas, pídanos un presupuesto.",
     "hourly_question": "¿Necesita a su chófer durante varias horas?",
     "hourly_link": "Ver el chófer por horas"
+  },
+  "TransferCalculator": {
+    "lead": "Traslado entre el aeropuerto de {airport} y {city}: elija el coche y el precio aparece al instante.",
+    "step_direction": "2. Su trayecto",
+    "from_airport": "Desde el aeropuerto",
+    "to_airport": "Hacia el aeropuerto",
+    "summary": "{vehicle} con chófer, {route}",
+    "included_welcome": "Recepción con cartel, aparcamiento y seguimiento del vuelo incluidos",
+    "included_waiting": "60 minutos de espera incluidos tras el aterrizaje"
   },
   "HourlyCalculator": {
     "title": "Calcule su tarifa",
