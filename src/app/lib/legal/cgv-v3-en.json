@@ -1,8 +1,8 @@
 {
   "title": "Terms and Conditions of Sale",
   "version": "V3",
-  "effectiveDate": "2026-12-17",
-  "versionLabel": "Version 3 · 9 December 2026 · updated 17 December 2026",
+  "effectiveDate": "2026-12-22",
+  "versionLabel": "Version 3 · 9 December 2026 · updated 22 December 2026",
   "sections": [
     {
       "title": "1. Service provider",
@@ -106,7 +106,7 @@
       "title": "6. Transfers to or from airports, train stations and any address",
       "blocks": [
         "6.1. Fixed price. The price of a transfer is fixed. It does not vary with traffic, except for a stop, detour or change of address requested by the Client.",
-        "6.2. Flight or train tracking. No Limit Chauffeur tracks the actual arrival time of the flight or train given by the Client and adjusts the pick-up time free of charge. If the number is wrong or not provided, waiting time starts from the booked time.",
+        "6.2. Flight or train tracking. No Limit Chauffeur tracks the actual arrival time of the flight or train given by the Client and adjusts the pick-up time free of charge. If the number is wrong or not provided, waiting time starts from the booked time. The chauffeur is on site 30 minutes before the flight arrives. As soon as the flight lands, the chauffeur sends the Passenger a WhatsApp message with all useful information.",
         "6.3. Included waiting time.",
         {
           "headers": [
@@ -128,13 +128,14 @@
             ]
           ]
         },
-        "Beyond that, waiting time is charged at €60 per hour (VAT included) for Sedans and Vans (E-Class, V-Class) and €90 per hour (VAT included) for Prestige vehicles (S-Class, Range Rover, Maybach), per 15-minute period or part thereof.",
+        "Beyond that, waiting time is charged at €60 per hour (VAT included) for Sedans and Vans (E-Class, V-Class) and €90 per hour (VAT included) for Prestige vehicles (S-Class, Range Rover, Maybach), per 15-minute period or part thereof. The waiting rate includes parking.",
         "Included waiting time starts at the actual landing or arrival time, or at the booked pick-up time if later. The chauffeur’s arrival before that time is never charged. The journey time is included in the fixed price (Article 6.1) and does not count as waiting time.",
         "6.4. Passenger not found (no-show). If the Passenger does not show up by the end of the included waiting time, the chauffeur calls them at least twice, sends a WhatsApp message and takes a time-stamped photo showing their presence at the meeting point. Without a response, the chauffeur may leave. The ride is then due in full (Article 9.2).",
-        "6.5. Cancelled or diverted flight. The Client informs No Limit Chauffeur as soon as they learn that their flight has been cancelled or diverted. If the chauffeur has not yet left for the airport, the ride is postponed free of charge, subject to availability. If the chauffeur has already left or is on site, the ride is due in full, as for a no-show (Article 9.2).",
-        "6.6. Parking. The meet and greet with a name sign and the parking at the airport or train station required for it are included in the transfer price.",
+        "6.5. Cancelled or diverted flight. The Client informs No Limit Chauffeur as soon as they learn that their flight has been cancelled or diverted. If the chauffeur has not yet left for the airport, the ride is postponed free of charge, subject to availability. If the chauffeur has already left or is on site, the ride is due in full, as for a no-show (Article 9.2). If the Passenger did not take their flight, No Limit Chauffeur was not informed and the chauffeur is on site, the ride is due in full, as for a no-show.",
+        "6.6. Parking. The chauffeur waits at the arrivals point with a sign bearing the Passenger’s name. At the airport, parking is included for 1 hour 30 minutes: 30 minutes before the flight arrives and 60 minutes after. Beyond that, it is included in the waiting rate. At the train station, the parking required for the meet and greet is included.",
         "6.7. Departure to an airport or train station. The Client chooses a pick-up time that allows them to arrive at least 2 hours before a European flight and 3 hours before an international flight. No Limit Chauffeur is not liable for a missed flight or train caused by a departure time chosen too late by the Client, or by a delay due to traffic. In the event of fault by the chauffeur, its liability towards a business Client is limited to the price of the ride.",
-        "6.8. Proof of extras. Any extra (waiting time, overtime, stop, kilometres) is invoiced by No Limit Chauffeur only, on the basis of verifiable evidence: actual landing time of the flight, time-stamped arrival time of the chauffeur and pick-up time (WhatsApp message, photo). The details are sent to the Client within 48 hours of the service. An extra not justified in this way is not due."
+        "6.8. Proof of extras. Any extra (waiting time, overtime, stop, kilometres) is invoiced by No Limit Chauffeur only, on the basis of verifiable evidence: actual landing time of the flight, time-stamped arrival time of the chauffeur and pick-up time (WhatsApp message, photo). The details are sent to the Client within 48 hours of the service. An extra not justified in this way is not due.",
+        "6.9. Incidents at the airport. No Limit Chauffeur is not responsible for flight delays, technical problems at the airport, baggage delivery or any other incident at the airport. Beyond the included waiting time (Article 6.3), waiting time is charged, whatever the cause."
       ]
     },
     {

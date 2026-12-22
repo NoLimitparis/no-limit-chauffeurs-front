@@ -1,9 +1,9 @@
 {
- "lead": "{airport}机场与{city}之间的接送：选择车型，价格即时显示。",
- "step_direction": "2. 选择行程",
- "from_airport": "从机场出发",
- "to_airport": "前往机场",
- "summary": "{vehicle}（含司机），{route}",
- "included_welcome": "含举牌接机、停车费和航班追踪",
- "included_waiting": "含航班落地后 60 分钟等候"
+  "lead": "{airport}机场与{city}之间的接送：选择车型，价格即时显示。",
+  "step_direction": "2. 选择行程",
+  "from_airport": "从机场出发",
+  "to_airport": "前往机场",
+  "summary": "{vehicle}（含司机），{route}",
+  "extra_waiting": "超时等候：{rate}，每开始 15 分钟计费",
+  "download": "下载{vehicle}等候价目表（PDF）"
 }

@@ -9,6 +9,7 @@ import Fleet from "@/app/components/fleet/Fleet";
 import ComplementaryCard from "@/app/components/services-page/ComplementaryCard";
 import Argument from "@/app/components/services-page/Argument";
 import DdayParagraph from "@/app/components/dday-pages/DdayParagraph";
+import TransferRules from "@/app/components/pricing/TransferRules";
 import AirportPhoto from "@/app/components/airports/AirportPhoto";
 import { getTraduction } from "@/app/lib/airports/sabadell/copywriting-sabadell";
 import styles from "@/app/components/airports/airports.module.css";
@@ -72,6 +73,7 @@ export default async function SabadellPage() {
         </section>
 
         <Fleet variant="dday" />
+        <TransferRules />
 
         <section className={styles.complementary}>
           <ComplementaryCard {...traduction.Complementary}
