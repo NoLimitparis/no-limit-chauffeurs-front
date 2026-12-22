@@ -5,18 +5,21 @@ import { useLocale, useTranslations } from "next-intl";
 import styles from "./hourly-calculator.module.css";
 import { montserrat300_400_500 as montserrat, notoSerifDisplay400_700 as noto } from "@/app/fonts";
 import { Link } from "@/i18n/nvavigation";
-import { TRANSFER_AIRPORTS, transferQuote, transferRoute, transferVehicles } from "@/app/lib/pricing/transfer";
+import { TRANSFER_AIRPORTS, transferCard, transferQuote, transferRoute, transferVehicles } from "@/app/lib/pricing/transfer";
 import { label, euroFor } from "@/app/lib/i18n/label";
 
 // "Calculate your price" block of an airport page (slug listed in TRANSFER_AIRPORTS): the transfer
 // price of every vehicle at a glance. Same design and same booking link as HourlyCalculator.
-export default function TransferCalculator({ airport: slug }) {
+// With several airports (general airport transfer page), the client chooses one in step 2.
+export default function TransferCalculator({ airports }) {
   const t = useTranslations("TransferCalculator");
+  const tr = useTranslations("TransferRules");
   const th = useTranslations("HourlyCalculator");
   const td = useTranslations("PricingData");
   const tp = useTranslations("PricingPage");
   const locale = useLocale();
   const euro = euroFor(locale);
+  const [slug, setSlug] = useState(airports[0]);
   const vehicles = transferVehicles(slug);
 
   const [vehicleId, setVehicleId] = useState(vehicles[0]?.id);
@@ -28,6 +31,7 @@ export default function TransferCalculator({ airport: slug }) {
   const { id, name, city: cityName } = TRANSFER_AIRPORTS[slug];
   const airport = label(td, "names", name);
   const city = label(td, "names", cityName);
+  const waitingRate = th("per_hour", { rate: euro(vehicle.waitingRate) });
 
   return (
     <section className={`${styles.calculator} ${montserrat.className}`} aria-labelledby="transfer-calculator-title">
@@ -58,6 +62,22 @@ export default function TransferCalculator({ airport: slug }) {
 
           <fieldset className={styles.step}>
             <legend>{t("step_direction")}</legend>
+            {airports.length > 1 && (
+              <div className={`${styles.vehicles} ${styles.airports}`} role="radiogroup">
+                {airports.map((a) => (
+                  <button
+                    key={a}
+                    type="button"
+                    role="radio"
+                    aria-checked={a === slug}
+                    className={`${styles.vehicle} ${a === slug ? styles.selected : ""}`}
+                    onClick={() => setSlug(a)}
+                  >
+                    <span className={styles.vehicleName}>{label(td, "names", TRANSFER_AIRPORTS[a].name)}</span>
+                  </button>
+                ))}
+              </div>
+            )}
             <div className={`${styles.vehicles} ${styles.directions}`} role="radiogroup">
               {["from", "to"].map((d) => (
                 <button
@@ -88,8 +108,11 @@ export default function TransferCalculator({ airport: slug }) {
           <ul className={styles.facts}>
             {direction === "from" && (
               <>
-                <li>{t("included_welcome")}</li>
-                <li>{t("included_waiting")}</li>
+                <li>{tr("early")}</li>
+                <li>{tr("welcome")}</li>
+                <li className={styles.strong}>{tr("parking")}</li>
+                <li>{tr("waiting")}</li>
+                <li className={styles.strong}>{t("extra_waiting", { rate: waitingRate })}</li>
               </>
             )}
             <li>{th("vat", { rate: label(td, "vat", quote.vat) })}</li>
@@ -108,10 +131,16 @@ export default function TransferCalculator({ airport: slug }) {
           >
             {th("cta")}
           </Link>
+          {direction === "from" && (
+            <a className={styles.download} href={transferCard(vehicle.id, locale)} download>
+              {t("download", { vehicle: label(td, "names", vehicle.name) })}
+            </a>
+          )}
         </div>
       </div>
 
-      <p className={styles.notes}>{tp("waiting_notes")}</p>
+      {/* The full rules are in TransferRules, right below on the airport pages. */}
+      <p className={styles.notes}>{tr("surcharge")}</p>
     </section>
   );
 }

@@ -4,6 +4,6 @@
   "from_airport": "Havalimanından",
   "to_airport": "Havalimanına",
   "summary": "Şoförlü {vehicle}, {route}",
-  "included_welcome": "İsim tabelasıyla karşılama, otopark ve uçuş takibi dahil",
-  "included_waiting": "İnişten sonra 60 dakika bekleme dahil"
+  "extra_waiting": "Ek bekleme: {rate}, başlayan her 15 dakika için",
+  "download": "{vehicle} bekleme ücretlerini indirin (PDF)"
 }

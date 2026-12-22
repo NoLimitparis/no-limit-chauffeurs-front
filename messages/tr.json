@@ -3134,8 +3134,27 @@
     "from_airport": "Havalimanından",
     "to_airport": "Havalimanına",
     "summary": "Şoförlü {vehicle}, {route}",
-    "included_welcome": "İsim tabelasıyla karşılama, otopark ve uçuş takibi dahil",
-    "included_waiting": "İnişten sonra 60 dakika bekleme dahil"
+    "extra_waiting": "Ek bekleme: {rate}, başlayan her 15 dakika için",
+    "download": "{vehicle} bekleme ücretlerini indirin (PDF)"
+  },
+  "TransferRules": {
+    "title": "Havalimanı transferi kuralları",
+    "included": "Varışınızda dahil olanlar",
+    "early": "Şoför, uçağın inişinden 30 dakika önce havalimanında",
+    "whatsapp": "Uçağınız iner inmez şoför size WhatsApp’tan gerekli tüm bilgileri yazar",
+    "welcome": "Şoför, varış noktasında adınızın yazılı olduğu tabelayla bekler",
+    "tracking": "Uçuş takibi dahil: gecikme olursa karşılama saati ücretsiz olarak ayarlanır",
+    "parking": "1 saat 30 dakika otopark dahil",
+    "waiting": "İnişten sonra 60 dakika bekleme dahil",
+    "extra": "Dahil olan 60 dakikadan sonraki bekleme",
+    "quarter": "Başlayan her 15 dakika ücretlendirilir.",
+    "extra_parking": "Otopark, bekleme ücretine dahildir.",
+    "surcharge": "Gece (22.00–06.00), pazar günleri ve resmî tatillerde %20 ek ücret uygulanır.",
+    "liability_title": "Havalimanında bekleme ve aksaklıklar",
+    "liability": "No Limit Chauffeur; uçuş gecikmelerinden, havalimanındaki teknik sorunlardan, bagaj tesliminden veya havalimanındaki diğer aksaklıklardan sorumlu değildir. Şoförünüz havalimanındadır: gerçek inişten sonra dahil olan 60 dakikanın ardından bekleme, nedeni ne olursa olsun ücretlendirilir.",
+    "no_show_title": "Binilmeyen uçuş (no-show)",
+    "no_show": "Uçağınıza binmediyseniz, bize haber vermediyseniz ve şoför havalimanındaysa transfer no-show sayılır ve %100 ücretlendirilir.",
+    "download": "Transfer koşullarını indirin (PDF)"
   },
   "HourlyCalculator": {
     "title": "Fiyatınızı hesaplayın",

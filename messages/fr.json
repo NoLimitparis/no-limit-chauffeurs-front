@@ -3125,8 +3125,27 @@
     "from_airport": "Depuis l’aéroport",
     "to_airport": "Vers l’aéroport",
     "summary": "{vehicle} avec chauffeur, {route}",
-    "included_welcome": "Accueil avec pancarte, parking et suivi du vol inclus",
-    "included_waiting": "60 minutes d’attente incluses après l’atterrissage"
+    "extra_waiting": "Attente au-delà : {rate}, par quart d’heure entamé",
+    "download": "Télécharger les tarifs d’attente {vehicle} (PDF)"
+  },
+  "TransferRules": {
+    "title": "Règles des transferts aéroport",
+    "included": "Inclus à votre arrivée",
+    "early": "Chauffeur sur place 30 minutes avant l’arrivée du vol",
+    "whatsapp": "Dès l’atterrissage, le chauffeur vous écrit sur WhatsApp avec toutes les informations utiles",
+    "welcome": "Chauffeur au point d’arrivée avec une pancarte à votre nom",
+    "tracking": "Suivi du vol inclus : en cas de retard, l’heure est adaptée sans frais",
+    "parking": "Parking inclus pendant 1 h 30",
+    "waiting": "60 minutes d’attente incluses après l’atterrissage",
+    "extra": "Attente au-delà des 60 minutes incluses",
+    "quarter": "Toute tranche de 15 minutes entamée est due.",
+    "extra_parking": "Le parking est compris dans le tarif d’attente.",
+    "surcharge": "Une majoration de 20 % s’applique la nuit (22 h–6 h), le dimanche et les jours fériés.",
+    "liability_title": "Attente et incidents à l’aéroport",
+    "liability": "No Limit Chauffeur n’est pas responsable des retards d’avion, des problèmes techniques de l’aéroport, de la livraison des bagages ni de tout autre incident à l’aéroport. Votre chauffeur est sur place : au-delà des 60 minutes incluses après l’atterrissage réel, l’attente est facturée, quelle qu’en soit la cause.",
+    "no_show_title": "Vol non pris (no-show)",
+    "no_show": "Si vous n’avez pas pris votre vol sans nous prévenir et que le chauffeur est sur place, le transfert est un no-show : il est facturé à 100 %.",
+    "download": "Télécharger les conditions de transfert (PDF)"
   },
   "HourlyCalculator": {
     "title": "Calculez votre tarif",

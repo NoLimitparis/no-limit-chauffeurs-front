@@ -229,9 +229,12 @@ Comme les CGV : sur chaque circuit et sur la page des tours, la partie d’une l
 
 ## Calculateur de transfert aéroport (Charles de Gaulle, Orly, Le Bourget, 22/12/2026)
 - Composant `src/app/components/pricing/TransferCalculator.jsx` (même style que le calculateur à l’heure), calculs dans `src/app/lib/pricing/transfer.js` : prix = transfert aéroport de la grille (`rates.js`), identique dans les deux sens. Aucun prix écrit à la main.
-- Placé sous la flotte des trois pages aéroport de Paris. Autre aéroport = une ligne dans `TRANSFER_AIRPORTS` (seulement si le transfert de référence de la ville le couvre) + le composant dans sa page + son nom dans `PricingData.names`.
+- Placé sous la flotte des trois pages aéroport de Paris, et sur la page générale transfert aéroport avec le choix de l’aéroport. Autre aéroport = une ligne dans `TRANSFER_AIRPORTS` (seulement si le transfert de référence de la ville le couvre) + le composant dans sa page + son nom dans `PricingData.names`.
 - Bouton « Réserver à ce tarif » → `/contact?service=transfer&airport=orly&direction=from&vehicle=e-class` : service, véhicule, aéroport et message poli pré-remplis.
-- Nouvelle langue : traduire l’espace `TransferCalculator`, les clés `ContactPage.prefill_transfer`, `prefill_transfer_message`, `prefill_airport` et les trois noms d’aéroport dans `PricingData.names`. La note sous le calculateur est `PricingPage.waiting_notes`.
+- Nouvelle langue : traduire les espaces `TransferCalculator` et `TransferRules`, les clés `ContactPage.prefill_transfer`, `prefill_transfer_message`, `prefill_airport` et les trois noms d’aéroport dans `PricingData.names`.
+- Attente : `WAITING_RATES` dans `rates.js` (60 €/h ou 90 €/h, CGV article 6.3) ; la ligne près du prix et la fiche PDF suivent la voiture choisie.
+- Règles des transferts : `TransferRules.jsx` (messages `TransferRules`), sous la flotte de toutes les pages aéroport et des pages transfert (générale et villes). Mêmes règles dans tous les pays ; à garder conformes à l’article 6 des CGV.
+- Fiche PDF par voiture et par langue + fiche des conditions seules (78 fichiers dans `public/transfers/`) : `python3 scripts/transfer-card/transfer_card_pdf.py . [langue…]`, textes dans `scripts/transfer-card/strings.json` et `TransferRules`. À relancer dès qu’un prix ou un de ces textes change. Polices : `@fontsource/montserrat` en plus des polices CJK, dans `~/.cache/cjkfonts/fontsource-montserrat/` (même procédure).
 
 ## Grille tarifaire (PDF) d'une nouvelle langue
 

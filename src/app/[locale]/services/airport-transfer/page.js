@@ -2,6 +2,8 @@ import { alternatesFor } from "@/app/lib/i18n/alternates";
 import { seoValues } from "@/app/lib/pricing/seo";
 import JsonLd from "@/app/components/JsonLd/JsonLd";
 import { serviceJsonLd } from "@/app/lib/structured-data/pages/services";
+import TransferCalculator from "@/app/components/pricing/TransferCalculator";
+import TransferRules from "@/app/components/pricing/TransferRules";
 import Fleet from "@/app/components/fleet/Fleet";
 import About from "@/app/components/services-page/About";
 import Hero from "@/app/components/services-page/Hero";
@@ -56,6 +58,9 @@ export default async function AirportTransferPage() {
           paragraph={elements.SafetyService.paragraph}
         />
         <Fleet />
+        {/* Paris prices first, then the transfer conditions (Yann, 22/12/2026). */}
+        <TransferCalculator airports={["charles-de-gaulle", "orly", "le-bourget"]} />
+        <TransferRules />
         <section className={styles.complementarySingleCardContainer}>
           <ComplementaryCard
             image={"/pages-services/airport-transfer/europe-icon.svg"}

@@ -3132,8 +3132,27 @@
     "from_airport": "Dall’aeroporto",
     "to_airport": "Verso l’aeroporto",
     "summary": "{vehicle} con autista, {route}",
-    "included_welcome": "Accoglienza con cartello, parcheggio e monitoraggio del volo inclusi",
-    "included_waiting": "60 minuti di attesa inclusi dopo l’atterraggio"
+    "extra_waiting": "Attesa oltre i 60 minuti: {rate}, per ogni quarto d’ora iniziato",
+    "download": "Scaricare le tariffe di attesa {vehicle} (PDF)"
+  },
+  "TransferRules": {
+    "title": "Regole dei transfer aeroportuali",
+    "included": "Incluso al vostro arrivo",
+    "early": "Autista sul posto 30 minuti prima dell’arrivo del volo",
+    "whatsapp": "Appena atterrate, l’autista vi scrive su WhatsApp con tutte le informazioni utili",
+    "welcome": "Autista al punto di arrivo con un cartello con il vostro nome",
+    "tracking": "Monitoraggio del volo incluso: in caso di ritardo, l’orario viene adattato senza costi",
+    "parking": "Parcheggio incluso per 1 h 30",
+    "waiting": "60 minuti di attesa inclusi dopo l’atterraggio",
+    "extra": "Attesa oltre i 60 minuti inclusi",
+    "quarter": "Viene addebitato ogni quarto d’ora iniziato.",
+    "extra_parking": "Il parcheggio è compreso nella tariffa di attesa.",
+    "surcharge": "Supplemento del 20% di notte (22:00–6:00), la domenica e nei giorni festivi.",
+    "liability_title": "Attesa e imprevisti in aeroporto",
+    "liability": "No Limit Chauffeur non è responsabile dei ritardi dei voli, dei problemi tecnici dell’aeroporto, della riconsegna dei bagagli né di qualsiasi altro imprevisto in aeroporto. Il vostro autista è sul posto: oltre i 60 minuti inclusi dopo l’atterraggio effettivo, l’attesa viene addebitata, qualunque ne sia la causa.",
+    "no_show_title": "Volo non preso (no-show)",
+    "no_show": "Se non avete preso il volo senza avvisarci e l’autista è sul posto, il transfer è considerato un no-show e viene addebitato al 100%.",
+    "download": "Scaricare le condizioni di transfer (PDF)"
   },
   "HourlyCalculator": {
     "title": "Calcolate la vostra tariffa",

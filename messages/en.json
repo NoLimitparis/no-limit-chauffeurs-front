@@ -3311,8 +3311,27 @@
     "from_airport": "From the airport",
     "to_airport": "To the airport",
     "summary": "{vehicle} with chauffeur, {route}",
-    "included_welcome": "Name-sign welcome, parking and flight tracking included",
-    "included_waiting": "60 minutes of waiting included after landing"
+    "extra_waiting": "Waiting beyond that: {rate}, per 15 minutes started",
+    "download": "Download the {vehicle} waiting rates (PDF)"
+  },
+  "TransferRules": {
+    "title": "Airport transfer rules",
+    "included": "Included on arrival",
+    "early": "Chauffeur on site 30 minutes before the flight arrives",
+    "whatsapp": "As soon as you land, the chauffeur messages you on WhatsApp with all the details you need",
+    "welcome": "Chauffeur at the arrivals point with a sign in your name",
+    "tracking": "Flight tracking included: if your flight is late, the pickup time is adjusted at no cost",
+    "parking": "Parking included for 1 h 30",
+    "waiting": "60 minutes of waiting included after landing",
+    "extra": "Waiting beyond the 60 minutes included",
+    "quarter": "Every 15 minutes started is charged.",
+    "extra_parking": "Parking is included in the waiting rate.",
+    "surcharge": "A 20% surcharge applies at night (10 p.m.–6 a.m.), on Sundays and public holidays.",
+    "liability_title": "Waiting and incidents at the airport",
+    "liability": "No Limit Chauffeur is not responsible for flight delays, technical problems at the airport, baggage delivery or any other incident at the airport. Your chauffeur is on site: beyond the 60 minutes included after the actual landing, waiting is charged, whatever the cause.",
+    "no_show_title": "Flight not taken (no-show)",
+    "no_show": "If you did not take your flight, did not let us know and the chauffeur is on site, the transfer is a no-show and is charged at 100%.",
+    "download": "Download the transfer conditions (PDF)"
   },
   "HourlyCalculator": {
     "title": "Calculate your price",

@@ -3133,8 +3133,27 @@
     "from_airport": "Desde el aeropuerto",
     "to_airport": "Hacia el aeropuerto",
     "summary": "{vehicle} con chófer, {route}",
-    "included_welcome": "Recepción con cartel, aparcamiento y seguimiento del vuelo incluidos",
-    "included_waiting": "60 minutos de espera incluidos tras el aterrizaje"
+    "extra_waiting": "Espera adicional: {rate}, por cada cuarto de hora iniciado",
+    "download": "Descargar las tarifas de espera {vehicle} (PDF)"
+  },
+  "TransferRules": {
+    "title": "Reglas de los traslados al aeropuerto",
+    "included": "Incluido a su llegada",
+    "early": "Chófer en el aeropuerto 30 minutos antes de la llegada del vuelo",
+    "whatsapp": "En cuanto aterriza, el chófer le escribe por WhatsApp con toda la información útil",
+    "welcome": "Chófer en el punto de llegada con un cartel con su nombre",
+    "tracking": "Seguimiento del vuelo incluido: si se retrasa, la hora se adapta sin coste",
+    "parking": "Aparcamiento incluido durante 1 h 30",
+    "waiting": "60 minutos de espera incluidos tras el aterrizaje",
+    "extra": "Espera a partir de los 60 minutos incluidos",
+    "quarter": "Se factura cada cuarto de hora iniciado.",
+    "extra_parking": "El aparcamiento está incluido en la tarifa de espera.",
+    "surcharge": "Se aplica un recargo del 20 % de noche (de 22:00 a 6:00), los domingos y festivos.",
+    "liability_title": "Espera e incidencias en el aeropuerto",
+    "liability": "No Limit Chauffeur no es responsable de los retrasos de los vuelos, los problemas técnicos del aeropuerto, la entrega de equipajes ni cualquier otra incidencia en el aeropuerto. Su chófer está allí: pasados los 60 minutos incluidos tras el aterrizaje real, la espera se factura, sea cual sea la causa.",
+    "no_show_title": "Vuelo no tomado (no-show)",
+    "no_show": "Si no ha tomado su vuelo sin avisarnos y el chófer está en el aeropuerto, el traslado se considera un no-show y se factura al 100 %.",
+    "download": "Descargar las condiciones del traslado (PDF)"
   },
   "HourlyCalculator": {
     "title": "Calcule su tarifa",
