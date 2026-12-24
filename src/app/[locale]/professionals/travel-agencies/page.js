@@ -38,7 +38,7 @@ export default async function Page() {
       <JsonLd data={jsonLd} />
       <main>
         <Hero
-          background={"/pages-b2b/travel-agency/hero-bg.webp"}
+          background={"/pages-b2b/travel-agency/hero-bg-plaque.webp"}
           title={traduction.Hero.title}
           paragraph={traduction.Hero.paragraph}
           beforeCta={traduction.Hero.beforeCta}

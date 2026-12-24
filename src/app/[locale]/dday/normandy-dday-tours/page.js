@@ -137,7 +137,7 @@ export default async function NormandyDdayToursPage() {
           title={traduction.Safety.title}
           paragraph={traduction.Safety.paragraph}
           desktop={{
-            file: "/dday/e5d54.png",
+            file: "/dday/e5d54-plaque.png",
             style: { width: "159.06%", height: "102.56%", left: "-18.3%", top: "-0.05%" },
           }}
           border="/dday/e88e5.svg"

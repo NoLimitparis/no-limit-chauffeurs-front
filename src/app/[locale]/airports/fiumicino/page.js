@@ -52,7 +52,7 @@ export default async function FiumicinoPage() {
           </div>
         </section>
 
-        <section className={styles.navigation} style={{ backgroundImage: "url('/airports/fiumicino/terminal.webp')" }}>
+        <section className={styles.navigation} style={{ backgroundImage: "url('/airports/fiumicino/terminal-plaque.webp')" }}>
           <div className={styles.navigationCopy}>
             <DdayParagraph {...traduction.Navigation} />
           </div>
@@ -98,7 +98,7 @@ export default async function FiumicinoPage() {
         </section>
 
         <section className={styles.otherAirports}>
-          <AirportPhoto src="/airports/ciampino/hero.webp" dark />
+          <AirportPhoto src="/airports/ciampino/hero-plaque.webp" dark />
           <DdayParagraph {...traduction.OtherAirports} align="left" />
         </section>
       </main>

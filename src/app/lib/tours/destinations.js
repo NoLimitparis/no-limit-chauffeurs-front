@@ -14,7 +14,7 @@ export const wineTours = [
 
 export const ddayTours = [
   { slug: "normandy-dday-tours", href: "/dday/normandy-dday-tours", image: "/dday/4886f.png" },
-  { slug: "normandy-tours-from-paris", href: "/dday/normandy-tours-from-paris", image: "/dday/b1729.png" },
+  { slug: "normandy-tours-from-paris", href: "/dday/normandy-tours-from-paris", image: "/dday/b1729-plaque.png" },
   { slug: "private-normandy-tours", href: "/dday/private-normandy-tours", image: "/dday/private-normandy-tours.png" },
   { slug: "omaha-beach", href: "/dday/omaha-beach", image: "/dday/38fef.png" },
   { slug: "utah-beach", href: "/dday/utah-beach", image: "/dday/1d083.png" },

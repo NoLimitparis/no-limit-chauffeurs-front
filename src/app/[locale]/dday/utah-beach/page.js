@@ -80,16 +80,16 @@ export default async function UtahBeachPage() {
               style: { width: "100%", height: "100%", left: 0, top: 0, objectFit: "cover" },
             },
             {
-              file: "/dday/1646f.png",
+              file: "/dday/1646f-plaque.png",
               style: { width: "100%", height: "100%", left: 0, top: 0, objectFit: "cover" },
             },
             {
-              file: "/dday/4213a.png",
+              file: "/dday/4213a-plaque.png",
               style: { width: "119.87%", height: "133.04%", left: "-2.59%", top: "-29.73%" },
             },
           ]}
           mobile={{
-            file: "/dday/4213a.png",
+            file: "/dday/4213a-plaque.png",
             style: { width: "609.3%", height: "109.25%", left: "-254.65%", top: "-9.25%" },
           }}
           fade
@@ -111,7 +111,7 @@ export default async function UtahBeachPage() {
           title={traduction.LocalTourFormats.title}
           paragraph={traduction.LocalTourFormats.paragraph}
           desktop={{
-            file: "/dday/5cd30.png",
+            file: "/dday/5cd30-plaque.png",
             style: { width: "153.89%", left: "-0.1%" },
           }}
           border="/dday/662e0.svg"
@@ -134,7 +134,7 @@ export default async function UtahBeachPage() {
           title={traduction.Safety.title}
           paragraph={traduction.Safety.paragraph}
           desktop={{
-            file: "/dday/e5d54.png",
+            file: "/dday/e5d54-plaque.png",
             style: { width: "159.06%", height: "102.56%", left: "-18.3%", top: "-0.05%" },
           }}
           border="/dday/099be.svg"

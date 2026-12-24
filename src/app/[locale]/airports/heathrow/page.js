@@ -96,7 +96,7 @@ export default async function HeathrowPage() {
         </section>
 
         <section className={styles.otherAirports}>
-          <AirportPhoto src="/airports/gatwick/hero.webp" dark />
+          <AirportPhoto src="/airports/gatwick/hero-plaque.webp" dark />
           <DdayParagraph {...traduction.OtherAirports} align="left" />
         </section>
       </main>

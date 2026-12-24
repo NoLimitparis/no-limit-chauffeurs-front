@@ -98,7 +98,7 @@ export default async function SabadellPage() {
         </section>
 
         <section className={styles.otherAirports}>
-          <AirportPhoto src="/airports/el-prat/hero.webp" dark />
+          <AirportPhoto src="/airports/el-prat/hero-plaque.webp" dark />
           <DdayParagraph {...traduction.OtherAirports} align="left" />
         </section>
       </main>

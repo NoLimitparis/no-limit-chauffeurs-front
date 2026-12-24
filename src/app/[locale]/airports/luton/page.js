@@ -26,7 +26,7 @@ export async function generateMetadata() {
     description,
     alternates: { ...alternatesFor(url(`/${locale}/airports/luton`), locale) },
     openGraph: {
-      ...ogBase(await getLocale()), title, description, images: [url("/airports/luton/hero.webp")] },
+      ...ogBase(await getLocale()), title, description, images: [url("/airports/luton/hero-plaque.webp")] },
   };
 }
 
@@ -39,11 +39,11 @@ export default async function LutonPage() {
     <>
       <JsonLd data={jsonLd} />
       <main className={styles.airport}>
-        <Hero variant="airport" background="/airports/luton/hero.webp" title={traduction.Hero.title} />
+        <Hero variant="airport" background="/airports/luton/hero-plaque.webp" title={traduction.Hero.title} />
 
         <section className={styles.intro}>
           <div className={styles.introRow}>
-            <AirportPhoto src="/airports/luton/arrival.webp" portrait />
+            <AirportPhoto src="/airports/luton/arrival-plaque.webp" portrait />
             <div className={styles.introCopy}>
               <DdayParagraph {...traduction.Intro} align="left" />
             </div>

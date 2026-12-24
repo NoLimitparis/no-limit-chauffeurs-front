@@ -43,7 +43,7 @@ export default async function LondonStanstedPage() {
 
         <section className={styles.intro}>
           <div className={styles.introRow}>
-            <AirportPhoto src="/airports/london-stansted/arrival.webp" portrait />
+            <AirportPhoto src="/airports/london-stansted/arrival-plaque.webp" portrait />
             <div className={styles.introCopy}>
               <DdayParagraph {...traduction.Intro} align="left" />
             </div>

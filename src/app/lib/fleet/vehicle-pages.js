@@ -196,6 +196,19 @@ const turkishAlt = (alt) =>
 
 const ALT = { fr: frenchAlt, it: italianAlt, es: spanishAlt, pt: portugueseAlt, de: germanAlt, nl: dutchAlt, ru: russianAlt, zh: chineseAlt, ko: koreanAlt, ja: japaneseAlt, tr: turkishAlt };
 
+// Studio photos of the Strapi gallery, retouched with the "NO LIMIT" plate.
+// Keyed by Strapi file hash: replacing a photo in Strapi shows the new one.
+const PLATE_PHOTOS = {
+  nolimit_e_class_front_244af18442: "/fleet/nolimit-e-class-front-plaque.webp",
+  nolimit_e_class_rear_5d3fc09ca2: "/fleet/nolimit-e-class-rear-plaque.webp",
+  nolimit_s_class_front_1aedd3e466: "/fleet/nolimit-s-class-front-plaque.webp",
+  nolimit_s_class_rear_1c4510e2ea: "/fleet/nolimit-s-class-rear-plaque.webp",
+  nolimit_maybach_front_ec710fea6d: "/fleet/nolimit-maybach-front-plaque.webp",
+  nolimit_maybach_rear_cd3e4b98e6: "/fleet/nolimit-maybach-rear-plaque.webp",
+  nolimit_range_rover_front_8445f077ca: "/fleet/nolimit-range-rover-front-plaque.webp",
+  nolimit_range_rover_rear_57619dd77d: "/fleet/nolimit-range-rover-rear-plaque.webp",
+};
+
 function toPage(vehicle, locale = "en") {
   const fb = FALLBACK[locale] ?? FALLBACK.en;
   const name = vehicle.nom_affiche?.trim() || defaultName(vehicle);
@@ -203,7 +216,7 @@ function toPage(vehicle, locale = "en") {
   const gallery = (vehicle.galerie ?? [])
     .filter((photo) => photo?.url)
     .map((photo) => ({
-      src: photo.formats?.large?.url ?? photo.url,
+      src: PLATE_PHOTOS[photo.hash] ?? photo.formats?.large?.url ?? photo.url,
       alt: photo.alternativeText ? (ALT[locale] ?? ((x) => x))(photo.alternativeText) : fb.interior(name),
     }));
   return {
