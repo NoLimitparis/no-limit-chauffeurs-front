@@ -53,7 +53,7 @@ export default async function LeBourgetPage() {
           </div>
         </section>
 
-        <section className={styles.navigation} style={{ backgroundImage: "url('/airports/le-bourget/terminal.webp')" }}>
+        <section className={styles.navigation} style={{ backgroundImage: "url('/airports/le-bourget/terminal-plaque.webp')" }}>
           <div className={styles.navigationCopy}>
             <DdayParagraph {...traduction.Navigation} />
           </div>

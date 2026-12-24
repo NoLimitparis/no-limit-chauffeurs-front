@@ -29,7 +29,7 @@ export async function generateMetadata() {
     description,
     alternates: { ...alternatesFor(url(`/${locale}/airports/orly`), locale) },
     openGraph: {
-      ...ogBase(await getLocale()), title, description, images: [url("/airports/orly/hero.webp")] },
+      ...ogBase(await getLocale()), title, description, images: [url("/airports/orly/hero-plaque.webp")] },
   };
 }
 
@@ -42,7 +42,7 @@ export default async function OrlyPage() {
     <>
       <JsonLd data={jsonLd} />
       <main className={styles.airport}>
-        <Hero variant="airport" background="/airports/orly/hero.webp" title={traduction.Hero.title} />
+        <Hero variant="airport" background="/airports/orly/hero-plaque.webp" title={traduction.Hero.title} />
 
         <section className={styles.intro}>
           <div className={styles.introRow}>

@@ -76,14 +76,14 @@ export default async function OmahaBeachPage() {
           title={traduction.BeachAndBluffs.title}
           paragraph={traduction.BeachAndBluffs.paragraph}
           titleWidth={794}
-          desktop="/dday/cf922.png"
+          desktop="/dday/cf922-plaque.png"
           mobile={[
             {
               file: "/dday/fc846.png",
               style: { width: "100%", height: "100%", left: 0, top: 0, objectFit: "cover" },
             },
             {
-              file: "/dday/cf922.png",
+              file: "/dday/cf922-plaque.png",
               style: { width: "561.62%", left: "-461.54%" },
             },
           ]}
@@ -113,10 +113,10 @@ export default async function OmahaBeachPage() {
           title={traduction.PrivateOrSmallGroupTours.title}
           paragraph={traduction.PrivateOrSmallGroupTours.paragraph}
           desktop={{
-            file: "/dday/959c6.png",
+            file: "/dday/959c6-plaque.png",
             style: { width: "115.16%", height: "155.81%", top: "-42.18%" },
           }}
-          mobile="/dday/959c6.png"
+          mobile="/dday/959c6-plaque.png"
           align="left"
           dark
           separatePhoto
@@ -137,7 +137,7 @@ export default async function OmahaBeachPage() {
           title={traduction.Safety.title}
           paragraph={traduction.Safety.paragraph}
           desktop={{
-            file: "/dday/e5d54.png",
+            file: "/dday/e5d54-plaque.png",
             style: { width: "159.06%", height: "102.56%", left: "-18.3%", top: "-0.05%" },
           }}
           border="/dday/03eb1.svg"

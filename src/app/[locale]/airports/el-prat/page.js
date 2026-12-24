@@ -28,7 +28,7 @@ export async function generateMetadata() {
     description,
     alternates: { ...alternatesFor(url(`/${locale}/airports/el-prat`), locale) },
     openGraph: {
-      ...ogBase(await getLocale()), title, description, images: [url("/airports/el-prat/hero.webp")] },
+      ...ogBase(await getLocale()), title, description, images: [url("/airports/el-prat/hero-plaque.webp")] },
   };
 }
 
@@ -41,7 +41,7 @@ export default async function ElPratPage() {
     <>
       <JsonLd data={jsonLd} />
       <main className={styles.airport}>
-        <Hero variant="airport" background="/airports/el-prat/hero.webp" title={traduction.Hero.title} />
+        <Hero variant="airport" background="/airports/el-prat/hero-plaque.webp" title={traduction.Hero.title} />
 
         <section className={styles.intro}>
           <div className={styles.introRow}>

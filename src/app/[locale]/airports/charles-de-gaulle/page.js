@@ -46,7 +46,7 @@ export default async function CharlesDeGaullePage() {
 
         <section className={styles.intro}>
           <div className={styles.introRow}>
-            <AirportPhoto src="/airports/charles-de-gaulle/arrival.webp" portrait />
+            <AirportPhoto src="/airports/charles-de-gaulle/arrival-plaque.webp" portrait />
             <div className={styles.introCopy}>
               <DdayParagraph {...traduction.Intro} align="left" />
             </div>
@@ -101,7 +101,7 @@ export default async function CharlesDeGaullePage() {
         </section>
 
         <section className={styles.otherAirports}>
-          <AirportPhoto src="/airports/orly/hero.webp" dark />
+          <AirportPhoto src="/airports/orly/hero-plaque.webp" dark />
           <DdayParagraph {...traduction.OtherAirports} align="left" />
         </section>
       </main>

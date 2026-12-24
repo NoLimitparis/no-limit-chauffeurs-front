@@ -36,7 +36,7 @@ export const generateMetadata = async () => {
       ...ogBase(await getLocale()),
       title,
       description,
-      images: [url("/dday/b1729.png")],
+      images: [url("/dday/b1729-plaque.png")],
     },
   };
 };
@@ -59,14 +59,14 @@ export default async function NormandyToursFromParisPage() {
           backgroundContent={
             <DdayBackground
               hero
-              desktop="/dday/b1729.png"
+              desktop="/dday/b1729-plaque.png"
               mobile={[
                 {
                   file: "/dday/4097e.webp",
                   style: { width: "316.54%", height: "69.53%", left: "-111.08%" },
                 },
                 {
-                  file: "/dday/b1729.png",
+                  file: "/dday/b1729-plaque.png",
                   style: { width: "451.72%", left: "-279.48%" },
                 },
               ]}
@@ -78,9 +78,9 @@ export default async function NormandyToursFromParisPage() {
           title={traduction.ChauffeurDayTrip.title}
           paragraph={traduction.ChauffeurDayTrip.paragraph}
           titleWidth={794}
-          desktop="/dday/ab3e4.png"
+          desktop="/dday/ab3e4-plaque.png"
           mobile={{
-            file: "/dday/ab3e4.png",
+            file: "/dday/ab3e4-plaque.png",
             style: { width: "566.25%", left: "-192.78%" },
           }}
           fade
@@ -171,7 +171,7 @@ export default async function NormandyToursFromParisPage() {
           title={traduction.Safety.title}
           paragraph={traduction.Safety.paragraph}
           desktop={{
-            file: "/dday/e5d54.png",
+            file: "/dday/e5d54-plaque.png",
             style: { width: "159.06%", height: "102.56%", left: "-18.3%", top: "-0.05%" },
           }}
           border="/dday/03eb1.svg"

@@ -46,7 +46,7 @@ export default async function Page() {
         />
 
         <About
-          background={"/pages-b2b/conciergeries/about-bg.webp"}
+          background={"/pages-b2b/conciergeries/about-bg-plaque.webp"}
           mainTitle={traduction.About.title1}
           mainParagraph={traduction.About.paragraph1}
           title2={traduction.About.title2}
