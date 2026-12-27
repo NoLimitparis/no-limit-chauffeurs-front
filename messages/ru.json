@@ -3216,5 +3216,9 @@
       "luxury_vtc": "Наш сервис премиум-автомобилей работает по всему городу ({cityName}: {keyDistricts}) и до аэропорта <strong>{mainAirport}</strong> ({airportTime}).",
       "wedding_chauffeur": "Для свадьбы ({cityName}) мы планируем время с учётом высокого сезона (<strong>{highSeason}</strong>) и подъезда к местам торжества ({keyHotels})."
     }
+  },
+  "Tripadvisor": {
+    "rating": "{rating, number, ::.0}/5 на Tripadvisor",
+    "reviews": "{count, plural, one {# отзыв} few {# отзыва} many {# отзывов} other {# отзыва}}"
   }
 }

@@ -3208,5 +3208,9 @@
       "luxury_vtc": "Notre service de VTC de luxe couvre tout {cityName} ({keyDistricts}) jusqu'à <strong>{mainAirport}</strong> ({airportTime}).",
       "wedding_chauffeur": "Pour un mariage à {cityName}, nous prévoyons les horaires selon la haute saison (<strong>{highSeason}</strong>) et l'accès aux lieux de réception ({keyHotels})."
     }
+  },
+  "Tripadvisor": {
+    "rating": "{rating, number, ::.0}/5 sur Tripadvisor",
+    "reviews": "{count, plural, other {# avis}}"
   }
 }

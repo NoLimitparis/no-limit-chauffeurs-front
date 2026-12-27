@@ -3215,5 +3215,9 @@
       "luxury_vtc": "Il nostro servizio NCC di lusso copre tutta {cityName} ({keyDistricts}) fino all'aeroporto di <strong>{mainAirport}</strong> ({airportTime}).",
       "wedding_chauffeur": "Per un matrimonio a {cityName} organizziamo gli orari in base all'alta stagione (<strong>{highSeason}</strong>) e all'accesso ai luoghi del ricevimento ({keyHotels})."
     }
+  },
+  "Tripadvisor": {
+    "rating": "{rating, number, ::.0}/5 su Tripadvisor",
+    "reviews": "{count, plural, one {# recensione} other {# recensioni}}"
   }
 }

@@ -1,6 +1,8 @@
 // Business facts used by every page's structured data (JSON-LD).
 // Keep them identical to what the site shows (footer, contact page).
 
+import { tripadvisorUrl } from "../tripadvisor";
+
 export const SITE_URL = (
   process.env.NEXT_PUBLIC_BASE_URL ?? "https://www.nolimitchauffeur.com"
 ).replace(/\/$/, "");
@@ -27,7 +29,10 @@ export const BUSINESS = {
   priceRange: "€€€",
   currenciesAccepted: "EUR",
   languages: ["English", "French", "Spanish", "Italian", "Arabic"],
-  sameAs: ["https://www.instagram.com/nolimitchauffeur/"],
+  sameAs: [
+    "https://www.instagram.com/nolimitchauffeur/",
+    tripadvisorUrl("en"),
+  ],
   offices: [
     {
       id: "paris",

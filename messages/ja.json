@@ -3215,5 +3215,9 @@
       "luxury_vtc": "ハイヤーサービスは{keyDistricts}から<strong>{mainAirport}</strong>（{airportTime}）まで、{cityName}全域に対応します。",
       "wedding_chauffeur": "{cityName}での結婚式では、ハイシーズン（<strong>{highSeason}</strong>）と{keyHotels}へのアクセスに合わせて時間を計画します。"
     }
+  },
+  "Tripadvisor": {
+    "rating": "Tripadvisor 評価 {rating, number, ::.0}/5",
+    "reviews": "{count, plural, other {口コミ#件}}"
   }
 }

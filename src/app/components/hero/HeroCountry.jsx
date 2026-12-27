@@ -1,5 +1,6 @@
 import styles from "@/app/styles/hero/hero-country.module.css";
 import { Link } from "@/i18n/nvavigation";
+import TripadvisorBadge from "@/app/components/tripadvisor/TripadvisorBadge";
 import { getTranslations } from "next-intl/server";
 import { notoSerifDisplay600Italic as noto, montserrat400 as montserrat, roboto300 as roboto } from "@/app/fonts";
 
@@ -25,6 +26,7 @@ export default async function HeroCountry({ variant, finalData }) {
             <Link href={"/contact"}>{t("contact_text")}</Link>
           </p>
         </div>
+        <TripadvisorBadge />
       </div>
       <div className={styles.subTitle}>
         <h2 className={noto.className}>
