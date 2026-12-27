@@ -15,6 +15,8 @@ from pathlib import Path
 
 repo = Path(sys.argv[1]).resolve()
 here = repo / "scripts/transfer-card"
+sys.path.insert(0, str(repo / "scripts/i18n-ar"))
+import pdf_arabic
 strings = json.loads((here / "strings.json").read_text())
 data = json.loads(subprocess.check_output(["node", str(here / "prices.mjs"), str(repo)]))
 logo = base64.b64encode((repo / "public/logo-conciergerie.svg").read_bytes()).decode()
@@ -63,7 +65,7 @@ def page(lang, v):
     css = "".join(f'<link rel="stylesheet" href="{(FONTS / f"fontsource-{p}/package/{w}.css").as_uri()}">'
                   for p in packs for w in (300, 400, 600))
     family = "Montserrat" + (f", 'Noto Sans {CJK[lang][1]}'" if lang in CJK else "")
-    return f"""<!doctype html><html lang="{CJK[lang][2] if lang in CJK else lang}"><head><meta charset="utf-8">
+    return f"""<!doctype html><html lang="{CJK[lang][2] if lang in CJK else lang}" dir="{"rtl" if lang == "ar" else "ltr"}"><head><meta charset="utf-8">
 <title>No Limit Chauffeur – {esc(s["title"])} – {esc(name)}</title>{css}<style>
 @page {{ size: A4; margin: 0; }}
 * {{ box-sizing: border-box; }}
@@ -71,23 +73,23 @@ body {{ margin: 0; font-family: {family}, sans-serif; color: #333; font-size: 11
 .page {{ width: 210mm; height: 296.5mm; position: relative; overflow: hidden; }}
 header {{ background: #000; height: 28mm; display: flex; align-items: center; justify-content: space-between; gap: 10mm; padding: 0 16mm; }}
 header img {{ width: 40mm; }}
-header div {{ color: #f0b43c; text-align: right; font-size: 12pt; line-height: 1.35; }}
+header div {{ color: #f0b43c; text-align: end; font-size: 12pt; line-height: 1.35; }}
 main {{ padding: 5mm 16mm 0; }}
 h1 {{ margin: 0; font-weight: 300; font-size: 28pt; line-height: 1.15; color: #111; }}
 .details {{ color: #777; margin: 1mm 0 5mm; }}
-.price {{ background: #faf3e3; border-left: 1.2mm solid #f0b43c; padding: 4mm 8mm; display: flex; justify-content: space-between; align-items: center; gap: 8mm; }}
+.price {{ background: #faf3e3; border-inline-start: 1.2mm solid #f0b43c; padding: 4mm 8mm; display: flex; justify-content: space-between; align-items: center; gap: 8mm; }}
 .price b {{ font-size: 28pt; font-weight: 600; color: #000; white-space: nowrap; }}
 .price strong {{ color: #111; font-weight: 600; display: block; }}
 .small {{ font-size: 9.5pt; color: #666; }}
 h2 {{ font-weight: 600; color: #111; font-size: 13pt; margin: 4mm 0 1mm; padding-bottom: 1.5mm; border-bottom: 0.4mm solid #f0b43c; display: flex; justify-content: space-between; gap: 6mm; }}
 h2 span {{ white-space: nowrap; }}
 ul {{ margin: 0; padding: 0; list-style: none; }}
-li {{ padding: 0.5mm 0 0.8mm 7mm; position: relative; }}
-li::before {{ content: ""; position: absolute; left: 0.5mm; top: 2.3mm; width: 2.4mm; height: 2.4mm; border-radius: 50%; background: #f0b43c; }}
+li {{ padding-block: 0.5mm 0.8mm; padding-inline-start: 7mm; position: relative; }}
+li::before {{ content: ""; position: absolute; inset-inline-start: 0.5mm; top: 2.3mm; width: 2.4mm; height: 2.4mm; border-radius: 50%; background: #f0b43c; }}
 table {{ width: 100%; border-collapse: collapse; margin-bottom: 2mm; }}
-th {{ text-align: left; font-size: 9pt; font-weight: 600; color: #777; padding: 1mm 0 2mm; }}
+th {{ text-align: start; font-size: 9pt; font-weight: 600; color: #777; padding: 1mm 0 2mm; }}
 td {{ padding: 1.1mm 0; border-top: 0.2mm solid #ddd; }}
-th:last-child, td:last-child {{ text-align: right; }}
+th:last-child, td:last-child {{ text-align: end; }}
 td:last-child {{ font-weight: 600; color: #000; }}
 p {{ margin: 0 0 1mm; }}
 .liability {{ margin-top: 3mm; padding: 3mm 6mm; border: 0.4mm solid #f0b43c; font-size: 9pt; line-height: 1.38; color: #111; }}
@@ -95,7 +97,7 @@ p {{ margin: 0 0 1mm; }}
 .liability .next {{ margin-top: 1.5mm; }}
 footer {{ position: absolute; left: 0; right: 0; bottom: 0; height: 13mm; background: #000; color: #ddd; display: flex; align-items: center; justify-content: space-between; padding: 0 16mm; font-size: 8.5pt; }}
 footer b {{ color: #f0b43c; font-weight: 400; }}
-</style></head><body><div class="page">
+{pdf_arabic.css(repo) if lang == "ar" else ""}</style></head><body><div class="page">
 <header><img src="data:image/svg+xml;base64,{logo}" alt=""><div>{esc(s["title"])}</div></header>
 <main><h1>{esc(name)}</h1>{intro}
 <h2>{esc(rules["included"])}</h2><ul>{included}</ul>
@@ -112,7 +114,7 @@ def build(job):
     out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as d:
         f = Path(d) / "sheet.html"
-        f.write_text(page(lang, v))
+        f.write_text(pdf_arabic.price(page(lang, v)) if lang == "ar" else page(lang, v))
         subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer",
                         f"--user-data-dir={d}/profile", f"--print-to-pdf={out}", f.as_uri()], check=True, capture_output=True)
     return out.name

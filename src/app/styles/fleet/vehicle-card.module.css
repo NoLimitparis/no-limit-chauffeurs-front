@@ -92,10 +92,10 @@
   position: absolute;
   z-index: 100;
   border-bottom: 1px solid #000;
-  border-right: 1px solid #000;
+  border-inline-end: 1px solid #000;
   top: calc(5% + 11px);
-  right: -11px;
-  border-bottom-right-radius: 34px;
+  inset-inline-end: -11px;
+  border-end-end-radius: 34px;
 }
 
 @media screen and (max-width: 400px) {

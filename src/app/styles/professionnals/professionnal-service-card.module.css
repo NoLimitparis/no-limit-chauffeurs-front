@@ -59,9 +59,9 @@
   height: 50%;
   position: absolute;
   border-bottom: 1px solid #000;
-  border-right: 1px solid #000;
-  border-bottom-right-radius: 34px;
-  right: -5px;
+  border-inline-end: 1px solid #000;
+  border-end-end-radius: 34px;
+  inset-inline-end: -5px;
   top: calc(50% + 5px);
   pointer-events: none;
 }

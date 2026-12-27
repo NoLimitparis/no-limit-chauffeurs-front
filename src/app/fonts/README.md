@@ -10,3 +10,5 @@ Source blobs:
 - Noto Serif Display italic: 39f77c9274d2fbfc9ce9b3ea9aec537502c7e184
 - Roboto: 5522a368d9072fd88c299916e61fcff369949061
 - Tinos Bold Italic: a9abd086816f68d6eb3672f1d0babd1db1807d4a
+
+Arabic pages use `IBMPlexSansArabic-*.woff2` and `NotoNaskhArabic.woff2` (SIL Open Font License), declared in `src/app/styles/arabic.css` with a `unicode-range`, so that only pages showing Arabic text download them.

@@ -1,0 +1,12 @@
+{
+  "HeroCountry": {
+    "title": "سائق خاص في",
+    "contact_text": "احجزوا الآن",
+    "subtitle1": "تنقل فاخر في {country}",
+    "subtitle2": "مصمم من أجلكم"
+  },
+  "City_Country_Cards": {
+    "label_button": "اكتشفوا خدمة السائق الخاص ",
+    "button_text": " في {cityName}"
+  }
+}

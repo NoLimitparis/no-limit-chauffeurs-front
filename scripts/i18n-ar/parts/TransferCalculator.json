@@ -1,0 +1,9 @@
+{
+  "lead": "التوصيل بين مطار {airport} و{city}: اختاروا السيارة ويظهر السعر فورًا.",
+  "step_direction": "2. مسار الرحلة",
+  "from_airport": "من المطار",
+  "to_airport": "إلى المطار",
+  "summary": "{vehicle} مع سائق، {route}",
+  "extra_waiting": "ساعة الانتظار الإضافية: {rate} للساعة",
+  "download": "تحميل أسعار الانتظار لسيارة {vehicle}‏ (PDF)"
+}

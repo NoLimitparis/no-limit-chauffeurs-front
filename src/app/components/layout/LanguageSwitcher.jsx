@@ -108,6 +108,15 @@ const FLAGS = {
       <circle cx="15" cy="10" r="6" fill="#BC002D" />
     </svg>
   ),
+  // Arabic: one version for Saudi Arabia, the Emirates, Qatar, Kuwait and Bahrain, so a neutral badge
+  // with the letter ع (first letter of "Arabic" in Arabic) instead of one country's flag.
+  ar: (
+    <svg viewBox="0 0 30 20" aria-hidden="true">
+      <rect width="30" height="20" fill="#1c1c1c" />
+      <rect x="0.75" y="0.75" width="28.5" height="18.5" fill="none" stroke="#ffc151" strokeWidth="1.5" />
+      <text x="15" y="12.6" textAnchor="middle" fontSize="14" fontWeight="600" fill="#ffc151" fontFamily="Tahoma, Arial, sans-serif">ع</text>
+    </svg>
+  ),
   // Turkish: flag of Turkey (crescent and star). One Turkish version for Turkey and Azerbaijan (Turkish SEO report, 21/12/2026).
   tr: (
     <svg viewBox="0 0 30 20" aria-hidden="true">
@@ -120,8 +129,8 @@ const FLAGS = {
 };
 
 // Nom de chaque langue écrit dans cette langue (convention des sélecteurs).
-const NAMES = { en: "English", "en-in": "English (India)", fr: "Français", it: "Italiano", es: "Español", pt: "Português", de: "Deutsch", nl: "Nederlands", ru: "Русский", zh: "中文", ko: "한국어", ja: "日本語", tr: "Türkçe" };
-const LABEL = { en: "Choose language", "en-in": "Choose language", fr: "Choisir la langue", it: "Scegli la lingua", es: "Elegir idioma", pt: "Escolher idioma", de: "Sprache wählen", nl: "Taal kiezen", ru: "Выбрать язык", zh: "选择语言", ko: "언어 선택", ja: "言語を選択", tr: "Dil seçin" };
+const NAMES = { en: "English", "en-in": "English (India)", fr: "Français", it: "Italiano", es: "Español", pt: "Português", de: "Deutsch", nl: "Nederlands", ru: "Русский", zh: "中文", ko: "한국어", ja: "日本語", tr: "Türkçe", ar: "العربية" };
+const LABEL = { en: "Choose language", "en-in": "Choose language", fr: "Choisir la langue", it: "Scegli la lingua", es: "Elegir idioma", pt: "Escolher idioma", de: "Sprache wählen", nl: "Taal kiezen", ru: "Выбрать язык", zh: "选择语言", ko: "언어 선택", ja: "言語を選択", tr: "Dil seçin", ar: "اختيار اللغة" };
 
 export default function LanguageSwitcher({ variant = "desktop", onNavigate }) {
   const locale = useLocale();

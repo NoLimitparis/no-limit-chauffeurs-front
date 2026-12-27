@@ -1,7 +1,9 @@
 import "@/app/styles/globals.css";
+import "@/app/styles/arabic.css";
 import { NextIntlClientProvider } from "next-intl";
 import { MobileMenuContextProvider } from "./contexts/MobileMenuContext";
 import { getLocale } from "next-intl/server";
+import { isRtl } from "@/i18n/routing";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import { cookies } from "next/headers";
 import Script from "next/script";
@@ -24,7 +26,7 @@ export default async function RootLayout({ children }) {
 
   return (
     <NextIntlClientProvider>
-      <html lang={HTML_LANG[locale] ?? locale}>
+      <html lang={HTML_LANG[locale] ?? locale} dir={isRtl(locale) ? "rtl" : "ltr"}>
         <body>
           <MobileMenuContextProvider>
             {consent === "true" && (

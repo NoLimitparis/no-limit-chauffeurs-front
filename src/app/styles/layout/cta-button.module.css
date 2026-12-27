@@ -16,6 +16,11 @@
   transition: all 0.3s ease-in-out;
 }
 
+/* Written twice on purpose: airport and D-Day pages give their links the text color,
+   which made this label dark on a black button. */
+.ctaButton.ctaButton { color: #fff; }
+.ctaButton.ctaButton:hover { color: #000; }
+
 .ctaButton:hover {
   background: #fff;
   color: #000;
@@ -32,10 +37,10 @@
   z-index: 100;
   width: 95%;
   height: 50%;
-  border-right: 1px solid #000;
+  border-inline-end: 1px solid #000;
   border-bottom: 1px solid #000;
-  border-bottom-right-radius: 34px;
-  right: -5px;
+  border-end-end-radius: 34px;
+  inset-inline-end: -5px;
   top: calc(50% + 5px);
   pointer-events: none;
 }

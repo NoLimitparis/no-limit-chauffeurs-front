@@ -144,7 +144,7 @@ export default function ContactForm({ vehicles }) {
       airport,
       city,
       direction,
-      route: transferRoute(direction, airport, city),
+      route: transferRoute(direction, airport, city, locale),
       vehicle: label(td, "names", quote.vehicle.name),
       price: euroFor(locale)(quote.price),
     };

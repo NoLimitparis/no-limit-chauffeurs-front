@@ -23,6 +23,7 @@ const CALENDAR_LOCALES = {
   ko: () => import("date-fns/locale/ko"),
   ja: () => import("date-fns/locale/ja"),
   tr: () => import("date-fns/locale/tr"),
+  ar: () => import("date-fns/locale/ar-SA"), // Gulf month names (يناير، فبراير…).
 };
 
 export default function DateInput({ label, selected, onChange }) {

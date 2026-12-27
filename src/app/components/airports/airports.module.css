@@ -89,6 +89,8 @@
   align-items: flex-start;
   padding: 125px 30px 260px;
 }
+/* Arabic: mirrored wave, so that its high side is not over the end of the text. */
+:global(html[dir="rtl"]) .safety { background-image: url("/airports/safety-wave-rtl.svg"); }
 .safetyRow, .otherAirports {
   display: flex;
   align-items: center;

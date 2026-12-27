@@ -238,8 +238,8 @@
   .cityHeader,
   .cards,
   .season {
-    margin-left: 16px;
-    margin-right: 16px;
+    margin-inline-start: 16px;
+    margin-inline-end: 16px;
   }
 
   .cityHeader {
@@ -278,7 +278,7 @@
 .mileage h2 { font-size: 36px; font-weight: 400; margin-bottom: 20px; }
 .mileageTable { width: 100%; border-collapse: collapse; table-layout: fixed; }
 .mileageTable th, .mileageTable td {
-  text-align: left;
+  text-align: start;
   border-bottom: 1px solid rgba(255,255,255,.15);
   padding: 14px 12px;
   font-size: 15px;
@@ -287,8 +287,8 @@
 }
 .mileageTable thead th { color: #ffc151; font-weight: 500; }
 @media (max-width: 768px) {
-  .quoteOnly, .countryNote, .mileage { margin-left: 16px; margin-right: 16px; }
-  .mileage .countryNote { margin-left: 0; margin-right: 0; }
+  .quoteOnly, .countryNote, .mileage { margin-inline-start: 16px; margin-inline-end: 16px; }
+  .mileage .countryNote { margin-inline-start: 0; margin-inline-end: 0; }
   .mileage h2 { font-size: 30px; }
   .mileageTable th, .mileageTable td { font-size: 12px; padding: 10px 6px; }
 }

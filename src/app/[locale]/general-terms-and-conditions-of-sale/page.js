@@ -14,8 +14,10 @@ import termsZh from "@/app/lib/legal/cgv-v3-zh.json";
 import termsKo from "@/app/lib/legal/cgv-v3-ko.json";
 import termsJa from "@/app/lib/legal/cgv-v3-ja.json";
 import termsTr from "@/app/lib/legal/cgv-v3-tr.json";
+import termsAr from "@/app/lib/legal/cgv-v3-ar.json";
 import { cgvDownloads } from "@/app/lib/legal/cgvDownloads";
 import styles from "@/app/styles/terms-and-conditions/sales-terms.module.css";
+import { isRtl } from "@/i18n/routing";
 import { getLocale, getTranslations } from "next-intl/server";
 import { montserrat400_700 as montserrat, notoSerifDisplay600Italic as noto } from "@/app/fonts";
 
@@ -55,7 +57,7 @@ export default async function SalesTermsPage() {
   const locale = await getLocale();
   // French: the original legal text. Translated locales (Italian, Spanish…) show their own translation
   // of the French text; any other locale shows the English translation.
-  const byLocale = { fr: termsFr, it: termsIt, es: termsEs, pt: termsPt, de: termsDe, nl: termsNl, ru: termsRu, zh: termsZh, ko: termsKo, ja: termsJa, tr: termsTr };
+  const byLocale = { fr: termsFr, it: termsIt, es: termsEs, pt: termsPt, de: termsDe, nl: termsNl, ru: termsRu, zh: termsZh, ko: termsKo, ja: termsJa, tr: termsTr, ar: termsAr };
   const terms = byLocale[locale] || termsEn;
   const textLang = byLocale[locale] ? locale : "en";
   const [first, second] = cgvDownloads(locale);
@@ -65,7 +67,7 @@ export default async function SalesTermsPage() {
       <JsonLd data={jsonLd} />
       <main>
         <HeroTerms title={terms.title} />
-        <article className={`${styles.article} ${montserrat.className}`} lang={textLang}>
+        <article className={`${styles.article} ${montserrat.className}`} lang={textLang} dir={isRtl(textLang) ? "rtl" : "ltr"}>
           <div className={styles.intro}>
             <p>{terms.versionLabel} · {t("translation")}</p>
             <div className={styles.downloads}>

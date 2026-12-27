@@ -8,7 +8,7 @@ import styles from "@/app/styles/navbar/navbar.module.css";
 
 function Chevron() {
   return (
-    <svg width="8" height="14" viewBox="0 0 8 14" fill="none" aria-hidden="true">
+    <svg width="8" height="14" viewBox="0 0 8 14" fill="none" aria-hidden="true" data-arrow="forward">
       <path d="M1 1l6 6-6 6" stroke="currentColor" strokeWidth="1.5" />
     </svg>
   );

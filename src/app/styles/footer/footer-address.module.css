@@ -10,8 +10,18 @@
   background-position: center;
 }
 
+/* The car is on the right of the photo: in Arabic the addresses stay on its dark left side. */
+:global(html[dir="rtl"]) .footerAddressContainer {
+  justify-content: flex-end;
+  gap: 70px;
+  padding-inline-end: 115px;
+}
+:global(html[dir="rtl"]) .address {
+  margin-inline-start: 0;
+}
+
 .address {
-  margin-left: 115px;
+  margin-inline-start: 115px;
 
   p {
     font-size: 25px;
@@ -32,7 +42,8 @@
     }
   }
 
-  .footerAddressContainer {
+  .footerAddressContainer,
+  :global(html[dir="rtl"]) .footerAddressContainer {
     justify-content: center;
   }
 }
@@ -42,5 +53,9 @@
     gap: 50px;
     height: auto;
     padding: 50px 30px;
+  }
+
+  :global(html[dir="rtl"]) .footerAddressContainer {
+    padding-inline-end: 30px;
   }
 }

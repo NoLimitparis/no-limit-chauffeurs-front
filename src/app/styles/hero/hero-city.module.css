@@ -60,11 +60,11 @@
   height: 50%;
   position: absolute;
   z-index: 100;
-  border-right: 1px solid #fff;
+  border-inline-end: 1px solid #fff;
   border-bottom: 1px solid #fff;
-  right: -5px;
+  inset-inline-end: -5px;
   top: calc(50% + 5px);
-  border-bottom-right-radius: 34px;
+  border-end-end-radius: 34px;
 }
 
 .subTitle {

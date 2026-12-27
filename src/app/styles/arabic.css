@@ -1,0 +1,87 @@
+/* Arabic pages (/ar/), the first right-to-left language of the site (27/12/2026).
+   <html dir="rtl"> turns the page around; the CSS modules use logical properties
+   (inset-inline-start, margin-inline-end…), so nothing else is needed for the layout.
+   This file only holds what is specific to Arabic writing. */
+
+/* The site fonts have no Arabic letters. Each family below mixes an Arabic font (used only for
+   Arabic characters) with the site font for Latin words, digits and prices. The Arabic files are
+   downloaded only by pages that show Arabic text. */
+@font-face {
+  font-family: "NL Arabic Sans";
+  src: url("../fonts/IBMPlexSansArabic-Regular.woff2") format("woff2");
+  font-weight: 100 500;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: "NL Arabic Sans";
+  src: url("../fonts/IBMPlexSansArabic-SemiBold.woff2") format("woff2");
+  font-weight: 501 900;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: "NL Arabic Serif";
+  src: url("../fonts/NotoNaskhArabic.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: "NL Latin Sans";
+  src: url("../fonts/Montserrat.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NL Latin Serif";
+  src: url("../fonts/NotoSerifDisplay.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* Arabic letters are joined: no letter spacing, and no slanted letters (Arabic has no italics). */
+html[lang="ar"] * {
+  font-family: "NL Arabic Sans", "NL Latin Sans", Tahoma, Arial, sans-serif !important;
+  font-style: normal !important;
+  letter-spacing: 0 !important;
+}
+html[lang="ar"] :is(h1, h2, h3),
+html[lang="ar"] :is(h1, h2, h3) * {
+  font-family: "NL Arabic Serif", "NL Latin Serif", "Times New Roman", serif !important;
+}
+
+/* Phone numbers, e-mail addresses, dates and flight numbers are always written from left to right. */
+html[lang="ar"] :is(input[type="tel"], input[type="email"], input[type="time"], .react-datepicker__input-container input) {
+  direction: ltr;
+  text-align: right;
+}
+html[lang="ar"] a:is([href^="tel:"], [href^="mailto:"]) {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: right;
+}
+
+/* Things that point forward point to the left. */
+html[dir="rtl"] nav [data-arrow="forward"] {
+  transform: scaleX(-1);
+}
+
+/* Calendar of the contact form: "next month" on the left. */
+html[dir="rtl"] .react-datepicker__navigation--next {
+  right: auto;
+  left: 2px;
+  transform: scaleX(-1);
+}
+html[dir="rtl"] .react-datepicker__navigation--previous {
+  left: auto;
+  right: 2px;
+  transform: scaleX(-1);
+}
+/* Arabic day names are full words. */
+html[lang="ar"] .react-datepicker__day-name {
+  font-size: 10px;
+  width: 2.72em; /* same column width as the days below */
+  margin: 0.266em;
+  white-space: nowrap;
+}

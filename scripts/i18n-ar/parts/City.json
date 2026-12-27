@@ -1,0 +1,9 @@
+{
+  "HeroCity": {
+    "title": "سائق خاص في",
+    "contact_text": "احجزوا الآن",
+    "subtitle1": "تنقل فاخر في {cityName}",
+    "subtitle2": "مصمم من أجلكم",
+    "title_city": "سائق خاص في <city>{cityName}</city>"
+  }
+}

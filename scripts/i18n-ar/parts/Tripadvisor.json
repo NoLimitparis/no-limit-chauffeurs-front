@@ -1,0 +1,4 @@
+{
+  "rating": "{rating, number, ::.0 latin}/5 على Tripadvisor",
+  "reviews": "{count, plural, one {تقييم واحد} two {تقييمان} few {{count} تقييمات} other {{count} تقييمًا}}"
+}
