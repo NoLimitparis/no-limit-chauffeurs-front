@@ -3216,5 +3216,9 @@
       "luxury_vtc": "Unser Limousinenservice deckt ganz {cityName} ab ({keyDistricts}), bis zum Flughafen <strong>{mainAirport}</strong> ({airportTime}).",
       "wedding_chauffeur": "Für eine Hochzeit in {cityName} planen wir die Zeiten passend zur Hochsaison (<strong>{highSeason}</strong>) und zur Anfahrt zu den Festorten ({keyHotels})."
     }
+  },
+  "Tripadvisor": {
+    "rating": "{rating, number, ::.0}/5 auf Tripadvisor",
+    "reviews": "{count, plural, one {# Bewertung} other {# Bewertungen}}"
   }
 }

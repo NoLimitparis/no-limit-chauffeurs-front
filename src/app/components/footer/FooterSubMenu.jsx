@@ -1,5 +1,6 @@
 import styles from "@/app/styles/footer/footer-sub-menu.module.css";
 import { Link } from "@/i18n/nvavigation";
+import TripadvisorBadge from "@/app/components/tripadvisor/TripadvisorBadge";
 import { getTranslations } from "next-intl/server";
 import { notoSerifDisplay700 as noto, montserrat300_400_600 as montserrat } from "@/app/fonts";
 import Image from "next/image";
@@ -39,6 +40,7 @@ export default async function FooterSubMenu() {
             />
           </div>
           <p className={montserrat.className}>@nolimitlocation</p>
+          <TripadvisorBadge />
         </div>
         <div className={styles.terms}>
           <h2 className={noto.className}>

@@ -3216,5 +3216,9 @@
       "luxury_vtc": "我们的豪华专车服务覆盖{cityName}全城，从{keyDistricts}到<strong>{mainAirport}</strong>（{airportTime}）。",
       "wedding_chauffeur": "在{cityName}举办婚礼时，我们会根据旺季（<strong>{highSeason}</strong>）和{keyHotels}的通行情况安排时间。"
     }
+  },
+  "Tripadvisor": {
+    "rating": "Tripadvisor 评分 {rating, number, ::.0}/5",
+    "reviews": "{count, plural, other {# 条点评}}"
   }
 }

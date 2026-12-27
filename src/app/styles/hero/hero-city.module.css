@@ -83,6 +83,13 @@
     }
   }
 
+  /* Room for the Tripadvisor badge above the subtitle on small phones. */
+  .title {
+    padding: 16px 20px;
+    gap: 14px;
+    margin-bottom: 90px;
+  }
+
   .subTitle {
     font-size: 20px;
   }

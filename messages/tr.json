@@ -3217,5 +3217,9 @@
       "luxury_vtc": "Şoförlü lüks araç hizmetimiz {cityName} bölgesinin tamamını kapsar: {keyDistricts} gibi semtler ve <strong>{mainAirport}</strong> ({airportTime}).",
       "wedding_chauffeur": "{cityName} bölgesindeki bir düğün için zamanlamayı yüksek sezona (<strong>{highSeason}</strong>) ve {keyHotels} gibi otellere erişime göre planlarız."
     }
+  },
+  "Tripadvisor": {
+    "rating": "Tripadvisor puanı {rating, number, ::.0}/5",
+    "reviews": "{count, plural, other {# yorum}}"
   }
 }

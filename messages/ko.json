@@ -3216,5 +3216,9 @@
       "luxury_vtc": "저희 고급 차량 서비스는 {keyDistricts}부터 <strong>{mainAirport}</strong>({airportTime})까지 {cityName} 전역을 운행합니다.",
       "wedding_chauffeur": "{cityName} 웨딩에는 성수기(<strong>{highSeason}</strong>)와 {keyHotels} 진입 상황에 맞춰 일정을 준비합니다."
     }
+  },
+  "Tripadvisor": {
+    "rating": "Tripadvisor 평점 {rating, number, ::.0}/5",
+    "reviews": "{count, plural, other {리뷰 #개}}"
   }
 }

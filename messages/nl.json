@@ -3216,5 +3216,9 @@
       "luxury_vtc": "Onze limousineservice dekt heel {cityName} ({keyDistricts}), tot luchthaven <strong>{mainAirport}</strong> ({airportTime}).",
       "wedding_chauffeur": "Voor een bruiloft in {cityName} plannen we de tijden rond het hoogseizoen (<strong>{highSeason}</strong>) en de toegang tot de feestlocaties ({keyHotels})."
     }
+  },
+  "Tripadvisor": {
+    "rating": "{rating, number, ::.0}/5 op Tripadvisor",
+    "reviews": "{count, plural, one {# beoordeling} other {# beoordelingen}}"
   }
 }

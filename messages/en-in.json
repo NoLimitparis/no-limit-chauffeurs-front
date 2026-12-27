@@ -3211,5 +3211,9 @@
       "luxury_vtc": "Our limousine service covers all of {cityName}, from {keyDistricts} to <strong>{mainAirport}</strong> ({airportTime}).",
       "wedding_chauffeur": "For a wedding in {cityName}, we plan the timing around high season (<strong>{highSeason}</strong>) and the access to {keyHotels}."
     }
+  },
+  "Tripadvisor": {
+    "rating": "{rating, number, ::.0}/5 on Tripadvisor",
+    "reviews": "{count, plural, one {# review} other {# reviews}}"
   }
 }

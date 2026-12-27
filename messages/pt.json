@@ -3216,5 +3216,9 @@
       "luxury_vtc": "Nosso serviço de carro executivo de luxo cobre toda {cityName} ({keyDistricts}) até o aeroporto de <strong>{mainAirport}</strong> ({airportTime}).",
       "wedding_chauffeur": "Para um casamento em {cityName}, planejamos os horários conforme a alta temporada (<strong>{highSeason}</strong>) e o acesso aos locais da festa ({keyHotels})."
     }
+  },
+  "Tripadvisor": {
+    "rating": "{rating, number, ::.0}/5 no Tripadvisor",
+    "reviews": "{count, plural, one {# avaliação} other {# avaliações}}"
   }
 }
