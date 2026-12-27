@@ -48,6 +48,7 @@ const LOCALE_COUNTRY = {
   "en-in": "IN", // +91 (Indian SEO report, 20/12/2026).
   ja: "JP", // +81 (Japanese SEO report, 21/12/2026).
   tr: "TR", // +90; Azerbaijan (+994) comes second (Turkish SEO report, 21/12/2026).
+  ar: "SA", // +966; the other Gulf countries come next and are chosen from the visitor's time zone (27/12/2026).
 };
 
 // Countries listed first in the phone list, in this order, for a language read
@@ -57,6 +58,8 @@ const FEATURED_COUNTRIES = {
   ru: ["RU", "KZ", "UZ", "AZ", "KG", "AM", "GE", "BY", "TJ", "MD", "TM"],
   // Turkish: Turkey and Azerbaijan, where Turkish is widely read (Turkish SEO report, 21/12/2026).
   tr: ["TR", "AZ"],
+  // Arabic: the Gulf countries named by Yann (27/12/2026), then Oman.
+  ar: ["SA", "AE", "QA", "KW", "BH", "OM"],
 };
 
 // Time zone → country, for the featured countries: a visitor of /ru/ in Almaty
@@ -79,6 +82,12 @@ const TIMEZONE_COUNTRY = {
   "Asia/Dushanbe": "TJ",
   "Europe/Chisinau": "MD",
   "Asia/Ashgabat": "TM",
+  "Asia/Riyadh": "SA",
+  "Asia/Dubai": "AE",
+  "Asia/Qatar": "QA",
+  "Asia/Kuwait": "KW",
+  "Asia/Bahrain": "BH",
+  "Asia/Muscat": "OM",
 };
 
 const timezoneCountry = (locale) => {
@@ -112,7 +121,12 @@ const flagUrl = (country) =>
   `https://flagcdn.com/w40/${country.toLowerCase()}.webp`;
 
 // Keeps what a person can type in a phone number: digits, "+", spaces, dashes, dots, brackets.
-const clean = (value) => value.replace(/[^\d+\s().-]/g, "");
+// Arabic keyboards may type ٠١٢… or ۰۱۲…: turned into 012… first.
+const clean = (value) =>
+  value
+    .replace(/[٠-٩]/g, (d) => d.charCodeAt(0) - 0x660)
+    .replace(/[۰-۹]/g, (d) => d.charCodeAt(0) - 0x6f0)
+    .replace(/[^\d+\s().-]/g, "");
 
 export default function PhoneInput({ label, phone, setPhone, dial, setDial }) {
   const t = useTranslations("ContactPage");
@@ -295,7 +309,7 @@ export default function PhoneInput({ label, phone, setPhone, dial, setDial }) {
             alt=""
             unoptimized
           />
-          <span>{selected.dial}</span>
+          <span dir="ltr">{selected.dial}</span>
           <Image
             src={"/contactPage/arrow_down_phone.svg"}
             width={11}
@@ -347,7 +361,7 @@ export default function PhoneInput({ label, phone, setPhone, dial, setDial }) {
                       unoptimized
                     />
                     <span className={styles.countryName}>{c.name}</span>
-                    <span className={styles.countryDial}>{c.dial}</span>
+                    <span className={styles.countryDial} dir="ltr">{c.dial}</span>
                   </button>
                 </li>
               ))}

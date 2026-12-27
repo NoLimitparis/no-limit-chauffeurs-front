@@ -68,7 +68,7 @@
 }
 
 .chevron {
-  margin-left: 2px;
+  margin-inline-start: 2px;
   transition: transform 0.3s ease-in-out;
 }
 
@@ -139,6 +139,9 @@
   flex-direction: column;
   gap: 4px;
   width: max-content;
+  /* The list scrolls on short screens (navbar height: 78px). */
+  max-height: calc(100vh - 78px);
+  overflow-y: auto;
   min-width: 190px;
   padding: 14px 20px;
   background: rgba(35, 35, 35, 0.95);

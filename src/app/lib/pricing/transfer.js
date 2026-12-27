@@ -48,5 +48,8 @@ export const transferConditions = (locale) =>
   `/transfers/no-limit-chauffeur-airport-transfer-conditions-${locale}.pdf`;
 
 // "Orly → Paris" or "Paris → Orly", with the names already translated.
-export const transferRoute = (direction, airport, city) =>
-  direction === "to" ? `${city} → ${airport}` : `${airport} → ${city}`;
+// Arabic is read from right to left: the arrow is turned (pass the page's language).
+export const transferRoute = (direction, airport, city, locale) => {
+  const arrow = locale === "ar" ? "←" : "→";
+  return direction === "to" ? `${city} ${arrow} ${airport}` : `${airport} ${arrow} ${city}`;
+};

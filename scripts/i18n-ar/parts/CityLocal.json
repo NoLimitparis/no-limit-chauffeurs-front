@@ -1,0 +1,18 @@
+{
+  "title": "{cityName}: ما يعرفه سائقكم",
+  "airport": "يصل معظم ضيوفنا عبر <strong>{mainAirport}</strong>: احسبوا {airportTime} للوصول إلى وسط {cityName}.",
+  "districts": "يتنقل سائقونا يوميًا في أهم مناطق {cityName}: {keyDistricts}.",
+  "hotels": "نستقبلكم ونوصلكم إلى {keyHotels}، ونعرف مدخل كل فندق.",
+  "season": "موسم الذروة: <strong>{highSeason}</strong>. احجزوا سيارتكم مبكرًا.",
+  "tip_title": "نصيحة محلية:",
+  "routes_title": "رحلات مطلوبة من {cityName}",
+  "faq_title": "سائق خاص في {cityName}: أسئلتكم",
+  "service_title": "في {cityName} عمليًا",
+  "service": {
+    "airport_transfer": "في {cityName}، تبدأ معظم رحلاتنا من <strong>{mainAirport}</strong>: احسبوا {airportTime} للوصول إلى الوسط، مع متابعة رحلتكم الجوية لحظة بلحظة وانتظار السائق في صالة الوصول.",
+    "hourly_chauffeur": "مع خدمة الساعة في {cityName}، يأخذكم السائق من عنوان إلى آخر في {keyDistricts}، وينتظركم دون أن تبحثوا عن موقف.",
+    "private_chauffeur": "يعرف سائقكم الخاص في {cityName} مداخل {keyHotels} وأسرع الطرق في {keyDistricts}.",
+    "luxury_vtc": "تغطي خدمة الليموزين لدينا كل {cityName}، من {keyDistricts} إلى <strong>{mainAirport}</strong> ({airportTime}).",
+    "wedding_chauffeur": "لحفل زفاف في {cityName}، نخطط المواعيد وفق موسم الذروة (<strong>{highSeason}</strong>) والوصول إلى {keyHotels}."
+  }
+}

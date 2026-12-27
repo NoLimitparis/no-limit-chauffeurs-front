@@ -1,0 +1,92 @@
+{
+  "names": {
+    "barcelona": "برشلونة",
+    "bordeaux": "بوردو",
+    "cannes": "كان",
+    "courchevel": "كورشوفيل",
+    "florence": "فلورنسا",
+    "france": "فرنسا",
+    "geneva": "جنيف",
+    "gstaad": "غشتاد",
+    "ibiza": "إيبيزا",
+    "italy": "إيطاليا",
+    "la-maddalena": "لا مادالينا",
+    "lake-como": "بحيرة كومو",
+    "london": "لندن",
+    "madrid": "مدريد",
+    "marbella": "ماربيا",
+    "megeve": "ميجيف",
+    "milan": "ميلانو",
+    "monaco": "موناكو",
+    "paris": "باريس",
+    "portofino": "بورتوفينو",
+    "rome": "روما",
+    "saint-tropez": "سان تروبيه",
+    "sardinia": "سردينيا",
+    "spain": "إسبانيا",
+    "switzerland": "سويسرا",
+    "united-kingdom": "المملكة المتحدة",
+    "zurich": "زيورخ",
+    "e-class": "الفئة E",
+    "v-class": "الفئة V",
+    "s-class": "الفئة S",
+    "range-rover": "رينج روفر",
+    "maybach": "مايباخ",
+    "charles-de-gaulle": "شارل ديغول",
+    "orly": "أورلي",
+    "le-bourget": "لوبورجيه"
+  },
+  "routes": {
+    "airport-ibiza-town": "المطار ↔ مدينة إيبيزا",
+    "barajas-airport": "مطار باراخاس",
+    "cdg-orly-le-bourget": "شارل ديغول / أورلي / لوبورجيه",
+    "chambery-airport": "مطار شامبيري",
+    "el-prat-airport": "مطار إل برات",
+    "fiumicino": "فيوميتشينو",
+    "florence-airport": "مطار فلورنسا",
+    "geneva-airport": "مطار جنيف",
+    "genoa-airport": "مطار جنوة",
+    "heathrow-london-city-central-london": "هيثرو / لندن سيتي ↔ وسط لندن",
+    "malpensa": "مالبينسا",
+    "malpensa-como": "مالبينسا ↔ كومو",
+    "malaga-airport": "مطار مالقة",
+    "merignac-saint-jean-station": "مطار ميرينياك / محطة سان جان",
+    "nice-airport": "مطار نيس",
+    "olbia-palau-port": "أولبيا ↔ ميناء بالاو",
+    "olbia-porto-cervo": "أولبيا ↔ بورتو تشيرفو",
+    "toulon-hyeres-airport": "مطار تولون إيير",
+    "zurich-airport": "مطار زيورخ"
+  },
+  "season": {
+    "june-to-september-20": "من يونيو إلى سبتمبر، زيادة 20%.",
+    "mid-december-to-march-20": "من منتصف ديسمبر إلى مارس، زيادة 20%.",
+    "20-december-to-5-january-and-february-20": "من 20 ديسمبر إلى 5 يناير وشهر فبراير، زيادة 20%."
+  },
+  "events": {
+    "cannes-film-festival-mipim-mipcom-and-cannes-lions": "مهرجان كان السينمائي ومعارض MIPIM وMIPCOM وCannes Lions.",
+    "fashion-week-and-design-week": "أسبوع الموضة وأسبوع التصميم.",
+    "formula-1-grand-prix-and-monaco-yacht-show": "سباق الجائزة الكبرى للفورمولا 1 ومعرض موناكو لليخوت.",
+    "mobile-world-congress-and-formula-1": "المؤتمر العالمي للجوال والفورمولا 1."
+  },
+  "details": {
+    "2-to-3-passengers-2-to-3-suitcases": "من راكبين إلى 3 ركاب، ومن حقيبتين إلى 3 حقائب",
+    "mercedes-2-to-3-passengers-2-to-3-suitcases": "مرسيدس · من راكبين إلى 3 ركاب، ومن حقيبتين إلى 3 حقائب",
+    "mercedes-2-to-3-passengers-up-to-3-suitcases": "مرسيدس · من راكبين إلى 3 ركاب، ولغاية 3 حقائب",
+    "mercedes-3-to-7-passengers-2-to-6-suitcases": "مرسيدس · من 3 إلى 7 ركاب، ومن حقيبتين إلى 6 حقائب"
+  },
+  "vat": {
+    "10": "10%",
+    "20": "20%",
+    "8-1": "8.1%"
+  },
+  "departure": {
+    "paris": "باريس",
+    "beaune-or-dijon": "بون أو ديجون",
+    "bordeaux": "بوردو",
+    "colmar-or-strasbourg": "كولمار أو ستراسبورغ",
+    "lyon": "ليون",
+    "lyon-or-avignon": "ليون أو أفينيون",
+    "aix-en-provence-or-avignon": "إيكس أون بروفانس أو أفينيون",
+    "montpellier": "مونبلييه"
+  }
+}

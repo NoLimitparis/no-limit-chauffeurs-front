@@ -9,7 +9,7 @@
   gap: 150px;
   color: #fff;
   flex-wrap: wrap;
-  padding-left: 120px;
+  padding-inline-start: 120px;
 
   h2 {
     font-size: 30px;
@@ -91,10 +91,10 @@
   width: 95%;
   height: 50%;
   border-bottom: 1px solid #fff;
-  border-right: 1px solid #fff;
+  border-inline-end: 1px solid #fff;
   top: calc(50% + 5px);
-  right: -5px;
-  border-bottom-right-radius: 34px;
+  inset-inline-end: -5px;
+  border-end-end-radius: 34px;
   pointer-events: none;
 }
 

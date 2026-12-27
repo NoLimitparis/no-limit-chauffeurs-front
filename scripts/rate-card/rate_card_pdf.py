@@ -14,6 +14,8 @@ from pathlib import Path
 
 repo, lang = Path(sys.argv[1]).resolve(), sys.argv[2]
 here = repo / "scripts/rate-card"
+sys.path.insert(0, str(repo / "scripts/i18n-ar"))
+import pdf_arabic
 s = json.loads((here / f"strings-{lang}.json").read_text())
 data = json.loads(subprocess.check_output(["node", str(here / "rates.mjs"), str(repo)]))
 alps = json.loads((here / "alps.json").read_text())
@@ -56,6 +58,8 @@ def euro(n, suffix=""):
         return f"€{n:,}{suffix.replace('/h', '/시간')}"
     if lang == "ja":  # Japanese: like the site, "€1,125", "€90/時間"
         return f"€{n:,}{suffix.replace('/h', '/時間')}"
+    if lang == "ar":  # Arabic: like the site, "€1,125", "€90/ساعة"
+        return f"€{n:,}{suffix.replace('/h', '/ساعة')}"
     if lang == "nl":  # Dutch: "€ 1.125", "€ 90/u" (uur)
         return f"€\u00a0{group(n)}{suffix.replace('/h', '/u')}"
     if lang == "ru":  # Russian: "1 125 €", "90 €/ч" (час)
@@ -68,10 +72,14 @@ def euro(n, suffix=""):
 
 
 def cents(v):
-    if lang in ("zh", "ko", "ja"):  # "€2.50"
+    if lang in ("zh", "ko", "ja", "ar"):  # "€2.50"
         return f"€{v:.2f}"
     t = f"{v:.2f}".replace(".", ",")
     return f"€\u00a0{t}" if lang in ("pt", "nl") else f"{t}\u00a0€"
+
+
+def hours(text, h):
+    return pdf_arabic.hours(text, h) if lang == "ar" else text
 
 
 def heading(n, text):
@@ -130,14 +138,14 @@ h1 {{ font-family: N; font-weight: 700; font-size: 27pt; color: #fff; display: i
 .intro {{ font-size: 9pt; line-height: 1.45; margin: 7mm auto 0; max-width: 150mm; color: #e6e6e6; }}
 h2 {{ font-weight: 700; font-size: 11.8pt; color: #fff; margin: 8mm 0 0; padding-bottom: 3.5mm; position: relative; }}
 .first h2:first-of-type {{ margin-top: 9.5mm; }}
-h2::after {{ content: ""; position: absolute; left: 0; bottom: 0; width: 26mm; border-bottom: 0.3mm solid #8c8c8c; }}
+h2::after {{ content: ""; position: absolute; inset-inline-start: 0; bottom: 0; width: 26mm; border-bottom: 0.3mm solid #8c8c8c; }}
 h2 .num {{ font-family: N; font-weight: 700; font-style: normal; }}
 h2 em {{ font-style: italic; }}
 .content > h2:first-child {{ margin-top: 0; }}
 table {{ width: 100%; border-collapse: collapse; margin-top: 4.5mm; }}
-th {{ color: #ffc151; font-weight: 600; text-align: left; padding: 0 1.5mm 2mm; border-bottom: 0.45mm solid #ffc151; white-space: nowrap; }}
+th {{ color: #ffc151; font-weight: 600; text-align: start; padding: 0 1.5mm 2mm; border-bottom: 0.45mm solid #ffc151; white-space: nowrap; }}
 td {{ vertical-align: top; padding: 1.6mm 1.5mm 1.4mm; border-bottom: 0.2mm solid #3d3d3d; white-space: nowrap; }}
-.grid th.c, .grid td.c {{ width: 34%; white-space: normal; padding-left: 2mm; }}
+.grid th.c, .grid td.c {{ width: 34%; white-space: normal; padding-inline-start: 2mm; }}
 td.c b {{ display: block; color: #fff; font-weight: 600; }}
 td.c .r {{ display: block; color: #b8b8b8; font-size: 6.8pt; }}
 td.c .g {{ display: block; color: #ffc151; font-size: 6.8pt; }}
@@ -147,13 +155,13 @@ td.c .g {{ display: block; color: #ffc151; font-size: 6.8pt; }}
 .para {{ margin: 3.5mm 0 0; line-height: 1.6; }}
 .wrap td {{ white-space: normal; }}
 ul {{ margin: 3.5mm 0 0; padding: 0; list-style: none; }}
-li {{ position: relative; padding-left: 4mm; margin-bottom: 1.2mm; line-height: 1.5; }}
-li::before {{ content: ""; position: absolute; left: 0.6mm; top: 1.4mm; width: 1.3mm; height: 1.3mm; background: #ffc151; }}
+li {{ position: relative; padding-inline-start: 4mm; margin-bottom: 1.2mm; line-height: 1.5; }}
+li::before {{ content: ""; position: absolute; inset-inline-start: 0.6mm; top: 1.4mm; width: 1.3mm; height: 1.3mm; background: #ffc151; }}
 li.gap {{ margin-top: 3mm; }}
 .alps td .sub {{ color: #b8b8b8; font-size: 6.8pt; }}
 .alps td, .alps th {{ font-size: 7pt; line-height: 1.3; }} .alps td {{ padding: 0.9mm 1.5mm 0.8mm; }} .alps th {{ padding-bottom: 1.3mm; }}
 .alps td b {{ color: #fff; font-weight: 600; }}
-.alps td.p {{ padding-right: 1mm; }}
+.alps td.p {{ padding-inline-end: 1mm; }}
 footer {{ position: absolute; left: 15mm; right: 15mm; bottom: 6mm; display: flex; justify-content: space-between; color: #3d3d3d; font-size: 5.2pt; }}
 .alps-page .logo {{ width: 34mm; }} .alps-page h1 {{ margin-top: 7mm; }} .alps-page .intro {{ margin-top: 5mm; }} .alps-page h2 {{ margin-top: 4mm; padding-bottom: 2.5mm; }} .alps-page .first h2:first-of-type {{ margin-top: 5mm; }} .alps-page table {{ margin-top: 3mm; }} .alps-page .first .content {{ padding-top: 13mm; }} .alps-page li {{ margin-bottom: 0.6mm; font-size: 7pt; }} .alps-page .note {{ font-size: 7pt; }} .alps-page ul {{ margin-top: 3mm; }}
 """
@@ -172,13 +180,15 @@ if lang in CJK_FONTS:
                          (f"fontsource-noto-sans-{sfx}", "700.css"), (f"fontsource-noto-serif-{sfx}", "700.css")]
     ) + (f"<style>body {{ font-family: M, 'Noto Sans {fam}', sans-serif;{' word-break: keep-all;' if lang != 'ja' else ''} }} "
          f"h1, h2 .num {{ font-family: N, 'Noto Serif {fam}'; }} h2 em {{ font-style: normal; }}</style>")
+elif lang == "ar":
+    CJK = f'<style>{pdf_arabic.css(repo, "M", "N")}</style>'
 else:
     CJK = ""
 
 
 def html_doc(pages, cls=""):
     html_lang = CJK_FONTS[lang][2] if lang in CJK_FONTS else lang
-    return f'<!doctype html><html lang="{html_lang}"><head><meta charset="utf-8"><style>{CSS}</style>{CJK}</head><body class="{cls}">{"".join(pages)}</body></html>'
+    return f'<!doctype html><html lang="{html_lang}" dir="{"rtl" if lang == "ar" else "ltr"}"><head><meta charset="utf-8"><style>{CSS}</style>{CJK}</head><body class="{cls}">{"".join(pages)}</body></html>'
 
 
 # ---- Full rate card (4 pages: France / Switzerland + Spain / Italy + UK + hourly / seasons + inclusions)
@@ -187,7 +197,7 @@ sec = {cid: country_table(countries[cid]) for cid in countries}
 part = lambda n, cid: heading(n, sec[cid][0]) + sec[cid][1]
 
 hourly_rows = "".join(
-    f'<tr><td>{esc(name(v["name"]))}</td><td>{esc(s["hours"].format(h=v["minHours"]))}</td>'
+    f'<tr><td>{esc(name(v["name"]))}</td><td>{esc(hours(s["hours"].format(h=v["minHours"]), v["minHours"]))}</td>'
     f'<td>{esc(s["km_included"])}</td><td>{esc(s["extra_km"].format(p=cents(data["extraKm"][i])))}</td></tr>'
     for i, v in enumerate(data["vehicles"]))
 hourly = (heading(6, s["hourly_title"]) + '<table class="small"><thead><tr>'
@@ -221,7 +231,7 @@ def alps_table(rows, n, title):
     hr = alps["hourly"]
     body.append(f'<tr><td><b>{esc(a["hourly"])}</b><span class="sub" style="display:block">{esc(a["hourly_sub"])}</span></td><td>—</td>'
                 + "".join(f'<td class="p">{euro(p, "/h")}<br><span style="color:#b8b8b8;font-size:6.8pt">'
-                          f'{esc(a["min"].format(h=h))}</span></td>' for p, h in hr) + "</tr>")
+                          f'{esc(hours(a["min"].format(h=h), h))}</span></td>' for p, h in hr) + "</tr>")
     return heading(n, title) + f'<table class="alps"><thead><tr>{head}</tr></thead><tbody>{"".join(body)}</tbody></table>'
 
 
@@ -237,7 +247,8 @@ alps_page = [page(1, 1, a["footer"],
 def render(pages, out, cls=""):
     with tempfile.TemporaryDirectory() as d:
         src = Path(d) / "card.html"
-        src.write_text(html_doc(pages, cls))
+        doc = html_doc(pages, cls)
+        src.write_text(pdf_arabic.price(doc) if lang == "ar" else doc)
         subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer",
                         f"--print-to-pdf={out}", src.as_uri()], check=True, capture_output=True)
     print(out)

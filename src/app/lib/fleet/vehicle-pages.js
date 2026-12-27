@@ -36,6 +36,7 @@ const FALLBACK = {
   ja: { interior: (n) => `${n} 車内`, main: (n) => `${n} 運転手付きハイヤー | No Limit Chauffeur`, title: (n) => `パリの${n}ハイヤー（運転手付き） | No Limit Chauffeur` },
   zh: { interior: (n) => `${n} 内饰`, main: (n) => `${n} 配专职司机 | No Limit Chauffeur`, title: (n) => `巴黎${n}包车与专职司机 | No Limit Chauffeur` },
   tr: { interior: (n) => `${n}, iç mekân`, main: (n) => `Şoförlü ${n}, No Limit Chauffeur`, title: (n) => `Paris'te Şoförlü ${n} | No Limit Chauffeur` },
+  ar: { interior: (n) => `${n} من الداخل`, main: (n) => `${n} مع سائق، No Limit Chauffeur`, title: (n) => `${n} مع سائق خاص في باريس | No Limit Chauffeur` },
   ko: { interior: (n) => `${n} 실내`, main: (n) => `${n} 전용 기사 포함 차량, No Limit Chauffeur`, title: (n) => `파리 ${n} 기사 포함 차량 | No Limit Chauffeur` },
 };
 
@@ -194,7 +195,20 @@ const turkishAlt = (alt) =>
     .replace(/^(.+) interior: black leather seats and ambient lighting$/, "$1 iç mekânı: siyah deri koltuklar ve ambiyans aydınlatması")
     .replace(/^(.+) with chauffeur: aisle and black leather seats$/, "Şoförlü $1: orta koridor ve siyah deri koltuklar");
 
-const ALT = { fr: frenchAlt, it: italianAlt, es: spanishAlt, pt: portugueseAlt, de: germanAlt, nl: dutchAlt, ru: russianAlt, zh: chineseAlt, ko: koreanAlt, ja: japaneseAlt, tr: turkishAlt };
+// Same patterns for the Arabic pages.
+const arabicAlt = (alt) =>
+  alt
+    .replace(/^(.+) with chauffeur: rear seats in white leather$/, "$1 مع سائق: مقاعد خلفية من الجلد الأبيض")
+    .replace(/^(.+) interior: dashboard and front seats$/, "$1 من الداخل: لوحة القيادة والمقاعد الأمامية")
+    .replace(/^(.+) in black, front view$/, "$1 سوداء، منظر أمامي")
+    .replace(/^(.+) in black, rear view$/, "$1 سوداء، منظر خلفي")
+    .replace(/^(.+) with chauffeur: face-to-face lounge in white leather$/, "$1 مع سائق: صالون متقابل من الجلد الأبيض")
+    .replace(/^(.+) interior: six white leather seats$/, "$1 من الداخل: ستة مقاعد من الجلد الأبيض")
+    .replace(/^(.+) 20 seats: black leather passenger cabin$/, "$1 بعشرين مقعدًا: مقصورة ركاب من الجلد الأسود")
+    .replace(/^(.+) interior: black leather seats and ambient lighting$/, "$1 من الداخل: مقاعد جلدية سوداء وإضاءة محيطية")
+    .replace(/^(.+) with chauffeur: aisle and black leather seats$/, "$1 مع سائق: ممر ومقاعد من الجلد الأسود");
+
+const ALT = { fr: frenchAlt, it: italianAlt, es: spanishAlt, pt: portugueseAlt, de: germanAlt, nl: dutchAlt, ru: russianAlt, zh: chineseAlt, ko: koreanAlt, ja: japaneseAlt, tr: turkishAlt, ar: arabicAlt };
 
 // Studio photos of the Strapi gallery, retouched with the "NO LIMIT" plate.
 // Keyed by Strapi file hash: replacing a photo in Strapi shows the new one.

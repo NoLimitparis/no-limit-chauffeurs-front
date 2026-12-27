@@ -17,7 +17,8 @@ export default function VehicleGallery({ photos, label, prevLabel, nextLabel }) 
   const onScroll = () => {
     const el = track.current;
     if (!el) return;
-    setIndex(Math.round(el.scrollLeft / el.clientWidth));
+    // scrollLeft is negative on right-to-left pages (Arabic).
+    setIndex(Math.round(Math.abs(el.scrollLeft) / el.clientWidth));
   };
 
   return (
@@ -33,7 +34,7 @@ export default function VehicleGallery({ photos, label, prevLabel, nextLabel }) 
       {photos.length > 1 && (
       <div className={styles.galleryBar}>
         <button type="button" onClick={() => goTo(index - 1)} aria-label={prevLabel}>‹</button>
-        <span aria-live="polite">{index + 1} / {photos.length}</span>
+        <span aria-live="polite" dir="ltr">{index + 1} / {photos.length}</span>
         <button type="button" onClick={() => goTo(index + 1)} aria-label={nextLabel}>›</button>
       </div>
       )}

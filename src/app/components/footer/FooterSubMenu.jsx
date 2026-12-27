@@ -39,7 +39,7 @@ export default async function FooterSubMenu() {
               alt={t("social.alt_ytb")}
             />
           </div>
-          <p className={montserrat.className}>@nolimitlocation</p>
+          <p className={montserrat.className}><bdi dir="ltr">@nolimitlocation</bdi></p>
           <TripadvisorBadge />
         </div>
         <div className={styles.terms}>

@@ -68,7 +68,7 @@ test("airports are found by code, name or word", () => {
 test("every language has every calculator text", () => {
   const read = (l) => JSON.parse(readFileSync(new URL(`../messages/${l}.json`, import.meta.url)));
   const keys = Object.keys(read("fr").TripCalculator);
-  for (const l of ["en", "en-in", "it", "es", "pt", "de", "nl", "ru", "zh", "ko", "ja", "tr"]) {
+  for (const l of ["en", "en-in", "it", "es", "pt", "de", "nl", "ru", "zh", "ko", "ja", "tr", "ar"]) {
     const m = read(l);
     assert.deepEqual(Object.keys(m.TripCalculator), keys, l);
     assert.ok(m.ContactPage.prefill_trip && m.ContactPage.prefill_trip_message, l);

@@ -222,7 +222,7 @@ Pour chaque langue ajoutée, les CGV de la partie de cette langue sont dans cett
 
 ### Modifier les CGV
 
-Changer le texte dans les 12 `cgv-v3-<langue>.json` (français d’abord), avec la nouvelle `effectiveDate` et le nouveau `versionLabel`, puis `SalesTerms.description`. Refaire les 12 PDF sous un **nouveau nom** (`cgv_pdf.py` gère aussi `fr` et `en`) sans supprimer les anciens, et mettre à jour `cgv-version.json` (version, noms, `sha256sum`). Deuxième changement le même jour : ajouter `"revision": "r1"` dans les JSON et `-r1` à la version et aux noms de fichiers. Le backend a le même `src/legal/cgv-version.json` et les PDF anglais et français : **fusionner les deux dépôts en même temps**, sinon le formulaire de contact refuse les demandes.
+Changer le texte dans les 13 `cgv-v3-<langue>.json` (français d’abord), avec la nouvelle `effectiveDate` et le nouveau `versionLabel`, puis `SalesTerms.description`. Refaire les 13 PDF sous un **nouveau nom** (`cgv_pdf.py` gère aussi `fr` et `en`) sans supprimer les anciens, et mettre à jour `cgv-version.json` (version, noms, `sha256sum`). Deuxième changement le même jour : ajouter `"revision": "r1"` dans les JSON et `-r1` à la version et aux noms de fichiers. Le backend a le même `src/legal/cgv-version.json` et les PDF anglais et français : **fusionner les deux dépôts en même temps**, sinon le formulaire de contact refuse les demandes.
 
 ## Tarifs des tours d’une nouvelle langue (règle de Yann, 20/12/2026)
 
@@ -316,3 +316,17 @@ Cible (Yann, 21/12) : les Turcs aisés (Istanbul, Ankara, Izmir, Bodrum) ET les 
 - **Variables Strapi (tr)** : `nom_ville` / `nom_pays` = nom turc au nominatif (Paris, Monako, Fransa) ; `adjectif_ville` / `adjectif_pays` = le même nom, placé devant un nom (« {cityAdjective} zarafeti ») ; `slogan_ville`, `ambiance_ville`, `evenement_local`, `lieu_emblematique` = groupes nominaux sans suffixe ; `modele_vehicule` reste en anglais. Textes : `scripts/i18n-tr/tr_content.json`, à pousser avec `STRAPI_TOKEN=… python3 scripts/i18n-tr/push_strapi.py` (jeton de Yann, jamais écrit dans un fichier) AVANT la mise en ligne, sinon pages pays / villes / véhicules /tr/ en 404. Contexte local des villes : `scripts/city-local/content/tr.json` (même script que les autres langues).
 - **CGV** : `cgv-v3-tr.json` + `public/legal/no-limit-chauffeur-cgv-v3-2026-12-22-r2-tr.pdf` (la version française prévaut). **Tarifs des tours** : `scripts/tours-rates/strings-tr.json`. **Grille + Alpes** : `scripts/rate-card/strings-tr.json`.
 - **Moteurs** : Google (73 % en Turquie, 97 % en Azerbaïdjan) + Yandex (25 % en Turquie). Après mise en ligne (Arthur) : redéployer, déclarer /tr/ dans Google Search Console et Yandex Webmaster.
+
+## Arabe (/ar/, 27/12/2026) : première langue de droite à gauche
+
+Cible (Yann, 27/12) : clients d’Arabie saoudite, de Dubaï et Abou Dabi, du Qatar, de Bahreïn et du Koweït, dans tous les pays du site. Une seule version, en arabe standard.
+
+- **Préfixe `/ar/`** (code Strapi « ar »), `lang="ar" dir="rtl"`, adresses en lettres latines (`/ar/asaar`, `/ar/matarat/…`, `/ar/jawalat/…`). « العربية » avec un badge neutre « ع » (aucun drapeau). Indicatif +966 par défaut, remplacé par celui des Émirats, du Qatar, du Koweït ou de Bahreïn d’après le fuseau horaire du visiteur.
+- **Chauffeurs** : anglophones d’abord, arabophones à la demande (Yann, 27/12).
+- **Mots** : سائق خاص، سيارة مع سائق، خدمة ليموزين، توصيل المطار ; jamais « تاكسي » pour notre service. Vouvoiement pluriel (أنتم). Chiffres latins, « زيادة 20% ».
+- **CSS (vaut pour tout nouveau composant)** : seulement des propriétés logiques (`margin-inline-start`, `inset-inline-end`, `border-end-end-radius`, `text-align: start`…), jamais `left` / `right`. Les langues de gauche à droite ne changent pas, l’arabe se retourne seul. Exceptions propres à l’arabe : `src/app/styles/arabic.css` (polices, téléphone, calendrier, flèches) ou `:global(html[dir="rtl"])` dans le module. Une flèche « vers l’avant » du menu porte `data-arrow="forward"`.
+- **Texte latin dans une phrase arabe** : prix, téléphones et adresses postales sont entourés des caractères invisibles U+2066 et U+2069, sinon le signe € ou le « + » passe du mauvais côté. `build_ar.py`, `euroFor` / `euroCentsFor` et `scripts/i18n-ar/pdf_arabic.py` le font pour les prix.
+- **Modifier un texte** : `scripts/i18n-ar/parts/<espace>.json`, puis `python3 scripts/i18n-ar/build_ar.py` (écrit `messages/ar.json`), `python3 scripts/i18n-ar/check_parts.py` et `node scripts/i18n-ar/validate.mjs`.
+- **Strapi** : `scripts/i18n-ar/ar_content.json` (33 fiches, `STRAPI_TOKEN=… python3 scripts/i18n-ar/push_strapi.py`) et `scripts/city-local/content/ar.json` (22 villes, `python3 scripts/city-local/push_strapi.py ar`), à pousser AVANT la mise en ligne, sinon les pages pays, villes et véhicules /ar/ sont en 404.
+- **PDF** : mêmes générateurs que les autres langues, avec les réglages communs de `scripts/i18n-ar/pdf_arabic.py`.
+- **À faire relire par un arabophone** : aucun natif n’a encore relu les textes ni les CGV.

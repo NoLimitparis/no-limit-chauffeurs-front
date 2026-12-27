@@ -1,6 +1,6 @@
 // WhatsApp button of the site. Every language opens the usual wa.link short link,
-// except Brazilian Portuguese, German, Dutch, Russian, Chinese, Korean, Indian English, Japanese and Turkish: WhatsApp is the first channel of Brazilian clients
-// (PT SEO report, 20/12/2026), so /pt/, /de/, /nl/, /ru/, /zh/, /ko/, /en-in/, /ja/ and /tr/ pages open a chat with the number of the CGV
+// except Brazilian Portuguese, German, Dutch, Russian, Chinese, Korean, Indian English, Japanese, Turkish and Arabic: WhatsApp is the first channel of Brazilian clients
+// (PT SEO report, 20/12/2026), so /pt/, /de/, /nl/, /ru/, /zh/, /ko/, /en-in/, /ja/, /tr/ and /ar/ pages open a chat with the number of the CGV
 // (+33 6 68 36 54 18) and a message already written in their language.
 const DEFAULT_LINK = "https://wa.link/capvtd";
 const NUMBER = "33668365418";
@@ -14,6 +14,7 @@ const PREFILLED = {
   "en-in": "Namaste! I would like a quote for a private chauffeur in Europe for my family.",
   ja: "こんにちは。ヨーロッパでのハイヤー（運転手付き専用車）の見積もりをお願いします。",
   tr: "Merhaba! Avrupa'da özel şoför hizmeti için fiyat teklifi almak istiyorum.",
+  ar: "السلام عليكم، أرغب في الحصول على عرض سعر لسيارة فاخرة مع سائق خاص في أوروبا.",
 };
 
 export function whatsappHref(locale) {

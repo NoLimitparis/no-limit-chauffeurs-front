@@ -1,0 +1,70 @@
+{
+  "prefill_title": "السعر:",
+  "prefill_trip": "{from} ← {to} · {vehicle} · {km} كم · {price} شامل الضريبة · رسوم الطرق غير مشمولة",
+  "prefill_trip_message": "السلام عليكم، أرغب في حجز رحلة مع سائق من {from} إلى {to} ({km} كم): {vehicle}، بسعر {price} شامل الضريبة. أرجو التواصل معي لتأكيد الحجز. مع خالص التحية،",
+  "prefill_hourly": "سائق بالساعة في {city} · {vehicle} · {hours, plural, two {ساعتان} few {{hours} ساعات} other {{hours} ساعة}} · {price} شامل الضريبة · {km} كم مشمولة",
+  "prefill_message": "السلام عليكم، أرغب في حجز سيارة مع سائق بالساعة في {city}: {vehicle}، لمدة {hours, plural, two {ساعتين} few {{hours} ساعات} other {{hours} ساعة}}، بسعر {price} شامل الضريبة ({km} كم مشمولة). أرجو التواصل معي لتأكيد الحجز. مع خالص التحية،",
+  "prefill_tour": "{kind, select, wine {جولة في الكروم} other {جولة خاصة}} «{tour}» · {vehicle} · من {departure} · {price} شامل الضريبة",
+  "prefill_tour_message": "السلام عليكم، أرغب في حجز {kind, select, wine {الجولة الخاصة في الكروم} other {الجولة الخاصة}} «{tour}» انطلاقًا من {departure}: {vehicle}، بسعر {price} شامل الضريبة. أرجو التواصل معي لتأكيد الحجز. مع خالص التحية،",
+  "prefill_transfer": "توصيل المطار · {route} · {vehicle} · {price} شامل الضريبة",
+  "prefill_transfer_message": "السلام عليكم، أرغب في حجز توصيل {direction, select, to {من {city} إلى مطار {airport}} other {من مطار {airport} إلى {city}}}: {vehicle}، بسعر {price} شامل الضريبة. أرجو التواصل معي لتأكيد الحجز. مع خالص التحية،",
+  "prefill_airport": "مطار {airport}",
+  "metadata": {
+    "title": "احجزوا سائقًا خاصًا في باريس وأوروبا | No Limit Chauffeur",
+    "description": "اطلبوا عرض سعر خاصًا بكم لسائق خاص أو توصيل من المطار أو سيارة مع سائق بالساعة في باريس والريفييرا الفرنسية وجبال الألب وأوروبا."
+  },
+  "title": "تواصلوا معنا",
+  "label_firstname": "الاسم الكامل*",
+  "label_phone": "رقم الهاتف*",
+  "label_email": "البريد الإلكتروني*",
+  "label_departure_date": "تاريخ الانطلاق*",
+  "label_pickup_time": "وقت الانطلاق*",
+  "label_pickup_location": "مكان الانطلاق*",
+  "label_destination": "الوجهة",
+  "label_destination_required": "الوجهة*",
+  "label_train_flight_number": "رقم الرحلة الجوية أو القطار",
+  "label_train_flight_number_required": "رقم الرحلة الجوية أو القطار*",
+  "label_passengers": "عدد الركاب*",
+  "label_luggage": "عدد الحقائب",
+  "label_service_type": "نوع الخدمة*",
+  "service_placeholder": "اختاروا الخدمة",
+  "service_options": {
+    "airport_transfer": "توصيل من المطار أو محطة القطار",
+    "hourly_chauffeur": "سيارة مع سائق بالساعة",
+    "private_chauffeur": "سائق خاص",
+    "wedding_chauffeur": "سيارة زفاف مع سائق"
+  },
+  "label_vehicle_type": "فئة السيارة*",
+  "vehicle_placeholder": "اختاروا السيارة",
+  "vehicle_unavailable": "السيارات غير متاحة مؤقتًا. يُرجى إعادة تحميل الصفحة والمحاولة مجددًا.",
+  "label_additional_details": "تفاصيل إضافية",
+  "WhatsApp": "أو عبر واتساب",
+  "button_wa": "راسلونا عبر واتساب",
+  "button_send": "إرسال",
+  "button_loading": "جارٍ التحميل…",
+  "alt_icon_dropdown_phone": "أيقونة سهم يشير إلى الأسفل لفتح القائمة",
+  "phone_select_country": "رمز الدولة: {country} {dial}. تغيير الدولة",
+  "phone_search": "ابحثوا عن دولة أو رمز",
+  "phone_no_result": "لم يتم العثور على دولة",
+  "phone_invalid": "يُرجى التحقق من رقم الهاتف.",
+  "cgv": {
+    "accept": "قرأت الشروط العامة للبيع وأوافق عليها.",
+    "view": "قراءة شروط البيع",
+    "download": "تحميل ملف PDF (بالعربية)",
+    "download_original": "تحميل ملف PDF (بالإنجليزية)"
+  },
+  "Errors": {
+    "required_date": "التاريخ مطلوب",
+    "required_time": "يُرجى إدخال وقت الانطلاق.",
+    "required_transfer": "للتوصيل من المطار أو محطة القطار، يُرجى إدخال رقم الرحلة الجوية أو القطار والوجهة.",
+    "required_cgv": "يجب الموافقة على شروط البيع قبل الإرسال.",
+    "required_service": "يُرجى اختيار الخدمة.",
+    "required_vehicle": "يُرجى اختيار سيارة من أسطولنا.",
+    "submit_failed": "تعذر إرسال طلبكم. يُرجى التحقق من المعلومات والمحاولة مجددًا. وإذا تغيرت الشروط، فأعيدوا تحميل الصفحة ووافقوا على النسخة الحالية."
+  },
+  "PopUp": {
+    "text": "شكرًا لطلبكم. تم إرسال رسالتكم.",
+    "alt": "أيقونة ظرف بريدي",
+    "cta": "إغلاق"
+  }
+}

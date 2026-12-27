@@ -68,11 +68,11 @@
   height: 50%;
   position: absolute;
   z-index: 100;
-  right: -5px;
+  inset-inline-end: -5px;
   top: calc(50% + 5px);
-  border-right: 1px solid #fff;
+  border-inline-end: 1px solid #fff;
   border-bottom: 1px solid #fff;
-  border-bottom-right-radius: 34px;
+  border-end-end-radius: 34px;
   pointer-events: none;
 }
 
@@ -123,7 +123,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 12px 18px;
-  margin-left: 32px;
+  margin-inline-start: 32px;
 }
 .cgvLinks a { color: #fff; text-underline-offset: 3px; }
 .cgvDownload {
@@ -139,7 +139,7 @@
   cursor: not-allowed;
 }
 @media (max-width: 480px) {
-  .cgvLinks { margin-left: 0; }
+  .cgvLinks { margin-inline-start: 0; }
 }
 
 /* Focus effect on the message box, same as the other fields. */

@@ -88,7 +88,7 @@ export default function TransferCalculator({ airports }) {
                   onClick={() => setDirection(d)}
                 >
                   <span className={styles.vehicleName}>{t(`${d}_airport`)}</span>
-                  <span className={styles.vehicleRate}>{transferRoute(d, airport, city)}</span>
+                  <span className={styles.vehicleRate}>{transferRoute(d, airport, city, locale)}</span>
                 </button>
               ))}
             </div>
@@ -101,7 +101,7 @@ export default function TransferCalculator({ airports }) {
           <span className={styles.summary}>
             {t("summary", {
               vehicle: label(td, "names", vehicle.name),
-              route: transferRoute(direction, airport, city),
+              route: transferRoute(direction, airport, city, locale),
             })}
           </span>
           <ul className={styles.facts}>

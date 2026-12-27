@@ -6,6 +6,7 @@ import base from "./hourly-calculator.module.css";
 import styles from "./trip-calculator.module.css";
 import { montserrat300_400_500 as montserrat, notoSerifDisplay400_700 as noto } from "@/app/fonts";
 import { Link } from "@/i18n/nvavigation";
+import { isRtl } from "@/i18n/routing";
 import { VEHICLES } from "@/app/lib/pricing/rates";
 import { TRIP_KILOMETRE_RATES, tripQuotes, saveTrip } from "@/app/lib/pricing/trip";
 import { label, euroFor, euroCentsFor } from "@/app/lib/i18n/label";
@@ -126,7 +127,7 @@ export default function TripCalculator() {
             <>
               <strong className={`${base.price} ${noto.className}`}>{euro(vehicle.price)}</strong>
               <span className={base.summary}>{t("summary", { vehicle: vehicleName })}</span>
-              <span className={styles.trip}>{from.label} → {to.label}</span>
+              <span className={styles.trip}>{from.label} {isRtl(locale) ? "←" : "→"} {to.label}</span>
               <ul className={base.facts}>
                 <li>{t("distance", { km: quote.km })}</li>
                 {vehicle.isMinimum && <li>{t("minimum")}</li>}
