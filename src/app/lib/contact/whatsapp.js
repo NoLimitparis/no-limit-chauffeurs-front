@@ -22,8 +22,8 @@ export function whatsappHref(locale) {
   return text ? `https://wa.me/${NUMBER}?text=${encodeURIComponent(text)}` : DEFAULT_LINK;
 }
 
-// Telegram button (Russian version): the site's Telegram account, given by Yann on 20/12/2026.
-const TELEGRAM_LINK = "https://t.me/No_Limit_chauffeur_11";
+// Telegram button (Russian version): the site's Telegram account @NoLimitchauffeur, on the client number +33 7 83 96 82 35 (Yann, 28/12/2026).
+const TELEGRAM_LINK = "https://t.me/NoLimitchauffeur";
 const TELEGRAM_LOCALES = ["ru"];
 
 // WeChat (Chinese version): account "No Limit Chauffeur" created by Yann on 21/12/2026, on the client phone number.
