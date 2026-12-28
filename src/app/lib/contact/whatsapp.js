@@ -1,9 +1,9 @@
-// WhatsApp button of the site. Every language opens the usual wa.link short link,
+// WhatsApp button of the site: client number +33 7 83 96 82 35 (WhatsApp Business, since 28/12/2026). Most languages open a plain chat,
 // except Brazilian Portuguese, German, Dutch, Russian, Chinese, Korean, Indian English, Japanese, Turkish and Arabic: WhatsApp is the first channel of Brazilian clients
 // (PT SEO report, 20/12/2026), so /pt/, /de/, /nl/, /ru/, /zh/, /ko/, /en-in/, /ja/, /tr/ and /ar/ pages open a chat with the number of the CGV
-// (+33 6 68 36 54 18) and a message already written in their language.
-const DEFAULT_LINK = "https://wa.link/capvtd";
-const NUMBER = "33668365418";
+// (+33 7 83 96 82 35) and a message already written in their language.
+const NUMBER = "33783968235";
+const DEFAULT_LINK = `https://wa.me/${NUMBER}`;
 const PREFILLED = {
   pt: "Olá! Gostaria de um orçamento para um motorista particular na Europa.",
   de: "Hallo! Ich hätte gern ein Angebot für einen Privatchauffeur in Europa.",
