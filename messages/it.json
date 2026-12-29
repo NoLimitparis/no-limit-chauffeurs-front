@@ -65,8 +65,7 @@
         "roland_garros": "Roland Garros",
         "air_show": "Salone di Le Bourget",
         "arc": "Prix de l’Arc de Triomphe",
-        "france_title": "I grandi eventi in Francia",
-        "france_paragraph": "Dal Roland Garros al Salone di Le Bourget e al weekend dell’Arc, l’autista vi accompagna al punto di discesa autorizzato più vicino e attende il vostro ritorno."
+        "overview": "Tutti gli eventi"
       }
     },
     "Hero": {
@@ -3854,6 +3853,79 @@
       "Book": {
         "title": "Come prenotare l’autista per il Prix de l’Arc de Triomphe",
         "paragraph": "Ogni viaggio comincia con una conversazione. Indicateci le date, l’hotel, il numero di ospiti e le vostre aree: il nostro team vi risponderà rapidamente con una <strong>proposta personalizzata</strong>, con veicolo, autista e prezzo adatti al vostro weekend.\n\nPer una risposta immediata, scriveteci su WhatsApp: prezzi chiari, scelta dei veicoli e un programma flessibile, pensato per voi.",
+        "cta": "Richiedete il vostro preventivo personalizzato"
+      }
+    },
+    "FranceHighlights": {
+      "events": {
+        "title": "I grandi eventi in Francia",
+        "paragraph": "Dal Roland Garros al Salone di Le Bourget e al weekend dell’Arc, l’autista vi accompagna al punto di discesa autorizzato più vicino e attende il vostro ritorno.",
+        "all": "Tutti gli eventi in Francia"
+      },
+      "tours": {
+        "title": "I tour privati in Francia",
+        "paragraph": "Spiagge dello Sbarco, cantine della Champagne, castelli della Loira: l’autista vi accompagna per la giornata, al vostro ritmo.",
+        "all": "Tutti i tour privati"
+      }
+    },
+    "EventsFrance": {
+      "metadata": {
+        "title": "Eventi in Francia con autista privato | No Limit",
+        "description": "Autista privato per i grandi eventi in Francia: Roland Garros, Salone di Le Bourget e Prix de l’Arc de Triomphe. Transfer, attesa e rientro.",
+        "breadcrumb": "Eventi in Francia"
+      },
+      "Hero": {
+        "title": "I vostri eventi in Francia con autista privato",
+        "paragraph": "Strade chiuse, controlli, uscite a tarda ora: un grande evento in auto è raramente semplice. L’autista vi porta dall’hotel o dall’aeroporto al punto di discesa autorizzato più vicino, aspetta e <strong>vi riaccompagna quando lo desiderate</strong>.",
+        "before_cta": "Condividete il vostro programma e lasciateci organizzare",
+        "cta": "il vostro autista privato"
+      },
+      "Events": {
+        "title": "I grandi eventi a cui vi accompagniamo",
+        "paragraph": "Ogni evento ha le sue regole di accesso. Scegliete il vostro per sapere <strong>dove può lasciarvi l’autista</strong> e come si svolge il rientro.",
+        "cards": {
+          "roland_garros": {
+            "paragraph": "Il torneo di Porte d’Auteuil, da metà maggio a inizio giugno, con sessioni diurne e serali."
+          },
+          "air_show": {
+            "paragraph": "Il salone aerospaziale, a giugno degli anni dispari, per espositori, delegazioni e visitatori."
+          },
+          "arc": {
+            "paragraph": "La grande corsa al galoppo di ParisLongchamp, il primo weekend di ottobre."
+          }
+        }
+      },
+      "Planning": {
+        "title": "Quando conviene prenotare?",
+        "paragraph": "Durante i grandi eventi, auto e hotel sono molto richiesti. Inviateci le date <strong>appena avete i biglietti o gli accrediti</strong>, anche se gli orari non sono definitivi.\n\nIl vostro evento non è nell’elenco? Indicateci il luogo e la data: vi risponderemo con una proposta."
+      },
+      "Cities": {
+        "title": "Il soggiorno in Francia intorno all’evento",
+        "paragraph": "L’autista può restare con voi prima e dopo l’evento, a <paris>Parigi</paris>, <bordeaux>Bordeaux</bordeaux>, <cannes>Cannes</cannes>, <monaco>Monaco</monaco> e <saintTropez>Saint-Tropez</saintTropez>, o sulle Alpi a <courchevel>Courchevel</courchevel> e <megeve>Megève</megeve>.\n\n<strong>Un’unica proposta copre tutto il soggiorno</strong>: transfer aeroporto, giornate dell’evento, cene ed escursioni."
+      },
+      "Tours": {
+        "title": "Aggiungete un tour privato",
+        "paragraph": "Una giornata libera tra due sessioni? L’autista vi porta alle spiagge dello Sbarco, nelle cantine della Champagne o ai castelli della Loira. Scoprite tutti i nostri <tours>tour privati in Francia</tours>."
+      },
+      "Includes": {
+        "title": "Cosa comprende il vostro\nservizio di autista privato",
+        "paragraph": "Il vostro autista dedicato viene a prendervi in hotel, in residenza, in aeroporto o in stazione e resta con voi tutto il giorno. Tra l’hotel, l’evento e la cena, ogni tragitto si svolge con <strong>comfort, discrezione e precisione</strong>.\n\nL’itinerario lo decidete voi. L’autista si adatta ai vostri cambi di programma e veglia in ogni momento sul vostro <strong>comfort e sulla vostra tranquillità</strong>."
+      },
+      "Travel": {
+        "title": "Viaggiate senza limiti\ncon No Limit Chauffeur",
+        "paragraph": "Da No Limit Chauffeur, <strong>la giornata dell’autista si costruisce intorno al vostro evento</strong>. I nostri autisti sono molto più che conducenti: sono <strong>professionisti che puntano all’eccellenza</strong>, parlano inglese e sono attenti a ogni vostra richiesta.\n\nLe aziende che accolgono più ospiti possono affidarsi a un <eventOrganizers>autista privato per organizzatori di eventi</eventOrganizers>."
+      },
+      "Safety": {
+        "title": "La vostra sicurezza, affidata a\nun autista formato alla protezione",
+        "paragraph": "I nostri autisti hanno seguito una formazione specifica nella <strong>guida per la protezione di personalità</strong> e padroneggiano tecniche di guida difensiva e preventiva. Formati a gestire lo stress e ad adattarsi agli imprevisti, uniscono l’attenzione alla sicurezza alla calma precisione di un autista professionista.\n\nQuesta formazione vi assicura una guida fluida, discreta e rassicurante: viaggiate tranquilli in tutta la Francia."
+      },
+      "Why": {
+        "title": "Perché scegliere No Limit Chauffeur per un evento in Francia?",
+        "paragraph": "Dietro ogni giornata di evento con <home>No Limit Chauffeur</home> c’è un team che ascolta, anticipa e si adatta. Noi <strong>curiamo ogni dettaglio</strong>, fino al luogo di ritrovo per il rientro.\n\nI nostri autisti incarnano <strong>cortesia, discrezione e professionalità</strong>: voi viaggiate comodi, alla strada pensano loro."
+      },
+      "Book": {
+        "title": "Come prenotare l’autista per un evento",
+        "paragraph": "Ogni viaggio comincia con una conversazione. Indicateci l’evento, le date, l’hotel e il numero di ospiti: il nostro team vi risponderà rapidamente con una <strong>proposta personalizzata</strong>, con veicolo, autista e prezzo adatti alla vostra giornata.\n\nPer una risposta immediata, scriveteci su WhatsApp: prezzi chiari, scelta dei veicoli e un programma flessibile, pensato per voi.",
         "cta": "Richiedete il vostro preventivo personalizzato"
       }
     }

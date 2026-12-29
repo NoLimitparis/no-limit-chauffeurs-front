@@ -65,8 +65,7 @@
         "roland_garros": "Roland Garros",
         "air_show": "Salón de Le Bourget",
         "arc": "Prix de l’Arc de Triomphe",
-        "france_title": "Grandes eventos en Francia",
-        "france_paragraph": "De Roland Garros al Salón de Le Bourget y al fin de semana del Arco, su chófer le lleva al punto de bajada autorizado más cercano y espera su regreso."
+        "overview": "Todos los eventos"
       }
     },
     "Hero": {
@@ -3855,6 +3854,79 @@
       "Book": {
         "title": "Cómo reservar su chófer para el Prix de l’Arc de Triomphe",
         "paragraph": "Cada viaje empieza con una conversación. Indíquenos sus fechas, su hotel, el número de invitados y sus zonas: nuestro equipo le responderá rápidamente con una <strong>propuesta personalizada</strong>, con el vehículo, el chófer y el precio adaptados a su fin de semana.\n\nPara una respuesta inmediata, escríbanos por WhatsApp: precios claros, elección de vehículos y un plan flexible, pensado para usted.",
+        "cta": "Solicite su presupuesto personalizado"
+      }
+    },
+    "FranceHighlights": {
+      "events": {
+        "title": "Grandes eventos en Francia",
+        "paragraph": "De Roland Garros al Salón de Le Bourget y al fin de semana del Arco, su chófer le lleva al punto de bajada autorizado más cercano y espera su regreso.",
+        "all": "Todos los eventos en Francia"
+      },
+      "tours": {
+        "title": "Tours privados en Francia",
+        "paragraph": "Playas del Desembarco, bodegas de Champaña, castillos del Loira: su chófer le lleva a pasar el día, a su ritmo.",
+        "all": "Todos los tours privados"
+      }
+    },
+    "EventsFrance": {
+      "metadata": {
+        "title": "Eventos en Francia con chófer privado | No Limit",
+        "description": "Chófer privado para los grandes eventos en Francia: Roland Garros, Salón de Le Bourget y Prix de l’Arc de Triomphe. Traslados, espera y regreso.",
+        "breadcrumb": "Eventos en Francia"
+      },
+      "Hero": {
+        "title": "Sus eventos en Francia con chófer privado",
+        "paragraph": "Calles cortadas, controles, salidas a altas horas: un gran evento rara vez es sencillo en coche. Su chófer le lleva del hotel o del aeropuerto al punto de bajada autorizado más cercano, espera y <strong>le trae de vuelta cuando usted quiera</strong>.",
+        "before_cta": "Comparta sus planes de viaje y déjenos organizar",
+        "cta": "su chófer privado"
+      },
+      "Events": {
+        "title": "Los grandes eventos a los que le llevamos",
+        "paragraph": "Cada evento tiene sus propias normas de acceso. Elija el suyo para saber <strong>dónde puede dejarle su chófer</strong> y cómo se organiza el regreso.",
+        "cards": {
+          "roland_garros": {
+            "paragraph": "El torneo de Porte d’Auteuil, de mediados de mayo a principios de junio, en sesiones de día y de noche."
+          },
+          "air_show": {
+            "paragraph": "El salón aeronáutico, en junio de los años impares, para expositores, delegaciones y visitantes."
+          },
+          "arc": {
+            "paragraph": "La gran carrera de galope en ParisLongchamp, el primer fin de semana de octubre."
+          }
+        }
+      },
+      "Planning": {
+        "title": "¿Cuándo conviene reservar?",
+        "paragraph": "Durante los grandes eventos, los coches y los hoteles están muy solicitados. Envíenos sus fechas <strong>en cuanto tenga sus entradas o acreditaciones</strong>, aunque sus horarios no sean definitivos.\n\n¿Su evento no está en la lista? Indíquenos el lugar y la fecha, y le responderemos con una propuesta."
+      },
+      "Cities": {
+        "title": "Su estancia en Francia en torno al evento",
+        "paragraph": "Su chófer puede quedarse con usted antes y después del evento, en <paris>París</paris>, <bordeaux>Burdeos</bordeaux>, <cannes>Cannes</cannes>, <monaco>Mónaco</monaco> y <saintTropez>Saint-Tropez</saintTropez>, o en los Alpes, en <courchevel>Courchevel</courchevel> y <megeve>Megève</megeve>.\n\n<strong>Una sola propuesta cubre toda su estancia</strong>: traslados al aeropuerto, días de evento, cenas y excursiones."
+      },
+      "Tours": {
+        "title": "Añada un tour privado",
+        "paragraph": "¿Un día libre entre dos sesiones? Su chófer le lleva a las playas del Desembarco, a las bodegas de Champaña o a los castillos del Loira. Descubra todos nuestros <tours>tours privados en Francia</tours>."
+      },
+      "Includes": {
+        "title": "Qué incluye su\nservicio de chófer privado",
+        "paragraph": "Su chófer le recoge en el hotel, la residencia, el aeropuerto o la estación y se queda con usted todo el día. Entre el hotel, el evento y la cena, cada trayecto se realiza con <strong>comodidad, discreción y precisión</strong>.\n\nUsted marca el itinerario. Su chófer se adapta a los cambios de planes y cuida en todo momento de su <strong>comodidad y su tranquilidad</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sin límites\ncon No Limit Chauffeur",
+        "paragraph": "En No Limit Chauffeur, <strong>la jornada de su chófer se organiza en torno a su evento</strong>. Nuestros chóferes son mucho más que conductores: son <strong>profesionales entregados a la excelencia</strong>, hablan inglés y atienden cada una de sus peticiones.\n\nLas empresas que reciben a varios invitados pueden contar con un <eventOrganizers>chófer privado para organizadores de eventos</eventOrganizers>."
+      },
+      "Safety": {
+        "title": "Su seguridad, en manos de\nun chófer formado en protección",
+        "paragraph": "Nuestros chóferes han completado una formación específica en <strong>conducción de protección de personalidades</strong> y dominan las técnicas de conducción defensiva y preventiva. Formados para gestionar el estrés y adaptarse a los imprevistos, unen el sentido de la seguridad a la precisión serena de un chófer profesional.\n\nEsta formación le garantiza una conducción suave, discreta y segura: viaja con confianza por toda Francia."
+      },
+      "Why": {
+        "title": "¿Por qué elegir No Limit Chauffeur para un evento en Francia?",
+        "paragraph": "Detrás de cada día de evento con <home>No Limit Chauffeur</home> hay un equipo que escucha, se anticipa y se adapta. Nosotros <strong>cuidamos cada detalle</strong>, hasta el punto de encuentro del regreso.\n\nNuestros chóferes encarnan <strong>la cortesía, la discreción y la profesionalidad</strong>: usted viaja cómodo mientras ellos se ocupan de la carretera."
+      },
+      "Book": {
+        "title": "Cómo reservar su chófer para un evento",
+        "paragraph": "Cada viaje empieza con una conversación. Indíquenos el evento, sus fechas, su hotel y el número de invitados: nuestro equipo le responderá rápidamente con una <strong>propuesta personalizada</strong>, con el vehículo, el chófer y el precio adaptados a su día.\n\nPara una respuesta inmediata, escríbanos por WhatsApp: precios claros, elección de vehículos y un plan flexible, pensado para usted.",
         "cta": "Solicite su presupuesto personalizado"
       }
     }
