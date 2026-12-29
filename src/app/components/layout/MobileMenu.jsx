@@ -8,6 +8,7 @@ import { Link } from "@/i18n/nvavigation";
 import { montserrat400 as montserrat } from "@/app/fonts";
 import { privateTours } from "@/app/lib/tours/navigation";
 import { getServicesNavigation } from "@/app/lib/airports/navigation";
+import { getEventsNavigation, getProfessionalsNavigation } from "@/app/lib/landing/navigation";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { Suspense } from "react";
 
@@ -101,7 +102,7 @@ export default function MobileMenu({ countries = [] }) {
 
   const close = () => setOpen(false);
 
-  const services = getServicesNavigation(t, airportT);
+  const services = getServicesNavigation(t, airportT, locale);
 
   const destinations = countries.map((country) => ({
     href: `/${country.slug}`,
@@ -110,12 +111,8 @@ export default function MobileMenu({ countries = [] }) {
 
   const tours = privateTours.map(({ href, labelKey }) => ({ href, label: t(labelKey) }));
 
-  const professionals = [
-    { href: "/professionals/wedding-planners", label: t("Dropdown_professionals.item1") },
-    { href: "/professionals/event-organizers", label: t("Dropdown_professionals.item2") },
-    { href: "/professionals/travel-agencies", label: t("Dropdown_professionals.item3") },
-    { href: "/professionals/conciergeries", label: t("Dropdown_professionals.item4") },
-  ];
+  const events = getEventsNavigation(t, locale);
+  const professionals = getProfessionalsNavigation(t, locale);
 
   return (
     <div
@@ -150,6 +147,16 @@ export default function MobileMenu({ countries = [] }) {
           setOpenId={setOpenId}
           onNavigate={close}
         />
+        {events.length > 0 && (
+          <Dropdown
+            id="events"
+            label={t("menu_item5")}
+            items={events}
+            openId={openId}
+            setOpenId={setOpenId}
+            onNavigate={close}
+          />
+        )}
         <Dropdown
           id="professionals"
           label={t("menu_item2")}
