@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" width="1920" height="856" viewBox="0 0 1920 856" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Vague">
+<use xlink:href="#stroke0_0_473" fill="url(#paint0_linear_0_473)"/>
+<use xlink:href="#stroke0_0_473" fill="url(#paint1_radial_0_473)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_473" x1="960" y1="551.5" x2="960" y2="856" gradientUnits="userSpaceOnUse">
+<stop/>
+<stop offset="1" stop-color="#666666"/>
+</linearGradient>
+<radialGradient id="paint1_radial_0_473" cx="0" cy="0" r="1" gradientTransform="matrix(206 344 -465.08 305.262 545.5 342.5)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#A89474"/>
+<stop offset="1" stop-opacity="0"/>
+</radialGradient>
+<path id="stroke0_0_473" d="M0.0168455 0H1920L1919.98 623.584C1330.29 852.105 791.58 911.283 454.759 804.762C117.938 698.24 0 725.554 0 725.554L0.0168455 0Z"/>
+</defs>
+</svg>

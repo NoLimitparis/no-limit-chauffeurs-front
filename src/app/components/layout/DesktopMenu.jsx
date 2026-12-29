@@ -1,9 +1,7 @@
 "use client";
 
 import { useId, useState } from "react";
-import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/nvavigation";
-import { getServicesNavigation } from "@/app/lib/airports/navigation";
 import styles from "@/app/styles/navbar/navbar.module.css";
 
 function Chevron() {
@@ -78,9 +76,8 @@ function MenuItems({ items, depth, path, setPath, close }) {
   ));
 }
 
-export default function DesktopServicesMenu() {
-  const t = useTranslations("Home.Navbar");
-  const airportT = useTranslations("Airports");
+// A top-level entry whose panel can hold links and nested groups (services, events).
+export default function DesktopMenu({ label, items }) {
   const panelId = useId();
   // null closes the menu; an array identifies the currently expanded branches.
   const [path, setPath] = useState(null);
@@ -115,14 +112,14 @@ export default function DesktopServicesMenu() {
           current !== null && (event.detail === 0 || event.nativeEvent.pointerType === "touch") ? null : current ?? []
         )}
       >
-        {t("menu_item1")}
+        {label}
       </button>
       <div
         id={panelId}
         className={`${styles.dropdownServices} ${styles.servicesPanel}`}
         hidden={!isOpen}
       >
-        <MenuItems items={getServicesNavigation(t, airportT)} depth={0} path={path} setPath={setPath} close={close} />
+        <MenuItems items={items} depth={0} path={path} setPath={setPath} close={close} />
       </div>
     </li>
   );

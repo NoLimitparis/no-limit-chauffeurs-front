@@ -11,6 +11,7 @@ import Why from "@/app/components/why/Why";
 import Fleet from "@/app/components/fleet/Fleet";
 import Arguments from "@/app/components/arguments/Arguments";
 import Contact from "@/app/components/contact/Contact";
+import FranceEvents from "@/app/components/landing-pages/FranceEvents";
 import CityCountryCards from "@/app/components/safety/CityCountryCards";
 import { strapiLocale } from "@/app/lib/i18n/strapi-locale";
 
@@ -64,6 +65,7 @@ export default async function CountryPage({ params }) {
         <AboutUs variant={"country"} finalData={finalData} />
         <Safety variant={"country"} finalData={finalData} />
         <CityCountryCards params={params} />
+        {country === "france" && <FranceEvents />}
         <Why variant={"country"} finalData={finalData} />
         <Fleet />
         <Arguments variant={"country"} finalData={finalData} />

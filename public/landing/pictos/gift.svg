@@ -1,0 +1,17 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M67.5 28.5L58 46V32M59 46L72.5 38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M66 17C64 11 72 8.99997 73 15C78 12 82 19 76 22C80 27 73 32 70 27C66 31 60 26 64 22C59 20 61 14 66 17Z" stroke-width="2" stroke-linejoin="round" stroke="white"/>
+<path d="M70 23C71.1046 23 72 22.1046 72 21C72 19.8954 71.1046 19 70 19C68.8954 19 68 19.8954 68 21C68 22.1046 68.8954 23 70 23Z" fill="white"/>
+<path d="M77 30.9999C76 25.9999 82 24.9999 83 29.9999C88 28.9999 89 34.9999 84 35.9999C86 40.9999 80 42.9999 78 38.9999C74 41.9999 70 36.9999 74 33.9999C70 30.9999 74 27.9999 77 30.9999Z" stroke-width="2" stroke-linejoin="round" stroke="white"/>
+<path d="M79.5 36C80.3284 36 81 35.3284 81 34.5C81 33.6716 80.3284 33 79.5 33C78.6716 33 78 33.6716 78 34.5C78 35.3284 78.6716 36 79.5 36Z" fill="white"/>
+<path d="M58 33C52 32 50 27 53 23L57 26L60 22C65 27 64 31 58 33Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M43 44.8822C37 42.8822 25 40.8822 25 33.8822C25 26.8822 34 27.8822 38 33.8822L44 43.5M45 43.5C46.1039 39.6362 48.8172 35.4594 50.9716 33.3821M47 44.8822C49.7845 44.1861 52.6901 42.8842 55 41.314" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M42.5556 43H46.4444L47 46H42L42.5556 43Z" fill="white"/>
+<path d="M21 55V80C21 81.7 22.3 83 24 83H68C69.7 83 71 81.7 71 80V55" stroke-width="2" stroke-linejoin="round" stroke="white"/>
+<path d="M71 66.0718V65C71.0145 65.3632 71.0143 65.7204 71 66.0718Z" fill="white"/>
+<path d="M21 55V80C21 81.7 22.3 83 24 83H50M71 63.4573V55M71 66.0718V65C71.0145 65.3632 71.0143 65.7204 71 66.0718Z" stroke-width="2" stroke-linejoin="round" stroke="white"/>
+<path d="M71 60C70.5227 71.7431 54.3693 83 50 83H68C69.7 83 71 81.7 71 80V60Z" fill="white"/>
+<path d="M16 68.5V81.5C16 85.1833 18.8589 88 22.5975 88H46.5588" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M20 46H72C73.1046 46 74 46.8954 74 48V53C74 54.1046 73.1046 55 72 55H20C18.8954 55 18 54.1046 18 53V48C18 46.8954 18.8954 46 20 46Z" stroke-width="2" stroke="white"/>
+<path d="M40 46V83M49 46V83" stroke-width="2" stroke="white"/>
+</svg>

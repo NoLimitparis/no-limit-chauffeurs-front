@@ -8,7 +8,9 @@ import { useLocale, useTranslations } from "next-intl";
 import { useMenu } from "@/app/contexts/MobileMenuContext";
 import { useState } from "react";
 import { privateTours } from "@/app/lib/tours/navigation";
-import DesktopServicesMenu from "./DesktopServicesMenu";
+import { getServicesNavigation } from "@/app/lib/airports/navigation";
+import { getEventsNavigation, getProfessionalsNavigation } from "@/app/lib/landing/navigation";
+import DesktopMenu from "./DesktopMenu";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { Suspense } from "react";
 import { hasWeChat, telegramHref, whatsappHref } from "@/app/lib/contact/whatsapp";
@@ -16,7 +18,9 @@ import WeChatButton from "./WeChatButton";
 
 export default function Navbar({ countries = [] }) {
   const t = useTranslations("Home.Navbar");
+  const airportT = useTranslations("Airports");
   const locale = useLocale();
+  const events = getEventsNavigation(t, locale);
   const { open, setOpen } = useMenu();
   const [toursOpen, setToursOpen] = useState(false);
 
@@ -32,7 +36,7 @@ export default function Navbar({ countries = [] }) {
           />
         </Link>
         <ul className={montserrat.className}>
-          <DesktopServicesMenu />
+          <DesktopMenu label={t("menu_item1")} items={getServicesNavigation(t, airportT, locale)} />
           <li className={styles.destinationsMenu}>
             {t("menu_item4")}
             <div className={styles.dropdownDestinations}>
@@ -80,29 +84,15 @@ export default function Navbar({ countries = [] }) {
               ))}
             </div>
           </li>
+          {events.length > 0 && <DesktopMenu label={t("menu_item5")} items={events} />}
           <li className={styles.servicesMenu}>
             {t("menu_item2")}
             <div className={styles.dropdownServices}>
-              <p>
-                <Link href={"/professionals/wedding-planners"}>
-                  {t("Dropdown_professionals.item1")}
-                </Link>
-              </p>
-              <p>
-                <Link href={"/professionals/event-organizers"}>
-                  {t("Dropdown_professionals.item2")}
-                </Link>
-              </p>
-              <p>
-                <Link href={"/professionals/travel-agencies"}>
-                  {t("Dropdown_professionals.item3")}
-                </Link>
-              </p>
-              <p>
-                <Link href={"/professionals/conciergeries"}>
-                  {t("Dropdown_professionals.item4")}
-                </Link>
-              </p>
+              {getProfessionalsNavigation(t, locale).map(({ href, label }) => (
+                <p key={href}>
+                  <Link href={href}>{label}</Link>
+                </p>
+              ))}
             </div>
           </li>
         </ul>
