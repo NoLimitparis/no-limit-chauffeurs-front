@@ -63,6 +63,7 @@
       "Dropdown_events": {
         "france": "France",
         "overview": "Tous les événements",
+        "choose": "Choisissez votre événement",
         "roland_garros": "Roland-Garros",
         "air_show": "Salon du Bourget",
         "arc": "Prix de l’Arc de Triomphe",

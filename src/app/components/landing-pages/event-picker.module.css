@@ -1,0 +1,17 @@
+/* Drop-down list of the events, in the hero of the event pages. */
+.picker { position: relative; width: 380px; max-width: 100%; font-size: 16px; line-height: 24px; text-align: start; }
+.picker summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 24px; cursor: pointer; list-style: none;
+  border: 1px solid #fff; border-radius: 30px; background: rgba(0,0,0,.55); font-weight: 600;
+  -webkit-backdrop-filter: blur(15.35px); backdrop-filter: blur(15.35px);
+}
+.picker summary::-webkit-details-marker { display: none; }
+.picker summary::after { content: ""; width: 9px; height: 9px; flex: none; border: solid #fff; border-width: 0 1.5px 1.5px 0; rotate: 45deg; translate: 0 -3px; transition: rotate .2s, translate .2s; }
+.picker[open] summary::after { rotate: 225deg; translate: 0 2px; }
+.picker summary:focus-visible, .picker a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.picker ul {
+  position: absolute; inset: calc(100% + 10px) 0 auto; z-index: 2; margin: 0; padding: 10px; list-style: none; box-sizing: border-box;
+  max-height: 340px; overflow-y: auto; border: 1px solid rgba(255,255,255,.5); border-radius: 24px; background: #0c0b0a;
+}
+.picker a { display: block; padding: 10px 14px; border-radius: 14px; text-decoration: none; }
+.picker a:hover, .picker a[aria-current] { background: rgba(255,255,255,.14); }

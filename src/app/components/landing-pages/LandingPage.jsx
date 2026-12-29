@@ -12,6 +12,8 @@ import {
 import { Link } from "@/i18n/nvavigation";
 import { LANDING_LINKS, LANDING_PAGES, landingIcon, landingPhoto } from "@/app/lib/landing/pages";
 import { landingJsonLd, landingLocale } from "@/app/lib/landing/metadata";
+import { FRANCE_EVENTS, FRANCE_EVENTS_PATH } from "@/app/lib/landing/navigation";
+import EventPicker from "./EventPicker";
 import LinkCards from "./LinkCards";
 import { WAVES, golden, svgMatrix } from "@/app/lib/landing/gradient";
 import styles from "./landing.module.css";
@@ -93,11 +95,19 @@ const Photo = ({ name }) => (
 
 // ---------- Sections ----------
 
-function Hero({ t, text, photo, titleWidth, shift, mobile }) {
+// Every event of FRANCE_EVENTS is listed: a new event page joins the list by itself.
+async function Events({ path }) {
+  const t = await getTranslations("Home.Navbar.Dropdown_events");
+  const items = [{ id: "overview", href: FRANCE_EVENTS_PATH }, ...FRANCE_EVENTS].map(({ id, href }) => ({ href, name: t(id) }));
+  return <EventPicker label={t("choose")} items={items} current={path} />;
+}
+
+function Hero({ t, text, path, photo, titleWidth, shift, mobile }) {
   return (
     <section className={styles.hero} style={{ "--m-title-top": `${mobile.top ?? 320}px` }}>
       <Scene photo={photo} mobile={mobile} shift={shift} priority />
       <h1 className={boldItalic.className} style={{ maxWidth: titleWidth + 40 }}>{t("Hero.title")}</h1>
+      {path.startsWith("/events/") && <Events path={path} />}
       <Line />
       <p className={styles.lead}>{text("Hero.paragraph")}</p>
       <Line />
@@ -298,7 +308,7 @@ const SECTIONS = {
 
 export default async function LandingPage({ name }) {
   await landingLocale();
-  const { color, hero, sections } = LANDING_PAGES[name];
+  const { path, color, hero, sections } = LANDING_PAGES[name];
   const t = await getTranslations(`Landing.${name}`);
   const text = reader(t);
 
@@ -306,7 +316,7 @@ export default async function LandingPage({ name }) {
     <>
       <JsonLd data={await landingJsonLd(name)} />
       <main className={`${styles.page} ${montserrat.className}`} style={{ "--page-color": color }}>
-        <Hero t={t} text={text} {...hero} />
+        <Hero t={t} text={text} path={path} {...hero} />
         {sections.map((section, i) => {
           const { type, key, layers, wave } = section;
           if (type === "fleet") return <Fleet key="fleet" variant="dday" />;
