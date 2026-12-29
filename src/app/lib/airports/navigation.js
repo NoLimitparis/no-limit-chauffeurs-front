@@ -1,3 +1,4 @@
+import { getLandingServices } from "@/app/lib/landing/navigation";
 import { AIRPORTS } from "./catalog";
 
 // Airport pages and their country assignment come from the same catalog as JSON-LD.
@@ -8,7 +9,7 @@ const countries = [
   { id: "united_kingdom", name: "United Kingdom" },
 ];
 
-export function getServicesNavigation(t, airportT) {
+export function getServicesNavigation(t, airportT, locale) {
   const airportCountries = countries.map(({ id, name }) => ({
     id,
     label: t(`Dropdown_airports.${id}`),
@@ -34,5 +35,6 @@ export function getServicesNavigation(t, airportT) {
     { href: "/services/private-chauffeur", label: t("Dropdown_services.item3") },
     { href: "/services/luxury-vtc", label: t("Dropdown_services.item4") },
     { href: "/services/wedding-chauffeur", label: t("Dropdown_services.item5") },
+    ...getLandingServices(t, locale),
   ];
 }

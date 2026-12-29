@@ -14,6 +14,7 @@
       "menu_item2": "For Professionals",
       "menu_item3": "Our private tours",
       "menu_item4": "Our destinations",
+      "menu_item5": "Events",
       "contact_button": "Contact us",
       "contact_button_mobile": "Contact us",
       "mobile_menu_label": "Main menu",
@@ -26,7 +27,10 @@
         "item2": "Hourly chauffeur service",
         "item3": "Private chauffeur",
         "item4": "Limousine service",
-        "item5": "Wedding chauffeur"
+        "item5": "Wedding chauffeur",
+        "holidays": "Chauffeur for holidays",
+        "concierge": "Luxury concierge",
+        "shopping": "Shopping chauffeur"
       },
       "Dropdown_airports": {
         "overview": "All airport transfers",
@@ -35,6 +39,14 @@
         "spain": "Spain",
         "united_kingdom": "United Kingdom"
       },
+      "Dropdown_events": {
+        "france": "France",
+        "roland_garros": "Roland-Garros",
+        "air_show": "Paris Air Show",
+        "arc": "Prix de l’Arc de Triomphe",
+        "france_title": "Major events in France",
+        "france_paragraph": "From the French Open to the Paris Air Show and the Arc weekend, your chauffeur drives you to the closest authorised drop-off and waits for your return."
+      },
       "Dropdown_tours": {
         "france": "Private tours in France"
       },
@@ -42,7 +54,9 @@
         "item1": "Wedding planners",
         "item2": "Event organisers",
         "item3": "Travel agencies",
-        "item4": "Conciergeries"
+        "item4": "Conciergeries",
+        "corporate": "Corporate transportation",
+        "roadshow": "Financial roadshows"
       },
       "wechat": {
         "alt": "WeChat logo",
