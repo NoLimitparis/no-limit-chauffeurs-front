@@ -10,6 +10,7 @@ export const FRANCE_EVENTS = [
   { id: "roland_garros", href: "/events/roland-garros-chauffeur", photo: "rol-hero" },
   { id: "air_show", href: "/events/paris-air-show-chauffeur", photo: "air-hero" },
   { id: "arc", href: "/events/prix-de-l-arc-de-triomphe-chauffeur", photo: "arc-hero" },
+  { id: "art_basel", href: "/events/art-basel-paris-chauffeur", photo: "art-hero" },
 ];
 
 // Page gathering the events of France.
