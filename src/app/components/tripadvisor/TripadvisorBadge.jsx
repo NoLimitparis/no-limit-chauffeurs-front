@@ -1,32 +1,31 @@
 import styles from "@/app/styles/tripadvisor/tripadvisor-badge.module.css";
+import TripadvisorWidget from "@/app/components/tripadvisor/TripadvisorWidget";
 import { montserrat400_600 as montserrat } from "@/app/fonts";
 import { getLocale, getTranslations } from "next-intl/server";
-import { RATING, REVIEW_COUNT, tripadvisorUrl } from "@/app/lib/tripadvisor";
+import { tripadvisorUrl, tripadvisorWidgetHtml } from "@/app/lib/tripadvisor";
 
-// Rating pill linking to the Tripadvisor listing (hero of the home, country
-// and city pages, and footer).
-export default async function TripadvisorBadge() {
+// Official Tripadvisor rating (hero of the home, country and city pages, and
+// footer). The link is what visitors see until the widget is displayed, or if
+// it cannot load.
+export default async function TripadvisorBadge({ align = "center" }) {
   const t = await getTranslations("Tripadvisor");
   const locale = await getLocale();
 
   return (
-    <a
-      className={`${styles.badge} ${montserrat.className}`}
-      href={tripadvisorUrl(locale)}
-      target="_blank"
-      rel="noopener noreferrer"
+    <TripadvisorWidget
+      key={locale}
+      html={tripadvisorWidgetHtml(locale)}
+      title={t("link")}
+      align={align}
     >
-      <span className={styles.stars} aria-hidden="true">
-        ★★★★★
-        <span
-          className={styles.filled}
-          style={{ width: `${(RATING / 5) * 100}%` }}
-        >
-          ★★★★★
-        </span>
-      </span>
-      <strong>{t("rating", { rating: RATING })}</strong>
-      <span className={styles.reviews}>{t("reviews", { count: REVIEW_COUNT })}</span>
-    </a>
+      <a
+        className={`${styles.badge} ${montserrat.className}`}
+        href={tripadvisorUrl(locale)}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        {t("link")}
+      </a>
+    </TripadvisorWidget>
   );
 }

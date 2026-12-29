@@ -40,7 +40,7 @@ export default async function FooterSubMenu() {
             />
           </div>
           <p className={montserrat.className}><bdi dir="ltr">@nolimitlocation</bdi></p>
-          <TripadvisorBadge />
+          <TripadvisorBadge align="start" />
         </div>
         <div className={styles.terms}>
           <h2 className={noto.className}>

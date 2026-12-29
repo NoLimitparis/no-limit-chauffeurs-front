@@ -100,3 +100,12 @@
     padding: 0 30px;
   }
 }
+
+/* As wide as possible on phones, to keep the Tripadvisor rating readable. */
+@media screen and (max-width: 500px) {
+  .title {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px 10px;
+  }
+}

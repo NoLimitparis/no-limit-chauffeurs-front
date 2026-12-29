@@ -864,7 +864,7 @@
       },
       "CookiesPlaced": {
         "title": "6. 設定されるCookie",
-        "paragraph": "Google アナリティクス（GA4）<br></br>目的：訪問者による本サイトの利用状況に関する匿名の統計を収集するため<br></br>種類：統計Cookie<br></br>保存期間：最長2年<br></br><br></br>Metricool<br></br>目的：本サイトへの訪問とソーシャルメディアの成果を測定するため<br></br>種類：統計Cookie"
+        "paragraph": "Google アナリティクス（GA4）<br></br>目的：訪問者による本サイトの利用状況に関する匿名の統計を収集するため<br></br>種類：統計Cookie<br></br>保存期間：最長2年<br></br><br></br>Metricool<br></br>目的：本サイトへの訪問とソーシャルメディアの成果を測定するため<br></br>種類：統計Cookie <br></br> <br></br> Tripadvisor <br></br> 目的：最新の評価と口コミ件数を表示するため <br></br> 種類：隔離されたフレーム内に表示される第三者コンテンツ（Tripadvisorが訪問者のIPアドレスを受信します）"
       },
       "Consent": {
         "title": "7. 同意",
@@ -3232,8 +3232,7 @@
     }
   },
   "Tripadvisor": {
-    "rating": "Tripadvisor 評価 {rating, number, ::.0}/5",
-    "reviews": "{count, plural, other {口コミ#件}}"
+    "link": "Tripadvisorの口コミ"
   },
   "Landing": {
     "ArtBasel": {
