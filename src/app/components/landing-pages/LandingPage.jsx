@@ -12,6 +12,7 @@ import {
 import { Link } from "@/i18n/nvavigation";
 import { LANDING_LINKS, LANDING_PAGES, landingIcon, landingPhoto } from "@/app/lib/landing/pages";
 import { landingJsonLd, landingLocale } from "@/app/lib/landing/metadata";
+import LinkCards from "./LinkCards";
 import { WAVES, golden, svgMatrix } from "@/app/lib/landing/gradient";
 import styles from "./landing.module.css";
 
@@ -203,6 +204,15 @@ function PhotoCards({ text, section: { key, cards, titleWidth } }) {
   );
 }
 
+function Links({ text, section: { key, group, titleWidth } }) {
+  return (
+    <section className={styles.cards} style={{ gap: 70 }}>
+      <Heading text={text} name={key} titleWidth={titleWidth} />
+      <LinkCards group={group} paragraph={(id) => text(`${key}.cards.${id}.paragraph`)} framed />
+    </section>
+  );
+}
+
 function Itinerary({ text, section: { key, cards } }) {
   return (
     <section className={styles.itinerary}>
@@ -282,7 +292,7 @@ function Closing({ t, text }) {
 }
 
 const SECTIONS = {
-  glass: Glass, split: Split, band: Band, cards: Cards, photoCards: PhotoCards,
+  glass: Glass, split: Split, band: Band, cards: Cards, photoCards: PhotoCards, links: Links,
   itinerary: Itinerary, includes: Includes, safety: Safety,
 };
 

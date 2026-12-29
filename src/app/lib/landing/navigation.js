@@ -1,4 +1,5 @@
 import { LANDING_LOCALES } from "./locales";
+import { ddayTours, wineTours } from "@/app/lib/tours/destinations";
 
 // Menu entries of the December 2026 pages, shared by desktop, mobile and the France page.
 // A language without these pages yet keeps its previous menu.
@@ -11,12 +12,29 @@ export const FRANCE_EVENTS = [
   { id: "arc", href: "/events/prix-de-l-arc-de-triomphe-chauffeur", photo: "arc-hero" },
 ];
 
+// Page gathering the events of France.
+export const FRANCE_EVENTS_PATH = "/events/france";
+
+// Private tours shown with the events of France; their names are those of the tours page.
+const tour = (list, group, slug) => {
+  const { href, image } = list.find((item) => item.slug === slug);
+  return { id: slug, href, image, labelKey: `${group}.${slug}.title` };
+};
+export const FRANCE_TOURS = [
+  tour(ddayTours, "DdayCards", "normandy-dday-tours"),
+  tour(wineTours, "WineCards", "champagne"),
+  tour(wineTours, "WineCards", "loire-valley"),
+];
+
 // Events by country: a new country is one more entry with its own items.
 export const getEventsNavigation = (t, locale) => has(locale) ? [
   {
     id: "events-france",
     label: t("Dropdown_events.france"),
-    items: entries(t, "Dropdown_events", FRANCE_EVENTS.map(({ id, href }) => [id, href])),
+    items: entries(t, "Dropdown_events", [
+      ["overview", FRANCE_EVENTS_PATH],
+      ...FRANCE_EVENTS.map(({ id, href }) => [id, href]),
+    ]),
   },
 ] : [];
 

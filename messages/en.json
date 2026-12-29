@@ -46,11 +46,10 @@
 
       "Dropdown_events": {
         "france": "France",
+        "overview": "All events",
         "roland_garros": "Roland-Garros",
         "air_show": "Paris Air Show",
-        "arc": "Prix de l’Arc de Triomphe",
-        "france_title": "Major events in France",
-        "france_paragraph": "From the French Open to the Paris Air Show and the Arc weekend, your chauffeur drives you to the closest authorised drop-off and waits for your return."
+        "arc": "Prix de l’Arc de Triomphe"
       },
       "Dropdown_tours": {
         "france": "Private tours in France"
@@ -3414,6 +3413,79 @@
     "reviews": "{count, plural, one {# review} other {# reviews}}"
   },
   "Landing": {
+    "FranceHighlights": {
+      "events": {
+        "title": "Major events in France",
+        "paragraph": "From the French Open to the Paris Air Show and the Arc weekend, your chauffeur drives you to the closest authorised drop-off and waits for your return.",
+        "all": "All events in France"
+      },
+      "tours": {
+        "title": "Private tours in France",
+        "paragraph": "D-Day beaches, Champagne cellars, châteaux of the Loire: your chauffeur takes you there for the day, at your own pace.",
+        "all": "All private tours"
+      }
+    },
+    "EventsFrance": {
+      "metadata": {
+        "title": "Events in France with a Private Chauffeur | No Limit",
+        "description": "Private chauffeur for the major events in France: Roland-Garros, Paris Air Show and Prix de l’Arc de Triomphe. Transfers, waiting and return included.",
+        "breadcrumb": "Events in France"
+      },
+      "Hero": {
+        "title": "Events in France with a Private Chauffeur",
+        "paragraph": "Road closures, checkpoints, late finishes: a major event is rarely simple by car. Your chauffeur drives you from your hotel or the airport to the closest authorised drop-off, waits, and <strong>brings you back when you are ready</strong>.",
+        "before_cta": "Share your travel plans and let us arrange",
+        "cta": "your private chauffeur"
+      },
+      "Events": {
+        "title": "The major events we drive you to",
+        "paragraph": "Each event has its own access rules. Choose yours to see <strong>where your chauffeur can drop you</strong> and how the return works.",
+        "cards": {
+          "roland_garros": {
+            "paragraph": "The French Open at Porte d’Auteuil, from mid-May to early June, day and night sessions."
+          },
+          "air_show": {
+            "paragraph": "The aerospace show at Le Bourget, in June of odd-numbered years, for exhibitors, delegations and visitors."
+          },
+          "arc": {
+            "paragraph": "The great flat race at ParisLongchamp, on the first weekend of October."
+          }
+        }
+      },
+      "Planning": {
+        "title": "When should you book?",
+        "paragraph": "During major events, cars and hotels are in demand. Send us your dates <strong>as soon as you have your tickets or badges</strong>, even if your times are not final.\n\nYour event is not listed here? Tell us the place and the date, and we reply with a proposal."
+      },
+      "Cities": {
+        "title": "Your stay in France around the event",
+        "paragraph": "Your chauffeur can stay with you before and after the event, in <paris>Paris</paris>, <bordeaux>Bordeaux</bordeaux>, <cannes>Cannes</cannes>, <monaco>Monaco</monaco>, and <saintTropez>Saint-Tropez</saintTropez>, or in the Alps in <courchevel>Courchevel</courchevel> and <megeve>Megève</megeve>.\n\n<strong>One proposal covers your whole stay</strong>: airport transfers, event days, dinners, and days out."
+      },
+      "Tours": {
+        "title": "Add a private tour",
+        "paragraph": "A free day between two sessions? Your chauffeur takes you to the D-Day beaches, the cellars of Champagne, or the châteaux of the Loire. See all our <tours>private tours in France</tours>."
+      },
+      "Includes": {
+        "title": "What your private chauffeur\nservice includes",
+        "paragraph": "Your dedicated chauffeur collects you from your hotel, residence, airport, or station and stays with you throughout the day. Between your hotel, the event, and dinner, every transfer is handled with <strong>comfort, discretion, and precision</strong>.\n\nYou set the itinerary, and your chauffeur adapts as plans change, with your <strong>comfort and peace of mind</strong> ensured at every turn."
+      },
+      "Travel": {
+        "title": "Travel without limits\nwith No Limit Chauffeur",
+        "paragraph": "At No Limit Chauffeur, <strong>your chauffeur’s day is built around your event</strong>. Our chauffeurs are more than drivers: they are <strong>professionals devoted to excellence</strong>, English-speaking and attentive to every request.\n\nCompanies hosting several guests can work with a <eventOrganizers>private chauffeur for event organizers</eventOrganizers>."
+      },
+      "Safety": {
+        "title": "Your safety, handled by\na security-trained chauffeur",
+        "paragraph": "Our chauffeurs have completed specialised training in <strong>executive protection driving</strong>, mastering defensive and anticipatory techniques. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis training makes for a smooth, discreet, and reassuring experience, so you travel with confidence on every road across France."
+      },
+      "Why": {
+        "title": "Why choose No Limit Chauffeur for an event in France?",
+        "paragraph": "Behind every event day with <home>No Limit Chauffeur</home> lies a team that listens, anticipates, and adapts. We <strong>tailor every detail</strong>, down to the meeting point for your return.\n\nOur chauffeurs embody <strong>courtesy, discretion, and professionalism</strong>, ensuring you travel in comfort while they handle the road."
+      },
+      "Book": {
+        "title": "How to book your chauffeur for an event",
+        "paragraph": "Every journey begins with a conversation. Share the event, your dates, your hotel, and the number of guests, and our team will respond promptly with a <strong>personalised proposal</strong>: vehicle, chauffeur, and pricing tailored to your day.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you.",
+        "cta": "Request your personalised quote"
+      }
+    },
     "ChauffeurHireHolidays": {
       "metadata": {
         "title": "Chauffeur Hire Holidays | Private Driver for Your Stay",
