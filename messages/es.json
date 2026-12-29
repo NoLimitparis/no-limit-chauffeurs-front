@@ -22,7 +22,10 @@
         "item2": "Chófer por horas",
         "item3": "Chófer privado",
         "item4": "VTC de lujo",
-        "item5": "Coche de boda con chófer"
+        "item5": "Coche de boda con chófer",
+        "holidays": "Chófer para vacaciones",
+        "concierge": "Conserjería de lujo",
+        "shopping": "Chófer para compras"
       },
       "Dropdown_airports": {
         "overview": "Todos los traslados al aeropuerto",
@@ -38,7 +41,9 @@
         "item1": "Wedding planners",
         "item2": "Organizadores de eventos",
         "item3": "Agencias de viajes",
-        "item4": "Conserjerías"
+        "item4": "Conserjerías",
+        "corporate": "Transporte de empresa",
+        "roadshow": "Roadshows financieros"
       },
       "alt_logo": "Logotipo de No Limit Chauffeur",
       "alt_whatsapp": "Logotipo de WhatsApp",
@@ -53,6 +58,16 @@
         "hint": "Open WeChat, tap “Add contacts” and paste the ID.",
         "close": "Close",
         "alt_qr": "QR code of our WeChat account"
+      },
+      "menu_item5": "Eventos",
+      "Dropdown_events": {
+        "france": "Francia",
+        "roland_garros": "Roland Garros",
+        "air_show": "Salón de Le Bourget",
+        "arc": "Prix de l’Arc de Triomphe",
+        "overview": "Todos los eventos",
+        "art_basel": "Art Basel Paris",
+        "choose": "Elija su evento"
       }
     },
     "Hero": {
@@ -3220,5 +3235,793 @@
   "Tripadvisor": {
     "rating": "{rating, number, ::.0}/5 en Tripadvisor",
     "reviews": "{count, plural, one {# opinión} other {# opiniones}}"
+  },
+  "Landing": {
+    "ChauffeurHireHolidays": {
+      "metadata": {
+        "title": "Chófer privado para sus vacaciones en Europa",
+        "description": "Chófer privado para sus vacaciones en España, Francia y Europa: traslados al aeropuerto, excursiones y noches en coche de lujo. Pida presupuesto.",
+        "breadcrumb": "Chófer privado para vacaciones"
+      },
+      "Hero": {
+        "title": "Chófer privado para sus vacaciones: un coche de lujo durante toda la estancia",
+        "paragraph": "Del aeropuerto a su alojamiento, y para todos los demás trayectos del viaje, un chófer privado queda a su disposición: <strong>sus vacaciones empiezan en la sala de llegadas</strong>.",
+        "before_cta": "Comparta sus planes de viaje y déjenos organizar",
+        "cta": "su chófer privado"
+      },
+      "Meaning": {
+        "title": "Vacaciones con chófer: ¿cómo funcionan?",
+        "paragraph": "Unas vacaciones con chófer son un viaje que organiza usted, con <strong>sus fechas, sus paradas y su ritmo</strong>, y un chófer al volante.\n\nLos vuelos, los hoteles y el itinerario quedan en sus manos; nuestro servicio se ocupa de <strong>la carretera y la espera</strong>."
+      },
+      "Transfers": {
+        "title": "Traslados desde el aeropuerto y la estación, a la ida y a la vuelta",
+        "paragraph": "El traslado al aeropuerto es un servicio puerta a puerta: su chófer le recibe en la sala de llegadas con un cartel a su nombre y le ayuda con el equipaje. Gracias al seguimiento de vuelos, <strong>la hora de recogida se ajusta a su vuelo</strong>, llegue antes o después.\n\nSi llega en tren, el recibimiento es el mismo y, el último día, su chófer le lleva de vuelta al aeropuerto o a la estación. Hacia las estaciones de esquí, calcule algo más de dos horas del aeropuerto de Ginebra a Courchevel y algo más de una hora a Megève. Saint-Tropez está a entre hora y media y dos horas del aeropuerto de Niza, más con el tráfico de verano."
+      },
+      "Duration": {
+        "title": "Un chófer para unas horas, un día o toda la estancia",
+        "paragraph": "El servicio por horas puede ampliarse el mismo día si su chófer sigue disponible, y <strong>el tiempo de espera está incluido</strong>. El día completo conviene a las salidas largas con regreso tarde.\n\nPara varios días o toda la estancia, <strong>una sola propuesta</strong> cubre todas las fechas. No hace falta tener chófer cada día: una semana en Cannes puede combinar los traslados de llegada y salida, un día completo en Mónaco y dos cenas."
+      },
+      "DayTrips": {
+        "title": "Excursiones desde su hotel o su villa",
+        "paragraph": "Su chófer le lleva de París a Chambord, en el Valle del Loira, en unas dos horas, y a las playas del Desembarco en unas tres horas. En regiones vinícolas como Burdeos, Borgoña, Champaña y Provenza, <strong>usted reserva las catas con las bodegas</strong>; las entradas y los guías dependen del lugar o de un guía independiente.\n\nSu chófer también le acompaña por lagos y costas: de Milán a Bellagio, en el lago de Como, en una hora y media aproximadamente, o un día en la costa de Liguria, en torno a Portofino. Pida las rutas panorámicas, como la carretera costera de Niza a Mónaco: <strong>usted elige las paradas</strong> y su chófer le espera."
+      },
+      "Destinations": {
+        "title": "Sus destinos de vacaciones, de uno a otro",
+        "paragraph": "Su chófer le acompaña en Barcelona, Madrid, Marbella e Ibiza; en París y Burdeos; en Cannes, Mónaco y Saint-Tropez, en la Costa Azul; y en Courchevel y Megève, en los Alpes. El mismo servicio funciona en Roma, Florencia, Milán, el lago de Como, Portofino y Cerdeña, y en Ginebra, Zúrich y Gstaad. En Londres lo presta <strong>un socio local</strong>, con sus chóferes y sus vehículos.\n\nPara un circuito entre estos destinos, <strong>usted elige la ruta y reserva los hoteles</strong>; su chófer carga el equipaje y le lleva de una etapa a otra, por ejemplo de París al Valle del Loira y después a Burdeos. Los trayectos también cruzan fronteras, hasta Milán, Barcelona o Ginebra."
+      },
+      "Groups": {
+        "title": "Familias, viajeros mayores y grupos",
+        "cards": {
+          "family": {
+            "paragraph": "Para unas vacaciones en familia, cuente los pasajeros y las maletas antes de elegir el vehículo: una berlina lleva tres pasajeros y dos maletas, y un vehículo de siete plazas, <strong>hasta seis pasajeros con su equipaje</strong>. Hay sillas infantiles bajo petición: indíquenos la edad de los niños."
+          },
+          "convoy": {
+            "paragraph": "Para los viajeros mayores, su chófer para tan cerca de la puerta como permitan las normas locales. Indique las necesidades de accesibilidad en su solicitud: la propuesta precisa lo que podemos ofrecer. Para los grupos, <strong>varios vehículos siguen el mismo horario</strong>, con un solo contacto."
+          }
+        }
+      },
+      "Evenings": {
+        "title": "Restaurantes, tiendas y noches sin conducir",
+        "paragraph": "Usted reserva la mesa; su chófer le deja en el restaurante y la hora de regreso queda fijada en la propuesta. En una cena en Puerto Banús o en la Croisette, <strong>todos en la mesa pueden pedir vino</strong>.\n\nPara una tarde entre las boutiques de París o Cannes basta un <shopping>chófer para compras de lujo</shopping>, que espera cerca y <strong>le ayuda a cargar sus compras</strong>."
+      },
+      "Cost": {
+        "title": "¿Cuánto cuesta un chófer para las vacaciones?",
+        "paragraph": "La distancia, la duración, el lugar, la categoría del vehículo y sus peticiones determinan cada presupuesto, calculado <strong>por vehículo y no por pasajero</strong>.\n\nLo que reserva usted, lo paga directamente. Para fechas de temporada alta o varios vehículos, escríbanos con antelación."
+      },
+      "Includes": {
+        "title": "Qué incluye su\nservicio de chófer privado",
+        "paragraph": "Su chófer le recoge en el hotel, la villa, el aeropuerto o la estación y se queda con usted todo el día. Entre su villa, el casco antiguo y la mesa de la cena, cada trayecto se realiza con <strong>comodidad, discreción y precisión</strong>.\n\nUsted marca el itinerario: una mañana en Omaha Beach, un almuerzo en Bellagio, una tarde en Dalt Vila, en Ibiza, o un traslado a Gstaad. Su chófer se adapta a los cambios de planes y cuida en todo momento de su <strong>comodidad y su tranquilidad</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sin límites\ncon No Limit Chauffeur",
+        "paragraph": "En No Limit Chauffeur, <strong>la jornada de su chófer sigue su ritmo</strong>. Nuestros chóferes son mucho más que conductores: son <strong>profesionales entregados a la excelencia</strong>, hablan inglés y atienden cada una de sus peticiones.\n\nEn París o en los Alpes, sus vacaciones cuentan con nuestro <france>servicio de chófer en Francia</france>, con la <strong>tranquilidad</strong> que merece el viaje."
+      },
+      "Safety": {
+        "title": "Su seguridad, en manos de\nun chófer formado en protección",
+        "paragraph": "Nuestros chóferes han completado una formación específica en <strong>conducción de protección de personalidades</strong> y dominan las técnicas de conducción defensiva y preventiva. Formados para gestionar el estrés y adaptarse a los imprevistos, unen el sentido de la seguridad a la precisión serena de un chófer profesional.\n\nEsta formación le garantiza una conducción suave, discreta y segura: viaja con confianza por todas las carreteras de sus vacaciones."
+      },
+      "Why": {
+        "title": "¿Por qué elegir No Limit Chauffeur para sus vacaciones?",
+        "paragraph": "Detrás de cada viaje con <home>No Limit Chauffeur</home> hay un equipo que escucha, se anticipa y se adapta. La estancia es suya: <strong>cuidamos cada detalle</strong>, hasta la silla infantil ya instalada en el asiento trasero.\n\nNuestros chóferes encarnan <strong>la cortesía, la discreción y la profesionalidad</strong>: usted viaja cómodo mientras ellos se ocupan de la carretera. Nadie del grupo tiene que conducir: puede dedicarse a los suyos."
+      },
+      "Book": {
+        "title": "Cómo reservar su chófer para las vacaciones",
+        "paragraph": "Cada viaje empieza con una conversación. Indíquenos sus fechas, las direcciones de recogida, los números de vuelo o de tren y el número de maletas: nuestro equipo le responderá rápidamente con una <strong>propuesta personalizada</strong>, con el vehículo, el chófer y el precio adaptados a su estancia.\n\nPara una respuesta inmediata, escríbanos por WhatsApp: precios claros, elección de vehículos y un plan flexible, pensado para usted.",
+        "cta": "Solicite su presupuesto personalizado"
+      }
+    },
+    "LuxuryConciergeService": {
+      "metadata": {
+        "title": "Conserjería de lujo en París y Europa, sin suscripción",
+        "description": "Conserjería de lujo con chófer propio: hoteles, restaurantes, jets privados, compras y eventos en París y Europa. Sin cuota de socio.",
+        "breadcrumb": "Conserjería de lujo"
+      },
+      "Hero": {
+        "title": "El servicio de conserjería de lujo de No Limit Chauffeur",
+        "paragraph": "Un solo contacto para toda su estancia, en París o en cualquier lugar de Europa, sin suscripción, y un chófer que también le abre las puertas de la ciudad: así funciona nuestra conserjería. Hoteles, mesas, vuelos y visitas privadas pasan por una única conversación de WhatsApp, porque <strong>su chófer es su conserje</strong>.",
+        "before_cta": "Comparta sus planes de viaje y déjenos organizar",
+        "cta": "su estancia"
+      },
+      "Chauffeur": {
+        "title": "Su chófer, su conserje",
+        "paragraph": "Su chófer está con usted de la mañana a la noche, mientras su conserje se ocupa entre bastidores del resto de sus planes. Un asistente personal a distancia contesta mensajes; aquí tiene personas sobre el terreno, a su lado, durante toda la estancia. <strong>Un solo equipo sigue toda su estancia.</strong>\n\nEl servicio se dirige a grandes patrimonios, directivos, familias y visitantes internacionales de paso por París y Europa. Discreto y personalizado, se adapta a una semana de negocios, a unas vacaciones de varias generaciones o a una estancia larga. <strong>Sus peticiones son confidenciales.</strong>"
+      },
+      "Services": {
+        "title": "Nuestros servicios de conserjería",
+        "paragraph": "Siete tipos de peticiones, del viaje al estilo de vida, cubren la mayoría de las estancias, siempre a cargo de <strong>su conserje y su chófer juntos</strong>.",
+        "cards": {
+          "driver": {
+            "title": "Chófer y logística de viaje",
+            "paragraph": "Su chófer le recibe en el aeropuerto o la estación y se queda con usted por horas o por días, en París o en trayectos largos por Francia y Europa. Una llegada a París-Le Bourget, gestionada como un <airportTransfer>traslado al aeropuerto</airportTransfer>, puede continuar con <strong>un chófer dedicado toda la semana</strong>, con toda la logística en un mismo lugar."
+          },
+          "hotel": {
+            "title": "Hoteles de lujo y villas",
+            "paragraph": "Su conserje organiza estancias en hoteles de cinco estrellas y palaces, suites, villas y chalés, según sus fechas. Las peticiones de llegada, como una mejora de habitación, flores o una entrada anticipada, se transmiten al hotel y están <strong>sujetas a disponibilidad</strong>. Durante la Semana de la Moda de París, su chófer espera a la puerta de su palace."
+          },
+          "jet": {
+            "title": "Jets privados y vuelos",
+            "paragraph": "Para sus viajes de alto nivel, su conserje <strong>organiza jets privados, helicópteros y vuelos en primera o business</strong>, con asistencia VIP en el aeropuerto. Un ejemplo típico es un fin de semana de París a Niza en jet privado, con su chófer a la salida y a la llegada. La reserva del jet sigue sus fechas y su lista de pasajeros."
+          }
+        }
+      },
+      "Requests": {
+        "cards": {
+          "dining": {
+            "title": "Reservas de restaurantes y cenas privadas",
+            "paragraph": "Su conserje solicita mesas con estrella Michelin y las direcciones más codiciadas, siempre <strong>según disponibilidad</strong>. También organiza cenas privadas y un chef en su casa o su villa. Para una cena privada o una noche en un restaurante, su chófer le deja en la puerta y vuelve a recogerle."
+          },
+          "ticket": {
+            "title": "Espectáculos, conciertos y eventos deportivos",
+            "paragraph": "Conciertos, ópera, desfiles y partidos como los del PSG en el Parque de los Príncipes: <strong>su conserje hace la solicitud</strong>. El acceso exclusivo es una petición que gestionamos, nunca una promesa, y los eventos agotados quedan sujetos a disponibilidad.\n\nTambién organiza fiestas privadas, eventos de empresa y experiencias VIP. Durante el torneo, su <rolandGarros>chófer para Roland Garros</rolandGarros> le deja en el estadio y le recoge al final del día."
+          },
+          "bags": {
+            "title": "Compras privadas",
+            "paragraph": "Su conserje reserva citas privadas en la avenue Montaigne y la rue du Faubourg Saint-Honoré para ver piezas exclusivas, con un personal shopper si lo desea, y sus compras se <strong>entregan en su hotel</strong>. Su chófer espera y lleva las bolsas, como hace un <shopping>chófer para compras de lujo</shopping> entre una boutique y otra."
+          },
+          "gift": {
+            "title": "Visitas privadas y peticiones especiales",
+            "paragraph": "Visitas privadas a Versalles, Normandía o Champaña, regalos y flores se convierten en experiencias a medida según sus intereses. Las salidas culturales y los itinerarios personalizados se preparan con usted de antemano. Una pedida de mano con cena y fotógrafo la <strong>organiza su conserje</strong>."
+          }
+        }
+      },
+      "How": {
+        "title": "Cómo funciona nuestra conserjería",
+        "paragraph": "Usted envía su petición por WhatsApp, correo electrónico o formulario, a cualquier hora, en inglés o en francés. Un solo contacto comprueba la disponibilidad y responde rápidamente con <strong>una propuesta clara que indica el precio</strong>.\n\nUna vez confirmada y pagada, <strong>su conserje sigue en contacto por WhatsApp</strong> durante toda la estancia. Sobre el terreno, su chófer le lleva, espera y se adapta, mientras su conserje resuelve los imprevistos hasta la salida. Así, cada reserva y cada trayecto quedan coordinados."
+      },
+      "NoMembership": {
+        "title": "Una conserjería sin suscripción",
+        "paragraph": "Los clubes de conserjería suelen pedir una cuota anual y una solicitud de admisión antes de la primera petición. Aquí <strong>no hay suscripción ni cuota de entrada</strong>: paga solo lo que pide, tanto para una estancia corta como para una larga.\n\nLas empresas que reciben invitados disfrutan de lo mismo. Los conserjes que buscan un socio para sus propios clientes pueden contar con un <conciergeries>chófer privado para conserjerías</conciergeries>, creado para ello."
+      },
+      "Europe": {
+        "title": "Conserjería de lujo en toda Europa",
+        "paragraph": "El servicio empieza en París y le sigue a la Costa Azul, los Alpes, Italia, España y Suiza, con <strong>el mismo servicio de una ciudad a otra</strong> y el mismo contacto de WhatsApp durante todo el viaje.\n\nNuestro <paris>chófer privado en París</paris> y nuestro <monaco>chófer privado en Mónaco</monaco> acompañan sus estancias, que continúan con un <milan>chófer privado en Milán</milan> y un <geneva>chófer privado en Ginebra</geneva> gracias a nuestra red de chóferes."
+      },
+      "Cost": {
+        "title": "¿Cuánto cuesta una conserjería de lujo?",
+        "paragraph": "Cada petición tiene su propio presupuesto: hotel, mesa, jet y horas de chófer. No hay cuota de entrada y la propuesta indica <strong>el precio antes de que confirme</strong>.\n\nEl tiempo del chófer se calcula como un <hourly>servicio de chófer por horas</hourly>. Cada presupuesto refleja lo que de verdad está disponible, gracias a la red de confianza de su conserje en París y Europa."
+      },
+      "Includes": {
+        "title": "Qué incluye su\nservicio de conserjería",
+        "paragraph": "Un solo contacto recibe su petición, comprueba la disponibilidad, reserva y le acompaña hasta su salida. <strong>Todas las peticiones pasan por la misma persona</strong>, así que nunca tiene que repetirse.\n\nUsted marca los planes: la llegada a un palace, una prueba en la avenue Montaigne, una cena con estrella Michelin o un día en Champaña. Su conserje se adapta a lo largo de la estancia, por su <strong>comodidad y su tranquilidad</strong>."
+      },
+      "Safety": {
+        "title": "Su seguridad y su privacidad, con discreción",
+        "paragraph": "Un equipo reducido trata sus peticiones de forma confidencial, y usted habla siempre con las mismas personas. Hay <strong>agentes de protección personal</strong> disponibles bajo petición si su estancia lo requiere.\n\nNuestros chóferes también han completado una formación específica en <strong>conducción de protección de personalidades</strong>, un elemento más de una estancia llevada con discreción."
+      },
+      "Why": {
+        "title": "¿Por qué elegir la conserjería de No Limit Chauffeur?",
+        "paragraph": "Detrás de cada estancia con <home>No Limit Chauffeur</home> hay un equipo que escucha, se anticipa y se adapta. No Limit Chauffeur atiende a una clientela internacional exigente desde hace <strong>más de diez años</strong>, con una experiencia de chófer en París que empezó en 2008.\n\nNuestros chóferes encarnan <strong>la cortesía, la discreción y la profesionalidad</strong>. El mismo equipo reducido conoce sus costumbres: un servicio fiable mientras usted disfruta de su estancia."
+      },
+      "Book": {
+        "title": "Cómo reservar su servicio de conserjería",
+        "paragraph": "Cada estancia empieza con una conversación. Indíquenos sus fechas, su hotel y lo que desea organizar, por WhatsApp o con el formulario: nuestro equipo le responderá rápidamente con una <strong>propuesta personalizada</strong>, con el precio indicado.\n\nPara una respuesta inmediata, escríbanos por WhatsApp: precios claros, un solo contacto y un plan pensado para usted.",
+        "cta": "Solicite su presupuesto personalizado"
+      }
+    },
+    "LuxuryShoppingChauffeur": {
+      "metadata": {
+        "title": "Chófer para compras de lujo en París, Londres y Milán",
+        "description": "Un chófer para compras de lujo le lleva de boutique en boutique, espera y lleva sus bolsas: París, Londres, Milán, Ginebra y Mónaco.",
+        "breadcrumb": "Chófer para compras de lujo"
+      },
+      "Hero": {
+        "title": "Chófer para compras de lujo, de boutique en boutique",
+        "paragraph": "La avenue Montaigne y la place Vendôme están a unos dos kilómetros, media hora a pie, más con bolsas. Un chófer para compras de lujo recorre esa distancia por usted y espera mientras compra, <strong>para que dedique su tiempo a las boutiques</strong>.",
+        "before_cta": "Comparta sus planes de viaje y déjenos organizar",
+        "cta": "su chófer privado"
+      },
+      "DoorToDoor": {
+        "title": "De puerta a puerta entre boutiques",
+        "paragraph": "Su día de compras empieza con la recogida en el hotel y termina allí. Entre medias, su chófer le deja en las boutiques de lujo de su lista y <strong>mantiene su vehículo de alta gama cerca</strong>.\n\nLe ayuda a cargar las compras, que pueden quedarse en el coche entre paradas. Nunca tiene que buscar aparcamiento ni hacer cola para un taxi con las bolsas."
+      },
+      "Stops": {
+        "title": "Varias paradas, en el orden que elija",
+        "paragraph": "Su chófer sigue su itinerario de compras personalizado, sean unas pocas puertas en una calle o varias zonas de la ciudad. Los trayectos <strong>siguen los cambios que haga ese día</strong>, dentro de las horas reservadas. También puede incluir grandes almacenes, centros comerciales u outlets: envíe la dirección y la propuesta confirmará lo que podemos hacer."
+      },
+      "Premium": {
+        "title": "¿Qué hace especial una experiencia de compras de alto nivel?",
+        "paragraph": "Entre una dirección y otra, su coche de lujo le ofrece <strong>un espacio privado</strong> para una llamada o un descanso. Sus bolsas también viajan lejos de las miradas, no a la vista en la calle."
+      },
+      "Districts": {
+        "title": "Las zonas de lujo a las que le lleva su chófer",
+        "paragraph": "Las normas cambian de un barrio a otro: tramos peatonales, zonas de tráfico restringido, paradas prohibidas y horarios de carga. Su chófer le deja en <strong>el punto autorizado más cercano</strong>, y los últimos pasos pueden ser a pie.",
+        "cards": {
+          "paris": {
+            "title": "Avenue Montaigne, Faubourg Saint-Honoré y place Vendôme en París",
+            "paragraph": "Su chófer le deja en la avenue Montaigne y en la rue du Faubourg Saint-Honoré, donde el tramo cercano al Elíseo puede cerrarse al tráfico por seguridad; <strong>en ese caso, la bajada pasa al punto abierto más cercano</strong>.\n\nLa place Vendôme, sede de los joyeros, está en la zona de tráfico limitado del centro de París, que prohíbe el paso pero permite ir a una tienda. Nuestro <paris>chófer privado en París</paris> une las tres direcciones desde su hotel."
+          },
+          "london": {
+            "title": "Bond Street y Knightsbridge en Londres",
+            "paragraph": "En Londres, <strong>un socio local</strong> aporta el chófer y el vehículo, y nosotros coordinamos la reserva con nuestro <london>servicio de chófer en Londres</london>.\n\nOld Bond Street y New Bond Street están en una zona de aparcamiento restringido con horarios de carga fijos: usted baja donde lo permiten las normas. En Knightsbridge, usted indica las direcciones de Brompton Road o Sloane Street."
+          },
+          "milan": {
+            "title": "El Quadrilatero en Milán",
+            "paragraph": "Su chófer <strong>entra en el Quadrilatero solo con autorización</strong>. Esta zona de tráfico limitado (ZTL), que incluye via Montenapoleone, via Sant’Andrea y parte de via della Spiga, funciona las 24 horas y está vigilada por cámaras.\n\nSin autorización, su chófer le deja en el límite de la zona y le recoge en un punto acordado."
+          },
+          "geneva": {
+            "title": "Ginebra, Mónaco y Cannes",
+            "paragraph": "En Ginebra, su chófer le deja <strong>tan cerca de la rue du Rhône como permita el acceso</strong>, entre relojeros y joyeros. En Mónaco, las paradas están en el Carré d’Or, en la avenue des Beaux-Arts o la avenue de Monte-Carlo.\n\nEn Cannes, su chófer decide el punto de bajada ese mismo día, cerca de la Croisette o de la rue d’Antibes, que no es del todo peatonal."
+          }
+        }
+      },
+      "Appointments": {
+        "title": "Citas y devolución del IVA",
+        "cards": {
+          "calendar": {
+            "paragraph": "Su chófer conduce y espera. Las citas privadas, los personal shoppers y los servicios VIP los acuerda usted, o el conserje de su hotel, directamente con las firmas. Envíenos los horarios: <strong>su chófer calcula cada llegada</strong>."
+          },
+          "quote": {
+            "paragraph": "La devolución del IVA (tax free) corresponde a la tienda y a la aduana, no a su chófer. En Francia pueden pedirla los visitantes que residen fuera de la UE por compras de más de 100 euros en una misma tienda y un mismo día; Gran Bretaña ya no la ofrece a los visitantes. Reserve tiempo para la validación en aduana antes de su salida."
+          }
+        }
+      },
+      "Cost": {
+        "title": "¿Cuánto cuesta un chófer para compras de lujo?",
+        "paragraph": "Nuestro servicio por horas <strong>incluye el tiempo de espera</strong>, y las horas extra se añaden a la factura final si su chófer sigue disponible. El día completo conviene a los programas más largos.\n\nHacemos un presupuesto para cada día en lugar de publicar paquetes: el vehículo, las horas, la ciudad y sus peticiones fijan el precio. Si ya llevamos el transporte de sus vacaciones, el día de compras se suma a la propuesta existente."
+      },
+      "Includes": {
+        "title": "Qué incluye su\nservicio de chófer privado",
+        "paragraph": "Su chófer le recoge en su hotel o residencia y se queda con usted todo el día. Entre el hotel, la avenue Montaigne y la mesa del almuerzo, cada trayecto se realiza con <strong>comodidad, discreción y precisión</strong>.\n\nUsted marca el itinerario: una mañana en la rue du Rhône, un almuerzo en Knightsbridge o una tarde en el Carré d’Or. Su chófer se adapta a los cambios de planes y cuida en todo momento de su <strong>comodidad y su tranquilidad</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sin límites\ncon No Limit Chauffeur",
+        "paragraph": "En No Limit Chauffeur, <strong>la jornada de su chófer sigue su ritmo</strong>. Nuestros chóferes son mucho más que conductores: son <strong>profesionales entregados a la excelencia</strong>, hablan inglés y atienden cada una de sus peticiones.\n\nCada parada respeta las normas del barrio, con la <strong>tranquilidad</strong> que merece el día."
+      },
+      "Safety": {
+        "title": "Su seguridad, en manos de\nun chófer formado en protección",
+        "paragraph": "Nuestros chóferes han completado una formación específica en <strong>conducción de protección de personalidades</strong> y dominan las técnicas de conducción defensiva y preventiva. Formados para gestionar el estrés y adaptarse a los imprevistos, unen el sentido de la seguridad a la precisión serena de un chófer profesional.\n\nEsta formación le garantiza una conducción suave, discreta y segura: se mueve con confianza por todas las calles de su día de compras."
+      },
+      "Why": {
+        "title": "¿Por qué elegir No Limit Chauffeur para su día de compras?",
+        "paragraph": "Detrás de cada día de compras con <home>No Limit Chauffeur</home> hay un equipo que escucha, se anticipa y se adapta. El día es suyo: <strong>cuidamos cada detalle</strong>, hasta la hora a la que quiere volver al hotel.\n\nNuestros chóferes encarnan <strong>la cortesía, la discreción y la profesionalidad</strong>: usted viaja cómodo mientras ellos se ocupan de la carretera. Su chófer controla el horario: usted solo piensa en sus compras."
+      },
+      "Book": {
+        "title": "Cómo reservar su chófer para un día de compras",
+        "paragraph": "Cada viaje empieza con una conversación. Indíquenos la fecha, su hotel y las direcciones de su lista: nuestro equipo le responderá rápidamente con una <strong>propuesta personalizada</strong>, con el vehículo, el chófer y el precio adaptados a su día.\n\nPara una respuesta inmediata, escríbanos por WhatsApp: precios claros, elección de vehículos y un plan flexible, pensado para usted.",
+        "cta": "Solicite su presupuesto personalizado"
+      }
+    },
+    "CorporateTransportation": {
+      "metadata": {
+        "title": "Transporte de empresa con chófer privado en París",
+        "description": "Transporte de empresa con chófer privado: directivos, recogida en el aeropuerto, delegaciones y eventos corporativos en París y en toda Europa.",
+        "breadcrumb": "Transporte de empresa"
+      },
+      "Hero": {
+        "title": "Transporte de empresa con chófer privado y coche de lujo",
+        "paragraph": "Aterriza por la mañana en Charles de Gaulle y sale por la noche en tren hacia Lyon, con reuniones por todo París entre medias. Nuestro servicio cubre los traslados de directivos, las recogidas en aeropuerto y estación, reuniones, delegaciones y eventos de empresa en Francia y en toda Europa, con <strong>un solo contacto para todos sus vehículos</strong>.",
+        "before_cta": "Comparta sus planes de viaje y déjenos organizar",
+        "cta": "su chófer privado"
+      },
+      "Who": {
+        "title": "¿Quién reserva un chófer de empresa?",
+        "paragraph": "Asistentes de dirección, office managers, responsables de viajes y equipos de eventos reservan nuestro servicio a partir de una agenda ya definida. Usted envía nombres, horarios, números de vuelo y direcciones; <strong>su contacto asigna los vehículos y los chóferes</strong>.\n\nTodos los trayectos se hacen en coche con chófer, desde un solo traslado hasta una semana completa de reuniones."
+      },
+      "Pickups": {
+        "title": "Recogida de sus directivos en aeropuerto y estación",
+        "paragraph": "La recogida empieza en la sala de llegadas de Charles de Gaulle, Orly o Niza, donde su chófer espera con un cartel. <strong>El seguimiento de vuelos está incluido</strong>: la hora cambia si el vuelo llega antes o después. Con el tren ocurre lo mismo: su chófer espera en la estación.\n\nEn la aviación privada, el chófer también espera en la terminal que usted indique, mientras el vuelo sigue a cargo de su operador."
+      },
+      "Meetings": {
+        "title": "Reuniones y jornadas con varias paradas",
+        "cards": {
+          "clock": {
+            "paragraph": "Para sus reuniones de negocios, el chófer queda a su disposición por horas, medio día o día completo: una mañana en La Défense y, por la tarde, una visita fuera de París. Si una reunión se alarga, <strong>el vehículo espera</strong>. Si cambia una dirección, su contacto responde los 7 días de la semana."
+          },
+          "driver": {
+            "paragraph": "Un transporte fiable es un chófer que <strong>llega antes de la hora prevista</strong>, con traje, informado de la jornada. Si las reuniones con inversores abarcan varias ciudades según el calendario de su banco o de su equipo de relaciones con inversores, un <roadshow>chófer para roadshow financiero</roadshow> sigue ese programa."
+          }
+        }
+      },
+      "Delegations": {
+        "title": "Recibir a invitados y delegaciones",
+        "paragraph": "Para una delegación o un grupo pequeño, un vehículo de siete plazas lleva hasta seis pasajeros con su equipaje, con <strong>asientos enfrentados</strong> para que el equipo hable entre reuniones.\n\nPara un invitado VIP o un consejero de visita, la discreción empieza por <strong>una berlina de alta gama</strong>: su chófer lleva a su invitado del hotel a sus oficinas y después a cenar, a las horas que usted fije."
+      },
+      "Events": {
+        "title": "Viajes de grupo y eventos de empresa con un solo contacto",
+        "paragraph": "Para un grupo, varios vehículos siguen <strong>el mismo horario</strong>, por ejemplo una berlina para su presidente y un vehículo de siete plazas para el equipo.\n\nPara un evento de empresa, usted comparte los horarios y nosotros situamos los vehículos, <strong>con un solo contacto para todo el evento</strong>. Para grupos mayores, varios vehículos circulan con el mismo horario."
+      },
+      "Recurring": {
+        "title": "Trayectos regulares y viajes de negocios",
+        "paragraph": "Para un trayecto semanal al aeropuerto o un evento anual, envíe una sola vez su calendario y la categoría del vehículo: <strong>la propuesta cubre toda la serie</strong>.\n\nSu responsable de viajes conserva los vuelos y los hoteles, y <strong>nosotros nos ocupamos de la carretera</strong>. Las agencias que reservan por usted trabajan con nuestro servicio de <travelAgencies>chófer privado para agencias de viajes</travelAgencies>."
+      },
+      "Providers": {
+        "title": "Qué preguntar a un proveedor de transporte de empresa",
+        "paragraph": "Cuando compare proveedores, pregunte qué formación han completado los chóferes y qué documentos pueden aportar para su expediente de proveedores.\n\nNuestros chóferes han completado una <strong>formación en conducción de protección de personalidades</strong>. Si necesita documentos, indíquelos en su solicitud."
+      },
+      "Europe": {
+        "title": "Viajes de empresa en Francia y en toda Europa",
+        "paragraph": "Su chófer conduce en París y la región parisina, Burdeos, la Costa Azul y los Alpes. En Europa, el servicio llega también a Madrid, Barcelona, Mónaco, Ginebra, Zúrich, Milán y Roma. En Londres, los trayectos corren a cargo de <strong>un socio local</strong> y sus vehículos."
+      },
+      "Includes": {
+        "title": "Qué incluye su\nservicio de chófer privado",
+        "paragraph": "Su chófer le recoge en el hotel, la oficina, el aeropuerto o la estación y se queda con usted todo el día. Entre su oficina, la sala de reuniones y la mesa del almuerzo, cada trayecto se realiza con <strong>comodidad, discreción y precisión</strong>.\n\nUsted marca el itinerario. Su chófer se adapta a los cambios de planes y cuida en todo momento de su <strong>comodidad y su tranquilidad</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sin límites\ncon No Limit Chauffeur",
+        "paragraph": "En No Limit Chauffeur, <strong>la jornada de su chófer sigue su agenda</strong>. Nuestros chóferes son mucho más que conductores: son <strong>profesionales entregados a la excelencia</strong>, hablan inglés y atienden cada una de sus peticiones."
+      },
+      "Safety": {
+        "title": "Su seguridad, en manos de\nun chófer formado en protección",
+        "paragraph": "Nuestros chóferes han completado una formación específica en <strong>conducción de protección de personalidades</strong> y dominan las técnicas de conducción defensiva y preventiva. Formados para gestionar el estrés y adaptarse a los imprevistos, unen el sentido de la seguridad a la precisión serena de un chófer profesional.\n\nEsta formación le garantiza una conducción suave, discreta y segura: viaja con confianza del aeropuerto a la sala del consejo."
+      },
+      "Why": {
+        "title": "¿Por qué elegir No Limit Chauffeur para su empresa?",
+        "paragraph": "Detrás de cada jornada de trabajo con <home>No Limit Chauffeur</home> hay un equipo que escucha, se anticipa y se adapta. La agenda es suya: <strong>cuidamos cada detalle</strong>, hasta el nombre en el cartel de bienvenida.\n\nNuestros chóferes encarnan <strong>la cortesía, la discreción y la profesionalidad</strong>: usted viaja cómodo mientras ellos se ocupan de la carretera. Sus directivos llegan listos para la reunión."
+      },
+      "Book": {
+        "title": "Cómo reservar su chófer de empresa",
+        "paragraph": "Cada viaje empieza con una conversación. Indíquenos las fechas, las direcciones, el número de pasajeros y los números de vuelo o de tren: nuestro equipo le responderá rápidamente con una <strong>propuesta personalizada</strong>, con el vehículo, el chófer y el precio adaptados a su jornada de trabajo.\n\nPara una respuesta inmediata, escríbanos por WhatsApp: precios claros, elección de vehículos y un plan flexible, pensado para usted.",
+        "cta": "Solicite su presupuesto personalizado"
+      }
+    },
+    "FinancialRoadshow": {
+      "metadata": {
+        "title": "Chófer para roadshow financiero: París, Londres, Ginebra",
+        "description": "Chófer para roadshow financiero en París, Londres, Ginebra, Zúrich y Milán: un solo contacto, coches de lujo y cambios de agenda en directo.",
+        "breadcrumb": "Chófer para roadshow financiero"
+      },
+      "Hero": {
+        "title": "Chófer para roadshow financiero y reuniones con inversores",
+        "paragraph": "Un día de roadshow lleva a su CEO y a su CFO ante varios inversores, cada uno en una dirección distinta, a menudo con un vuelo o un tren esa noche hacia la siguiente ciudad. Nuestro servicio sitúa un chófer a la puerta de cada reunión en París, Londres, Ginebra, Zúrich y Milán, con <strong>un solo contacto de ciudad en ciudad</strong>.",
+        "before_cta": "Comparta el programa de su roadshow y déjenos organizar",
+        "cta": "su chófer privado"
+      },
+      "What": {
+        "title": "¿Qué es un chófer para roadshow financiero?",
+        "paragraph": "El mismo chófer le acompaña durante todo el día de roadshow y sigue la agenda de reuniones. Lo reservan equipos de relaciones con inversores y de corporate access, coordinadores de bancos de inversión y asistentes de dirección, tanto para salidas a bolsa como para roadshows sin operación.\n\nLa logística del roadshow, empezando por la agenda, corresponde al banco o a su equipo de relaciones con inversores. Usted nos la envía y <strong>el chófer la ejecuta</strong>."
+      },
+      "Itinerary": {
+        "cards": {
+          "clock": {
+            "title": "Puntualidad puerta a puerta entre reuniones",
+            "paragraph": "Su chófer le deja en la dirección del inversor y espera fuera: <strong>el vehículo está allí cuando termina la reunión</strong>. Llega con antelación, viste traje y conoce cada dirección antes de empezar el día.\n\nSi un inversor le retiene más tiempo, su chófer espera."
+          },
+          "phone": {
+            "title": "Cuando la agenda cambia durante el día",
+            "paragraph": "Los cambios en directo pasan por <strong>un solo contacto que sigue todos sus vehículos y ciudades</strong>, en lugar de un departamento de roadshow. Si una reunión se mueve o un inversor cancela, <strong>basta un mensaje a su contacto</strong> para que el chófer reciba la nueva dirección y la nueva hora, sin que sus directivos tengan que llamar.\n\nSi el CEO y el CFO tienen reuniones separadas, cada uno dispone de su vehículo, con el mismo horario."
+          },
+          "lock": {
+            "title": "Privacidad para llamadas y preparación a bordo",
+            "paragraph": "El asiento trasero de una berlina de alta gama le da espacio para llamar y prepararse entre reuniones.\n\nEn su solicitud bastan los nombres de los pasajeros y las direcciones, <strong>sin necesidad de nombrar la operación</strong>. Si su firma impone normas de seguridad y privacidad a sus proveedores, envíelas con la solicitud y le diremos qué podemos confirmar."
+          },
+          "plane": {
+            "title": "Aeropuertos y estaciones entre ciudades",
+            "paragraph": "Tras la última reunión, su chófer le lleva al aeropuerto o a la estación, y otro le espera a la llegada en la ciudad siguiente: Charles de Gaulle, Ginebra, Zúrich, Linate o Heathrow. El seguimiento de vuelos <strong>desplaza la recogida</strong> si el avión llega antes o después. En tren funciona igual, con Eurostar entre París y Londres o TGV Lyria de París a Ginebra y Zúrich.\n\nSu equipo de viajes o su agencia reserva vuelos y hoteles, y su chófer sigue el itinerario. El jet privado corresponde a su operador, y <strong>su chófer le espera en la terminal de aviación ejecutiva</strong>."
+          }
+        }
+      },
+      "Cities": {
+        "title": "Ciudades de roadshow y distritos financieros",
+        "paragraph": "Su roadshow puede recorrer <strong>estas cinco ciudades</strong>. Si necesita otra plaza financiera, pregúntelo en su solicitud y le diremos si podemos cubrirla.",
+        "cards": {
+          "paris": {
+            "title": "París y La Défense",
+            "paragraph": "La Défense, al oeste de París, se levanta sobre una explanada peatonal con calles por debajo y alrededor: su chófer prepara de antemano <strong>el acceso a cada torre</strong>."
+          },
+          "london": {
+            "title": "Londres, la City y Canary Wharf",
+            "paragraph": "Nuestro <london>servicio de chófer en Londres</london> funciona con un <strong>socio local</strong>, con sus chóferes y vehículos, y su reserva mantiene un solo contacto. La jornada puede ir de la City a Canary Wharf, y su chófer planifica cada bajada lo más cerca posible del edificio."
+          },
+          "geneva": {
+            "title": "Ginebra y Zúrich",
+            "paragraph": "En Ginebra, su chófer le lleva al histórico Quartier des Banques o a las oficinas más recientes de Bellevue y Praille-Acacias. En Zúrich, la Paradeplatz da a la Bahnhofstrasse, casi cerrada a los vehículos privados: su chófer <strong>para en una calle cercana</strong> y los últimos pasos son a pie."
+          },
+          "milan": {
+            "title": "Milán",
+            "paragraph": "En Milán, sus direcciones pueden ir de la Piazza Affari, sede de Borsa Italiana, al distrito de Porta Nuova. La Piazza Affari está en el Area C, donde su chófer entra en las zonas restringidas <strong>solo con autorización</strong>: la parada se hace en el punto permitido más cercano."
+          }
+        }
+      },
+      "Includes": {
+        "title": "Qué incluye su\nservicio de chófer privado",
+        "paragraph": "Su chófer le recoge en el hotel, la oficina, el aeropuerto o la estación y se queda con usted todo el día. Entre sus reuniones y la mesa del almuerzo, cada trayecto se realiza con <strong>comodidad, discreción y precisión</strong>.\n\nUsted marca el itinerario. Su chófer se adapta a los cambios de planes y cuida en todo momento de su <strong>comodidad y su tranquilidad</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sin límites\ncon No Limit Chauffeur",
+        "paragraph": "En No Limit Chauffeur, <strong>la jornada de su chófer sigue su agenda</strong>. Nuestros chóferes son mucho más que conductores: son <strong>profesionales entregados a la excelencia</strong>, hablan inglés y atienden cada una de sus peticiones.\n\nYa trabajamos con programas que cambian de hora en hora, como chófer privado para productoras."
+      },
+      "Safety": {
+        "title": "Su seguridad, en manos de\nun chófer formado en protección",
+        "paragraph": "Nuestros chóferes han completado una formación específica en <strong>conducción de protección de personalidades</strong> y dominan las técnicas de conducción defensiva y preventiva. Formados para gestionar el estrés y adaptarse a los imprevistos, unen el sentido de la seguridad a la precisión serena de un chófer profesional.\n\nEsta formación le garantiza una conducción suave, discreta y segura: viaja con confianza entre su hotel y cada reunión con inversores."
+      },
+      "Why": {
+        "title": "¿Por qué elegir No Limit Chauffeur para su roadshow?",
+        "paragraph": "Detrás de cada día de roadshow con <home>No Limit Chauffeur</home> hay un equipo que escucha, se anticipa y se adapta. La agenda es suya: <strong>cuidamos cada detalle</strong>, hasta la parada ante el edificio de cada inversor.\n\nNuestros chóferes encarnan <strong>la cortesía, la discreción y la profesionalidad</strong>: usted viaja cómodo mientras ellos se ocupan de la carretera. Su coordinador deja de perseguir vehículos y sus directivos se concentran en los inversores."
+      },
+      "Book": {
+        "title": "Cómo reservar su chófer para un roadshow",
+        "paragraph": "Cada viaje empieza con una conversación. Indíquenos las ciudades, las fechas, las direcciones que ya conozca y el número de pasajeros: nuestro equipo le responderá rápidamente con una <strong>propuesta personalizada</strong>, con los vehículos, los chóferes y el precio adaptados a su roadshow.\n\nPara una respuesta inmediata, escríbanos por WhatsApp: precios claros, elección de vehículos y un plan flexible, pensado para usted.",
+        "cta": "Solicite su presupuesto personalizado"
+      }
+    },
+    "ParisAirShow": {
+      "metadata": {
+        "title": "Chófer para el Salón de Le Bourget (Paris Air Show)",
+        "description": "Chófer para el Paris Air Show en Le Bourget: expositores, delegaciones y visitantes, traslados desde hotel y aeropuerto, un solo contacto.",
+        "breadcrumb": "Chófer para el Salón de Le Bourget"
+      },
+      "Hero": {
+        "title": "Chófer y coche de lujo para el Salón Aeronáutico de Le Bourget",
+        "paragraph": "Una edición reciente del Paris Air Show atrajo a 305.000 visitantes a Le Bourget, a unos 15 km al noreste del centro de París, y el organizador avisa de que el acceso en vehículo privado puede restringirse. Nuestro servicio lleva a expositores, delegaciones, directivos y visitantes entre el hotel y el salón, con <strong>la ruta y el punto de recogida fijados antes de salir</strong>.",
+        "before_cta": "Comparta sus planes de viaje y déjenos organizar",
+        "cta": "su chófer privado"
+      },
+      "Days": {
+        "title": "Su chófer en los días profesionales y en los abiertos al público",
+        "paragraph": "Todo parte del calendario: el salón se celebra cada dos años, en junio de los años impares, de lunes a domingo. Primero vienen los días profesionales y el público llega el fin de semana, según el reparto que fija el organizador en cada edición.\n\nPara los expositores, lo esencial son los días profesionales: traslados desde el hotel antes de la apertura y después del cierre. Un chófer dedicado <strong>queda a su disposición entre medias</strong>."
+      },
+      "Gate": {
+        "title": "Traslados privados a Le Bourget y puerta de bajada",
+        "cards": {
+          "gate": {
+            "paragraph": "Según el plan de acceso publicado, los traslados privados terminan en <strong>la puerta reservada a los vehículos con conductor</strong>. En Le Bourget, los coches con chófer siguen el plan publicado para cada edición."
+          },
+          "badge": {
+            "paragraph": "No tenemos ningún papel oficial en el salón ni facilitamos pases: los chalets y los pabellones están detrás de la puerta, y <strong>la entrada depende de su acreditación</strong>. Su chófer espera cerca, donde el tráfico lo permita, y vuelve al punto acordado."
+          }
+        }
+      },
+      "Traffic": {
+        "title": "Acceso por carretera y tráfico durante el salón",
+        "paragraph": "Cada salida se prepara con las últimas rutas publicadas: salida 4bis de la A1 desde París; desde Charles de Gaulle, salida 5 hasta las 15:00 y después la RN17, la RN2 y la RD50, o las indicaciones de la policía.\n\nLas guías de aviación ejecutiva calculan entre 20 minutos y una hora y media hasta el centro de París y avisan de grandes atascos durante el salón: <strong>por eso salimos con margen</strong> y seguimos el tráfico en tiempo real. El acceso al aeropuerto de Le Bourget es más complicado: según la oficina de turismo de Seine-Saint-Denis, la avenue de l’Europe se cierra entonces al tráfico."
+      },
+      "Delegation": {
+        "title": "Un solo programa para su delegación y su equipo",
+        "paragraph": "Para una delegación, <strong>varios vehículos siguen un mismo programa</strong>, con un solo contacto: una berlina de alta gama para el jefe de la delegación y un vehículo de siete plazas para sus colegas. Si el grupo se separa, cada vehículo sale a su hora. Para sus invitados VIP, usted elige el vehículo y el chófer es discreto.\n\nEl transporte de su equipo sigue el horario de su stand y las horas que nos envíe. La logística del evento queda en sus manos."
+      },
+      "Meetings": {
+        "title": "Reuniones en París y recepciones por la noche",
+        "paragraph": "Tras una mañana en el stand, su chófer le lleva a sus reuniones en París, por ejemplo en La Défense, y <strong>el vehículo se queda con usted por horas</strong>. Si una cita se alarga, se recalcula el trayecto siguiente, lo que ayuda a cumplir una agenda apretada.\n\nPor la noche, su chófer le lleva a las recepciones y le devuelve al hotel. Para todo el evento recibe una sola propuesta, con cada día detallado."
+      },
+      "Jets": {
+        "title": "Llegadas en jet privado y terminales de aviación ejecutiva",
+        "paragraph": "Si llega en jet privado, su chófer <strong>le recibe en la terminal</strong> que indique su agente de handling. Signature, Universal Aviation, Jetex y Dassault Falcon Service están entre las terminales de Le Bourget. El vuelo y las acreditaciones de la tripulación corresponden a su operador. La guía de Universal Aviation para una edición reciente dice que los vehículos que no son taxis necesitan un distintivo de acceso: comuníquenos pronto su terminal y su agente confirmará la norma.\n\nLas exhibiciones aéreas detienen despegues y aterrizajes, y el estacionamiento de aviones es limitado durante el salón: su traslado puede salir de otro aeropuerto, como Pontoise."
+      },
+      "Airports": {
+        "title": "Traslados al aeropuerto para los visitantes del salón",
+        "paragraph": "Desde Charles de Gaulle puede ir directamente al salón o a su hotel y, con el seguimiento de vuelos, <strong>su traslado se ajusta si el avión llega antes o después</strong>. Charles de Gaulle está a unos 15 km del salón y Orly a entre 30 y 40 km. Bajo petición, ofrecemos recibimiento personalizado en el aeropuerto."
+      },
+      "Cost": {
+        "title": "¿Cuánto cuesta un chófer para el Salón de Le Bourget?",
+        "paragraph": "El chófer es ideal para <strong>una jornada con varias paradas</strong> o con invitados que atender. No publicamos una tarifa fija para el salón: su presupuesto depende de la distancia, las horas, el modelo y sus peticiones.\n\nEs una semana de mucha demanda, con hoteles completos: recomendamos <strong>reservar con varios meses de antelación</strong>."
+      },
+      "Includes": {
+        "title": "Qué incluye su\nservicio de chófer privado",
+        "paragraph": "Su chófer le recoge en el hotel, el aeropuerto o la terminal de aviación ejecutiva y se queda con usted todo el día. Entre la puerta de bajada y la recepción de la noche, cada trayecto se realiza con <strong>comodidad, discreción y precisión</strong>.\n\nUsted marca el itinerario: una reunión con un proveedor en La Défense, un almuerzo en los Campos Elíseos o una salida el jueves desde Charles de Gaulle. Su chófer se adapta a los cambios de planes y cuida en todo momento de su <strong>comodidad y su tranquilidad</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sin límites\ncon No Limit Chauffeur",
+        "paragraph": "En No Limit Chauffeur, <strong>la jornada de su chófer sigue el horario de su stand</strong>. Nuestros chóferes son mucho más que conductores: son <strong>profesionales entregados a la excelencia</strong>, hablan inglés y atienden cada una de sus peticiones.\n\nLas empresas que acuden a varios eventos al año pueden usar nuestro <eventOrganizers>chófer privado para organizadores de eventos</eventOrganizers>, o reservar un chófer para las 24 Horas de Le Mans y el Monaco Yacht Show, con la <strong>tranquilidad</strong> que merece la ocasión."
+      },
+      "Safety": {
+        "title": "Su seguridad, en manos de\nun chófer formado en protección",
+        "paragraph": "Nuestros chóferes han completado una formación específica en <strong>conducción de protección de personalidades</strong> y dominan las técnicas de conducción defensiva y preventiva. Formados para gestionar el estrés y adaptarse a los imprevistos, unen el sentido de la seguridad a la precisión serena de un chófer profesional.\n\nEsta formación le garantiza una conducción suave, discreta y segura: viaja con confianza por todas las carreteras entre París y Le Bourget."
+      },
+      "Why": {
+        "title": "¿Por qué elegir No Limit Chauffeur para el Salón de Le Bourget?",
+        "paragraph": "Detrás de cada día de salón con <home>No Limit Chauffeur</home> hay un equipo que escucha, se anticipa y se adapta. La semana es suya: <strong>cuidamos cada detalle</strong>, hasta el orden de salida de su delegación.\n\nNuestros chóferes encarnan <strong>la cortesía, la discreción y la profesionalidad</strong>: usted viaja cómodo mientras ellos se ocupan de la carretera. La semana del salón deja poco margen entre citas: usted solo piensa en la siguiente."
+      },
+      "Book": {
+        "title": "Cómo reservar su chófer para el Salón de Le Bourget",
+        "paragraph": "Cada viaje empieza con una conversación. Indíquenos sus días de salón, su hotel, el número de pasajeros y sus vuelos: nuestro equipo le responderá rápidamente con una <strong>propuesta personalizada</strong>, con el vehículo, el chófer y el precio adaptados a su semana.\n\nPara una respuesta inmediata, escríbanos por WhatsApp: precios claros, elección de vehículos y un plan flexible, pensado para usted.",
+        "cta": "Solicite su presupuesto personalizado"
+      }
+    },
+    "RolandGarros": {
+      "metadata": {
+        "title": "Chófer para Roland Garros: traslados privados en París",
+        "description": "Chófer privado para Roland Garros: traslados desde hotel y aeropuerto a Porte d’Auteuil, punto de encuentro acordado y coche de lujo.",
+        "breadcrumb": "Chófer para Roland Garros"
+      },
+      "Hero": {
+        "title": "Chófer y coche de lujo para sus días en Roland Garros",
+        "paragraph": "Ningún vehículo llega a las entradas de Roland Garros: todos los visitantes entran a pie por uno de los tres puntos de control obligatorios. Su chófer le lleva a la bajada autorizada más cercana y después <strong>le recoge en un punto de encuentro acordado de antemano</strong>.",
+        "before_cta": "Comparta sus planes de viaje y déjenos organizar",
+        "cta": "su chófer privado"
+      },
+      "Sessions": {
+        "title": "Su chófer para las sesiones de día y de noche",
+        "paragraph": "La recogida en el hotel se calcula según su sesión, y su chófer privado sale con <strong>tiempo de sobra antes de su primer partido</strong>.\n\nSu chófer sigue los horarios del día: las puertas abren por la mañana, en las pistas principales se juega desde el final de la mañana y los controles pueden exigir algo de espera. El orden de juego suele salir la víspera por la noche, y sus trayectos se ajustan. La sesión de noche es un solo partido en la pista Philippe-Chatrier: <strong>podemos recogerle después de una cena temprana</strong>."
+      },
+      "Checkpoints": {
+        "title": "Bajada en Porte d’Auteuil y en los demás controles",
+        "cards": {
+          "gate": {
+            "paragraph": "El trayecto termina ante la fuente de la Place de la Porte d’Auteuil, la zona de bajada que el torneo indica para el PPO Auteuil. PPO Molitor y PPO Boulogne tienen sus propias zonas. Está prohibido parar en las calles cercanas, así que el servicio puerta a puerta termina <strong>en el punto de control</strong> y usted sigue a pie hasta su puerta."
+          },
+          "ticket": {
+            "paragraph": "Nosotros nos ocupamos de la carretera, mientras que <strong>la entrada depende de su billete o pase de hospitality</strong>: somos un servicio independiente, sin vínculo con el torneo, y no facilitamos acceso al recinto."
+          }
+        }
+      },
+      "Return": {
+        "title": "Su regreso tras una sesión de noche",
+        "paragraph": "Antes del partido, usted y su chófer fijan un punto de encuentro en un control, y <strong>la hora de regreso sigue la duración del partido</strong>.\n\nDurante los partidos tiene un vehículo reservado por horas, no un viaje que pedir. El aparcamiento junto al estadio es solo para residentes, así que su chófer espera en otro lugar y acude al control cuando usted llama, aunque el último partido termine pasada la medianoche."
+      },
+      "MatchDays": {
+        "title": "Cómo llegar a Roland Garros los días de partido",
+        "paragraph": "Con su chófer, <strong>sin transbordos, sin cola en la taquilla y sin esperar la lanzadera</strong>: le lleva directamente al control de su puerta y allí le encuentra a la salida.\n\nLos días grandes se forman atascos en torno a Porte d’Auteuil. Las soluciones son sencillas: <strong>salir antes</strong>, seguir el tráfico en tiempo real y evitar las calles cerradas."
+      },
+      "Airports": {
+        "title": "Llegadas a los aeropuertos de París",
+        "paragraph": "Su chófer le espera en llegadas en Charles de Gaulle (a unos 35 km del estadio), en Orly (a unos 20 km) o en Le Bourget para la aviación ejecutiva. Bajo petición, ofrecemos recibimiento personalizado en el aeropuerto.\n\nEn un día de partido puede ir <strong>directamente al punto de control</strong>. Al estadio solo entran bolsas de hasta 15 litros: con una reserva de día completo, sus maletas pueden quedarse en el vehículo. Nuestros chóferes hablan inglés con fluidez."
+      },
+      "Hospitality": {
+        "title": "Recibir a sus invitados y clientes",
+        "cards": {
+          "convoy": {
+            "paragraph": "Para sus invitados de empresa circulan varios vehículos, con <strong>un solo contacto y un solo programa</strong>. Un vehículo de siete plazas lleva hasta siete pasajeros, y los grupos mayores se reparten en varios vehículos. Las entradas y los paquetes de hospitality corresponden a su empresa o a su proveedor."
+          },
+          "car": {
+            "paragraph": "Un día VIP empieza por elegir el vehículo: un habitáculo silencioso y una llegada sin prisas. Si necesita un transporte discreto para una personalidad, díganoslo al reservar."
+          }
+        }
+      },
+      "Cost": {
+        "title": "¿Cuánto cuesta un chófer para Roland Garros?",
+        "paragraph": "No publicamos paquetes ni tarifas fijas para el torneo: su presupuesto, para un solo traslado de noche o varios días, refleja <strong>la distancia hasta su hotel en París</strong>, las horas de uso, el modelo y sus peticiones.\n\nNuestros vehículos van de la berlina ejecutiva a nuestro modelo más exclusivo."
+      },
+      "Dates": {
+        "title": "Fechas del torneo y cuándo reservar",
+        "paragraph": "El torneo dura unas tres semanas: la fase previa empieza a mediados de mayo, el cuadro principal arranca un domingo de finales de mayo y dura 15 días, y las finales llegan a principios de junio.\n\nLa demanda sube con las semifinales y las finales: <strong>envíe sus fechas en cuanto tenga las entradas</strong>."
+      },
+      "Includes": {
+        "title": "Qué incluye su\nservicio de chófer privado",
+        "paragraph": "Su chófer le recoge en el hotel, la residencia, el aeropuerto o la estación y se queda con usted todo el día. Entre el hotel, el punto de control y la cena, cada trayecto se realiza con <strong>comodidad, discreción y precisión</strong>.\n\nUsted marca el itinerario: una bajada en PPO Molitor, una reunión en La Défense o una cena en Saint-Germain-des-Prés. Su chófer se adapta a los cambios de planes y cuida en todo momento de su <strong>comodidad y su tranquilidad</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sin límites\ncon No Limit Chauffeur",
+        "paragraph": "En No Limit Chauffeur, <strong>la jornada de su chófer sigue su orden de juego</strong>. Nuestros chóferes son mucho más que conductores: son <strong>profesionales entregados a la excelencia</strong>, hablan inglés y atienden cada una de sus peticiones.\n\nLas empresas que reciben a varios invitados pueden contar con un <eventOrganizers>chófer privado para organizadores de eventos</eventOrganizers>, y cubrimos también sus otras citas en París: un <airShow>chófer para el Salón de Le Bourget</airShow> y un <arc>chófer para el Prix de l’Arc de Triomphe</arc> en ParisLongchamp en octubre, con la <strong>tranquilidad</strong> que merece la ocasión."
+      },
+      "Safety": {
+        "title": "Su seguridad, en manos de\nun chófer formado en protección",
+        "paragraph": "Nuestros chóferes han completado una formación específica en <strong>conducción de protección de personalidades</strong> y dominan las técnicas de conducción defensiva y preventiva. Formados para gestionar el estrés y adaptarse a los imprevistos, unen el sentido de la seguridad a la precisión serena de un chófer profesional.\n\nEsta formación le garantiza una conducción suave, discreta y segura: viaja con confianza por todo París."
+      },
+      "Why": {
+        "title": "¿Por qué elegir No Limit Chauffeur para Roland Garros?",
+        "paragraph": "Detrás de cada día de partido con <home>No Limit Chauffeur</home> hay un equipo que escucha, se anticipa y se adapta. La visita es suya: <strong>cuidamos cada detalle</strong>, hasta el punto de control que utiliza.\n\nNuestros chóferes encarnan <strong>la cortesía, la discreción y la profesionalidad</strong>: usted viaja cómodo mientras ellos se ocupan de la carretera. Del hotel al control, el trayecto es tranquilo y, si un partido se alarga, el punto de encuentro no cambia. Usted no se pierde ni un punto."
+      },
+      "Book": {
+        "title": "Cómo reservar su chófer para Roland Garros",
+        "paragraph": "Cada viaje empieza con una conversación. Indíquenos sus fechas, su hotel y el horario de sus sesiones: nuestro equipo le responderá rápidamente con una <strong>propuesta personalizada</strong>, con el vehículo, el chófer y el precio adaptados a su día.\n\nPara una respuesta inmediata, escríbanos por WhatsApp: precios claros, elección de vehículos y un plan flexible, pensado para usted.",
+        "cta": "Solicite su presupuesto personalizado"
+      }
+    },
+    "ArcDeTriomphe": {
+      "metadata": {
+        "title": "Chófer para el Prix de l’Arc de Triomphe, ParisLongchamp",
+        "description": "Chófer para el Prix de l’Arc de Triomphe en ParisLongchamp: traslados desde hotel y aeropuerto, regreso previsto tras la última carrera.",
+        "breadcrumb": "Chófer para el Prix de l’Arc de Triomphe"
+      },
+      "Hero": {
+        "title": "Chófer y coche de lujo para el Prix de l’Arc de Triomphe en ParisLongchamp",
+        "paragraph": "Cerca de 35.000 aficionados de unas 50 nacionalidades acuden al Bois de Boulogne el fin de semana del Arco: el Prix de l’Arc de Triomphe es una carrera de caballos en el hipódromo ParisLongchamp, no una visita al monumento. Su chófer le lleva de su hotel de París al hipódromo y de vuelta, con <strong>una llegada tranquila y un regreso previsto</strong>.",
+        "before_cta": "Comparta sus planes de viaje y déjenos organizar",
+        "cta": "su chófer privado"
+      },
+      "RaceDays": {
+        "title": "Su chófer en ParisLongchamp los dos días de carreras",
+        "paragraph": "El trayecto del hotel al hipódromo se calcula para cada jornada, y France Galop recomienda <strong>llegar en cuanto abre el hipódromo</strong>. Los controles pueden reforzarse: su chófer prevé ese margen.\n\nSus traslados siguen el programa que elija. La carrera suele correrse el primer domingo de octubre, con otras pruebas el sábado. Los dos días reúnen varias carreras de Grupo 1, <strong>las puertas abren a última hora de la mañana</strong> y el Arco se corre por la tarde. France Galop publica los horarios cada año: su recogida se fija en cuanto sale el programa."
+      },
+      "DropOff": {
+        "title": "Bajada en el Bois de Boulogne y tráfico los días de carreras",
+        "cards": {
+          "gate": {
+            "paragraph": "Su chófer para en el punto de bajada autorizado más cercano. En los últimos años, la Prefectura de Policía ha publicado una orden de tráfico para el Bois una semana antes, más o menos, y <strong>la ruta se prepara según ella</strong>. France Galop indica Porte Maillot y la allée de Longchamp, o Porte d’Auteuil y el boulevard Anatole France. Son accesos con mucho tráfico: conviene salir antes."
+          },
+          "ticket": {
+            "paragraph": "<strong>La entrada depende de su billete o acreditación</strong>, porque somos independientes de France Galop y del hipódromo. El aparcamiento está sujeto a disponibilidad, así que su vehículo espera donde sea posible. France Galop avisa de un carril bici muy transitado en el acceso: su chófer elige un lugar seguro para su llegada."
+          }
+        }
+      },
+      "DressCode": {
+        "title": "Etiqueta de los días de carreras y su llegada",
+        "paragraph": "Llegar en su propio vehículo mantiene impecable la ropa, algo importante con sombreros y tacones. Los días de Grand Prix, France Galop pide un atuendo elegante y refinado; para el Arco sugiere <strong>un buen traje con corbata</strong>, o incluso pajarita, con el sombrero entre los accesorios. La Brasserie ParisLongchamp, junto al paddock, y el Panorama tienen su propia etiqueta.\n\nSu vehículo le evita el transporte público y <strong>la espera de una lanzadera vestido de gala</strong>. Según el Racing Post, de Porte d’Auteuil al hipódromo hay unos 30 minutos a pie, con pocas aceras."
+      },
+      "LastRace": {
+        "title": "Encontrarse con su chófer tras la última carrera",
+        "paragraph": "Antes de entrar, usted y su chófer acuerdan <strong>un punto de encuentro</strong>. El Racing Post también avisa de que encontrar un taxi o un VTC puede llevar mucho tiempo tras la última carrera.\n\nEl domingo, la última carrera termina a última hora de la tarde y las puertas siguen abiertas bastante después: la hora de regreso la decide usted. Su chófer le lleva después a cenar en París. Reserve pronto, porque algunos restaurantes cierran el domingo por la noche. Si vuelve en avión, la cena y el aeropuerto pueden ir <strong>en la misma reserva</strong>, con un buen margen para un vuelo o un tren del domingo por la noche."
+      },
+      "Airports": {
+        "title": "De Charles de Gaulle, Orly o Le Bourget al hipódromo",
+        "paragraph": "Su chófer recibe a sus invitados en el aeropuerto, con <strong>un asistente de bienvenida bajo petición</strong>. Por carretera, Charles de Gaulle está a unos 36 km del hipódromo y Orly a unos 22 km; los vuelos privados aterrizan en Le Bourget.\n\nLas bolsas grandes pueden dejarse en la consigna de la entrada: háblenos de sus maletas si se marcha el domingo."
+      },
+      "Hospitality": {
+        "title": "Propietarios e invitados de empresa",
+        "cards": {
+          "convoy": {
+            "paragraph": "Un vehículo de siete plazas lleva a su grupo; los propietarios y las empresas más numerosos se reparten en varios vehículos, con regresos escalonados si alguien se va antes. Tiene <strong>un solo contacto y un programa común</strong>."
+          },
+          "badge": {
+            "paragraph": "La berlina de lujo conviene a una pareja y el SUV de lujo a un grupo pequeño; si un invitado VIP desea más discreción, díganoslo al reservar. Es France Galop, y no No Limit Chauffeur, quien vende zonas como la Winning Post Gold Stand y fórmulas como el Panorama en las ediciones recientes: <strong>las acreditaciones las tiene su anfitrión o su propia reserva</strong>."
+          }
+        }
+      },
+      "Includes": {
+        "title": "Qué incluye su\nservicio de chófer privado",
+        "paragraph": "Su chófer le recoge en el hotel, la residencia, el aeropuerto o la estación y se queda con usted todo el día. Del hotel al hipódromo y después a cenar, cada trayecto se realiza con <strong>comodidad, discreción y precisión</strong>.\n\nUsted marca el itinerario: un sábado en las carreras, un almuerzo el domingo en el hipódromo, una cena cerca de la avenue Montaigne o una salida de Orly el lunes temprano. Su chófer se adapta a los cambios de planes y cuida en todo momento de su <strong>comodidad y su tranquilidad</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sin límites\ncon No Limit Chauffeur",
+        "paragraph": "En No Limit Chauffeur, <strong>la jornada de su chófer sigue su programa</strong>. Nuestros chóferes son mucho más que conductores: son <strong>profesionales entregados a la excelencia</strong>, hablan inglés y atienden cada una de sus peticiones.\n\nSi su empresa organiza varios eventos al año, nuestro <eventOrganizers>chófer privado para organizadores de eventos</eventOrganizers> le ofrece también un <airShow>chófer para el Salón de Le Bourget</airShow> o un chófer para las 24 Horas de Le Mans, en el Circuito de la Sarthe, con la <strong>tranquilidad</strong> que merece la ocasión."
+      },
+      "Safety": {
+        "title": "Su seguridad, en manos de\nun chófer formado en protección",
+        "paragraph": "Nuestros chóferes han completado una formación específica en <strong>conducción de protección de personalidades</strong> y dominan las técnicas de conducción defensiva y preventiva. Formados para gestionar el estrés y adaptarse a los imprevistos, unen el sentido de la seguridad a la precisión serena de un chófer profesional.\n\nEsta formación le garantiza una conducción suave, discreta y segura: viaja con confianza por las avenidas del Bois de Boulogne."
+      },
+      "Why": {
+        "title": "¿Por qué elegir No Limit Chauffeur para el fin de semana del Arco?",
+        "paragraph": "Detrás de cada día de carreras con <home>No Limit Chauffeur</home> hay un equipo que escucha, se anticipa y se adapta. El fin de semana es suyo: <strong>cuidamos cada detalle</strong>, hasta el punto de encuentro después de las carreras.\n\nNuestros chóferes encarnan <strong>la cortesía, la discreción y la profesionalidad</strong>: usted viaja cómodo mientras ellos se ocupan de la carretera. El transporte sigue su horario: usted ve las carreras y atiende a sus invitados."
+      },
+      "Book": {
+        "title": "Cómo reservar su chófer para el Prix de l’Arc de Triomphe",
+        "paragraph": "Cada viaje empieza con una conversación. Indíquenos sus fechas, su hotel, el número de invitados y sus zonas: nuestro equipo le responderá rápidamente con una <strong>propuesta personalizada</strong>, con el vehículo, el chófer y el precio adaptados a su fin de semana.\n\nPara una respuesta inmediata, escríbanos por WhatsApp: precios claros, elección de vehículos y un plan flexible, pensado para usted.",
+        "cta": "Solicite su presupuesto personalizado"
+      }
+    },
+    "FranceHighlights": {
+      "events": {
+        "title": "Grandes eventos en Francia",
+        "paragraph": "De Roland Garros al Salón de Le Bourget, del fin de semana del Arco a Art Basel Paris, su chófer le lleva al punto de bajada autorizado más cercano y espera su regreso.",
+        "all": "Todos los eventos en Francia"
+      },
+      "tours": {
+        "title": "Tours privados en Francia",
+        "paragraph": "Playas del Desembarco, bodegas de Champaña, castillos del Loira: su chófer le lleva a pasar el día, a su ritmo.",
+        "all": "Todos los tours privados"
+      }
+    },
+    "EventsFrance": {
+      "metadata": {
+        "title": "Eventos en Francia con chófer privado | No Limit",
+        "description": "Chófer privado para los grandes eventos en Francia: Roland Garros, Le Bourget, Prix de l’Arc de Triomphe y Art Basel. Traslados, espera y regreso.",
+        "breadcrumb": "Eventos en Francia"
+      },
+      "Hero": {
+        "title": "Sus eventos en Francia con chófer privado",
+        "paragraph": "Calles cortadas, controles, salidas a altas horas: un gran evento rara vez es sencillo en coche. Su chófer le lleva del hotel o del aeropuerto al punto de bajada autorizado más cercano, espera y <strong>le trae de vuelta cuando usted quiera</strong>.",
+        "before_cta": "Comparta sus planes de viaje y déjenos organizar",
+        "cta": "su chófer privado"
+      },
+      "Events": {
+        "title": "Los grandes eventos a los que le llevamos",
+        "paragraph": "Cada evento tiene sus propias normas de acceso. Elija el suyo para saber <strong>dónde puede dejarle su chófer</strong> y cómo se organiza el regreso.",
+        "cards": {
+          "roland_garros": {
+            "paragraph": "El torneo de Porte d’Auteuil, de mediados de mayo a principios de junio, en sesiones de día y de noche."
+          },
+          "air_show": {
+            "paragraph": "El salón aeronáutico, en junio de los años impares, para expositores, delegaciones y visitantes."
+          },
+          "arc": {
+            "paragraph": "La gran carrera de galope en ParisLongchamp, el primer fin de semana de octubre."
+          },
+          "art_basel": {
+            "paragraph": "La feria de arte contemporáneo en el Grand Palais, en octubre, de los días de invitados a las cenas de galerías."
+          }
+        }
+      },
+      "Planning": {
+        "title": "¿Cuándo conviene reservar?",
+        "paragraph": "Durante los grandes eventos, los coches y los hoteles están muy solicitados. Envíenos sus fechas <strong>en cuanto tenga sus entradas o acreditaciones</strong>, aunque sus horarios no sean definitivos.\n\n¿Su evento no está en la lista? Indíquenos el lugar y la fecha, y le responderemos con una propuesta."
+      },
+      "Cities": {
+        "title": "Su estancia en Francia en torno al evento",
+        "paragraph": "Su chófer puede quedarse con usted antes y después del evento, en <paris>París</paris>, <bordeaux>Burdeos</bordeaux>, <cannes>Cannes</cannes>, <monaco>Mónaco</monaco> y <saintTropez>Saint-Tropez</saintTropez>, o en los Alpes, en <courchevel>Courchevel</courchevel> y <megeve>Megève</megeve>.\n\n<strong>Una sola propuesta cubre toda su estancia</strong>: traslados al aeropuerto, días de evento, cenas y excursiones."
+      },
+      "Tours": {
+        "title": "Añada un tour privado",
+        "paragraph": "¿Un día libre entre dos sesiones? Su chófer le lleva a las playas del Desembarco, a las bodegas de Champaña o a los castillos del Loira. Descubra todos nuestros <tours>tours privados en Francia</tours>."
+      },
+      "Includes": {
+        "title": "Qué incluye su\nservicio de chófer privado",
+        "paragraph": "Su chófer le recoge en el hotel, la residencia, el aeropuerto o la estación y se queda con usted todo el día. Entre el hotel, el evento y la cena, cada trayecto se realiza con <strong>comodidad, discreción y precisión</strong>.\n\nUsted marca el itinerario. Su chófer se adapta a los cambios de planes y cuida en todo momento de su <strong>comodidad y su tranquilidad</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sin límites\ncon No Limit Chauffeur",
+        "paragraph": "En No Limit Chauffeur, <strong>la jornada de su chófer se organiza en torno a su evento</strong>. Nuestros chóferes son mucho más que conductores: son <strong>profesionales entregados a la excelencia</strong>, hablan inglés y atienden cada una de sus peticiones.\n\nLas empresas que reciben a varios invitados pueden contar con un <eventOrganizers>chófer privado para organizadores de eventos</eventOrganizers>."
+      },
+      "Safety": {
+        "title": "Su seguridad, en manos de\nun chófer formado en protección",
+        "paragraph": "Nuestros chóferes han completado una formación específica en <strong>conducción de protección de personalidades</strong> y dominan las técnicas de conducción defensiva y preventiva. Formados para gestionar el estrés y adaptarse a los imprevistos, unen el sentido de la seguridad a la precisión serena de un chófer profesional.\n\nEsta formación le garantiza una conducción suave, discreta y segura: viaja con confianza por toda Francia."
+      },
+      "Why": {
+        "title": "¿Por qué elegir No Limit Chauffeur para un evento en Francia?",
+        "paragraph": "Detrás de cada día de evento con <home>No Limit Chauffeur</home> hay un equipo que escucha, se anticipa y se adapta. Nosotros <strong>cuidamos cada detalle</strong>, hasta el punto de encuentro del regreso.\n\nNuestros chóferes encarnan <strong>la cortesía, la discreción y la profesionalidad</strong>: usted viaja cómodo mientras ellos se ocupan de la carretera."
+      },
+      "Book": {
+        "title": "Cómo reservar su chófer para un evento",
+        "paragraph": "Cada viaje empieza con una conversación. Indíquenos el evento, sus fechas, su hotel y el número de invitados: nuestro equipo le responderá rápidamente con una <strong>propuesta personalizada</strong>, con el vehículo, el chófer y el precio adaptados a su día.\n\nPara una respuesta inmediata, escríbanos por WhatsApp: precios claros, elección de vehículos y un plan flexible, pensado para usted.",
+        "cta": "Solicite su presupuesto personalizado"
+      }
+    },
+    "ArtBasel": {
+      "metadata": {
+        "title": "Chófer para Art Basel Paris: traslados al Grand Palais",
+        "description": "Chófer privado para Art Basel Paris en el Grand Palais: traslados desde hotel y aeropuerto, galerías y cenas, en coche de lujo. Pida presupuesto.",
+        "breadcrumb": "Chófer para Art Basel Paris"
+      },
+      "Hero": {
+        "title": "Chófer privado y coche de lujo para Art Basel Paris",
+        "paragraph": "Durante una semana de octubre, coleccionistas, galerías y museos de todo el mundo se reúnen bajo la cúpula de cristal del Grand Palais. Nuestro chófer le lleva del hotel a la feria, a las galerías y a la cena, con <strong>un solo coche y un solo chófer durante todo el día</strong>.",
+        "before_cta": "Comparta sus planes de viaje y déjenos organizar",
+        "cta": "su chófer privado"
+      },
+      "Days": {
+        "title": "Su chófer, de los días de invitados a los días de público",
+        "paragraph": "La feria abre por etapas. En 2026, el programa preveía primero a los invitados, desde el miércoles por la mañana, después el vernissage el jueves por la tarde, y las jornadas de público a partir de las 11 h. Su invitación o su entrada fija la hora de acceso, y <strong>su salida se calcula a partir de ella</strong>.\n\nUn día de invitados rara vez termina en la puerta: una primera vuelta por los stands, un almuerzo cerca y después una segunda visita. Su chófer queda a su disposición entre ambas: usted se marcha cuando quiere, sin buscar coche."
+      },
+      "DropOff": {
+        "title": "La bajada en el Grand Palais",
+        "cards": {
+          "gate": {
+            "paragraph": "El Grand Palais está entre los Campos Elíseos y el Sena, en la avenue Winston-Churchill, que en 2026 también acogió obras del programa público de la feria. Por eso, su chófer para <strong>en el punto de bajada autorizado más cercano</strong>, elegido según su entrada y las medidas de tráfico del día, y usted termina a pie."
+          },
+          "ticket": {
+            "paragraph": "<strong>El acceso depende de su entrada o su invitación</strong>. Somos un servicio de chófer independiente, sin vínculo con Art Basel ni con el Grand Palais, y no facilitamos pases ni accesos. Indíquenos la puerta que figura en su invitación y preparamos la parada en consecuencia."
+          }
+        }
+      },
+      "City": {
+        "title": "Más allá del Grand Palais, la feria por todo París",
+        "paragraph": "La semana no transcurre bajo un solo techo. En 2026, el programa público ocupó nueve lugares, del Petit Palais, justo enfrente, al palais d’Iéna y la capilla de Beaux-Arts de Paris, en la orilla izquierda, mientras galerías y museos presentaban sus propias exposiciones.\n\nEnvíenos las direcciones que quiere ver, del Marais a Saint-Germain-des-Prés o la avenue Matignon: su chófer las pone <strong>en un orden lógico para el recorrido</strong>. Si una visita a un taller se alarga, el resto del día se ajusta."
+      },
+      "Evenings": {
+        "title": "Inauguraciones, cenas y regresos tardíos",
+        "paragraph": "Las noches de la feria van de una inauguración a una cena y, a menudo, a otra dirección. Su coche <strong>espera cerca y acude cuando usted llama</strong>: no tiene que buscar un vehículo vestido de gala.\n\nSu chófer guarda en el coche su abrigo, sus catálogos y su programa, y lo que se habla a bordo se queda allí."
+      },
+      "Traffic": {
+        "title": "Moverse durante la semana de la feria",
+        "paragraph": "El barrio de los Campos Elíseos tiene mucho tráfico todo el año, y la feria añade sus llegadas a la apertura y al cierre. Su chófer sale con margen, sigue el tráfico en tiempo real y <strong>acuerda con usted el punto de encuentro del regreso antes de que entre</strong>.\n\nSi los horarios o los accesos cambian durante la semana, reorganizamos sus trayectos con usted."
+      },
+      "Airports": {
+        "title": "De Charles de Gaulle, Orly o Le Bourget a la feria",
+        "paragraph": "Su chófer le espera en llegadas y <strong>sigue su vuelo, llegue antes o después</strong>. Por carretera, Charles de Gaulle está a unos 30 km del Grand Palais y Orly a unos 20 km; los vuelos privados llegan a Le Bourget. Bajo petición, ofrecemos recibimiento personalizado dentro del aeropuerto.\n\n¿Viene solo a pasar el día? Vaya directamente a la feria: con una reserva de día completo, su equipaje se queda en el coche y su chófer le lleva de vuelta a su vuelo por la noche."
+      },
+      "Hospitality": {
+        "title": "Coleccionistas, galerías e invitados",
+        "cards": {
+          "convoy": {
+            "paragraph": "Las galerías, los bancos privados y los asesores de arte que reciben a clientes pueden reservar varios vehículos con <strong>un solo contacto y un solo programa</strong>. Un vehículo de siete plazas conviene a un grupo pequeño, y los grupos mayores se reparten en varios coches, cada uno a su hora."
+          },
+          "driver": {
+            "paragraph": "Una berlina de lujo conviene a una pareja de coleccionistas que busca un habitáculo silencioso entre dos citas. Si un invitado desea más discreción, díganoslo al reservar."
+          }
+        }
+      },
+      "Artworks": {
+        "title": "El transporte seguro de sus obras de arte",
+        "paragraph": "¿Ha comprado una obra en la feria? Podemos llevarla a su hotel, a su domicilio o hasta su avión. <strong>Bajo petición, escoltas y un equipo de seguridad la acompañan</strong>, del stand a su destino.\n\nIndíquenos sus dimensiones, su embalaje y su destino: preparamos con usted el vehículo, la ruta y el nivel de protección, con total discreción."
+      },
+      "Cost": {
+        "title": "¿Cuánto cuesta un chófer para Art Basel Paris?",
+        "paragraph": "No publicamos una tarifa fija para la feria: su presupuesto depende <strong>de las horas a disposición</strong>, las distancias, el modelo y sus peticiones, para un solo traslado o para toda la semana.\n\nPara un día con varias paradas, la reserva por horas suele ser lo más sencillo."
+      },
+      "Dates": {
+        "title": "Fechas de Art Basel Paris 2027 y cuándo reservar",
+        "paragraph": "Art Basel anuncia la próxima edición de París <strong>del 22 al 24 de octubre de 2027</strong>. Los días por invitación suelen ser justo antes: si figura en una lista de invitados, prevea su coche ya desde mediados de semana.\n\nCompruebe las fechas y los horarios en la web del organizador antes de viajar, y envíenos los suyos en cuanto tenga reservado el hotel."
+      },
+      "Includes": {
+        "title": "Qué incluye su\nservicio de chófer privado",
+        "paragraph": "Su chófer le recoge en el hotel, la residencia, el aeropuerto o la estación y se queda con usted todo el día. Entre la feria, las galerías y la cena, cada trayecto se realiza con <strong>comodidad, discreción y precisión</strong>.\n\nUsted marca el itinerario: una mañana en el Grand Palais, un almuerzo cerca de la avenue Montaigne, una galería en el Marais o un vuelo nocturno en Le Bourget. Su chófer se adapta a los cambios de planes y cuida en todo momento de su <strong>comodidad y su tranquilidad</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sin límites\ncon No Limit Chauffeur",
+        "paragraph": "En No Limit Chauffeur, <strong>la jornada de su chófer sigue sus citas</strong>. Nuestros chóferes son mucho más que conductores: son <strong>profesionales entregados a la excelencia</strong>, hablan inglés y atienden cada una de sus peticiones.\n\nProlongue la semana con un <shopping>chófer para compras de lujo</shopping>, o cuente con el mismo servicio en sus otras citas en París: un <rolandGarros>chófer para Roland Garros</rolandGarros> en primavera y un <arc>chófer para el Prix de l’Arc de Triomphe</arc> a principios de octubre. Las empresas que reciben a invitados pueden contar con un <eventOrganizers>chófer privado para organizadores de eventos</eventOrganizers>."
+      },
+      "Safety": {
+        "title": "Su seguridad, en manos de\nun chófer formado en protección",
+        "paragraph": "Nuestros chóferes han completado una formación específica en <strong>conducción de protección de personalidades</strong> y dominan las técnicas de conducción defensiva y preventiva. Formados para gestionar el estrés y adaptarse a los imprevistos, unen el sentido de la seguridad a la precisión serena de un chófer profesional.\n\nEsta formación le garantiza una conducción suave, discreta y segura: viaja con confianza, de la primera visita al regreso al hotel."
+      },
+      "Why": {
+        "title": "¿Por qué elegir No Limit Chauffeur para Art Basel Paris?",
+        "paragraph": "Detrás de cada día de feria con <home>No Limit Chauffeur</home> hay un equipo que escucha, se anticipa y se adapta. La semana es suya: <strong>cuidamos cada detalle</strong>, hasta el orden de sus visitas a las galerías.\n\nNuestros chóferes encarnan <strong>la cortesía, la discreción y la profesionalidad</strong>: usted viaja cómodo mientras ellos se ocupan de la carretera. Usted solo piensa en las obras."
+      },
+      "Book": {
+        "title": "Cómo reservar su chófer para Art Basel Paris",
+        "paragraph": "Cada viaje empieza con una conversación. Indíquenos sus fechas, su hotel, la hora de su invitación y las direcciones que quiere visitar: nuestro equipo le responderá rápidamente con una <strong>propuesta personalizada</strong>, con el vehículo, el chófer y el precio adaptados a su semana.\n\nPara una respuesta inmediata, escríbanos por WhatsApp: precios claros, elección de vehículos y un plan flexible, pensado para usted.",
+        "cta": "Solicite su presupuesto personalizado"
+      }
+    }
   }
 }

@@ -10,10 +10,10 @@
       "cookie_decline_all": "Tümünü reddet"
     },
     "Navbar": {
-      "menu_item1": "Hizmetlerimiz",
-      "menu_item2": "Profesyoneller için",
-      "menu_item3": "Özel turlarımız",
-      "menu_item4": "Destinasyonlarımız",
+      "menu_item1": "Hizmetler",
+      "menu_item2": "Profesyoneller",
+      "menu_item3": "Özel turlar",
+      "menu_item4": "Destinasyonlar",
       "contact_button": "Bize ulaşın",
       "contact_button_mobile": "Bize ulaşın",
       "mobile_menu_label": "Ana menü",
@@ -26,7 +26,10 @@
         "item2": "Saatlik şoför hizmeti",
         "item3": "Özel şoför",
         "item4": "Şoförlü lüks araç",
-        "item5": "Şoförlü gelin arabası"
+        "item5": "Şoförlü gelin arabası",
+        "holidays": "Tatil için şoför",
+        "concierge": "Lüks konsiyerj",
+        "shopping": "Alışveriş için şoför"
       },
       "Dropdown_airports": {
         "overview": "Tüm havalimanı transferleri",
@@ -42,7 +45,9 @@
         "item1": "Düğün organizatörleri",
         "item2": "Etkinlik organizatörleri",
         "item3": "Seyahat acenteleri",
-        "item4": "Konsiyerj hizmetleri"
+        "item4": "Konsiyerj hizmetleri",
+        "corporate": "Kurumsal ulaşım",
+        "roadshow": "Finansal roadshow"
       },
       "wechat": {
         "alt": "WeChat logosu",
@@ -53,6 +58,16 @@
         "hint": "WeChat'i açın, “Kişi ekle”ye dokunun ve kimliği yapıştırın.",
         "close": "Kapat",
         "alt_qr": "WeChat hesabımızın QR kodu"
+      },
+      "menu_item5": "Etkinlikler",
+      "Dropdown_events": {
+        "france": "Fransa",
+        "overview": "Tüm etkinlikler",
+        "roland_garros": "Roland Garros",
+        "air_show": "Paris Air Show",
+        "arc": "Prix de l’Arc de Triomphe",
+        "art_basel": "Art Basel Paris",
+        "choose": "Etkinliğinizi seçin"
       }
     },
     "Hero": {
@@ -3221,5 +3236,793 @@
   "Tripadvisor": {
     "rating": "Tripadvisor puanı {rating, number, ::.0}/5",
     "reviews": "{count, plural, other {# yorum}}"
+  },
+  "Landing": {
+    "ArtBasel": {
+      "metadata": {
+        "title": "Art Basel Paris İçin Şoför: Grand Palais Transferleri",
+        "description": "Grand Palais’deki Art Basel Paris için özel şoför: otel ve havalimanı transferleri, lüks araçla galeriler ve akşam yemekleri. Teklif isteyin.",
+        "breadcrumb": "Art Basel Paris için şoför"
+      },
+      "Hero": {
+        "title": "Art Basel Paris için özel şoför ve lüks araç",
+        "paragraph": "Ekim ayında bir hafta boyunca dünyanın koleksiyonerleri, galerileri ve müzeleri Grand Palais’nin cam çatısı altında buluşur. Şoförümüz sizi otelinizden fuara, galerilere ve akşam yemeğine <strong>tüm gün için tek araç ve tek şoförle</strong> götürür.",
+        "before_cta": "Seyahat planlarınızı bizimle paylaşın, sizin için",
+        "cta": "özel şoförünüzü ayarlayalım"
+      },
+      "Days": {
+        "title": "Ön izleme günlerinden halka açık günlere şoförünüz",
+        "paragraph": "Fuar aşama aşama açılır. 2026’da program çarşamba sabahından itibaren davetlilerle başladı, perşembe öğleden sonra açılış daveti, ardından saat 11.00’de açılan halka açık günler geldi. Giriş saatinizi davetiyeniz ya da biletiniz belirler ve <strong>hareketiniz buna göre hesaplanır</strong>.\n\nÖn izleme günü nadiren çıkış kapısında biter: stantlarda ilk tur, yakında öğle yemeği, sonra ikinci bir ziyaret. Şoförünüz arada hizmetinizde kalır: araç aramadan, istediğiniz zaman ayrılırsınız."
+      },
+      "DropOff": {
+        "title": "Grand Palais’de iniş",
+        "cards": {
+          "gate": {
+            "paragraph": "Grand Palais, Champs-Élysées ile Seine arasında, 2026’da fuarın kamusal programındaki eserlere de ev sahipliği yapan avenue Winston-Churchill üzerindedir. Bu nedenle şoförünüz girişinize ve günün trafik kurallarına göre <strong>izin verilen en yakın iniş noktasında</strong> durur, son adımları yürürsünüz."
+          },
+          "ticket": {
+            "paragraph": "<strong>Giriş, biletinize ya da davetiyenize bağlıdır</strong>. Art Basel ya da Grand Palais ile bağlantısı olmayan bağımsız bir şoför hizmetiyiz; giriş kartı ya da erişim sağlamayız. Davetiyenizde yazan girişi bize bildirin: durağı ona göre hazırlarız."
+          }
+        }
+      },
+      "City": {
+        "title": "Grand Palais’nin ötesinde: Paris’in her yerinde fuar",
+        "paragraph": "Bu hafta tek bir çatı altında geçmez. 2026’da kamusal program, tam karşıdaki Petit Palais’den palais d’Iéna’ya ve sol yakadaki Beaux-Arts de Paris şapeline kadar dokuz mekâna yayıldı; galeriler ve müzeler de kendi sergilerini sundu.\n\nMarais’den Saint-Germain-des-Prés’ye ya da avenue Matignon’a, görmek istediğiniz adresleri gönderin: şoförünüz bunları <strong>yola uygun bir sıraya</strong> koyar. Bir atölye ziyareti uzarsa günün geri kalanı da ona göre kayar."
+      },
+      "Evenings": {
+        "title": "Açılışlar, akşam yemekleri ve geç dönüşler",
+        "paragraph": "Fuar akşamları bir açılıştan yemeğe, çoğu zaman da başka bir adrese uzanır. Aracınız <strong>yakında bekler ve arayınca gelir</strong>: gece kıyafetinizle araç aramanız gerekmez.\n\nŞoförünüz paltonuzu, kataloglarınızı ve programınızı araçta tutar; araçta konuşulan orada kalır."
+      },
+      "Traffic": {
+        "title": "Fuar haftasında ulaşım",
+        "paragraph": "Champs-Élysées çevresinde trafik yıl boyunca yoğundur; açılış ve kapanışta fuar ziyaretçileri de eklenir. Şoförünüz payla yola çıkar, trafiği anlık izler ve <strong>siz içeri girmeden dönüş için buluşma noktasını belirler</strong>.\n\nHafta içinde saatler ya da girişler değişirse yolculuklarınızı sizinle birlikte yeniden planlarız."
+      },
+      "Airports": {
+        "title": "Charles de Gaulle, Orly ya da Le Bourget’den fuara",
+        "paragraph": "Şoförünüz varışta bekler ve <strong>erken de geç de olsa uçuşunuzu takip eder</strong>. Karayoluyla Charles de Gaulle, Grand Palais’ye yaklaşık 30 km, Orly yaklaşık 20 km uzaklıktadır; özel uçuşlar Le Bourget’ye iner. Havalimanında kişisel karşılama istek üzerine mümkündür.\n\nYalnızca bir günlüğüne mi geliyorsunuz? Doğrudan fuara gidin: tam günlük rezervasyonda bagajınız araçta kalır, akşam şoförünüz sizi uçuşunuza götürür."
+      },
+      "Hospitality": {
+        "title": "Koleksiyonerler, galeriler ve misafirler",
+        "cards": {
+          "convoy": {
+            "paragraph": "Müşterilerini ağırlayan galeriler, özel bankalar ve sanat danışmanları <strong>tek bir irtibat kişisi ve tek bir programla</strong> birkaç araç ayırtabilir. Yedi koltuklu bir araç küçük bir gruba uygundur, daha büyük gruplar kendi saatlerinde hareket eden birkaç araca dağılır."
+          },
+          "driver": {
+            "paragraph": "Lüks sedan, iki randevu arasında sessizlik arayan koleksiyoner bir çifte uygundur. Bir misafiriniz daha fazla gizlilik isterse rezervasyonda söyleyin."
+          }
+        }
+      },
+      "Artworks": {
+        "title": "Sanat eserleriniz için güvenli taşıma",
+        "paragraph": "Fuarda bir eser mi aldınız? Otelinize, evinize ya da uçağınıza kadar götürebiliriz. <strong>İstek üzerine yakın koruma görevlileri ve bir güvenlik ekibi eşlik eder</strong>, stanttan varış yerine kadar.\n\nÖlçüleri, ambalajı ve varış yerini bize yazın: aracı, güzergâhı ve koruma düzeyini tam bir gizlilikle sizinle birlikte hazırlarız."
+      },
+      "Cost": {
+        "title": "Art Basel Paris için şoför ne kadar tutar?",
+        "paragraph": "Fuar için sabit fiyat yayımlamıyoruz: tek bir transfer ya da tüm hafta için teklifiniz <strong>ayırttığınız saatlere</strong>, mesafelere, modele ve isteklerinize bağlıdır.\n\nBirkaç duraklı bir gün için saatlik rezervasyon çoğu zaman en kolayıdır."
+      },
+      "Dates": {
+        "title": "Art Basel Paris 2027 tarihleri ve rezervasyon zamanı",
+        "paragraph": "Art Basel, bir sonraki Paris edisyonunu <strong>22-24 Ekim 2027</strong> olarak duyurdu. Davetlilere ayrılan günler genellikle hemen öncesindedir: davetli listesindeyseniz aracınızı hafta ortasından itibaren planlayın.\n\nYola çıkmadan önce tarihleri ve saatleri organizatörün sitesinde kontrol edin; oteliniz belli olur olmaz bize kendi tarihlerinizi gönderin."
+      },
+      "Includes": {
+        "title": "Özel şoför hizmetinize\nneler dahil?",
+        "paragraph": "Size özel şoförünüz sizi otelinizden, konutunuzdan, havalimanından ya da gardan alır ve gün boyunca yanınızda kalır. Fuar, galeriler ve akşam yemeği arasındaki her transfer <strong>konfor, gizlilik ve titizlikle</strong> gerçekleştirilir.\n\nGüzergâhı siz belirlersiniz: Grand Palais’de bir sabah, avenue Montaigne yakınında öğle yemeği, Marais’de bir galeri ya da akşam Le Bourget’den uçuş. Şoförünüz değişen planlara uyum sağlar ve her an <strong>konforunuzu ve huzurunuzu</strong> gözetir."
+      },
+      "Travel": {
+        "title": "No Limit Chauffeur ile\nsınırsız seyahat",
+        "paragraph": "No Limit Chauffeur olarak <strong>şoförünüzün gününü randevularınıza göre kuruyoruz</strong>. Şoförlerimiz sıradan sürücülerden çok daha fazlasıdır: akıcı İngilizce konuşan, her isteğinize özen gösteren, <strong>mükemmelliğe kendini adamış profesyonellerdir</strong>.\n\nHaftanızı <shopping>lüks alışveriş için şoför</shopping> hizmetiyle uzatın ya da aynı hizmeti Paris’teki diğer buluşmalarınızda kullanın: ilkbaharda <rolandGarros>Roland Garros için şoför</rolandGarros>, ekim başında <arc>Prix de l’Arc de Triomphe için şoför</arc>. Misafir ağırlayan şirketler <eventOrganizers>etkinlik organizatörleri için özel şoför</eventOrganizers> hizmetimizi tercih eder."
+      },
+      "Safety": {
+        "title": "Güvenliğiniz, eğitimli bir\nşoförün emin ellerinde",
+        "paragraph": "Şoförlerimiz <strong>yönetici koruma sürüşü</strong> alanında özel bir eğitim almıştır; savunmacı ve öngörülü sürüş tekniklerinde ustadır. Stresi yönetmek ve beklenmedik durumlara uyum sağlamak üzere eğitilen şoförlerimiz, güvenlik bilincini profesyonel bir şoförün sakin titizliğiyle birleştirir.\n\nBu eğitim, ilk ziyaretten son yemeğe kadar size sakin, gizli ve güvenli bir yolculuk sunar."
+      },
+      "Why": {
+        "title": "Art Basel Paris için neden No Limit Chauffeur?",
+        "paragraph": "<home>No Limit Chauffeur</home> ile geçen her fuar gününün arkasında dinleyen, öngören ve uyum sağlayan bir ekip vardır. <strong>Her ayrıntıyla ilgileniyoruz</strong>; galeri ziyaretlerinizin sırasına kadar.\n\nŞoförlerimiz <strong>nezaketi, gizliliği ve profesyonelliği</strong> temsil eder; onlar yolu üstlenirken siz konfor içinde seyahat edersiniz. Aklınız yalnızca sanatta kalır."
+      },
+      "Book": {
+        "title": "Art Basel Paris için şoförünüzü nasıl ayırtırsınız?",
+        "paragraph": "Her yolculuk bir sohbetle başlar. Tarihlerinizi, otelinizi, davet saatinizi ve gitmek istediğiniz adresleri bize yazın. Ekibimiz size hızla <strong>kişiye özel bir teklifle</strong> dönüş yapar: haftanıza uygun araç, şoför ve fiyat.\n\nHemen yanıt almak için bize WhatsApp üzerinden yazın: net fiyatlar, araç seçenekleri ve size göre şekillenen esnek bir plan.",
+        "cta": "Kişiye özel teklifinizi isteyin"
+      }
+    },
+    "FranceHighlights": {
+      "events": {
+        "title": "Fransa’nın büyük etkinlikleri",
+        "paragraph": "Roland Garros’tan Paris Air Show’a, Arc hafta sonundan Art Basel Paris’e: şoförünüz sizi izin verilen en yakın iniş noktasına götürür ve dönüşünüzü bekler.",
+        "all": "Fransa’daki tüm etkinlikler"
+      },
+      "tours": {
+        "title": "Fransa’da özel turlar",
+        "paragraph": "Normandiya çıkarma plajları, Şampanya mahzenleri, Loire şatoları: şoförünüz sizi bir günlüğüne, kendi temponuzda götürür.",
+        "all": "Tüm özel turlar"
+      }
+    },
+    "EventsFrance": {
+      "metadata": {
+        "title": "Fransa’da Özel Şoförle Etkinlikler | No Limit",
+        "description": "Fransa’nın büyük etkinlikleri için özel şoför: Roland Garros, Paris Air Show, Prix de l’Arc de Triomphe ve Art Basel. Gidiş dönüş transferler.",
+        "breadcrumb": "Fransa’daki etkinlikler"
+      },
+      "Hero": {
+        "title": "Özel şoförle Fransa’daki etkinlikler",
+        "paragraph": "Kapalı yollar, kontroller, geç biten geceler: büyük bir etkinliğe araçla gitmek nadiren kolaydır. Şoförünüz sizi otelinizden ya da havalimanından izin verilen en yakın iniş noktasına götürür, bekler ve <strong>istediğiniz saatte geri getirir</strong>.",
+        "before_cta": "Seyahat planlarınızı bizimle paylaşın, sizin için",
+        "cta": "özel şoförünüzü ayarlayalım"
+      },
+      "Events": {
+        "title": "Sizi götürdüğümüz büyük etkinlikler",
+        "paragraph": "Her etkinliğin kendi ulaşım kuralları vardır. Etkinliğinizi seçin ve <strong>şoförünüzün sizi nerede indirebileceğini</strong>, dönüşün nasıl olacağını öğrenin.",
+        "cards": {
+          "roland_garros": {
+            "paragraph": "Porte d’Auteuil’deki turnuva; mayıs ortasından haziran başına kadar, gündüz ve gece seanslarıyla."
+          },
+          "air_show": {
+            "paragraph": "Le Bourget’deki havacılık fuarı; tek yılların haziran ayında, katılımcılar, heyetler ve ziyaretçiler için."
+          },
+          "arc": {
+            "paragraph": "ParisLongchamp’daki büyük at yarışı, ekim ayının ilk hafta sonunda."
+          },
+          "art_basel": {
+            "paragraph": "Grand Palais’deki çağdaş sanat fuarı; ekim ayında, ön izleme günlerinden galeri yemeklerine."
+          }
+        }
+      },
+      "Planning": {
+        "title": "Ne zaman rezervasyon yapmalı?",
+        "paragraph": "Büyük etkinliklerde araçlara ve otellere talep çok yüksektir. Saatleriniz henüz kesinleşmese bile, <strong>biletlerinizi ya da giriş kartlarınızı alır almaz</strong> tarihlerinizi bize gönderin.\n\nEtkinliğiniz listede yok mu? Yeri ve tarihi yazın, size bir teklifle yanıt verelim."
+      },
+      "Cities": {
+        "title": "Etkinlik çevresinde Fransa konaklamanız",
+        "paragraph": "Şoförünüz etkinlikten önce ve sonra da yanınızda olabilir: <paris>Paris</paris>, <bordeaux>Bordeaux</bordeaux>, <cannes>Cannes</cannes>, <monaco>Monako</monaco> ve <saintTropez>Saint-Tropez</saintTropez> ya da Alpler’de <courchevel>Courchevel</courchevel> ve <megeve>Megève</megeve>.\n\n<strong>Tek bir teklif tüm konaklamanızı kapsar</strong>: havalimanı transferleri, etkinlik günleri, akşam yemekleri ve geziler."
+      },
+      "Tours": {
+        "title": "Programınıza özel bir tur ekleyin",
+        "paragraph": "İki seans arasında boş bir gününüz mü var? Şoförünüz sizi Normandiya çıkarma plajlarına, Şampanya mahzenlerine ya da Loire şatolarına götürür. Tüm <tours>Fransa’da özel turlarımızı</tours> inceleyin."
+      },
+      "Includes": {
+        "title": "Özel şoför hizmetinize\nneler dahil?",
+        "paragraph": "Size özel şoförünüz sizi otelinizden, konutunuzdan, havalimanından ya da gardan alır ve gün boyunca yanınızda kalır. Otel, etkinlik ve akşam yemeği arasındaki her transfer <strong>konfor, gizlilik ve titizlikle</strong> gerçekleştirilir.\n\nGüzergâhı siz belirlersiniz. Şoförünüz değişen planlara uyum sağlar ve her an <strong>konforunuzu ve huzurunuzu</strong> gözetir."
+      },
+      "Travel": {
+        "title": "No Limit Chauffeur ile\nsınırsız seyahat",
+        "paragraph": "No Limit Chauffeur olarak <strong>şoförünüzün gününü etkinliğinize göre kuruyoruz</strong>. Şoförlerimiz sıradan sürücülerden çok daha fazlasıdır: akıcı İngilizce konuşan, her isteğinize özen gösteren, <strong>mükemmelliğe kendini adamış profesyonellerdir</strong>.\n\nBirden fazla misafir ağırlayan şirketler <eventOrganizers>etkinlik organizatörleri için özel şoför</eventOrganizers> hizmetimizi tercih eder."
+      },
+      "Safety": {
+        "title": "Güvenliğiniz, eğitimli bir\nşoförün emin ellerinde",
+        "paragraph": "Şoförlerimiz <strong>yönetici koruma sürüşü</strong> alanında özel bir eğitim almıştır; savunmacı ve öngörülü sürüş tekniklerinde ustadır. Stresi yönetmek ve beklenmedik durumlara uyum sağlamak üzere eğitilen şoförlerimiz, güvenlik bilincini profesyonel bir şoförün sakin titizliğiyle birleştirir.\n\nBu eğitim size sakin, gizli ve güvenli bir yolculuk sunar; Fransa’nın her yerinde tam bir güvenle seyahat edersiniz."
+      },
+      "Why": {
+        "title": "Fransa’daki bir etkinlik için neden No Limit Chauffeur?",
+        "paragraph": "<home>No Limit Chauffeur</home> ile geçen her etkinlik gününün arkasında dinleyen, öngören ve uyum sağlayan bir ekip vardır. <strong>Her ayrıntıyla ilgileniyoruz</strong>; dönüş için buluşma noktanıza kadar.\n\nŞoförlerimiz <strong>nezaketi, gizliliği ve profesyonelliği</strong> temsil eder; onlar yolu üstlenirken siz konfor içinde seyahat edersiniz."
+      },
+      "Book": {
+        "title": "Etkinlik için şoförünüzü nasıl ayırtırsınız?",
+        "paragraph": "Her yolculuk bir sohbetle başlar. Etkinliği, tarihlerinizi, otelinizi ve misafir sayısını bize yazın. Ekibimiz size hızla <strong>kişiye özel bir teklifle</strong> dönüş yapar: gününüze uygun araç, şoför ve fiyat.\n\nHemen yanıt almak için bize WhatsApp üzerinden yazın: net fiyatlar, araç seçenekleri ve size göre şekillenen esnek bir plan.",
+        "cta": "Kişiye özel teklifinizi isteyin"
+      }
+    },
+    "ChauffeurHireHolidays": {
+      "metadata": {
+        "title": "Fransa ve Avrupa Tatiliniz İçin Özel Şoför | No Limit",
+        "description": "Fransa, İtalya, İspanya ve İsviçre tatiliniz için özel şoför: havalimanı transferi, günübirlik geziler ve akşamlar lüks araçla. Teklif alın.",
+        "breadcrumb": "Tatil için özel şoför"
+      },
+      "Hero": {
+        "title": "Tatiliniz için özel şoför: tüm konaklamanız boyunca lüks araç",
+        "paragraph": "Havalimanından konaklama yerinize ve yolculuğunuzun diğer tüm transferlerinde özel şoförünüz hizmetinizdedir: <strong>tatiliniz geliş salonunda başlar</strong>.",
+        "before_cta": "Seyahat planlarınızı bizimle paylaşın, sizin için",
+        "cta": "özel şoförünüzü ayarlayalım"
+      },
+      "Meaning": {
+        "title": "Şoförlü tatil nasıl işler?",
+        "paragraph": "Şoförlü tatil, sizin planladığınız bir yolculuktur: <strong>sizin tarihleriniz, sizin duraklarınız, sizin temponuz</strong>; direksiyonda ise bir şoför.\n\nUçuşlar, oteller ve güzergâh sizde kalır; <strong>yolu ve beklemeyi</strong> biz üstleniriz."
+      },
+      "Transfers": {
+        "title": "Havalimanı ve gar transferleri, gidiş ve dönüş",
+        "paragraph": "Havalimanı transferi kapıdan kapıya bir hizmettir: şoförünüz sizi geliş salonunda isim tabelasıyla karşılar ve bagajınıza yardım eder. Uçuş takibi sayesinde <strong>buluşma saati uçağınıza göre ayarlanır</strong>, erken de olsa geç de olsa.\n\nTrenle gelirseniz karşılama aynıdır; son gün şoförünüz sizi havalimanına ya da gara geri götürür. Kayak merkezlerine giderken Cenevre Havalimanı’ndan Courchevel iki saati biraz aşar, Megève ise bir saati biraz aşar. Saint-Tropez, Nice Havalimanı’na bir buçuk ila iki saat uzaklıktadır; yaz trafiğinde daha uzun sürer."
+      },
+      "Duration": {
+        "title": "Birkaç saat, bir gün ya da tüm konaklama için şoför",
+        "paragraph": "Saatlik hizmet, şoförünüz müsaitse aynı gün uzatılabilir ve <strong>bekleme süresi dahildir</strong>. Tam gün, geç dönülen uzun geziler için uygundur.\n\nBirkaç gün ya da tüm konaklama için <strong>tek bir teklif</strong> bütün tarihleri kapsar. Her gün şoföre ihtiyacınız olmayabilir: Cannes’da bir hafta; geliş ve dönüşü, Monako’da tam bir günü ve iki akşam yemeğini birleştirebilir."
+      },
+      "DayTrips": {
+        "title": "Otelinizden ya da villanızdan günübirlik geziler",
+        "paragraph": "Şoförünüz sizi Paris’ten yaklaşık iki saatte Loire Vadisi’ndeki Chambord’a, yaklaşık üç saatte Normandiya çıkarma plajlarına götürür. Bordeaux, Burgonya, Şampanya ve Provence gibi şarap bölgelerinde <strong>tadımları doğrudan üreticilerden siz ayırtırsınız</strong>; biletler ve rehberli turlar mekânın kendisinden ya da bağımsız bir rehberden alınır.\n\nGöllerde ve kıyılarda da şoförünüz yanınızdadır: Milano’dan yaklaşık bir buçuk saatte Como Gölü’ndeki Bellagio’ya ya da Portofino çevresinde Ligurya kıyısında bir güne. Nice’ten Monako’ya sahil yolu gibi manzaralı yolları sorun: <strong>durakları siz seçersiniz</strong>, şoförünüz bekler."
+      },
+      "Destinations": {
+        "title": "Tatil destinasyonlarınız, birinden diğerine",
+        "paragraph": "Şoförünüz size Paris ve Bordeaux’da; Côte d’Azur’da Cannes, Monako ve Saint-Tropez’de; Alpler’de Courchevel ve Megève’de eşlik eder. Aynı hizmet Roma, Floransa ve Milano’da, Como Gölü’nde, Portofino ve Sardinya’da, Barselona, Madrid, Marbella ve İbiza’da, ayrıca Cenevre, Zürih ve Gstaad’da sunulur. Londra’da hizmeti kendi şoförleri ve araçlarıyla <strong>yerel bir iş ortağı</strong> verir.\n\nBu yerler arasında bir tur için <strong>güzergâhı siz seçer, otelleri siz ayırtırsınız</strong>; şoförünüz bagajları yükler ve sizi duraktan durağa götürür, örneğin Paris’ten Loire Vadisi’ne, oradan Bordeaux’ya. Sınırları aşıp Milano, Barselona ya da Cenevre’ye de ulaşabilirsiniz."
+      },
+      "Groups": {
+        "title": "Aileler, ileri yaştaki yolcular ve gruplar",
+        "cards": {
+          "family": {
+            "paragraph": "Aracı seçmeden önce yolcuları ve valizleri sayın: bir sedan üç yolcu ve iki valiz alır, yedi koltuklu bir araç <strong>bagajıyla altı yolcuya kadar</strong> uygundur. Çocuk koltuğu istek üzerine sağlanır; çocukların yaşını yazmanız yeterlidir."
+          },
+          "convoy": {
+            "paragraph": "İleri yaştaki yolcular için şoförünüz, yerel kuralların izin verdiği en yakın noktada durur. Erişilebilirlik ihtiyaçlarınızı talebinizde belirtin; teklifte neler yapabileceğimizi söyleriz. Gruplarda <strong>birkaç araç aynı programı izler</strong>, tek bir irtibat kişisiyle."
+          }
+        }
+      },
+      "Evenings": {
+        "title": "Restoranlar, mağazalar ve direksiyonsuz akşamlar",
+        "paragraph": "Masayı siz ayırtırsınız; şoförünüz sizi restoranda bırakır ve dönüş saati teklifte yazar. Puerto Banús’ta ya da Croisette’te bir akşam yemeğinde <strong>masadaki herkes gönlünce sipariş verebilir</strong>.\n\nParis ya da Cannes butiklerinde bir öğleden sonra için <shopping>lüks alışveriş için şoför</shopping> yeterlidir; yakında bekler ve <strong>aldıklarınızı yüklemenize yardım eder</strong>."
+      },
+      "Cost": {
+        "title": "Tatil için şoför ne kadar tutar?",
+        "paragraph": "Mesafe, süre, yer, araç sınıfı ve istekleriniz her fiyatı belirler; fiyat <strong>kişi başına değil, araç başına</strong> hesaplanır.\n\nKendi ayırttıklarınızı doğrudan ödersiniz. Yüksek sezon ya da birden fazla araç için bize erkenden yazın."
+      },
+      "Includes": {
+        "title": "Özel şoför hizmetinize\nneler dahil?",
+        "paragraph": "Size özel şoförünüz sizi otelinizden, villanızdan, havalimanından ya da gardan alır ve gün boyunca yanınızda kalır. Villa, eski şehir ve akşam yemeği arasındaki her transfer <strong>konfor, gizlilik ve titizlikle</strong> gerçekleştirilir.\n\nGüzergâhı siz belirlersiniz: Omaha Beach’te bir sabah, Bellagio’da öğle yemeği, İbiza’da Dalt Vila’da bir öğleden sonra ya da Gstaad’a transfer. Şoförünüz değişen planlara uyum sağlar ve her an <strong>konforunuzu ve huzurunuzu</strong> gözetir."
+      },
+      "Travel": {
+        "title": "No Limit Chauffeur ile\nsınırsız seyahat",
+        "paragraph": "No Limit Chauffeur olarak <strong>şoförünüzün gününü sizin ritminize göre kuruyoruz</strong>. Şoförlerimiz sıradan sürücülerden çok daha fazlasıdır: akıcı İngilizce konuşan, her isteğinize özen gösteren, <strong>mükemmelliğe kendini adamış profesyonellerdir</strong>.\n\nParis’te ya da Alpler’de, tatiliniz <france>Fransa’da şoförlü araç hizmetimizden</france> ve yolculuğunuzun hak ettiği <strong>huzurdan</strong> yararlanır."
+      },
+      "Safety": {
+        "title": "Güvenliğiniz, eğitimli bir\nşoförün emin ellerinde",
+        "paragraph": "Şoförlerimiz <strong>yönetici koruma sürüşü</strong> alanında özel bir eğitim almıştır; savunmacı ve öngörülü sürüş tekniklerinde ustadır. Stresi yönetmek ve beklenmedik durumlara uyum sağlamak üzere eğitilen şoförlerimiz, güvenlik bilincini profesyonel bir şoförün sakin titizliğiyle birleştirir.\n\nBu eğitim size sakin, gizli ve güvenli bir yolculuk sunar; tatilinizin her yolunda tam bir güvenle seyahat edersiniz."
+      },
+      "Why": {
+        "title": "Tatiliniz için neden No Limit Chauffeur?",
+        "paragraph": "<home>No Limit Chauffeur</home> ile geçen her konaklamanın arkasında dinleyen, öngören ve uyum sağlayan bir ekip vardır. <strong>Her ayrıntıyla ilgileniyoruz</strong>; arkaya önceden takılmış çocuk koltuğuna kadar.\n\nŞoförlerimiz <strong>nezaketi, gizliliği ve profesyonelliği</strong> temsil eder; onlar yolu üstlenirken siz konfor içinde seyahat edersiniz. Kimsenin araç kullanması gerekmez: birlikte olmanın keyfini çıkarırsınız."
+      },
+      "Book": {
+        "title": "Tatil için şoförünüzü nasıl ayırtırsınız?",
+        "paragraph": "Her yolculuk bir sohbetle başlar. Tarihlerinizi, alınış adreslerini, uçuş ya da tren numaralarını ve bagaj sayısını bize yazın. Ekibimiz size hızla <strong>kişiye özel bir teklifle</strong> dönüş yapar: konaklamanıza uygun araç, şoför ve fiyat.\n\nHemen yanıt almak için bize WhatsApp üzerinden yazın: net fiyatlar, araç seçenekleri ve size göre şekillenen esnek bir plan.",
+        "cta": "Kişiye özel teklifinizi isteyin"
+      }
+    },
+    "LuxuryConciergeService": {
+      "metadata": {
+        "title": "Paris ve Avrupa’da Lüks Konsiyerj, Üyeliksiz | No Limit",
+        "description": "Kendi şoförüyle lüks konsiyerj: Paris ve Avrupa’da oteller, restoranlar, özel jetler, alışveriş ve etkinlikler. Üyelik gerekmez.",
+        "breadcrumb": "Lüks konsiyerj"
+      },
+      "Hero": {
+        "title": "No Limit Chauffeur’ün lüks konsiyerj hizmeti",
+        "paragraph": "Paris’te ya da Avrupa’nın başka bir yerinde tüm konaklamanız için tek bir irtibat kişisi, üyelik yok ve size şehrin kapılarını da açan bir şoför: konsiyerj hizmetimiz budur. Oteller, masalar, uçuşlar ve özel ziyaretler tek bir WhatsApp sohbetinden yürür, çünkü <strong>şoförünüz aynı zamanda konsiyerjinizdir</strong>.",
+        "before_cta": "Seyahat planlarınızı bizimle paylaşın, sizin için",
+        "cta": "konaklamanızı planlayalım"
+      },
+      "Chauffeur": {
+        "title": "Şoförünüz, konsiyerjiniz",
+        "paragraph": "Şoförünüz sabahtan akşama yanınızdayken konsiyerjiniz programınızın geri kalanını perde arkasında düzenler. Kişisel asistan uzaktan yanıt verir; burada ise konaklamanız boyunca yanınızda olan bir ekip vardır. <strong>Tüm konaklamanızı tek bir ekip takip eder.</strong>\n\nHizmet; varlıklı misafirler, yöneticiler, aileler ve Paris ile Avrupa’yı ziyaret eden uluslararası konuklar içindir. Gizli ve kişiye özeldir; iş haftasına, birkaç kuşağın bir arada olduğu aile tatiline ya da uzun bir konaklamaya uyar. <strong>Talepleriniz gizli kalır.</strong>"
+      },
+      "Services": {
+        "title": "Konsiyerj hizmetlerimiz",
+        "paragraph": "Seyahatten yaşam tarzına yedi tür talep çoğu konaklamayı kapsar; her biriyle <strong>konsiyerjiniz ve şoförünüz birlikte</strong> ilgilenir.",
+        "cards": {
+          "driver": {
+            "title": "Şoför ve seyahat lojistiği",
+            "paragraph": "Şoförünüz sizi havalimanında ya da garda karşılar ve saatlik ya da günlük olarak yanınızda kalır; Paris’te ya da Fransa ve Avrupa’da uzun mesafelerde. <airportTransfer>Havalimanı transferi</airportTransfer> olarak ayarlanan bir Paris-Le Bourget karşılaması, <strong>tüm hafta için size özel bir şoföre</strong> dönüşebilir; bütün lojistiğiniz tek elde toplanır."
+          },
+          "hotel": {
+            "title": "Lüks oteller ve villalar",
+            "paragraph": "Konsiyerjiniz tarihlerinize göre beş yıldızlı otelleri, saray otelleri, süitleri, villaları ve dağ evlerini ayarlar. Oda yükseltme, çiçek ya da erken hazırlanan oda gibi geliş isteklerinizi otele iletiriz; <strong>müsaitliğe bağlı olarak</strong>. Paris Moda Haftası’nda şoförünüz otelinizin kapısında bekler."
+          },
+          "jet": {
+            "title": "Özel jetler ve uçuşlar",
+            "paragraph": "Seçkin yolculuklarınız için <strong>konsiyerjiniz özel jet, helikopter ve first ya da business class uçuşları ayarlar</strong>; havalimanında VIP karşılamayla. Paris’ten Nice’e özel jetle bir hafta sonu, kalkışta ve inişte şoförünüzle, güzel bir örnektir. Jet rezervasyonu tarihlerinize ve yolcu listenize göre yapılır."
+          }
+        }
+      },
+      "Requests": {
+        "cards": {
+          "dining": {
+            "title": "Restoran rezervasyonları ve özel akşam yemekleri",
+            "paragraph": "Konsiyerjiniz Michelin yıldızlı restoranlarda ve en çok aranan adreslerde sizin için masa ister; her zaman <strong>müsaitliğe göre</strong>. Evinizde ya da villanızda özel akşam yemekleri ve şef de ayarlar. İster özel bir yemek ister restoranda bir akşam olsun, şoförünüz sizi kapıda bırakır ve geri alır."
+          },
+          "ticket": {
+            "title": "Gösteriler, konserler ve spor etkinlikleri",
+            "paragraph": "Konserler, opera, defileler ya da PSG’nin Parc des Princes’teki maçları gibi karşılaşmalar: <strong>talebi konsiyerjiniz yapar</strong>. Ayrıcalıklı erişim, üzerinde çalıştığı bir istektir, asla bir söz değildir; biletleri tükenmiş etkinlikler müsaitliğe bağlıdır.\n\nÖzel kutlamalarınızı, kurumsal etkinliklerinizi ve VIP deneyimlerinizi de düzenler. Turnuva sırasında <rolandGarros>Roland Garros için şoförünüz</rolandGarros> sizi stadyuma bırakır ve günün sonunda geri alır."
+          },
+          "bags": {
+            "title": "Özel alışveriş",
+            "paragraph": "Konsiyerjiniz avenue Montaigne ve rue du Faubourg Saint-Honoré’de özel randevular ayarlar; isterseniz bir alışveriş danışmanıyla seçkin parçaları görürsünüz ve aldıklarınız <strong>otelinize teslim edilir</strong>. Şoförünüz bekler ve paketleri taşır; butikler arasında <shopping>lüks alışveriş için şoför</shopping> hizmetinde olduğu gibi."
+          },
+          "gift": {
+            "title": "Özel ziyaretler ve özel istekler",
+            "paragraph": "Versailles, Normandiya ya da Şampanya’ya özel ziyaretler, hediyeler ve çiçekler: hepsi size göre hazırlanan bir deneyime dönüşür. Kültür gezileri ve kişisel güzergâhlar önceden sizinle planlanır. Akşam yemeği ve fotoğrafçısıyla bir evlilik teklifi <strong>konsiyerjiniz tarafından düzenlenir</strong>."
+          }
+        }
+      },
+      "How": {
+        "title": "Konsiyerj hizmetimiz nasıl işler?",
+        "paragraph": "Talebinizi günün her saatinde WhatsApp, e-posta ya da form üzerinden gönderirsiniz; yanıt İngilizce ya da Fransızca gelir. Tek bir kişi müsaitliği kontrol eder ve size hızla <strong>fiyatıyla birlikte net bir teklif</strong> gönderir.\n\nTeklif onaylanıp ödendikten sonra <strong>konsiyerjiniz tüm konaklamanız boyunca WhatsApp’ta ulaşılabilir kalır</strong>. Yerinde şoförünüz sizi bırakır, bekler ve uyum sağlar; konsiyerjiniz ise ayrılışınıza kadar beklenmedik her şeyi çözer. Böylece rezervasyonlar ve yolculuklar kusursuz bir uyum içinde kalır."
+      },
+      "NoMembership": {
+        "title": "Üyelik gerektirmeyen konsiyerj",
+        "paragraph": "Konsiyerj kulüpleri genellikle ilk talebinizden önce yıllık abonelik ve kabul başvurusu ister. Burada <strong>ne üyelik ne de giriş ücreti vardır</strong>: konaklamanız kısa da olsa uzun da olsa yalnızca istediğiniz hizmeti ödersiniz.\n\nMisafir ağırlayan şirketler de aynı şekilde çalışır. Kendi müşterileri için bir iş ortağı arayan konsiyerjler, tam da bunun için hazırlanan <conciergeries>konsiyerj hizmetleri için özel şoför</conciergeries> hizmetimizi kullanır."
+      },
+      "Europe": {
+        "title": "Avrupa’nın her yerinde lüks konsiyerj",
+        "paragraph": "Hizmet Paris’te başlar ve sizi Côte d’Azur’a, Alpler’e, İtalya’ya, İspanya’ya ve İsviçre’ye kadar takip eder; <strong>her şehirde aynı kaliteyle</strong> ve yolculuk boyunca aynı WhatsApp irtibatıyla.\n\nKonaklamanıza <paris>Paris’te özel şoför</paris> ve <monaco>Monako’da özel şoför</monaco> eşlik eder; şoför ağımız sayesinde <milan>Milano’da özel şoför</milan> ve <geneva>Cenevre’de özel şoför</geneva> de eklenir."
+      },
+      "Cost": {
+        "title": "Lüks konsiyerj ne kadar tutar?",
+        "paragraph": "Her talep için ayrı bir teklif hazırlanır: otel, masa, jet, şoför saatleri. Giriş ücreti yoktur ve teklif <strong>siz onaylamadan önce fiyatı gösterir</strong>.\n\nŞoförün zamanı, <hourly>saatlik şoför hizmetinde</hourly> olduğu gibi hesaplanır. Konsiyerjinizin Paris ve Avrupa’daki güvenilir ağı sayesinde her teklif gerçekten müsait olanı gösterir."
+      },
+      "Includes": {
+        "title": "Konsiyerj hizmetinize\nneler dahil?",
+        "paragraph": "Tek bir kişi talebinizi alır, müsaitliği kontrol eder, rezervasyonu yapar ve ayrılışınıza kadar sizi takip eder. <strong>Her talep aynı kişiden geçer</strong>: hiçbir şeyi tekrar anlatmanız gerekmez.\n\nProgramı siz belirlersiniz: saray otelde karşılama, avenue Montaigne’de prova, yıldızlı bir restoranda akşam yemeği ya da Şampanya’da bir gün. Konsiyerjiniz konaklamanız boyunca uyum sağlar; <strong>konforunuz ve huzurunuz</strong> için."
+      },
+      "Safety": {
+        "title": "Güvenliğiniz ve gizliliğiniz",
+        "paragraph": "Talepleriniz küçük bir ekip tarafından tam bir gizlilikle ele alınır ve hep aynı kişilerle görüşürsünüz. Konaklamanız gerektiriyorsa istek üzerine <strong>yakın koruma görevlileri</strong> sağlanır.\n\nŞoförlerimiz ayrıca <strong>yönetici koruma sürüşü</strong> alanında özel bir eğitim almıştır; bu da gizlilikle yürütülen bir konaklamanın parçasıdır."
+      },
+      "Why": {
+        "title": "Neden No Limit Chauffeur konsiyerji?",
+        "paragraph": "<home>No Limit Chauffeur</home> ile geçen her konaklamanın arkasında dinleyen, öngören ve uyum sağlayan bir ekip vardır. No Limit Chauffeur <strong>on yılı aşkın süredir</strong> seçkin bir uluslararası müşteri kitlesine hizmet veriyor; Paris’teki şoförlük deneyimi 2008’e uzanıyor.\n\nŞoförlerimiz <strong>nezaketi, gizliliği ve profesyonelliği</strong> temsil eder. Alışkanlıklarınızı aynı küçük ekip bilir: güvenebileceğiniz bir hizmetle konaklamanızın tadını çıkarırsınız."
+      },
+      "Book": {
+        "title": "Konsiyerjinizi nasıl ayırtırsınız?",
+        "paragraph": "Her konaklama bir sohbetle başlar. Tarihlerinizi, otelinizi ve isteklerinizi WhatsApp ya da form üzerinden bize yazın. Ekibimiz size hızla <strong>kişiye özel bir teklifle</strong> dönüş yapar, fiyatıyla birlikte.\n\nHemen yanıt almak için bize WhatsApp üzerinden yazın: net fiyatlar, tek bir irtibat kişisi ve isteklerinize göre bir program.",
+        "cta": "Kişiye özel teklifinizi isteyin"
+      }
+    },
+    "LuxuryShoppingChauffeur": {
+      "metadata": {
+        "title": "Lüks Alışveriş İçin Şoför: Paris, Londra, Milano",
+        "description": "Alışveriş şoförünüz sizi butikten butiğe götürür, bekler ve paketlerinizi taşır: Paris, Londra, Milano, Cenevre, Monako. Teklif isteyin.",
+        "breadcrumb": "Lüks alışveriş için şoför"
+      },
+      "Hero": {
+        "title": "Lüks alışveriş için şoför, butikten butiğe",
+        "paragraph": "Avenue Montaigne ile Place Vendôme arası yaklaşık iki kilometredir; yürüyerek yarım saat, paketlerle daha da uzun. Lüks alışveriş şoförünüz bu yolu üstlenir ve siz gezerken bekler, <strong>böylece zamanınız butiklere kalır</strong>.",
+        "before_cta": "Seyahat planlarınızı bizimle paylaşın, sizin için",
+        "cta": "özel şoförünüzü ayarlayalım"
+      },
+      "DoorToDoor": {
+        "title": "Butikler arasında kapıdan kapıya",
+        "paragraph": "Alışveriş gününüz otelinizde başlar ve otelinizde biter. Arada şoförünüz sizi listenizdeki lüks butiklerin önünde bırakır ve <strong>üst sınıf aracınızı yakında hazır tutar</strong>.\n\nAldıklarınızı yüklemenize yardım eder; paketler iki durak arasında araçta kalabilir. Park yeri aramaz, elinizde paketlerle araç kuyruğunda beklemezsiniz."
+      },
+      "Stops": {
+        "title": "Seçtiğiniz sırayla birkaç durak",
+        "paragraph": "Şoförünüz size özel alışveriş rotanızı izler: aynı sokakta birkaç adres ya da şehrin farklı semtleri. Yolculuklarınız, ayırttığınız saatler içinde <strong>günün değişikliklerine uyar</strong>. Büyük mağazalar, alışveriş merkezleri ya da outlet köyleri de eklenebilir: adresi gönderin, teklifte neler yapabileceğimizi doğrulayalım."
+      },
+      "Premium": {
+        "title": "Üst düzey bir alışveriş deneyimini ne sağlar?",
+        "paragraph": "İki adres arasında lüks aracınız size telefon görüşmesi ya da dinlenme için <strong>özel bir alan</strong> sunar. Paketleriniz de sokakta elinizde değil, gözlerden uzakta yol alır."
+      },
+      "Districts": {
+        "title": "Şoförünüzün sizi götürdüğü lüks semtler",
+        "paragraph": "Trafik kuralları semtten semte değişir: yaya bölümleri, sınırlı trafik bölgeleri, durma yasakları, teslimat saatleri. Şoförünüz sizi <strong>izin verilen en yakın noktada</strong> indirir; bazen son adımları yürürsünüz.",
+        "cards": {
+          "paris": {
+            "title": "Paris’te avenue Montaigne, Faubourg Saint-Honoré ve Place Vendôme",
+            "paragraph": "Şoförünüz sizi avenue Montaigne’de ve rue du Faubourg Saint-Honoré’de indirir. Élysée Sarayı yakınındaki bölüm güvenlik nedeniyle kapanabilir; <strong>o zaman açık olan en yakın noktada inersiniz</strong>.\n\nMücevher evlerinin adresi Place Vendôme, Paris merkezindeki sınırlı trafik bölgesindedir; transit geçiş yasaktır, ancak bir mağazaya gitmek serbesttir. <paris>Paris’te özel şoförünüz</paris> bu üç adresi otelinizden başlayarak birleştirir."
+          },
+          "london": {
+            "title": "Londra’da Bond Street ve Knightsbridge",
+            "paragraph": "Londra’da şoförü ve aracı <strong>yerel bir iş ortağı</strong> sağlar; rezervasyonunuzu <london>Londra’da şoför hizmetimizle</london> biz koordine ederiz.\n\nOld Bond Street ve New Bond Street, parkın düzenlendiği ve teslimat saatlerinin belirli olduğu bir bölgededir: kuralların izin verdiği yerde inersiniz. Knightsbridge’de Brompton Road ya da Sloane Street üzerindeki adresleri bize yazın."
+          },
+          "milan": {
+            "title": "Milano’da Quadrilatero",
+            "paragraph": "Şoförünüz <strong>Quadrilatero’ya yalnızca izinle girer</strong>. Via Montenapoleone, Via Sant’Andrea ve Via della Spiga’nın bir bölümünü kapsayan bu sınırlı trafik bölgesi (ZTL) gece gündüz geçerlidir ve kameralarla denetlenir.\n\nİzin yoksa şoförünüz sizi bölgenin kenarında indirir ve kararlaştırılan bir noktadan geri alır."
+          },
+          "geneva": {
+            "title": "Cenevre, Monako ve Cannes",
+            "paragraph": "Cenevre’de şoförünüz sizi saat ve mücevher evlerinin arasında, <strong>erişimin izin verdiği ölçüde rue du Rhône’a en yakın noktada</strong> indirir. Monako’da Carré d’Or’da, avenue des Beaux-Arts ya da avenue de Monte-Carlo üzerinde durursunuz.\n\nCannes’da şoförünüz iniş noktasını aynı gün seçer; Croisette’e ya da tamamı yaya yolu olmayan rue d’Antibes’e yakın bir yerde."
+          }
+        }
+      },
+      "Appointments": {
+        "title": "Randevular ve vergi iadesi",
+        "cards": {
+          "calendar": {
+            "paragraph": "Şoförünüz araç kullanır ve bekler. Özel randevular, alışveriş danışmanları ve VIP hizmetler doğrudan markalardan, sizin ya da otelinizin konsiyerji tarafından ayırtılır. Saatlerinizi bize gönderin: <strong>şoförünüz her varışı ona göre ayarlar</strong>."
+          },
+          "quote": {
+            "paragraph": "Vergi iadesi şoförünüzün değil, mağazanın ve gümrüğün işidir. Fransa’da AB dışında yaşayan ziyaretçiler, aynı gün aynı mağazada 100 euroyu aşan alışverişler için iade isteyebilir; Büyük Britanya ise bunu ziyaretçilere artık sunmuyor. Dönüşten önce gümrük onayı için zaman ayırın."
+          }
+        }
+      },
+      "Cost": {
+        "title": "Lüks alışveriş için şoför ne kadar tutar?",
+        "paragraph": "Saatlik hizmetimize <strong>bekleme süresi dahildir</strong>; şoförünüz müsait kalırsa ek saatler son faturaya eklenir. Uzun programlar için tam gün daha uygundur.\n\nHazır alışveriş paketleri yerine her gün için ayrı teklif hazırlarız: fiyatı araç, saat, şehir ve istekleriniz belirler. Tatil yolculuklarınızı zaten biz üstleniyorsak, alışveriş günü teklifinize eklenir."
+      },
+      "Includes": {
+        "title": "Özel şoför hizmetinize\nneler dahil?",
+        "paragraph": "Size özel şoförünüz sizi otelinizden ya da konutunuzdan alır ve gün boyunca yanınızda kalır. Otel, avenue Montaigne ve öğle yemeği arasındaki her transfer <strong>konfor, gizlilik ve titizlikle</strong> gerçekleştirilir.\n\nGüzergâhı siz belirlersiniz: rue du Rhône’da bir sabah, Knightsbridge’de öğle yemeği ya da Carré d’Or’da bir öğleden sonra. Şoförünüz değişen planlara uyum sağlar ve her an <strong>konforunuzu ve huzurunuzu</strong> gözetir."
+      },
+      "Travel": {
+        "title": "No Limit Chauffeur ile\nsınırsız seyahat",
+        "paragraph": "No Limit Chauffeur olarak <strong>şoförünüzün gününü sizin ritminize göre kuruyoruz</strong>. Şoförlerimiz sıradan sürücülerden çok daha fazlasıdır: akıcı İngilizce konuşan, her isteğinize özen gösteren, <strong>mükemmelliğe kendini adamış profesyonellerdir</strong>.\n\nHer durak semtin kurallarına uyar ve bu günün hak ettiği <strong>huzuru</strong> korur."
+      },
+      "Safety": {
+        "title": "Güvenliğiniz, eğitimli bir\nşoförün emin ellerinde",
+        "paragraph": "Şoförlerimiz <strong>yönetici koruma sürüşü</strong> alanında özel bir eğitim almıştır; savunmacı ve öngörülü sürüş tekniklerinde ustadır. Stresi yönetmek ve beklenmedik durumlara uyum sağlamak üzere eğitilen şoförlerimiz, güvenlik bilincini profesyonel bir şoförün sakin titizliğiyle birleştirir.\n\nBu eğitim, alışveriş gününüzün her sokağında size sakin, gizli ve güvenli bir yolculuk sunar."
+      },
+      "Why": {
+        "title": "Alışveriş gününüz için neden No Limit Chauffeur?",
+        "paragraph": "<home>No Limit Chauffeur</home> ile geçen her alışveriş gününün arkasında dinleyen, öngören ve uyum sağlayan bir ekip vardır. <strong>Her ayrıntıyla ilgileniyoruz</strong>; otele dönmek istediğiniz saate kadar.\n\nŞoförlerimiz <strong>nezaketi, gizliliği ve profesyonelliği</strong> temsil eder; onlar yolu üstlenirken siz konfor içinde seyahat edersiniz. Şoförünüz saati de takip eder: siz yalnızca alışverişinizi düşünürsünüz."
+      },
+      "Book": {
+        "title": "Alışveriş günü için şoförünüzü nasıl ayırtırsınız?",
+        "paragraph": "Her yolculuk bir sohbetle başlar. Tarihinizi, otelinizi ve listenizdeki adresleri bize yazın. Ekibimiz size hızla <strong>kişiye özel bir teklifle</strong> dönüş yapar: gününüze uygun araç, şoför ve fiyat.\n\nHemen yanıt almak için bize WhatsApp üzerinden yazın: net fiyatlar, araç seçenekleri ve size göre şekillenen esnek bir plan.",
+        "cta": "Kişiye özel teklifinizi isteyin"
+      }
+    },
+    "CorporateTransportation": {
+      "metadata": {
+        "title": "Paris ve Avrupa’da Özel Şoförle Kurumsal Ulaşım",
+        "description": "Özel şoförle kurumsal ulaşım: yöneticiler, havalimanında karşılama, heyetler ve şirket etkinlikleri için Paris’te ve Avrupa’da.",
+        "breadcrumb": "Kurumsal ulaşım"
+      },
+      "Hero": {
+        "title": "Özel şoför ve lüks araçla kurumsal ulaşım",
+        "paragraph": "Sabah Charles de Gaulle’e iniyor, akşam trenle Lyon’a gidiyorsunuz; arada Paris’in dört bir yanında toplantılar var. Fransa’da ve Avrupa’da yöneticilerinizin yolculuklarını, havalimanı ve gar karşılamalarını, toplantıları, heyetleri ve şirket etkinliklerini <strong>tüm araçlarınız için tek bir irtibat kişisiyle</strong> üstleniyoruz.",
+        "before_cta": "Seyahat planlarınızı bizimle paylaşın, sizin için",
+        "cta": "özel şoförünüzü ayarlayalım"
+      },
+      "Who": {
+        "title": "Kurumsal şoförü kimler ayırtır?",
+        "paragraph": "Yönetici asistanları, ofis yöneticileri, seyahat yöneticileri ve etkinlik ekipleri hizmetimizi hazır bir programa göre ayırtır. Siz isimleri, saatleri, uçuş numaralarını ve adresleri gönderirsiniz; <strong>araçları ve şoförleri irtibat kişiniz dağıtır</strong>.\n\nTek bir transferden bir haftalık toplantılara kadar tüm yolculuklar şoförlü araçla yapılır."
+      },
+      "Pickups": {
+        "title": "Yöneticilerinizin havalimanında ve garda karşılanması",
+        "paragraph": "Karşılama; Charles de Gaulle, Orly ya da Nice geliş salonunda, şoförünüzün isim tabelasıyla beklediği yerde başlar. <strong>Uçuş takibi dahildir</strong>: uçak erken ya da geç inerse alınış saati uyarlanır. Trenle gelişte de aynıdır: şoförünüz garda bekler.\n\nÖzel uçuşlarda da şoför belirttiğiniz terminalde bekler; uçuşla operatörünüz ilgilenir."
+      },
+      "Meetings": {
+        "title": "Toplantılar ve çok duraklı günler",
+        "cards": {
+          "clock": {
+            "paragraph": "İş görüşmeleriniz için şoför saatlik, yarım günlük ya da tam günlük olarak hazırdır: sabah La Défense, öğleden sonra Paris dışında bir ziyaret. Toplantı uzarsa <strong>araç bekler</strong>. Adres değişirse irtibat kişinize haftanın 7 günü ulaşabilirsiniz."
+          },
+          "driver": {
+            "paragraph": "Güvenilir ulaşım, <strong>kararlaştırılan saatten önce gelen</strong>, takım elbiseli ve günün programını bilen bir şoför demektir. Yatırımcı görüşmeleriniz bankanızın ya da yatırımcı ilişkilerinin takvimiyle birkaç şehirden geçiyorsa, bu programı <roadshow>finansal roadshow için şoför</roadshow> takip eder."
+          }
+        }
+      },
+      "Delegations": {
+        "title": "Misafirlerinizi ve heyetlerinizi ağırlamak",
+        "paragraph": "Bir heyet ya da küçük bir grup için yedi koltuklu araç, bagajıyla altı yolcuya kadar yer sunar; <strong>karşılıklı koltuklar</strong> iki toplantı arasında konuşmayı kolaylaştırır.\n\nVIP bir misafir ya da ziyarete gelen bir yönetim kurulu üyesi için <strong>üst sınıf bir sedan</strong> gizliliği korur: şoförünüz misafirinizi belirlediğiniz saatlerde otelden ofisinize, ardından akşam yemeğine götürür."
+      },
+      "Events": {
+        "title": "Grup yolculukları ve şirket etkinlikleri, tek irtibat kişisi",
+        "paragraph": "Bir grup için birkaç araç <strong>aynı programı</strong> izler; örneğin başkanınız için bir sedan, ekip için yedi koltuklu bir araç.\n\nBir şirket etkinliğinde siz saatleri verirsiniz, araçları biz dağıtırız; <strong>tüm etkinlik için tek bir irtibat kişisiyle</strong>. Daha büyük gruplarda birkaç araç aynı programa göre çalışır."
+      },
+      "Recurring": {
+        "title": "Düzenli yolculuklar ve iş seyahatleri",
+        "paragraph": "Her hafta havalimanına bir yolculuk ya da yıllık bir etkinlik için takviminizi ve araç sınıfını bir kez gönderirsiniz: <strong>teklifiniz tüm seriyi kapsar</strong>.\n\nSeyahat yöneticiniz uçuşlarla ve otellerle ilgilenir, <strong>yolu biz üstleniriz</strong>. Sizin adınıza rezervasyon yapan acenteler <travelAgencies>seyahat acenteleri için özel şoför</travelAgencies> hizmetimizi kullanır."
+      },
+      "Providers": {
+        "title": "Bir ulaşım firmasına ne sormalı?",
+        "paragraph": "Firmaları karşılaştırırken şoförlerin hangi eğitimi aldığını ve tedarikçi dosyanız için hangi belgeleri alacağınızı sorun.\n\nŞoförlerimiz <strong>güvenlik sürüşü eğitimi</strong> almıştır. Belgeye ihtiyacınız varsa talebinizde belirtin."
+      },
+      "Europe": {
+        "title": "Fransa’da ve Avrupa’da iş seyahatleri",
+        "paragraph": "Şoförünüz Paris’te ve çevresinde, Bordeaux’da, Côte d’Azur’da ve Alpler’de çalışır. Avrupa’da hizmet Monako, Cenevre, Zürih, Milano, Roma, Barselona ve Madrid’i de kapsar. Londra’da hizmeti kendi araçlarıyla <strong>yerel bir iş ortağı</strong> verir."
+      },
+      "Includes": {
+        "title": "Özel şoför hizmetinize\nneler dahil?",
+        "paragraph": "Size özel şoförünüz sizi otelinizden, ofisinizden, havalimanından ya da gardan alır ve gün boyunca yanınızda kalır. Ofis, toplantı salonu ve öğle yemeği arasındaki her transfer <strong>konfor, gizlilik ve titizlikle</strong> gerçekleştirilir.\n\nGüzergâhı siz belirlersiniz. Şoförünüz değişen planlara uyum sağlar ve her an <strong>konforunuzu ve huzurunuzu</strong> gözetir."
+      },
+      "Travel": {
+        "title": "No Limit Chauffeur ile\nsınırsız seyahat",
+        "paragraph": "No Limit Chauffeur olarak <strong>şoförünüzün gününü sizin takviminize göre kuruyoruz</strong>. Şoförlerimiz sıradan sürücülerden çok daha fazlasıdır: akıcı İngilizce konuşan, her isteğinize özen gösteren, <strong>mükemmelliğe kendini adamış profesyonellerdir</strong>."
+      },
+      "Safety": {
+        "title": "Güvenliğiniz, eğitimli bir\nşoförün emin ellerinde",
+        "paragraph": "Şoförlerimiz <strong>yönetici koruma sürüşü</strong> alanında özel bir eğitim almıştır; savunmacı ve öngörülü sürüş tekniklerinde ustadır. Stresi yönetmek ve beklenmedik durumlara uyum sağlamak üzere eğitilen şoförlerimiz, güvenlik bilincini profesyonel bir şoförün sakin titizliğiyle birleştirir.\n\nBu eğitim, havalimanından yönetim kurulu salonuna kadar size sakin, gizli ve güvenli bir yolculuk sunar."
+      },
+      "Why": {
+        "title": "Şirketiniz için neden No Limit Chauffeur?",
+        "paragraph": "<home>No Limit Chauffeur</home> ile geçen her iş gününün arkasında dinleyen, öngören ve uyum sağlayan bir ekip vardır. <strong>Her ayrıntıyla ilgileniyoruz</strong>; karşılama tabelasındaki isme kadar.\n\nŞoförlerimiz <strong>nezaketi, gizliliği ve profesyonelliği</strong> temsil eder; onlar yolu üstlenirken siz konfor içinde seyahat edersiniz. Yöneticileriniz toplantıya hazırlıklı gelir."
+      },
+      "Book": {
+        "title": "Kurumsal şoförünüzü nasıl ayırtırsınız?",
+        "paragraph": "Her yolculuk bir sohbetle başlar. Tarihlerinizi, adresleri, yolcu sayısını ve uçuş ya da tren numaralarını bize yazın. Ekibimiz size hızla <strong>kişiye özel bir teklifle</strong> dönüş yapar: iş gününüze uygun araç, şoför ve fiyat.\n\nHemen yanıt almak için bize WhatsApp üzerinden yazın: net fiyatlar, araç seçenekleri ve size göre şekillenen esnek bir plan.",
+        "cta": "Kişiye özel teklifinizi isteyin"
+      }
+    },
+    "FinancialRoadshow": {
+      "metadata": {
+        "title": "Finansal Roadshow İçin Şoför: Paris, Londra, Zürih",
+        "description": "Paris, Londra, Cenevre, Zürih ve Milano’da finansal roadshow için şoför: tek irtibat kişisi, lüks araçlar ve anlık program değişiklikleri.",
+        "breadcrumb": "Finansal roadshow için şoför"
+      },
+      "Hero": {
+        "title": "Finansal roadshow ve yatırımcı görüşmeleri için şoför",
+        "paragraph": "Bir roadshow gününde CEO ve CFO’nuz, her biri farklı adreste birçok yatırımcıyla görüşür; akşam da çoğu zaman bir sonraki şehre uçak ya da tren vardır. Hizmetimiz Paris, Londra, Cenevre, Zürih ve Milano’da her görüşmenin önünde bir şoför hazır tutar, <strong>şehirden şehre tek bir irtibat kişisiyle</strong>.",
+        "before_cta": "Roadshow programınızı bize gönderin, sizin için",
+        "cta": "özel şoförünüzü ayarlayalım"
+      },
+      "What": {
+        "title": "Finansal roadshow şoförü nedir?",
+        "paragraph": "Aynı şoför roadshow günü boyunca yanınızda kalır ve görüşme programını izler. Yatırımcı ilişkileri, corporate access ekipleri, yatırım bankası koordinatörleri ve yönetici asistanları bu hizmeti hem halka arz hem de işlem dışı roadshowlar için ayırtır.\n\nProgramdan başlayarak roadshow lojistiğini banka ya da yatırımcı ilişkileriniz yönetir. Siz programı bize gönderirsiniz, <strong>şoför uygular</strong>."
+      },
+      "Itinerary": {
+        "cards": {
+          "clock": {
+            "title": "İki görüşme arasında kapıdan kapıya, tam saatinde",
+            "paragraph": "Şoförünüz sizi yatırımcının adresinde bırakır ve kapıda bekler: <strong>görüşme bittiğinde araç hazırdır</strong>. Erken gelir, takım elbiselidir ve gün başlamadan her adresi bilir.\n\nBir yatırımcı sizi daha uzun tutarsa şoförünüz bekler."
+          },
+          "phone": {
+            "title": "Program gün içinde değiştiğinde",
+            "paragraph": "Değişiklikler, <strong>tüm araçlarınızı ve şehirlerinizi takip eden tek bir irtibat kişisi</strong> üzerinden anında iletilir; ayrı bir roadshow merkezi gerekmez. Bir görüşme ertelenir ya da iptal olursa <strong>irtibat kişinize tek bir mesaj</strong> yeter; şoför yeni adresi ve saati alır, yöneticilerinizin araması gerekmez.\n\nCEO ve CFO’nuz ayrı yerlere gidecekse, aynı programa göre her birinin kendi aracı olur."
+          },
+          "lock": {
+            "title": "Görüşmeler ve hazırlık için gizlilik",
+            "paragraph": "Üst sınıf bir sedanın arka koltuğunda, iki görüşme arasında telefonla konuşmak ve hazırlanmak için yeriniz vardır.\n\nTalebinizde yalnızca isimler ve adresler yer alır, <strong>işlemin adı asla yazılmaz</strong>. Şirketiniz tedarikçilerden güvenlik ve gizlilik kuralları istiyorsa ekleyin; neyi doğrulayabileceğimizi söyleriz."
+          },
+          "plane": {
+            "title": "Havalimanları ve garlar, şehirden şehre",
+            "paragraph": "Son görüşmeden sonra şoförünüz sizi havalimanına ya da gara götürür; bir sonraki şehirde varışta bir şoför bekler: Charles de Gaulle, Cenevre, Zürih, Linate ya da Heathrow. Uçak erken ya da geç inerse uçuş takibi <strong>alınış saatini kaydırır</strong>. Trende de aynıdır: Paris ile Londra arasında Eurostar ya da Paris’ten Cenevre ve Zürih’e TGV Lyria.\n\nUçuşları ve otelleri seyahat ekibiniz ya da acenteniz ayırtır, şoförünüz programı izler. Özel jet operatörünüzün işidir ve <strong>şoförünüz iş havacılığı terminalinde bekler</strong>."
+          }
+        }
+      },
+      "Cities": {
+        "title": "Roadshow şehirleri ve finans bölgeleri",
+        "paragraph": "Roadshow’unuz <strong>bu beş şehirden</strong> geçebilir. Başka bir finans merkezi için talebinizde sorun, hizmet verip veremeyeceğimizi söyleyelim.",
+        "cards": {
+          "paris": {
+            "title": "Paris ve La Défense",
+            "paragraph": "Paris’in batısındaki La Défense, yolların altından ve çevresinden geçtiği bir yaya platformu üzerindedir: şoförünüz <strong>her kuleye erişimi</strong> önceden hazırlar."
+          },
+          "london": {
+            "title": "Londra, City ve Canary Wharf",
+            "paragraph": "<london>Londra’da şoför hizmetimizi</london> kendi şoförleri ve araçlarıyla <strong>yerel bir iş ortağı</strong> verir; rezervasyonunuz için tek irtibat kişisi korunur. Gününüz City’den Canary Wharf’a uzanabilir; şoförünüz her inişi binaya en yakın yerde planlar."
+          },
+          "geneva": {
+            "title": "Cenevre ve Zürih",
+            "paragraph": "Cenevre’de şoförünüz sizi bankalar bölgesine ya da Bellevue ve Praille-Acacias’taki yeni ofislere götürür. Zürih’te Paradeplatz, özel araçlara neredeyse tamamen kapalı olan Bahnhofstrasse üzerindedir: şoförünüz <strong>yan sokakta durur</strong>, son adımları yürürsünüz."
+          },
+          "milan": {
+            "title": "Milano",
+            "paragraph": "Milano’da adresleriniz, Borsa Italiana’nın bulunduğu Piazza Affari’den iş bölgesi Porta Nuova’ya uzanabilir. Piazza Affari, Area C içindedir ve şoförünüz sınırlı bölgelere <strong>yalnızca izinle</strong> girer; izin verilen en yakın noktada durur."
+          }
+        }
+      },
+      "Includes": {
+        "title": "Özel şoför hizmetinize\nneler dahil?",
+        "paragraph": "Size özel şoförünüz sizi otelinizden, ofisinizden, havalimanından ya da gardan alır ve gün boyunca yanınızda kalır. Görüşmeler ve öğle yemeği arasındaki her transfer <strong>konfor, gizlilik ve titizlikle</strong> gerçekleştirilir.\n\nGüzergâhı siz belirlersiniz. Şoförünüz değişen planlara uyum sağlar ve her an <strong>konforunuzu ve huzurunuzu</strong> gözetir."
+      },
+      "Travel": {
+        "title": "No Limit Chauffeur ile\nsınırsız seyahat",
+        "paragraph": "No Limit Chauffeur olarak <strong>şoförünüzün gününü sizin takviminize göre kuruyoruz</strong>. Şoförlerimiz sıradan sürücülerden çok daha fazlasıdır: akıcı İngilizce konuşan, her isteğinize özen gösteren, <strong>mükemmelliğe kendini adamış profesyonellerdir</strong>.\n\nSaat saat değişen programları iyi biliriz: yapım şirketleri için de özel şoför olarak çalışıyoruz."
+      },
+      "Safety": {
+        "title": "Güvenliğiniz, eğitimli bir\nşoförün emin ellerinde",
+        "paragraph": "Şoförlerimiz <strong>yönetici koruma sürüşü</strong> alanında özel bir eğitim almıştır; savunmacı ve öngörülü sürüş tekniklerinde ustadır. Stresi yönetmek ve beklenmedik durumlara uyum sağlamak üzere eğitilen şoförlerimiz, güvenlik bilincini profesyonel bir şoförün sakin titizliğiyle birleştirir.\n\nBu eğitim, oteliniz ile her yatırımcı görüşmesi arasında size sakin, gizli ve güvenli bir yolculuk sunar."
+      },
+      "Why": {
+        "title": "Roadshow’unuz için neden No Limit Chauffeur?",
+        "paragraph": "<home>No Limit Chauffeur</home> ile geçen her roadshow gününün arkasında dinleyen, öngören ve uyum sağlayan bir ekip vardır. <strong>Her ayrıntıyla ilgileniyoruz</strong>; her yatırımcının binası önündeki durağa kadar.\n\nŞoförlerimiz <strong>nezaketi, gizliliği ve profesyonelliği</strong> temsil eder; onlar yolu üstlenirken siz konfor içinde seyahat edersiniz. Koordinatörünüzün araçların peşinden koşması gerekmez, yöneticileriniz yatırımcılara odaklanır."
+      },
+      "Book": {
+        "title": "Roadshow için şoförünüzü nasıl ayırtırsınız?",
+        "paragraph": "Her yolculuk bir sohbetle başlar. Şehirlerinizi, tarihleri, bilinen adresleri ve yolcu sayısını bize yazın. Ekibimiz size hızla <strong>kişiye özel bir teklifle</strong> dönüş yapar: roadshow’unuza uygun araçlar, şoförler ve fiyat.\n\nHemen yanıt almak için bize WhatsApp üzerinden yazın: net fiyatlar, araç seçenekleri ve size göre şekillenen esnek bir plan.",
+        "cta": "Kişiye özel teklifinizi isteyin"
+      }
+    },
+    "ParisAirShow": {
+      "metadata": {
+        "title": "Paris Air Show İçin Şoför: Le Bourget Transferleri",
+        "description": "Le Bourget’deki Paris Air Show için şoför: katılımcılar, heyetler ve ziyaretçiler; otel ve havalimanı transferleri, tek irtibat kişisi.",
+        "breadcrumb": "Paris Air Show için şoför"
+      },
+      "Hero": {
+        "title": "Paris Air Show için özel şoför ve lüks araç",
+        "paragraph": "Fuarın son yıllardaki bir edisyonu, Paris merkezinin yaklaşık 15 km kuzeydoğusunda 305.000 ziyaretçi ağırladı; organizatör, kendi aracıyla erişimin sınırlı olabileceği konusunda uyarıyor. Katılımcıları, heyetleri, yöneticileri ve ziyaretçileri otel ile fuar arasında, <strong>yola çıkmadan belirlenen güzergâh ve buluşma noktasıyla</strong> götürüyoruz.",
+        "before_cta": "Seyahat planlarınızı bizimle paylaşın, sizin için",
+        "cta": "özel şoförünüzü ayarlayalım"
+      },
+      "Days": {
+        "title": "Profesyonel günlerde ve halka açık günlerde şoförünüz",
+        "paragraph": "Her şey takvimle başlar: fuar iki yılda bir, tek yılların haziran ayında, pazartesiden pazara düzenlenir. Önce profesyonellere ayrılan günler gelir, hafta sonu halka açıktır; dağılımı her edisyonda organizatör belirler.\n\nKatılımcılar için asıl önemli olan profesyonel günlerdir: sabah açılıştan önce otelden, akşam kapanıştan sonra fuardan transferler. Size özel şoför <strong>arada da hizmetinizde kalır</strong>."
+      },
+      "Gate": {
+        "title": "Le Bourget’ye özel transferler ve iniş kapısı",
+        "cards": {
+          "gate": {
+            "paragraph": "Yayımlanan erişim planına göre özel transferler <strong>şoförlü araçlara ayrılan kapıda</strong> durur. Yerinde bu araçlar her edisyonun planını izler."
+          },
+          "badge": {
+            "paragraph": "Fuarda resmî bir görevimiz yoktur ve giriş kartı vermeyiz: şaleler ve salonlar kapının ötesindedir, <strong>giriş kartınıza bağlıdır</strong>. Şoförünüz trafiğin izin verdiği yakın bir yerde bekler ve kararlaştırılan noktaya döner."
+          }
+        }
+      },
+      "Traffic": {
+        "title": "Fuar sırasında ulaşım ve trafik",
+        "paragraph": "Her yolculuğu yayımlanan son güzergâhlara göre hazırlarız: Paris’ten A1’in 4bis çıkışı; Charles de Gaulle’den saat 15.00’e kadar 5 numaralı çıkış, sonrasında RN17, RN2 ve RD50 ya da polisin yönlendirmesi.\n\nİş havacılığı rehberleri Paris merkezine 20 dakika ile bir buçuk saat arası verir ve fuarda uzun kuyruklar bekler: <strong>bu yüzden payla yola çıkarız</strong> ve trafiği anlık izleriz. Le Bourget Havalimanı’na erişim daha dardır: Seine-Saint-Denis turizm ofisine göre avenue de l’Europe o günlerde kapalıdır."
+      },
+      "Delegation": {
+        "title": "Heyetiniz ve ekipleriniz için tek program",
+        "paragraph": "Bir heyet için <strong>birkaç araç ortak bir programı izler</strong>, tek bir irtibat kişisiyle: heyet başkanı için üst sınıf bir sedan, diğerleri için yedi koltuklu bir araç. Grup ayrılırsa her araç kendi saatinde yola çıkar. VIP misafirleriniz için aracı siz seçersiniz, şoför gizliliğini korur.\n\nEkiplerinizin yolculukları stant saatlerinize ve bize gönderdiğiniz programa uyar. Etkinliğin lojistiği sizde kalır."
+      },
+      "Meetings": {
+        "title": "Paris’te toplantılar ve akşam davetleri",
+        "paragraph": "Stantta geçen bir sabahın ardından şoförünüz sizi Paris’teki toplantılara, örneğin La Défense’a götürür ve <strong>araç saatlik olarak yanınızda kalır</strong>. Toplantı uzarsa sonraki yolculuk yeniden hesaplanır; sıkışık bir programı tutturmaya yardımcı olur.\n\nAkşam davetler başlar: şoförünüz sizi götürür, sonra otelinize geri bırakır. Tüm etkinlik için tek bir teklif her günü ayrı ayrı gösterir."
+      },
+      "Jets": {
+        "title": "Özel jetle geliş ve iş havacılığı terminalleri",
+        "paragraph": "Özel jetle geliyorsanız <strong>şoförünüz sizi yer hizmetleri şirketinizin bildirdiği terminalde karşılar</strong>. Signature, Universal Aviation, Jetex ve Dassault Falcon Service, Le Bourget’nin iş havacılığı terminalleri arasındadır. Uçuş ve mürettebat kartları operatörünüzün işidir. Universal Aviation’ın yakın tarihli bir edisyon rehberine göre özel araçların erişim çıkartması taşıması gerekir: terminalinizi bize erkenden bildirin, kuralı temsilciniz doğrular.\n\nUçuş gösterileri sırasında kalkış ve inişler durur, uçak park yerleri de fuar boyunca sınırlıdır: transferiniz Pontoise gibi başka bir havalimanından da başlayabilir."
+      },
+      "Airports": {
+        "title": "Fuar ziyaretçileri için havalimanı transferi",
+        "paragraph": "Charles de Gaulle’den doğrudan fuara ya da otelinize gidersiniz; uçuş takibi sayesinde <strong>uçak erken ya da geç inerse transferiniz uyarlanır</strong>. Charles de Gaulle fuara yaklaşık 15 km, Orly ise 30 ila 40 km uzaklıktadır. Havalimanında kişisel karşılama istek üzerine mümkündür."
+      },
+      "Cost": {
+        "title": "Paris Air Show için şoför ne kadar tutar?",
+        "paragraph": "Şoför, <strong>birkaç duraklı bir gün</strong> ya da misafir ağırlamak için idealdir. Fuar için sabit fiyat yayımlamıyoruz: teklifiniz mesafeye, saatlere, modele ve isteklerinize bağlıdır.\n\nFuar haftasında talep çok yüksektir ve oteller dolar: <strong>birkaç ay önceden rezervasyon yapmanızı</strong> öneririz."
+      },
+      "Includes": {
+        "title": "Özel şoför hizmetinize\nneler dahil?",
+        "paragraph": "Size özel şoförünüz sizi otelinizden, havalimanından ya da iş havacılığı terminalinden alır ve gün boyunca yanınızda kalır. İniş kapısından akşam davetine kadar her transfer <strong>konfor, gizlilik ve titizlikle</strong> gerçekleştirilir.\n\nGüzergâhı siz belirlersiniz: La Défense’ta bir tedarikçi görüşmesi, Champs-Élysées’de öğle yemeği ya da perşembe günü Charles de Gaulle’den kalkış. Şoförünüz değişen planlara uyum sağlar ve her an <strong>konforunuzu ve huzurunuzu</strong> gözetir."
+      },
+      "Travel": {
+        "title": "No Limit Chauffeur ile\nsınırsız seyahat",
+        "paragraph": "No Limit Chauffeur olarak <strong>şoförünüzün gününü stant saatlerinize göre kuruyoruz</strong>. Şoförlerimiz sıradan sürücülerden çok daha fazlasıdır: akıcı İngilizce konuşan, her isteğinize özen gösteren, <strong>mükemmelliğe kendini adamış profesyonellerdir</strong>.\n\nYılda birkaç etkinlik düzenleyen şirketler <eventOrganizers>etkinlik organizatörleri için özel şoför</eventOrganizers> hizmetimizi kullanır ya da Le Mans 24 Saat ve Monaco Yacht Show için şoför ayırtır; her birinde etkinliğin hak ettiği <strong>huzurla</strong>."
+      },
+      "Safety": {
+        "title": "Güvenliğiniz, eğitimli bir\nşoförün emin ellerinde",
+        "paragraph": "Şoförlerimiz <strong>yönetici koruma sürüşü</strong> alanında özel bir eğitim almıştır; savunmacı ve öngörülü sürüş tekniklerinde ustadır. Stresi yönetmek ve beklenmedik durumlara uyum sağlamak üzere eğitilen şoförlerimiz, güvenlik bilincini profesyonel bir şoförün sakin titizliğiyle birleştirir.\n\nBu eğitim, Paris ile Le Bourget arasındaki her yolda size sakin, gizli ve güvenli bir yolculuk sunar."
+      },
+      "Why": {
+        "title": "Paris Air Show için neden No Limit Chauffeur?",
+        "paragraph": "<home>No Limit Chauffeur</home> ile geçen her fuar gününün arkasında dinleyen, öngören ve uyum sağlayan bir ekip vardır. <strong>Her ayrıntıyla ilgileniyoruz</strong>; heyetinizin kalkış sırasına kadar.\n\nŞoförlerimiz <strong>nezaketi, gizliliği ve profesyonelliği</strong> temsil eder; onlar yolu üstlenirken siz konfor içinde seyahat edersiniz. Fuar haftası iki görüşme arasında az zaman bırakır: aklınız bir sonrakinde olabilir."
+      },
+      "Book": {
+        "title": "Paris Air Show için şoförünüzü nasıl ayırtırsınız?",
+        "paragraph": "Her yolculuk bir sohbetle başlar. Fuar günlerinizi, otelinizi, yolcu sayısını ve uçuşlarınızı bize yazın. Ekibimiz size hızla <strong>kişiye özel bir teklifle</strong> dönüş yapar: haftanıza uygun araç, şoför ve fiyat.\n\nHemen yanıt almak için bize WhatsApp üzerinden yazın: net fiyatlar, araç seçenekleri ve size göre şekillenen esnek bir plan.",
+        "cta": "Kişiye özel teklifinizi isteyin"
+      }
+    },
+    "RolandGarros": {
+      "metadata": {
+        "title": "Roland Garros İçin Şoför: Paris’te Özel Transferler",
+        "description": "Roland Garros için özel şoför: otelden ve havalimanından Porte d’Auteuil’e transferler, önceden belirlenen buluşma noktası ve lüks araç.",
+        "breadcrumb": "Roland Garros için şoför"
+      },
+      "Hero": {
+        "title": "Roland Garros günleriniz için şoför ve lüks araç",
+        "paragraph": "Roland Garros girişlerine hiçbir araç ulaşamaz: tüm izleyiciler üç zorunlu kontrol noktasından birinden yürüyerek geçer. Şoförünüz sizi izin verilen en yakın iniş noktasına götürür ve <strong>maçtan sonra önceden kararlaştırılan yerden alır</strong>.",
+        "before_cta": "Seyahat planlarınızı bizimle paylaşın, sizin için",
+        "cta": "özel şoförünüzü ayarlayalım"
+      },
+      "Sessions": {
+        "title": "Gündüz ve gece seansları için şoförünüz",
+        "paragraph": "Otelden çıkış saati seansınıza göre ayarlanır ve özel şoförünüz <strong>ilk maçınızdan önce rahat bir payla</strong> yola çıkar.\n\nŞoförünüz günün programını takip eder: kapılar sabah açılır, büyük kortlarda oyun öğleye doğru başlar ve kontroller biraz sürebilir. Maç programı genellikle bir gece önce yayımlanır, yolculuklarınız ona göre düzenlenir. Gece seansı Philippe-Chatrier kortunda tek bir maçtır: <strong>sizi erken bir akşam yemeğinin ardından alabiliriz</strong>."
+      },
+      "Checkpoints": {
+        "title": "Porte d’Auteuil ve diğer kontrol noktalarında iniş",
+        "cards": {
+          "gate": {
+            "paragraph": "Yolculuk, turnuvanın PPO Auteuil için gösterdiği iniş alanında, Place de la Porte d’Auteuil’deki çeşmenin önünde biter. PPO Molitor ve PPO Boulogne’un kendi alanları vardır. Çevredeki sokaklarda durmak yasaktır; kapıdan kapıya hizmet bu yüzden <strong>kontrol noktasında</strong> sona erer ve kapınıza yürürsünüz."
+          },
+          "ticket": {
+            "paragraph": "Yoldan biz sorumluyuz, <strong>giriş ise biletinize ya da ağırlama paketinize bağlıdır</strong>: turnuvayla bağlantısı olmayan bağımsız bir hizmetiz ve alana giriş sağlamayız."
+          }
+        }
+      },
+      "Return": {
+        "title": "Gece seansından sonra dönüşünüz",
+        "paragraph": "Maçtan önce şoförünüzle bir kontrol noktasında buluşma yeri belirlersiniz ve <strong>dönüş, maçın süresine göre ayarlanır</strong>.\n\nMaçlar sırasında saatlik olarak ayrılmış bir araç sizi bekler; araç çağırmanız gerekmez. Stadyum çevresinde park yalnızca bölge sakinlerine açıktır: şoförünüz başka bir yerde bekler ve son maç gece yarısından sonra bitse bile siz arayınca kontrol noktasına gelir."
+      },
+      "MatchDays": {
+        "title": "Maç günlerinde Roland Garros’a ulaşım",
+        "paragraph": "Şoförünüzle <strong>aktarma yok, bilet makinesinde kuyruk yok, servis beklemek yok</strong>: sizi doğrudan kapınızın kontrol noktasına götürür ve yine orada karşılar.\n\nBüyük günlerde Porte d’Auteuil çevresinde trafik sıkışır. Çözümler basittir: <strong>daha erken çıkmak</strong>, trafiği anlık izlemek ve kapalı sokaklardan kaçınmak."
+      },
+      "Airports": {
+        "title": "Paris havalimanlarına geliş",
+        "paragraph": "Şoförünüz sizi Charles de Gaulle (stadyuma yaklaşık 35 km), Orly (yaklaşık 20 km) ya da iş uçuşları için Le Bourget geliş çıkışında bekler. İstek üzerine havalimanında kişisel karşılama sunarız.\n\nMaç gününde <strong>doğrudan kontrol noktasına</strong> gidebilirsiniz. Stadyuma yalnızca 15 litreye kadar çantalar alınır: tam günlük rezervasyonda bagajınız araçta kalabilir. Şoförlerimiz akıcı İngilizce konuşur."
+      },
+      "Hospitality": {
+        "title": "Misafirlerinizi ve müşterilerinizi ağırlamak",
+        "cards": {
+          "convoy": {
+            "paragraph": "Kurumsal misafirleriniz için birkaç araç <strong>tek bir irtibat kişisi ve tek bir programla</strong> çalışır. Yedi koltuklu bir araç yedi yolcuya kadar alır, daha büyük gruplar birkaç araca dağılır. Biletler ve ağırlama paketleri şirketinizin ya da tedarikçinizin sorumluluğundadır."
+          },
+          "car": {
+            "paragraph": "VIP bir gün araç seçimiyle başlar: sessiz bir kabin ve acelesiz bir varış. Tanınmış bir kişi için gizli bir yolculuk gerekiyorsa rezervasyon sırasında bize söyleyin."
+          }
+        }
+      },
+      "Cost": {
+        "title": "Roland Garros için şoför ne kadar tutar?",
+        "paragraph": "Turnuva için paket ya da sabit fiyat yayımlamıyoruz: tek bir akşam transferi ya da birkaç gün için teklifiniz <strong>Paris’teki otelinize olan mesafeye</strong>, saatlere, modele ve isteklerinize bağlıdır.\n\nAraçlarımız iş sınıfı sedandan en seçkin modelimize kadar uzanır."
+      },
+      "Dates": {
+        "title": "Turnuva tarihleri ve rezervasyon zamanı",
+        "paragraph": "Turnuva yaklaşık üç hafta sürer: elemeler mayıs ortasında başlar, ana tablo mayıs sonunda bir pazar günü açılır ve 15 gün sürer, finaller haziran başındadır.\n\nYarı finallerde ve finallerde talep artar: <strong>biletlerinizi alır almaz tarihlerinizi gönderin</strong>."
+      },
+      "Includes": {
+        "title": "Özel şoför hizmetinize\nneler dahil?",
+        "paragraph": "Size özel şoförünüz sizi otelinizden, konutunuzdan, havalimanından ya da gardan alır ve gün boyunca yanınızda kalır. Otel, kontrol noktası ve akşam yemeği arasındaki her transfer <strong>konfor, gizlilik ve titizlikle</strong> gerçekleştirilir.\n\nGüzergâhı siz belirlersiniz: PPO Molitor’da iniş, La Défense’ta bir görüşme ya da Saint-Germain-des-Prés’de akşam yemeği. Şoförünüz değişen planlara uyum sağlar ve her an <strong>konforunuzu ve huzurunuzu</strong> gözetir."
+      },
+      "Travel": {
+        "title": "No Limit Chauffeur ile\nsınırsız seyahat",
+        "paragraph": "No Limit Chauffeur olarak <strong>şoförünüzün gününü maç programınıza göre kuruyoruz</strong>. Şoförlerimiz sıradan sürücülerden çok daha fazlasıdır: akıcı İngilizce konuşan, her isteğinize özen gösteren, <strong>mükemmelliğe kendini adamış profesyonellerdir</strong>.\n\nBirden fazla misafir ağırlayan şirketler <eventOrganizers>etkinlik organizatörleri için özel şoför</eventOrganizers> hizmetimizi tercih eder. Paris’teki diğer buluşmalarınızda da yanınızdayız: <airShow>Paris Air Show için şoför</airShow> ve ekimde ParisLongchamp’da <arc>Prix de l’Arc de Triomphe için şoför</arc>; her birinde etkinliğin hak ettiği <strong>huzurla</strong>."
+      },
+      "Safety": {
+        "title": "Güvenliğiniz, eğitimli bir\nşoförün emin ellerinde",
+        "paragraph": "Şoförlerimiz <strong>yönetici koruma sürüşü</strong> alanında özel bir eğitim almıştır; savunmacı ve öngörülü sürüş tekniklerinde ustadır. Stresi yönetmek ve beklenmedik durumlara uyum sağlamak üzere eğitilen şoförlerimiz, güvenlik bilincini profesyonel bir şoförün sakin titizliğiyle birleştirir.\n\nBu eğitim size sakin, gizli ve güvenli bir yolculuk sunar; Paris’in her yerinde tam bir güvenle seyahat edersiniz."
+      },
+      "Why": {
+        "title": "Roland Garros için neden No Limit Chauffeur?",
+        "paragraph": "<home>No Limit Chauffeur</home> ile geçen her maç gününün arkasında dinleyen, öngören ve uyum sağlayan bir ekip vardır. <strong>Her ayrıntıyla ilgileniyoruz</strong>; kullanacağınız kontrol noktasına kadar.\n\nŞoförlerimiz <strong>nezaketi, gizliliği ve profesyonelliği</strong> temsil eder; onlar yolu üstlenirken siz konfor içinde seyahat edersiniz. Otelden kontrol noktasına yolculuk rahat geçer; maç uzasa da buluşma yeri değişmez. Tek bir sayıyı bile kaçırmazsınız."
+      },
+      "Book": {
+        "title": "Roland Garros için şoförünüzü nasıl ayırtırsınız?",
+        "paragraph": "Her yolculuk bir sohbetle başlar. Tarihlerinizi, otelinizi ve seans saatlerinizi bize yazın. Ekibimiz size hızla <strong>kişiye özel bir teklifle</strong> dönüş yapar: gününüze uygun araç, şoför ve fiyat.\n\nHemen yanıt almak için bize WhatsApp üzerinden yazın: net fiyatlar, araç seçenekleri ve size göre şekillenen esnek bir plan.",
+        "cta": "Kişiye özel teklifinizi isteyin"
+      }
+    },
+    "ArcDeTriomphe": {
+      "metadata": {
+        "title": "Prix de l’Arc de Triomphe İçin Şoför: ParisLongchamp",
+        "description": "ParisLongchamp’daki Prix de l’Arc de Triomphe için özel şoför: otel ve havalimanı transferleri, son yarıştan sonra planlı dönüş.",
+        "breadcrumb": "Prix de l’Arc de Triomphe için şoför"
+      },
+      "Hero": {
+        "title": "Prix de l’Arc de Triomphe için ParisLongchamp’da özel şoför",
+        "paragraph": "Elli kadar ülkeden yaklaşık 35.000 izleyici, ParisLongchamp hipodromunun büyük yarışı için Arc hafta sonunda Boulogne Ormanı’na gelir. Şoförünüz sizi Paris’teki otelinizden hipodroma götürür ve geri getirir; <strong>rahat bir varış ve planlı bir dönüşle</strong>.",
+        "before_cta": "Seyahat planlarınızı bizimle paylaşın, sizin için",
+        "cta": "özel şoförünüzü ayarlayalım"
+      },
+      "RaceDays": {
+        "title": "İki yarış gününde de ParisLongchamp’da şoförünüz",
+        "paragraph": "Otelden hipodroma yolculuk her gün için ayrı planlanır; France Galop <strong>hipodrom açılır açılmaz gelmenizi</strong> önerir. Kontroller sıkılaştırılabilir: şoförünüz bu payı hesaba katar.\n\nYolculuklarınız seçtiğiniz programa uyar. Büyük yarış genellikle ekimin ilk pazar günü koşulur, yarışlar cumartesiden başlar. Hafta sonunda birkaç Grup 1 yarışı vardır, <strong>kapılar öğleye doğru açılır</strong> ve Arc öğleden sonra koşulur. France Galop saatleri her yıl yayımlar: program çıkar çıkmaz hareket saatiniz belirlenir."
+      },
+      "DropOff": {
+        "title": "Boulogne Ormanı’nda iniş ve yarış günlerinde trafik",
+        "cards": {
+          "gate": {
+            "paragraph": "Şoförünüz izin verilen en yakın iniş noktasında durur. Son yıllarda Paris Emniyet Müdürlüğü ormandaki yolların trafik kurallarını yarıştan yaklaşık bir hafta önce yayımladı; <strong>güzergâh buna göre hazırlanır</strong>. France Galop, Porte Maillot ve allée de Longchamp’ı ya da Porte d’Auteuil ve boulevard Anatole-France’ı gösterir. Bu yollar kalabalıktır: biraz erken çıkmak daha iyidir."
+          },
+          "ticket": {
+            "paragraph": "<strong>Giriş, biletinize ya da kartınıza bağlıdır</strong>; France Galop’tan ve hipodromdan bağımsızız. Yerinde park müsaitliğe bağlıdır: aracınız mümkün olan yerde bekler. France Galop girişteki çok yoğun bisiklet yoluna dikkat çeker; şoförünüz inmek için güvenli bir yer seçer."
+          }
+        }
+      },
+      "DressCode": {
+        "title": "Yarış günlerinde kıyafet ve varış",
+        "paragraph": "Kendi aracınızla gelmek kıyafetinizi korur; şapka ve topuklu ayakkabıyla bu önemlidir. Büyük ödül günlerinde France Galop şık bir kıyafet ister; Arc için <strong>kravatlı güzel bir takım elbise</strong>, hatta papyon ve aksesuar olarak şapka önerir. Padoktaki Brasserie ParisLongchamp’ın ve Panorama’nın kendi kıyafet kuralları vardır.\n\nToplu taşımadan ve <strong>özenli kıyafetinizle servis beklemekten</strong> de kurtulursunuz. Racing Post’a göre Porte d’Auteuil’den hipodroma yürümek yaklaşık 30 dakika sürer ve kaldırım azdır."
+      },
+      "LastRace": {
+        "title": "Son yarıştan sonra şoförünüz",
+        "paragraph": "İçeri girmeden önce şoförünüzle <strong>bir buluşma noktası</strong> belirlersiniz. Racing Post da son yarıştan sonra araç bulmanın uzun sürebileceği konusunda uyarır.\n\nPazar günü son yarış akşamın başında biter ve kapılar uzun süre açık kalır: dönüş saatini siz seçersiniz. Ardından şoförünüz sizi Paris’te akşam yemeğine götürür. Erken rezervasyon yapın, çünkü bazı restoranlar pazar akşamı kapalıdır. Uçakla dönüyorsanız akşam yemeği ve havalimanı yolculuğu <strong>aynı rezervasyonda</strong> birleşebilir; pazar akşamı uçuşu ya da treni için rahat bir payla."
+      },
+      "Airports": {
+        "title": "Charles de Gaulle, Orly ya da Le Bourget’den hipodroma",
+        "paragraph": "Şoförünüz misafirlerinizi havalimanında karşılar, <strong>istek üzerine bir karşılama görevlisiyle</strong>. Karayoluyla Charles de Gaulle hipodroma yaklaşık 36 km, Orly yaklaşık 22 km uzaklıktadır; özel uçuşlar Le Bourget’ye iner.\n\nBüyük çantalar girişteki emanete bırakılabilir: pazar günü ayrılıyorsanız valizleriniz için bize danışın."
+      },
+      "Hospitality": {
+        "title": "At sahipleri ve kurumsal misafirler",
+        "cards": {
+          "convoy": {
+            "paragraph": "Yedi koltuklu bir araç grubunuzu taşır; daha kalabalık gelen at sahipleri ya da şirketler birkaç araca dağılır, erken ayrılanlar için farklı dönüş saatleriyle. <strong>Tek bir irtibat kişiniz ve ortak bir programınız</strong> olur."
+          },
+          "badge": {
+            "paragraph": "Lüks sedan bir çifte, lüks SUV küçük bir gruba uygundur; VIP misafiriniz daha fazla gizlilik isterse rezervasyonda söyleyin. Son edisyonlardaki Winning Post Gold Stand gibi tribünleri ve Panorama gibi paketleri No Limit Chauffeur değil, France Galop satar: <strong>kartlarınızı davet sahibinizden ya da kendi rezervasyonunuzla alırsınız</strong>."
+          }
+        }
+      },
+      "Includes": {
+        "title": "Özel şoför hizmetinize\nneler dahil?",
+        "paragraph": "Size özel şoförünüz sizi otelinizden, konutunuzdan, havalimanından ya da gardan alır ve gün boyunca yanınızda kalır. Otelden hipodroma, oradan akşam yemeğine kadar her transfer <strong>konfor, gizlilik ve titizlikle</strong> gerçekleştirilir.\n\nGüzergâhı siz belirlersiniz: cumartesi yarışlar, pazar hipodromda öğle yemeği, avenue Montaigne yakınında akşam yemeği ya da pazartesi erkenden Orly’den kalkış. Şoförünüz değişen planlara uyum sağlar ve her an <strong>konforunuzu ve huzurunuzu</strong> gözetir."
+      },
+      "Travel": {
+        "title": "No Limit Chauffeur ile\nsınırsız seyahat",
+        "paragraph": "No Limit Chauffeur olarak <strong>şoförünüzün gününü sizin programınıza göre kuruyoruz</strong>. Şoförlerimiz sıradan sürücülerden çok daha fazlasıdır: akıcı İngilizce konuşan, her isteğinize özen gösteren, <strong>mükemmelliğe kendini adamış profesyonellerdir</strong>.\n\nŞirketiniz yılda birkaç etkinlik düzenliyorsa <eventOrganizers>etkinlik organizatörleri için özel şoför</eventOrganizers> hizmetimiz, <airShow>Paris Air Show için şoför</airShow> ya da Sarthe pistinde Le Mans 24 Saat için şoförle de size eşlik eder; etkinliğin hak ettiği <strong>huzurla</strong>."
+      },
+      "Safety": {
+        "title": "Güvenliğiniz, eğitimli bir\nşoförün emin ellerinde",
+        "paragraph": "Şoförlerimiz <strong>yönetici koruma sürüşü</strong> alanında özel bir eğitim almıştır; savunmacı ve öngörülü sürüş tekniklerinde ustadır. Stresi yönetmek ve beklenmedik durumlara uyum sağlamak üzere eğitilen şoförlerimiz, güvenlik bilincini profesyonel bir şoförün sakin titizliğiyle birleştirir.\n\nBu eğitim, Boulogne Ormanı’nın yollarında size sakin, gizli ve güvenli bir yolculuk sunar."
+      },
+      "Why": {
+        "title": "Arc hafta sonu için neden No Limit Chauffeur?",
+        "paragraph": "<home>No Limit Chauffeur</home> ile geçen her yarış gününün arkasında dinleyen, öngören ve uyum sağlayan bir ekip vardır. <strong>Her ayrıntıyla ilgileniyoruz</strong>; yarışlardan sonraki buluşma noktasına kadar.\n\nŞoförlerimiz <strong>nezaketi, gizliliği ve profesyonelliği</strong> temsil eder; onlar yolu üstlenirken siz konfor içinde seyahat edersiniz. Ulaşımınız programınıza uyar: siz yarışları izler ve misafirlerinizle ilgilenirsiniz."
+      },
+      "Book": {
+        "title": "Prix de l’Arc de Triomphe için şoförünüzü nasıl ayırtırsınız?",
+        "paragraph": "Her yolculuk bir sohbetle başlar. Tarihlerinizi, otelinizi, misafir sayısını ve tribünlerinizi bize yazın. Ekibimiz size hızla <strong>kişiye özel bir teklifle</strong> dönüş yapar: hafta sonunuza uygun araç, şoför ve fiyat.\n\nHemen yanıt almak için bize WhatsApp üzerinden yazın: net fiyatlar, araç seçenekleri ve size göre şekillenen esnek bir plan.",
+        "cta": "Kişiye özel teklifinizi isteyin"
+      }
+    }
   }
 }

@@ -26,7 +26,10 @@
         "item2": "Chauffeur stundenweise",
         "item3": "Privatchauffeur",
         "item4": "Limousinenservice",
-        "item5": "Hochzeitsauto mit Chauffeur"
+        "item5": "Hochzeitsauto mit Chauffeur",
+        "holidays": "Chauffeur für den Urlaub",
+        "concierge": "Luxus-Concierge",
+        "shopping": "Shopping-Chauffeur"
       },
       "Dropdown_airports": {
         "overview": "Alle Flughafentransfers",
@@ -42,7 +45,9 @@
         "item1": "Hochzeitsplaner",
         "item2": "Eventagenturen",
         "item3": "Reisebüros",
-        "item4": "Concierges"
+        "item4": "Concierges",
+        "corporate": "Geschäftsfahrten",
+        "roadshow": "Finanz-Roadshows"
       },
       "wechat": {
         "alt": "WeChat logo",
@@ -53,6 +58,16 @@
         "hint": "Open WeChat, tap “Add contacts” and paste the ID.",
         "close": "Close",
         "alt_qr": "QR code of our WeChat account"
+      },
+      "menu_item5": "Events",
+      "Dropdown_events": {
+        "france": "Frankreich",
+        "overview": "Alle Events",
+        "roland_garros": "Roland Garros",
+        "air_show": "Paris Air Show",
+        "arc": "Prix de l’Arc de Triomphe",
+        "art_basel": "Art Basel Paris",
+        "choose": "Veranstaltung wählen"
       }
     },
     "Hero": {
@@ -3220,5 +3235,793 @@
   "Tripadvisor": {
     "rating": "{rating, number, ::.0}/5 auf Tripadvisor",
     "reviews": "{count, plural, one {# Bewertung} other {# Bewertungen}}"
+  },
+  "Landing": {
+    "ArtBasel": {
+      "metadata": {
+        "title": "Chauffeur zur Art Basel Paris: Transfers zum Grand Palais",
+        "description": "Privatchauffeur zur Art Basel Paris im Grand Palais: Transfers ab Hotel und Flughafen, Galerien und Dinner im Luxuswagen. Jetzt Angebot anfordern.",
+        "breadcrumb": "Chauffeur zur Art Basel Paris"
+      },
+      "Hero": {
+        "title": "Privatchauffeur und Luxuswagen zur Art Basel Paris",
+        "paragraph": "Eine Woche im Oktober treffen sich Sammler, Galerien und Museen aus aller Welt unter dem Glasdach des Grand Palais. Unser Chauffeur fährt Sie vom Hotel zur Messe, zu den Galerien und zum Dinner, mit <strong>einem Wagen und einem Chauffeur für den ganzen Tag</strong>.",
+        "before_cta": "Erzählen Sie uns von Ihren Reiseplänen, wir organisieren",
+        "cta": "Ihren Privatchauffeur"
+      },
+      "Days": {
+        "title": "Ihr Chauffeur, von den Previews bis zu den Publikumstagen",
+        "paragraph": "Die Messe öffnet in Etappen. 2026 sah das Programm zuerst geladene Gäste ab Mittwochvormittag vor, dann die Vernissage am Donnerstagnachmittag und Publikumstage ab 11 Uhr. Ihre Einladung oder Ihr Ticket bestimmt Ihre Einlasszeit, und <strong>Ihre Abfahrt wird danach berechnet</strong>.\n\nEin Preview-Tag endet selten am Ausgang: ein erster Rundgang, ein Mittagessen in der Nähe, dann ein zweiter Besuch. Ihr Chauffeur steht dazwischen zu Ihrer Verfügung: Sie fahren, wann Sie möchten, ohne einen Wagen zu suchen."
+      },
+      "DropOff": {
+        "title": "Ausstieg am Grand Palais",
+        "cards": {
+          "gate": {
+            "paragraph": "Das Grand Palais liegt zwischen den Champs-Élysées und der Seine an der Avenue Winston-Churchill, auf der 2026 auch Werke des öffentlichen Programms zu sehen waren. Ihr Chauffeur hält deshalb <strong>am nächsten erlaubten Ausstiegspunkt</strong>, passend zu Ihrem Eingang und den Verkehrsregeln des Tages, und Sie gehen die letzten Schritte zu Fuß."
+          },
+          "ticket": {
+            "paragraph": "<strong>Der Einlass hängt von Ihrem Ticket oder Ihrer Einladung ab</strong>. Wir sind ein unabhängiger Chauffeurservice ohne Verbindung zur Art Basel oder zum Grand Palais und stellen weder Pässe noch Zugänge. Nennen Sie uns den Eingang auf Ihrer Einladung: Wir planen den Halt danach."
+          }
+        }
+      },
+      "City": {
+        "title": "Über das Grand Palais hinaus: die Messe in ganz Paris",
+        "paragraph": "Die Woche spielt sich nicht unter einem Dach ab. 2026 umfasste das öffentliche Programm neun Orte, vom Petit Palais direkt gegenüber bis zum Palais d’Iéna und zur Kapelle der Beaux-Arts de Paris am linken Seine-Ufer, während Galerien und Museen eigene Ausstellungen zeigten.\n\nSenden Sie uns die Adressen, die Sie sehen möchten, vom Marais über Saint-Germain-des-Prés bis zur Avenue Matignon: Ihr Chauffeur bringt sie <strong>in eine sinnvolle Reihenfolge</strong>. Dauert ein Atelierbesuch länger, verschiebt sich der Rest des Tages."
+      },
+      "Evenings": {
+        "title": "Vernissagen, Dinner und späte Rückfahrten",
+        "paragraph": "Die Abende der Messe führen von einer Vernissage zu einem Dinner und oft noch zu einer weiteren Adresse. Ihr Wagen <strong>wartet in der Nähe und kommt auf Ihren Anruf</strong>: Sie müssen in Abendgarderobe kein Fahrzeug suchen.\n\nIhr Chauffeur bewahrt Mantel, Kataloge und Programm im Wagen auf, und was an Bord gesagt wird, bleibt dort."
+      },
+      "Traffic": {
+        "title": "Unterwegs in der Messewoche",
+        "paragraph": "Rund um die Champs-Élysées ist das ganze Jahr viel Verkehr, und zur Öffnung und Schließung kommen die Messebesucher dazu. Ihr Chauffeur fährt mit Reserve los, verfolgt den Verkehr in Echtzeit und <strong>vereinbart den Treffpunkt für die Rückfahrt, bevor Sie hineingehen</strong>.\n\nÄndern sich Zeiten oder Zugänge während der Woche, planen wir Ihre Fahrten mit Ihnen neu."
+      },
+      "Airports": {
+        "title": "Von Charles de Gaulle, Orly oder Le Bourget zur Messe",
+        "paragraph": "Ihr Chauffeur wartet bei der Ankunft und <strong>verfolgt Ihren Flug, ob verfrüht oder verspätet</strong>. Auf der Straße liegt Charles de Gaulle rund 30 km vom Grand Palais entfernt und Orly rund 20 km; Privatflüge landen in Le Bourget. Ein persönlicher Empfang im Flughafen ist auf Anfrage möglich.\n\nSie kommen nur für einen Tag? Fahren Sie direkt zur Messe: Bei einer Ganztagesbuchung bleibt Ihr Gepäck im Wagen, und Ihr Chauffeur bringt Sie abends zurück zu Ihrem Flug."
+      },
+      "Hospitality": {
+        "title": "Sammler, Galerien und Gäste",
+        "cards": {
+          "convoy": {
+            "paragraph": "Galerien, Privatbanken und Kunstberater, die Kunden empfangen, können mehrere Fahrzeuge mit <strong>einem Ansprechpartner und einem Zeitplan</strong> buchen. Ein Siebensitzer passt für eine kleine Gruppe, größere verteilen sich auf mehrere Wagen, jeder zu seiner Zeit."
+          },
+          "driver": {
+            "paragraph": "Eine Luxuslimousine passt für ein Sammlerpaar, das zwischen zwei Terminen Ruhe sucht. Wünscht ein Gast mehr Diskretion, sagen Sie es uns bei der Buchung."
+          }
+        }
+      },
+      "Artworks": {
+        "title": "Sicherer Transport Ihrer Kunstwerke",
+        "paragraph": "Sie haben auf der Messe ein Werk erworben? Wir können es in Ihr Hotel, zu Ihnen nach Hause oder bis zu Ihrem Flugzeug bringen. <strong>Auf Wunsch begleiten es Personenschützer und ein Sicherheitsteam</strong>, vom Stand bis ans Ziel.\n\nNennen Sie uns Maße, Verpackung und Ziel: Wir planen mit Ihnen Fahrzeug, Route und Schutzniveau, in aller Diskretion."
+      },
+      "Cost": {
+        "title": "Was kostet ein Chauffeur zur Art Basel Paris?",
+        "paragraph": "Wir nennen keinen Festpreis für die Messe: Ihr Angebot hängt <strong>von den gebuchten Stunden</strong>, den Strecken, dem Modell und Ihren Wünschen ab, für einen einzelnen Transfer oder die ganze Woche.\n\nFür einen Tag mit mehreren Stopps ist die stundenweise Buchung meist am einfachsten."
+      },
+      "Dates": {
+        "title": "Termine der Art Basel Paris 2027 und Buchungszeitpunkt",
+        "paragraph": "Art Basel kündigt die nächste Pariser Ausgabe für den <strong>22. bis 24. Oktober 2027</strong> an. Die Tage für geladene Gäste liegen meist direkt davor: Stehen Sie auf einer Gästeliste, planen Sie Ihren Wagen schon ab Mitte der Woche.\n\nPrüfen Sie Daten und Zeiten vor der Reise auf der Website des Veranstalters, und senden Sie uns Ihre, sobald das Hotel gebucht ist."
+      },
+      "Includes": {
+        "title": "Das beinhaltet Ihr\nPrivatchauffeur",
+        "paragraph": "Ihr persönlicher Chauffeur holt Sie am Hotel, an Ihrer Residenz, am Flughafen oder am Bahnhof ab und bleibt den ganzen Tag bei Ihnen. Zwischen Messe, Galerien und Dinner erfolgt jede Fahrt mit <strong>Komfort, Diskretion und Präzision</strong>.\n\nSie bestimmen die Route: ein Vormittag im Grand Palais, ein Mittagessen nahe der Avenue Montaigne, eine Galerie im Marais oder ein Abendflug ab Le Bourget. Ihr Chauffeur passt sich geänderten Plänen an und sorgt jederzeit für Ihren <strong>Komfort und Ihre Gelassenheit</strong>."
+      },
+      "Travel": {
+        "title": "Reisen ohne Grenzen\nmit No Limit Chauffeur",
+        "paragraph": "Bei No Limit Chauffeur <strong>folgt der Tag Ihres Chauffeurs Ihren Terminen</strong>. Unsere Chauffeure sind mehr als Fahrer: Sie sind <strong>Profis mit Anspruch an Exzellenz</strong>, sprechen fließend Englisch und gehen auf jeden Ihrer Wünsche ein.\n\nVerlängern Sie die Woche mit einem <shopping>Chauffeur für Luxus-Shopping</shopping> oder nutzen Sie denselben Service für Ihre anderen Pariser Termine: einen <rolandGarros>Chauffeur für Roland Garros</rolandGarros> im Frühjahr und einen <arc>Chauffeur zum Prix de l’Arc de Triomphe</arc> Anfang Oktober. Unternehmen, die Gäste empfangen, buchen unseren <eventOrganizers>Privatchauffeur für Eventagenturen</eventOrganizers>."
+      },
+      "Safety": {
+        "title": "Ihre Sicherheit in den Händen\neines geschulten Chauffeurs",
+        "paragraph": "Unsere Chauffeure haben eine spezielle Ausbildung im <strong>Personenschutz-Fahren</strong> absolviert und beherrschen defensive und vorausschauende Fahrtechniken. Geschult im Umgang mit Stress und unvorhergesehenen Situationen, verbinden sie Sicherheitsbewusstsein mit der Ruhe und Präzision eines professionellen Chauffeurs.\n\nDiese Ausbildung garantiert Ihnen eine ruhige, diskrete und sichere Fahrt, vom ersten Besuch bis zum letzten Dinner."
+      },
+      "Why": {
+        "title": "Warum No Limit Chauffeur zur Art Basel Paris?",
+        "paragraph": "Hinter jedem Messetag mit <home>No Limit Chauffeur</home> steht ein Team, das zuhört, vorausdenkt und sich anpasst. Wir <strong>kümmern uns um jedes Detail</strong>, bis hin zur Reihenfolge Ihrer Galeriebesuche.\n\nUnsere Chauffeure stehen für <strong>Höflichkeit, Diskretion und Professionalität</strong>: Sie reisen bequem, während sie sich um die Straße kümmern. So haben Sie den Kopf frei für die Kunst."
+      },
+      "Book": {
+        "title": "So buchen Sie Ihren Chauffeur zur Art Basel Paris",
+        "paragraph": "Jede Reise beginnt mit einem Gespräch. Nennen Sie uns Ihre Daten, Ihr Hotel, die Uhrzeit Ihrer Einladung und die gewünschten Adressen. Unser Team antwortet Ihnen schnell mit einem <strong>persönlichen Angebot</strong>, mit Fahrzeug, Chauffeur und Preis passend zu Ihrer Woche.\n\nFür eine sofortige Antwort schreiben Sie uns auf WhatsApp: klare Preise, Fahrzeugauswahl und ein flexibler Ablauf, ganz nach Ihren Wünschen.",
+        "cta": "Persönliches Angebot anfordern"
+      }
+    },
+    "FranceHighlights": {
+      "events": {
+        "title": "Große Events in Frankreich",
+        "paragraph": "Von Roland Garros bis zur Paris Air Show, vom Arc-Wochenende bis zur Art Basel Paris: Ihr Chauffeur fährt Sie zum nächsten erlaubten Ausstiegspunkt und wartet auf Ihre Rückkehr.",
+        "all": "Alle Events in Frankreich"
+      },
+      "tours": {
+        "title": "Privattouren in Frankreich",
+        "paragraph": "D-Day-Strände, Champagnerkeller, Schlösser der Loire: Ihr Chauffeur bringt Sie für einen Tag dorthin, ganz in Ihrem Tempo.",
+        "all": "Alle Privattouren"
+      }
+    },
+    "EventsFrance": {
+      "metadata": {
+        "title": "Events in Frankreich mit Privatchauffeur | No Limit",
+        "description": "Privatchauffeur für die großen Events in Frankreich: Roland Garros, Paris Air Show, Prix de l’Arc de Triomphe und Art Basel. Transfers mit Rückfahrt.",
+        "breadcrumb": "Events in Frankreich"
+      },
+      "Hero": {
+        "title": "Events in Frankreich mit Privatchauffeur",
+        "paragraph": "Gesperrte Straßen, Kontrollen, ein spätes Ende: Ein großes Event ist mit dem Auto selten einfach. Ihr Chauffeur bringt Sie vom Hotel oder Flughafen zum nächsten erlaubten Ausstiegspunkt, wartet und <strong>fährt Sie zurück, wann immer Sie möchten</strong>.",
+        "before_cta": "Erzählen Sie uns von Ihren Reiseplänen, wir organisieren",
+        "cta": "Ihren Privatchauffeur"
+      },
+      "Events": {
+        "title": "Zu diesen Events fahren wir Sie",
+        "paragraph": "Jedes Event hat eigene Zufahrtsregeln. Wählen Sie Ihres und erfahren Sie, <strong>wo Ihr Chauffeur Sie absetzen kann</strong> und wie die Rückfahrt abläuft.",
+        "cards": {
+          "roland_garros": {
+            "paragraph": "Das Turnier an der Porte d’Auteuil, von Mitte Mai bis Anfang Juni, mit Tages- und Abendsessions."
+          },
+          "air_show": {
+            "paragraph": "Die Luftfahrtmesse in Le Bourget, im Juni ungerader Jahre, für Aussteller, Delegationen und Besucher."
+          },
+          "arc": {
+            "paragraph": "Das große Galopprennen in ParisLongchamp, am ersten Oktoberwochenende."
+          },
+          "art_basel": {
+            "paragraph": "Die Messe für zeitgenössische Kunst im Grand Palais, im Oktober, von den Previews bis zu den Galerie-Dinnern."
+          }
+        }
+      },
+      "Planning": {
+        "title": "Wann sollten Sie buchen?",
+        "paragraph": "Während der großen Events sind Fahrzeuge und Hotels stark gefragt. Senden Sie uns Ihre Daten, <strong>sobald Sie Ihre Tickets oder Ausweise haben</strong>, auch wenn Ihre Uhrzeiten noch nicht feststehen.\n\nIhr Event steht nicht auf der Liste? Nennen Sie uns Ort und Datum, und wir antworten mit einem Angebot."
+      },
+      "Cities": {
+        "title": "Ihr Aufenthalt in Frankreich rund um das Event",
+        "paragraph": "Ihr Chauffeur kann vor und nach dem Event bei Ihnen bleiben, in <paris>Paris</paris>, <bordeaux>Bordeaux</bordeaux>, <cannes>Cannes</cannes>, <monaco>Monaco</monaco> und <saintTropez>Saint-Tropez</saintTropez> oder in den Alpen in <courchevel>Courchevel</courchevel> und <megeve>Megève</megeve>.\n\n<strong>Ein einziges Angebot umfasst Ihren ganzen Aufenthalt</strong>: Flughafentransfers, Eventtage, Abendessen und Ausflüge."
+      },
+      "Tours": {
+        "title": "Ergänzen Sie eine Privattour",
+        "paragraph": "Ein freier Tag zwischen zwei Terminen? Ihr Chauffeur bringt Sie an die D-Day-Strände, in die Champagnerkeller oder zu den Schlössern der Loire. Entdecken Sie alle unsere <tours>Privattouren in Frankreich</tours>."
+      },
+      "Includes": {
+        "title": "Das beinhaltet Ihr\nPrivatchauffeur",
+        "paragraph": "Ihr persönlicher Chauffeur holt Sie am Hotel, an Ihrer Residenz, am Flughafen oder am Bahnhof ab und bleibt den ganzen Tag bei Ihnen. Zwischen Hotel, Event und Abendessen erfolgt jede Fahrt mit <strong>Komfort, Diskretion und Präzision</strong>.\n\nSie bestimmen die Route. Ihr Chauffeur passt sich geänderten Plänen an und sorgt jederzeit für Ihren <strong>Komfort und Ihre Gelassenheit</strong>."
+      },
+      "Travel": {
+        "title": "Reisen ohne Grenzen\nmit No Limit Chauffeur",
+        "paragraph": "Bei No Limit Chauffeur <strong>richtet sich der Tag Ihres Chauffeurs nach Ihrem Event</strong>. Unsere Chauffeure sind mehr als Fahrer: Sie sind <strong>Profis mit Anspruch an Exzellenz</strong>, sprechen fließend Englisch und gehen auf jeden Ihrer Wünsche ein.\n\nUnternehmen, die mehrere Gäste empfangen, buchen unseren <eventOrganizers>Privatchauffeur für Eventagenturen</eventOrganizers>."
+      },
+      "Safety": {
+        "title": "Ihre Sicherheit in den Händen\neines geschulten Chauffeurs",
+        "paragraph": "Unsere Chauffeure haben eine spezielle Ausbildung im <strong>Personenschutz-Fahren</strong> absolviert und beherrschen defensive und vorausschauende Fahrtechniken. Geschult im Umgang mit Stress und unvorhergesehenen Situationen, verbinden sie Sicherheitsbewusstsein mit der Ruhe und Präzision eines professionellen Chauffeurs.\n\nDiese Ausbildung garantiert Ihnen eine ruhige, diskrete und sichere Fahrt: Sie reisen mit vollem Vertrauen durch ganz Frankreich."
+      },
+      "Why": {
+        "title": "Warum No Limit Chauffeur für ein Event in Frankreich?",
+        "paragraph": "Hinter jedem Eventtag mit <home>No Limit Chauffeur</home> steht ein Team, das zuhört, vorausdenkt und sich anpasst. Wir <strong>kümmern uns um jedes Detail</strong>, bis hin zum Treffpunkt für Ihre Rückfahrt.\n\nUnsere Chauffeure stehen für <strong>Höflichkeit, Diskretion und Professionalität</strong>: Sie reisen bequem, während sie sich um die Straße kümmern."
+      },
+      "Book": {
+        "title": "So buchen Sie Ihren Chauffeur für ein Event",
+        "paragraph": "Jede Reise beginnt mit einem Gespräch. Nennen Sie uns das Event, Ihre Daten, Ihr Hotel und die Zahl der Gäste. Unser Team antwortet Ihnen schnell mit einem <strong>persönlichen Angebot</strong>, mit Fahrzeug, Chauffeur und Preis passend zu Ihrem Tag.\n\nFür eine sofortige Antwort schreiben Sie uns auf WhatsApp: klare Preise, Fahrzeugauswahl und ein flexibler Ablauf, ganz nach Ihren Wünschen.",
+        "cta": "Persönliches Angebot anfordern"
+      }
+    },
+    "ChauffeurHireHolidays": {
+      "metadata": {
+        "title": "Privatchauffeur für Ihren Urlaub in Frankreich und Europa",
+        "description": "Privatchauffeur für Ihren Urlaub in Frankreich, Italien, Spanien und der Schweiz: Flughafentransfer, Ausflüge und Abende im Luxuswagen. Jetzt anfragen.",
+        "breadcrumb": "Privatchauffeur für den Urlaub"
+      },
+      "Hero": {
+        "title": "Privatchauffeur für Ihren Urlaub: ein Luxuswagen für den ganzen Aufenthalt",
+        "paragraph": "Vom Flughafen zu Ihrer Unterkunft und auf jeder weiteren Fahrt Ihrer Reise steht Ihnen ein Privatchauffeur zur Verfügung: <strong>Ihr Urlaub beginnt schon in der Ankunftshalle</strong>.",
+        "before_cta": "Erzählen Sie uns von Ihren Reiseplänen, wir organisieren",
+        "cta": "Ihren Privatchauffeur"
+      },
+      "Meaning": {
+        "title": "Urlaub mit Chauffeur: Wie funktioniert das?",
+        "paragraph": "Ein Urlaub mit Chauffeur ist eine Reise, die Sie selbst planen, mit <strong>Ihren Daten, Ihren Stopps und Ihrem Tempo</strong>, und mit einem Chauffeur am Steuer.\n\nFlüge, Hotels und Route bleiben in Ihrer Hand; wir kümmern uns <strong>um die Straße und das Warten</strong>."
+      },
+      "Transfers": {
+        "title": "Transfers von Flughafen und Bahnhof, bei Ankunft und Abreise",
+        "paragraph": "Der Flughafentransfer ist ein Service von Tür zu Tür: Ihr Chauffeur empfängt Sie in der Ankunftshalle mit einem Namensschild und hilft Ihnen mit dem Gepäck. Dank Flugverfolgung <strong>richtet sich die Abholzeit nach Ihrem Flug</strong>, ob verfrüht oder verspätet.\n\nWer mit dem Zug anreist, wird genauso empfangen, und am letzten Tag bringt Ihr Chauffeur Sie zurück zum Flughafen oder Bahnhof. In die Skiorte dauert es ab dem Flughafen Genf gut zwei Stunden nach Courchevel und gut eine Stunde nach Megève. Saint-Tropez liegt anderthalb bis zwei Stunden vom Flughafen Nizza entfernt, bei Sommerverkehr länger."
+      },
+      "Duration": {
+        "title": "Ein Chauffeur für Stunden, einen Tag oder den ganzen Aufenthalt",
+        "paragraph": "Der stundenweise Service lässt sich am selben Tag verlängern, wenn Ihr Chauffeur noch verfügbar ist, und <strong>die Wartezeit ist inbegriffen</strong>. Der ganze Tag eignet sich für lange Ausflüge mit später Rückkehr.\n\nFür mehrere Tage oder den ganzen Aufenthalt deckt <strong>ein einziges Angebot</strong> alle Termine ab. Sie brauchen nicht jeden Tag einen Chauffeur: Eine Woche in Cannes kann An- und Abreise, einen ganzen Tag in Monaco und zwei Abendessen verbinden."
+      },
+      "DayTrips": {
+        "title": "Ausflüge ab Ihrem Hotel oder Ihrer Villa",
+        "paragraph": "Ihr Chauffeur bringt Sie von Paris in rund zwei Stunden nach Chambord im Loiretal und in rund drei Stunden an die D-Day-Strände. In Weinregionen wie Bordeaux, Burgund, Champagne und Provence <strong>reservieren Sie die Verkostungen bei den Weingütern</strong>; Eintritte und Führungen liegen bei der Stätte oder einem unabhängigen Guide.\n\nAuch an Seen und Küsten begleitet Sie Ihr Chauffeur: von Mailand in rund anderthalb Stunden nach Bellagio am Comer See oder für einen Tag an die ligurische Küste rund um Portofino. Fragen Sie nach Panoramastraßen wie der Küstenstraße von Nizza nach Monaco: <strong>Sie wählen die Stopps</strong>, Ihr Chauffeur wartet."
+      },
+      "Destinations": {
+        "title": "Ihre Urlaubsziele, von einem zum nächsten",
+        "paragraph": "Ihr Chauffeur begleitet Sie in Paris und Bordeaux, in Cannes, Monaco und Saint-Tropez an der Côte d’Azur sowie in Courchevel und Megève in den Alpen. Denselben Service gibt es in Rom, Florenz und Mailand, am Comer See, in Portofino und auf Sardinien, in Barcelona, Madrid, Marbella und auf Ibiza sowie in Genf, Zürich und Gstaad. In London übernimmt <strong>ein lokaler Partner</strong> mit eigenen Chauffeuren und Fahrzeugen.\n\nFür eine Rundreise zwischen diesen Zielen <strong>wählen Sie die Route und buchen die Hotels</strong>; Ihr Chauffeur lädt das Gepäck ein und fährt Sie von Etappe zu Etappe, zum Beispiel von Paris ins Loiretal und weiter nach Bordeaux. Auch über Grenzen hinweg, bis Mailand, Barcelona oder Genf."
+      },
+      "Groups": {
+        "title": "Familien, ältere Reisende und Gruppen",
+        "cards": {
+          "family": {
+            "paragraph": "Zählen Sie vor der Fahrzeugwahl Personen und Koffer: Eine Limousine fasst drei Personen und zwei Koffer, ein Siebensitzer <strong>bis zu sechs Personen mit Gepäck</strong>. Kindersitze gibt es auf Anfrage: Nennen Sie uns das Alter der Kinder."
+          },
+          "convoy": {
+            "paragraph": "Für ältere Reisende hält Ihr Chauffeur so nah am Eingang, wie es die örtlichen Regeln erlauben. Nennen Sie Anforderungen an die Barrierefreiheit in Ihrer Anfrage: Das Angebot sagt Ihnen, was wir leisten können. Bei Gruppen <strong>folgen mehrere Fahrzeuge demselben Zeitplan</strong>, mit einem Ansprechpartner."
+          }
+        }
+      },
+      "Evenings": {
+        "title": "Restaurants, Geschäfte und Abende ohne Steuer",
+        "paragraph": "Sie reservieren den Tisch; Ihr Chauffeur setzt Sie am Restaurant ab, und die Rückfahrtzeit steht im Angebot. Beim Abendessen in Puerto Banús oder an der Croisette <strong>können alle am Tisch Wein bestellen</strong>.\n\nFür einen Nachmittag in den Boutiquen von Paris oder Cannes genügt ein <shopping>Chauffeur für Luxus-Shopping</shopping>, der in der Nähe wartet und <strong>beim Einladen Ihrer Einkäufe hilft</strong>."
+      },
+      "Cost": {
+        "title": "Was kostet ein Chauffeur für den Urlaub?",
+        "paragraph": "Strecke, Dauer, Ort, Fahrzeugklasse und Ihre Wünsche bestimmen jedes Angebot, berechnet <strong>pro Fahrzeug und nicht pro Person</strong>.\n\nWas Sie selbst reservieren, bezahlen Sie direkt. Für die Hochsaison oder mehrere Fahrzeuge schreiben Sie uns bitte frühzeitig."
+      },
+      "Includes": {
+        "title": "Das beinhaltet Ihr\nPrivatchauffeur",
+        "paragraph": "Ihr persönlicher Chauffeur holt Sie am Hotel, an der Villa, am Flughafen oder am Bahnhof ab und bleibt den ganzen Tag bei Ihnen. Zwischen Villa, Altstadt und Abendessen erfolgt jede Fahrt mit <strong>Komfort, Diskretion und Präzision</strong>.\n\nSie bestimmen die Route: ein Vormittag an Omaha Beach, ein Mittagessen in Bellagio, ein Nachmittag in Dalt Vila auf Ibiza oder ein Transfer nach Gstaad. Ihr Chauffeur passt sich geänderten Plänen an und sorgt jederzeit für Ihren <strong>Komfort und Ihre Gelassenheit</strong>."
+      },
+      "Travel": {
+        "title": "Reisen ohne Grenzen\nmit No Limit Chauffeur",
+        "paragraph": "Bei No Limit Chauffeur <strong>folgt der Tag Ihres Chauffeurs Ihrem Rhythmus</strong>. Unsere Chauffeure sind mehr als Fahrer: Sie sind <strong>Profis mit Anspruch an Exzellenz</strong>, sprechen fließend Englisch und gehen auf jeden Ihrer Wünsche ein.\n\nOb in Paris oder in den Alpen: Ihr Urlaub profitiert von unserem <france>Chauffeurservice in Frankreich</france>, mit der ganzen <strong>Gelassenheit</strong>, die diese Reise verdient."
+      },
+      "Safety": {
+        "title": "Ihre Sicherheit in den Händen\neines geschulten Chauffeurs",
+        "paragraph": "Unsere Chauffeure haben eine spezielle Ausbildung im <strong>Personenschutz-Fahren</strong> absolviert und beherrschen defensive und vorausschauende Fahrtechniken. Geschult im Umgang mit Stress und unvorhergesehenen Situationen, verbinden sie Sicherheitsbewusstsein mit der Ruhe und Präzision eines professionellen Chauffeurs.\n\nDiese Ausbildung garantiert Ihnen eine ruhige, diskrete und sichere Fahrt: Sie reisen mit vollem Vertrauen auf allen Straßen Ihres Urlaubs."
+      },
+      "Why": {
+        "title": "Warum No Limit Chauffeur für Ihren Urlaub?",
+        "paragraph": "Hinter jedem Aufenthalt mit <home>No Limit Chauffeur</home> steht ein Team, das zuhört, vorausdenkt und sich anpasst. Wir <strong>kümmern uns um jedes Detail</strong>, bis hin zum bereits montierten Kindersitz im Fond.\n\nUnsere Chauffeure stehen für <strong>Höflichkeit, Diskretion und Professionalität</strong>: Sie reisen bequem, während sie sich um die Straße kümmern. Niemand muss fahren: Sie genießen die Zeit mit Ihren Mitreisenden."
+      },
+      "Book": {
+        "title": "So buchen Sie Ihren Chauffeur für den Urlaub",
+        "paragraph": "Jede Reise beginnt mit einem Gespräch. Nennen Sie uns Ihre Daten, die Abholadressen, Flug- oder Zugnummern und die Zahl der Gepäckstücke. Unser Team antwortet Ihnen schnell mit einem <strong>persönlichen Angebot</strong>, mit Fahrzeug, Chauffeur und Preis passend zu Ihrem Aufenthalt.\n\nFür eine sofortige Antwort schreiben Sie uns auf WhatsApp: klare Preise, Fahrzeugauswahl und ein flexibler Ablauf, ganz nach Ihren Wünschen.",
+        "cta": "Persönliches Angebot anfordern"
+      }
+    },
+    "LuxuryConciergeService": {
+      "metadata": {
+        "title": "Luxus-Concierge in Paris und Europa, ohne Mitgliedschaft",
+        "description": "Luxus-Concierge mit eigenem Chauffeur: Hotels, Restaurants, Privatjets, Shopping und Events in Paris und Europa. Ganz ohne Mitgliedschaft.",
+        "breadcrumb": "Luxus-Concierge"
+      },
+      "Hero": {
+        "title": "Der Luxus-Concierge von No Limit Chauffeur",
+        "paragraph": "Ein Ansprechpartner für Ihren ganzen Aufenthalt, in Paris oder anderswo in Europa, keine Mitgliedschaft und ein Chauffeur, der Ihnen auch die Türen der Stadt öffnet: Das ist unser Concierge-Service. Hotels, Tische, Flüge und private Besichtigungen laufen über einen einzigen WhatsApp-Chat, denn <strong>Ihr Chauffeur ist Ihr Concierge</strong>.",
+        "before_cta": "Erzählen Sie uns von Ihren Reiseplänen, wir organisieren",
+        "cta": "Ihren Aufenthalt"
+      },
+      "Chauffeur": {
+        "title": "Ihr Chauffeur, Ihr Concierge",
+        "paragraph": "Ihr Chauffeur begleitet Sie von morgens bis abends, während Ihr Concierge sich im Hintergrund um den Rest Ihres Programms kümmert. Wo ein persönlicher Assistent aus der Ferne antwortet, haben Sie hier während Ihres Aufenthalts Menschen vor Ort an Ihrer Seite. <strong>Ein einziges Team begleitet Ihren ganzen Aufenthalt.</strong>\n\nDer Service richtet sich an sehr vermögende Privatpersonen, Führungskräfte, Familien und internationale Gäste, die Paris und Europa besuchen. Diskret und persönlich passt er zu einer Geschäftswoche, zu einem Urlaub mehrerer Generationen oder zu einem langen Aufenthalt. <strong>Ihre Anfragen bleiben vertraulich.</strong>"
+      },
+      "Services": {
+        "title": "Unsere Concierge-Leistungen",
+        "paragraph": "Sieben Arten von Wünschen, von der Reise bis zum Lebensstil, decken die meisten Aufenthalte ab, jeder <strong>von Ihrem Concierge und Ihrem Chauffeur gemeinsam</strong> betreut.",
+        "cards": {
+          "driver": {
+            "title": "Chauffeur und Reiselogistik",
+            "paragraph": "Ihr Chauffeur empfängt Sie am Flughafen oder Bahnhof und bleibt stunden- oder tageweise bei Ihnen, in Paris oder auf langen Strecken in Frankreich und Europa. Aus einer Ankunft in Paris-Le Bourget, organisiert als <airportTransfer>Flughafentransfer</airportTransfer>, wird auf Wunsch <strong>ein persönlicher Chauffeur für die ganze Woche</strong>, mit Ihrer gesamten Logistik an einem Ort."
+          },
+          "hotel": {
+            "title": "Luxushotels und Villen",
+            "paragraph": "Ihr Concierge organisiert Aufenthalte in Fünf-Sterne-Hotels und Palasthotels, Suiten, Villen und Chalets zu Ihren Daten. Wünsche zur Ankunft wie ein Upgrade, Blumen oder ein früher bezugsfertiges Zimmer geben wir an das Hotel weiter, <strong>vorbehaltlich der Verfügbarkeit</strong>. Während der Pariser Fashion Week wartet Ihr Chauffeur vor der Tür Ihres Hotels."
+          },
+          "jet": {
+            "title": "Privatjets und Flüge",
+            "paragraph": "Für anspruchsvolle Reisen <strong>organisiert Ihr Concierge Privatjets, Helikopter und Flüge in First oder Business Class</strong>, mit VIP-Betreuung am Flughafen. Ein Wochenende von Paris nach Nizza im Privatjet, mit Chauffeur bei Abflug und Ankunft, ist ein gutes Beispiel. Jetbuchungen richten sich nach Ihren Daten und Ihrer Passagierliste."
+          }
+        }
+      },
+      "Requests": {
+        "cards": {
+          "dining": {
+            "title": "Restaurantreservierungen und private Dinner",
+            "paragraph": "Ihr Concierge fragt für Sie Tische in Restaurants mit Michelin-Sternen und an den gefragtesten Adressen an, immer <strong>je nach Verfügbarkeit</strong>. Er organisiert auch private Dinner und einen Koch bei Ihnen zu Hause oder in der Villa. Ob privates Dinner oder Restaurantabend: Ihr Chauffeur setzt Sie vor der Tür ab und holt Sie wieder ab."
+          },
+          "ticket": {
+            "title": "Shows, Konzerte und Sportevents",
+            "paragraph": "Konzerte, Oper, Modenschauen oder Spiele wie die von PSG im Parc des Princes: <strong>Ihr Concierge stellt die Anfrage</strong>. Exklusiver Zugang ist ein Wunsch, um den er sich kümmert, nie ein Versprechen, und ausverkaufte Events bleiben abhängig von der Verfügbarkeit.\n\nEr organisiert auch private Feiern, Firmenevents und VIP-Erlebnisse. Während des Turniers bringt Ihr <rolandGarros>Chauffeur für Roland Garros</rolandGarros> Sie zum Stadion und holt Sie am Ende des Tages wieder ab."
+          },
+          "bags": {
+            "title": "Privates Shopping",
+            "paragraph": "Ihr Concierge vereinbart private Termine in der Avenue Montaigne und der Rue du Faubourg Saint-Honoré, wo Sie exklusive Stücke entdecken, auf Wunsch mit Personal Shopper, und Ihre Einkäufe werden <strong>in Ihr Hotel geliefert</strong>. Ihr Chauffeur wartet und trägt die Taschen, wie es ein <shopping>Chauffeur für Luxus-Shopping</shopping> zwischen den Boutiquen tut."
+          },
+          "gift": {
+            "title": "Private Besichtigungen und besondere Wünsche",
+            "paragraph": "Private Besuche in Versailles, in der Normandie oder der Champagne, Geschenke und Blumen: Aus allem wird ein Erlebnis nach Maß. Kulturprogramme und persönliche Routen werden vorab mit Ihnen vorbereitet. Ein Heiratsantrag mit Dinner und Fotograf wird <strong>von Ihrem Concierge organisiert</strong>."
+          }
+        }
+      },
+      "How": {
+        "title": "So funktioniert unser Concierge-Service",
+        "paragraph": "Sie senden Ihre Anfrage per WhatsApp, E-Mail oder Formular, zu jeder Uhrzeit, und erhalten die Antwort auf Englisch oder Französisch. Ein Ansprechpartner prüft die Verfügbarkeit und antwortet schnell mit <strong>einem klaren Angebot einschließlich Preis</strong>.\n\nIst das Angebot bestätigt und bezahlt, <strong>bleibt Ihr Concierge während des ganzen Aufenthalts auf WhatsApp erreichbar</strong>. Vor Ort setzt Ihr Chauffeur Sie ab, wartet und passt sich an, während Ihr Concierge bis zur Abreise alles Unvorhergesehene regelt. So bleiben Reservierungen und Fahrten perfekt abgestimmt."
+      },
+      "NoMembership": {
+        "title": "Concierge ohne Mitgliedschaft",
+        "paragraph": "Concierge-Clubs verlangen meist einen Jahresbeitrag und einen Aufnahmeantrag vor Ihrer ersten Anfrage. Hier gibt es <strong>weder Mitgliedschaft noch Aufnahmegebühr</strong>: Sie zahlen nur, was Sie anfragen, bei kurzen wie bei langen Aufenthalten.\n\nUnternehmen, die Gäste empfangen, nutzen denselben Ablauf. Concierges, die einen Partner für ihre eigenen Kunden suchen, finden ihn in unserem <conciergeries>Privatchauffeur für Concierges</conciergeries>, der genau dafür gedacht ist."
+      },
+      "Europe": {
+        "title": "Luxus-Concierge in ganz Europa",
+        "paragraph": "Der Service beginnt in Paris und begleitet Sie an die Côte d’Azur, in die Alpen, nach Italien, Spanien und in die Schweiz, mit <strong>derselben Qualität von Stadt zu Stadt</strong> und demselben WhatsApp-Kontakt auf der ganzen Reise.\n\nUnser <paris>Privatchauffeur in Paris</paris> und unser <monaco>Privatchauffeur in Monaco</monaco> begleiten Ihre Aufenthalte, ergänzt durch einen <milan>Privatchauffeur in Mailand</milan> und einen <geneva>Privatchauffeur in Genf</geneva> dank unseres Netzwerks an Chauffeuren."
+      },
+      "Cost": {
+        "title": "Was kostet ein Luxus-Concierge?",
+        "paragraph": "Jede Anfrage erhält ein eigenes Angebot: Hotel, Tisch, Jet, Chauffeurstunden. Es gibt keine Aufnahmegebühr, und das Angebot nennt Ihnen <strong>den Preis, bevor Sie bestätigen</strong>.\n\nDie Zeit des Chauffeurs wird wie bei einem <hourly>Chauffeur stundenweise</hourly> berechnet. Jedes Angebot zeigt, was wirklich verfügbar ist, dank des vertrauensvollen Netzwerks Ihres Concierges in Paris und Europa."
+      },
+      "Includes": {
+        "title": "Das beinhaltet Ihr\nConcierge-Service",
+        "paragraph": "Ein Ansprechpartner nimmt Ihre Anfrage entgegen, prüft die Verfügbarkeit, reserviert und begleitet Sie bis zur Abreise. <strong>Jede Anfrage läuft über dieselbe Person</strong>: Sie müssen nichts wiederholen.\n\nSie bestimmen das Programm: die Ankunft in einem Palasthotel, eine Anprobe in der Avenue Montaigne, ein Dinner im Sternerestaurant oder ein Tag in der Champagne. Ihr Concierge passt sich während des Aufenthalts an, für Ihren <strong>Komfort und Ihre Gelassenheit</strong>."
+      },
+      "Safety": {
+        "title": "Ihre Sicherheit und Privatsphäre, in aller Diskretion",
+        "paragraph": "Ihre Anfragen werden von einem kleinen Team streng vertraulich behandelt, und Sie haben immer dieselben Ansprechpartner. <strong>Personenschützer</strong> sind auf Anfrage verfügbar, wenn Ihr Aufenthalt es erfordert.\n\nUnsere Chauffeure haben zudem eine spezielle Ausbildung im <strong>Personenschutz-Fahren</strong> absolviert, ein Baustein eines diskret geführten Aufenthalts."
+      },
+      "Why": {
+        "title": "Warum der Concierge von No Limit Chauffeur?",
+        "paragraph": "Hinter jedem Aufenthalt mit <home>No Limit Chauffeur</home> steht ein Team, das zuhört, vorausdenkt und sich anpasst. No Limit Chauffeur betreut seit <strong>mehr als zehn Jahren</strong> eine anspruchsvolle internationale Kundschaft, mit Chauffeur-Erfahrung in Paris seit 2008.\n\nUnsere Chauffeure stehen für <strong>Höflichkeit, Diskretion und Professionalität</strong>. Dasselbe kleine Team kennt Ihre Gewohnheiten: Sie genießen Ihren Aufenthalt mit einem Service, auf den Sie zählen können."
+      },
+      "Book": {
+        "title": "So buchen Sie Ihren Concierge",
+        "paragraph": "Jeder Aufenthalt beginnt mit einem Gespräch. Nennen Sie uns per WhatsApp oder Formular Ihre Daten, Ihr Hotel und Ihre Wünsche. Unser Team antwortet Ihnen schnell mit einem <strong>persönlichen Angebot</strong>, einschließlich Preis.\n\nFür eine sofortige Antwort schreiben Sie uns auf WhatsApp: klare Preise, ein Ansprechpartner und ein Programm ganz nach Ihren Wünschen.",
+        "cta": "Persönliches Angebot anfordern"
+      }
+    },
+    "LuxuryShoppingChauffeur": {
+      "metadata": {
+        "title": "Chauffeur für Luxus-Shopping in Paris, London und Mailand",
+        "description": "Ihr Shopping-Chauffeur fährt Sie von Boutique zu Boutique, wartet und trägt Ihre Taschen: Paris, London, Mailand, Genf, Monaco. Jetzt anfragen.",
+        "breadcrumb": "Chauffeur für Luxus-Shopping"
+      },
+      "Hero": {
+        "title": "Chauffeur für Luxus-Shopping, von Boutique zu Boutique",
+        "paragraph": "Zwischen der Avenue Montaigne und der Place Vendôme liegen rund zwei Kilometer, eine halbe Stunde zu Fuß, mit Taschen noch mehr. Ein Chauffeur für Luxus-Shopping übernimmt diesen Weg und wartet, während Sie einkaufen, <strong>damit Ihre Zeit den Boutiquen gehört</strong>.",
+        "before_cta": "Erzählen Sie uns von Ihren Reiseplänen, wir organisieren",
+        "cta": "Ihren Privatchauffeur"
+      },
+      "DoorToDoor": {
+        "title": "Von Tür zu Tür zwischen den Boutiquen",
+        "paragraph": "Ihr Shoppingtag beginnt und endet an Ihrem Hotel. Dazwischen setzt Ihr Chauffeur Sie vor den Luxusboutiquen Ihrer Liste ab und <strong>hält Ihr Fahrzeug der Oberklasse in der Nähe bereit</strong>.\n\nEr hilft beim Einladen Ihrer Einkäufe, die zwischen zwei Stopps im Wagen bleiben können. Sie suchen nie einen Parkplatz und stehen nie mit Taschen in der Taxischlange."
+      },
+      "Stops": {
+        "title": "Mehrere Stopps in Ihrer Reihenfolge",
+        "paragraph": "Ihr Chauffeur folgt Ihrer persönlichen Shoppingroute, ob einige Adressen in einer Straße oder mehrere Viertel der Stadt. Ihre Fahrten <strong>folgen den Änderungen des Tages</strong>, im Rahmen der gebuchten Stunden. Auch Kaufhäuser, Einkaufszentren oder Outlet-Villages sind möglich: Senden Sie die Adresse, und das Angebot bestätigt, was wir tun können."
+      },
+      "Premium": {
+        "title": "Was macht ein Shoppingerlebnis der Oberklasse aus?",
+        "paragraph": "Zwischen zwei Adressen bietet Ihnen Ihr Luxuswagen <strong>einen privaten Raum</strong> zum Telefonieren oder Ausruhen. Auch Ihre Taschen reisen vor Blicken geschützt statt über die Straße."
+      },
+      "Districts": {
+        "title": "Die Luxusviertel, in die Ihr Chauffeur Sie fährt",
+        "paragraph": "Die Verkehrsregeln wechseln von Viertel zu Viertel: Fußgängerzonen, verkehrsberuhigte Bereiche, Halteverbote, Lieferzeiten. Ihr Chauffeur setzt Sie <strong>am nächsten erlaubten Punkt</strong> ab, die letzten Schritte gehen Sie manchmal zu Fuß.",
+        "cards": {
+          "paris": {
+            "title": "Avenue Montaigne, Faubourg Saint-Honoré und Place Vendôme in Paris",
+            "paragraph": "Ihr Chauffeur setzt Sie in der Avenue Montaigne und der Rue du Faubourg Saint-Honoré ab. Der Abschnitt am Élysée-Palast kann aus Sicherheitsgründen gesperrt sein; <strong>dann steigen Sie am nächsten offenen Punkt aus</strong>.\n\nDie Place Vendôme, Adresse der Juweliere, liegt in der verkehrsbeschränkten Zone im Zentrum von Paris, die den Durchgangsverkehr verbietet, die Fahrt zu einem Geschäft aber erlaubt. Unser <paris>Privatchauffeur in Paris</paris> verbindet diese drei Adressen ab Ihrem Hotel."
+          },
+          "london": {
+            "title": "Bond Street und Knightsbridge in London",
+            "paragraph": "In London stellt <strong>ein lokaler Partner</strong> Chauffeur und Fahrzeug, und wir koordinieren Ihre Buchung mit unserem <london>Chauffeurservice in London</london>.\n\nOld Bond Street und New Bond Street liegen in einer Zone mit geregeltem Parken und festen Lieferzeiten: Sie steigen dort aus, wo es die Regeln erlauben. In Knightsbridge nennen Sie uns die Adressen an der Brompton Road oder Sloane Street."
+          },
+          "milan": {
+            "title": "Das Quadrilatero in Mailand",
+            "paragraph": "Ihr Chauffeur <strong>fährt nur mit Genehmigung in das Quadrilatero</strong>. Diese verkehrsbeschränkte Zone (ZTL) mit Via Montenapoleone, Via Sant’Andrea und einem Teil der Via della Spiga gilt Tag und Nacht und wird per Kamera überwacht.\n\nOhne Genehmigung setzt Ihr Chauffeur Sie am Rand der Zone ab und holt Sie an einem vereinbarten Punkt wieder ab."
+          },
+          "geneva": {
+            "title": "Genf, Monaco und Cannes",
+            "paragraph": "In Genf setzt Ihr Chauffeur Sie <strong>so nah an der Rue du Rhône ab, wie es die Zufahrt erlaubt</strong>, zwischen Uhrmachern und Juwelieren. In Monaco halten Sie im Carré d’Or, an der Avenue des Beaux-Arts oder der Avenue de Monte-Carlo.\n\nIn Cannes wählt Ihr Chauffeur den Ausstiegspunkt am selben Tag, nahe der Croisette oder der Rue d’Antibes, die nicht vollständig Fußgängerzone ist."
+          }
+        }
+      },
+      "Appointments": {
+        "title": "Termine und Tax-free",
+        "cards": {
+          "calendar": {
+            "paragraph": "Ihr Chauffeur fährt und wartet. Private Termine, Personal Shopper und VIP-Services werden direkt bei den Häusern gebucht, von Ihnen oder vom Concierge Ihres Hotels. Senden Sie uns Ihre Termine: <strong>Ihr Chauffeur stimmt jede Ankunft ab</strong>."
+          },
+          "quote": {
+            "paragraph": "Die Steuererstattung ist Sache von Geschäft und Zoll, nicht Ihres Chauffeurs. In Frankreich können Besucher mit Wohnsitz außerhalb der EU sie ab mehr als 100 Euro Einkaufswert im selben Geschäft am selben Tag beantragen; Großbritannien bietet Besuchern keine mehr an. Planen Sie vor der Abreise Zeit für die Bestätigung beim Zoll ein."
+          }
+        }
+      },
+      "Cost": {
+        "title": "Was kostet ein Chauffeur für Luxus-Shopping?",
+        "paragraph": "Unser stundenweiser Service <strong>enthält die Wartezeit</strong>, und zusätzliche Stunden kommen auf die Endrechnung, wenn Ihr Chauffeur verfügbar bleibt. Für längere Programme eignet sich der ganze Tag.\n\nWir erstellen für jeden Tag ein eigenes Angebot statt fester Shoppingpakete: Fahrzeug, Stunden, Stadt und Ihre Wünsche bestimmen den Preis. Übernehmen wir bereits Ihre Urlaubsfahrten, kommt der Shoppingtag einfach dazu."
+      },
+      "Includes": {
+        "title": "Das beinhaltet Ihr\nPrivatchauffeur",
+        "paragraph": "Ihr persönlicher Chauffeur holt Sie am Hotel oder an Ihrer Residenz ab und bleibt den ganzen Tag bei Ihnen. Zwischen Hotel, Avenue Montaigne und Mittagessen erfolgt jede Fahrt mit <strong>Komfort, Diskretion und Präzision</strong>.\n\nSie bestimmen die Route: ein Vormittag in der Rue du Rhône, ein Mittagessen in Knightsbridge oder ein Nachmittag im Carré d’Or. Ihr Chauffeur passt sich geänderten Plänen an und sorgt jederzeit für Ihren <strong>Komfort und Ihre Gelassenheit</strong>."
+      },
+      "Travel": {
+        "title": "Reisen ohne Grenzen\nmit No Limit Chauffeur",
+        "paragraph": "Bei No Limit Chauffeur <strong>folgt der Tag Ihres Chauffeurs Ihrem Rhythmus</strong>. Unsere Chauffeure sind mehr als Fahrer: Sie sind <strong>Profis mit Anspruch an Exzellenz</strong>, sprechen fließend Englisch und gehen auf jeden Ihrer Wünsche ein.\n\nJeder Stopp respektiert die Regeln des Viertels, mit der ganzen <strong>Gelassenheit</strong>, die dieser Tag verdient."
+      },
+      "Safety": {
+        "title": "Ihre Sicherheit in den Händen\neines geschulten Chauffeurs",
+        "paragraph": "Unsere Chauffeure haben eine spezielle Ausbildung im <strong>Personenschutz-Fahren</strong> absolviert und beherrschen defensive und vorausschauende Fahrtechniken. Geschult im Umgang mit Stress und unvorhergesehenen Situationen, verbinden sie Sicherheitsbewusstsein mit der Ruhe und Präzision eines professionellen Chauffeurs.\n\nDiese Ausbildung garantiert Ihnen eine ruhige, diskrete und sichere Fahrt durch alle Straßen Ihres Shoppingtags."
+      },
+      "Why": {
+        "title": "Warum No Limit Chauffeur für Ihren Shoppingtag?",
+        "paragraph": "Hinter jedem Shoppingtag mit <home>No Limit Chauffeur</home> steht ein Team, das zuhört, vorausdenkt und sich anpasst. Wir <strong>kümmern uns um jedes Detail</strong>, bis hin zu der Uhrzeit, zu der Sie wieder im Hotel sein möchten.\n\nUnsere Chauffeure stehen für <strong>Höflichkeit, Diskretion und Professionalität</strong>: Sie reisen bequem, während sie sich um die Straße kümmern. Ihr Chauffeur behält auch die Zeit im Blick: Sie denken nur an Ihre Einkäufe."
+      },
+      "Book": {
+        "title": "So buchen Sie Ihren Chauffeur für einen Shoppingtag",
+        "paragraph": "Jede Reise beginnt mit einem Gespräch. Nennen Sie uns Ihr Datum, Ihr Hotel und die Adressen auf Ihrer Liste. Unser Team antwortet Ihnen schnell mit einem <strong>persönlichen Angebot</strong>, mit Fahrzeug, Chauffeur und Preis passend zu Ihrem Tag.\n\nFür eine sofortige Antwort schreiben Sie uns auf WhatsApp: klare Preise, Fahrzeugauswahl und ein flexibler Ablauf, ganz nach Ihren Wünschen.",
+        "cta": "Persönliches Angebot anfordern"
+      }
+    },
+    "CorporateTransportation": {
+      "metadata": {
+        "title": "Geschäftsfahrten mit Privatchauffeur in Paris und Europa",
+        "description": "Geschäftsfahrten mit Privatchauffeur: Führungskräfte, Abholung am Flughafen, Delegationen und Firmenevents in Paris und Europa.",
+        "breadcrumb": "Geschäftsfahrten"
+      },
+      "Hero": {
+        "title": "Geschäftsfahrten mit Privatchauffeur und Luxuswagen",
+        "paragraph": "Sie landen morgens in Charles de Gaulle und fahren abends mit dem Zug nach Lyon, dazwischen liegen Termine in ganz Paris. Unser Service übernimmt die Fahrten Ihrer Führungskräfte, die Abholung an Flughafen und Bahnhof, Meetings, Delegationen und Firmenevents in Frankreich und Europa, mit <strong>einem Ansprechpartner für alle Ihre Fahrzeuge</strong>.",
+        "before_cta": "Erzählen Sie uns von Ihren Reiseplänen, wir organisieren",
+        "cta": "Ihren Privatchauffeur"
+      },
+      "Who": {
+        "title": "Wer bucht einen Firmenchauffeur?",
+        "paragraph": "Executive Assistants, Office Manager, Travel Manager und Eventteams buchen unseren Service nach einem fertigen Zeitplan. Sie senden Namen, Uhrzeiten, Flugnummern und Adressen; <strong>Ihr Ansprechpartner teilt Fahrzeuge und Chauffeure ein</strong>.\n\nAlle Fahrten erfolgen im Wagen mit Chauffeur, vom einzelnen Transfer bis zur ganzen Meetingwoche."
+      },
+      "Pickups": {
+        "title": "Abholung Ihrer Führungskräfte an Flughafen und Bahnhof",
+        "paragraph": "Der Empfang beginnt in der Ankunftshalle von Charles de Gaulle, Orly oder Nizza, wo Ihr Chauffeur mit einem Namensschild wartet. <strong>Die Flugverfolgung ist inbegriffen</strong>: Die Abholung passt sich an, wenn der Flug früher oder später landet. Bei Anreise mit dem Zug gilt dasselbe: Ihr Chauffeur wartet am Bahnhof.\n\nAuch bei Privatflügen wartet der Chauffeur an dem Terminal, das Sie nennen, während Ihr Betreiber sich um den Flug kümmert."
+      },
+      "Meetings": {
+        "title": "Meetings und Tage mit mehreren Stationen",
+        "cards": {
+          "clock": {
+            "paragraph": "Für Ihre Termine steht der Chauffeur stundenweise, halbtags oder den ganzen Tag bereit: ein Vormittag in La Défense, nachmittags ein Besuch außerhalb von Paris. Dauert ein Meeting länger, <strong>wartet das Fahrzeug</strong>. Ändert sich eine Adresse, ist Ihr Ansprechpartner 7 Tage die Woche erreichbar."
+          },
+          "driver": {
+            "paragraph": "Verlässlich heißt: Der Chauffeur <strong>kommt vor der vereinbarten Zeit</strong>, im Anzug und mit dem Tagesprogramm vertraut. Führen Ihre Investorentermine nach dem Kalender Ihrer Bank oder Investor Relations durch mehrere Städte, folgt ein <roadshow>Chauffeur für Finanz-Roadshows</roadshow> diesem Programm."
+          }
+        }
+      },
+      "Delegations": {
+        "title": "Empfang Ihrer Gäste und Delegationen",
+        "paragraph": "Für eine Delegation oder kleine Gruppe bietet ein Siebensitzer Platz für bis zu sechs Personen mit Gepäck, mit <strong>gegenüberliegenden Sitzen</strong> für das Gespräch zwischen zwei Meetings.\n\nFür einen VIP-Gast oder ein Vorstandsmitglied auf Besuch sorgt <strong>eine Limousine der Oberklasse</strong> für Diskretion: Ihr Chauffeur fährt Ihren Gast vom Hotel in Ihr Büro und dann zum Dinner, zu den Zeiten, die Sie festlegen."
+      },
+      "Events": {
+        "title": "Gruppenfahrten und Firmenevents mit einem Ansprechpartner",
+        "paragraph": "Bei einer Gruppe folgen mehrere Fahrzeuge <strong>demselben Zeitplan</strong>, zum Beispiel eine Limousine für die Geschäftsführung und ein Siebensitzer für das Team.\n\nBei einem Firmenevent nennen Sie die Zeiten, und wir teilen die Fahrzeuge ein, <strong>mit einem Ansprechpartner für das ganze Event</strong>. Bei größeren Gruppen fahren mehrere Fahrzeuge nach demselben Plan."
+      },
+      "Recurring": {
+        "title": "Regelmäßige Fahrten und Geschäftsreisen",
+        "paragraph": "Für eine wöchentliche Fahrt zum Flughafen oder ein jährliches Event senden Sie Ihren Kalender und die Fahrzeugklasse nur einmal: <strong>Ihr Angebot umfasst die ganze Serie</strong>.\n\nIhr Travel Manager behält Flüge und Hotels, <strong>wir übernehmen die Straße</strong>. Reisebüros, die für Sie buchen, nutzen unseren <travelAgencies>Privatchauffeur für Reisebüros</travelAgencies>."
+      },
+      "Providers": {
+        "title": "Was sollten Sie einen Fahrdienst fragen?",
+        "paragraph": "Fragen Sie beim Vergleich der Anbieter, welche Ausbildung die Chauffeure haben und welche Unterlagen Sie für Ihre Lieferantenakte erhalten.\n\nUnsere Chauffeure haben eine <strong>Ausbildung im Personenschutz-Fahren</strong> absolviert. Wenn Sie Unterlagen brauchen, führen Sie sie in Ihrer Anfrage auf."
+      },
+      "Europe": {
+        "title": "Geschäftsreisen in Frankreich und Europa",
+        "paragraph": "Ihr Chauffeur fährt in Paris und Umgebung, in Bordeaux, an der Côte d’Azur und in den Alpen. In Europa umfasst der Service auch Monaco, Genf, Zürich, Mailand, Rom, Barcelona und Madrid. In London übernimmt <strong>ein lokaler Partner</strong> mit seinen Fahrzeugen."
+      },
+      "Includes": {
+        "title": "Das beinhaltet Ihr\nPrivatchauffeur",
+        "paragraph": "Ihr persönlicher Chauffeur holt Sie am Hotel, im Büro, am Flughafen oder am Bahnhof ab und bleibt den ganzen Tag bei Ihnen. Zwischen Büro, Meetingraum und Mittagessen erfolgt jede Fahrt mit <strong>Komfort, Diskretion und Präzision</strong>.\n\nSie bestimmen die Route. Ihr Chauffeur passt sich geänderten Plänen an und sorgt jederzeit für Ihren <strong>Komfort und Ihre Gelassenheit</strong>."
+      },
+      "Travel": {
+        "title": "Reisen ohne Grenzen\nmit No Limit Chauffeur",
+        "paragraph": "Bei No Limit Chauffeur <strong>folgt der Tag Ihres Chauffeurs Ihrem Kalender</strong>. Unsere Chauffeure sind mehr als Fahrer: Sie sind <strong>Profis mit Anspruch an Exzellenz</strong>, sprechen fließend Englisch und gehen auf jeden Ihrer Wünsche ein."
+      },
+      "Safety": {
+        "title": "Ihre Sicherheit in den Händen\neines geschulten Chauffeurs",
+        "paragraph": "Unsere Chauffeure haben eine spezielle Ausbildung im <strong>Personenschutz-Fahren</strong> absolviert und beherrschen defensive und vorausschauende Fahrtechniken. Geschult im Umgang mit Stress und unvorhergesehenen Situationen, verbinden sie Sicherheitsbewusstsein mit der Ruhe und Präzision eines professionellen Chauffeurs.\n\nDiese Ausbildung garantiert Ihnen eine ruhige, diskrete und sichere Fahrt, vom Flughafen bis zum Sitzungssaal."
+      },
+      "Why": {
+        "title": "Warum No Limit Chauffeur für Ihr Unternehmen?",
+        "paragraph": "Hinter jedem Geschäftstag mit <home>No Limit Chauffeur</home> steht ein Team, das zuhört, vorausdenkt und sich anpasst. Wir <strong>kümmern uns um jedes Detail</strong>, bis hin zum Namen auf dem Empfangsschild.\n\nUnsere Chauffeure stehen für <strong>Höflichkeit, Diskretion und Professionalität</strong>: Sie reisen bequem, während sie sich um die Straße kümmern. Ihre Führungskräfte kommen gut vorbereitet zum Meeting."
+      },
+      "Book": {
+        "title": "So buchen Sie Ihren Firmenchauffeur",
+        "paragraph": "Jede Reise beginnt mit einem Gespräch. Nennen Sie uns Daten, Adressen, Personenzahl sowie Flug- oder Zugnummern. Unser Team antwortet Ihnen schnell mit einem <strong>persönlichen Angebot</strong>, mit Fahrzeug, Chauffeur und Preis passend zu Ihrem Arbeitstag.\n\nFür eine sofortige Antwort schreiben Sie uns auf WhatsApp: klare Preise, Fahrzeugauswahl und ein flexibler Ablauf, ganz nach Ihren Wünschen.",
+        "cta": "Persönliches Angebot anfordern"
+      }
+    },
+    "FinancialRoadshow": {
+      "metadata": {
+        "title": "Chauffeur für Finanz-Roadshows: Paris, London, Zürich",
+        "description": "Chauffeur für Finanz-Roadshows in Paris, London, Genf, Zürich und Mailand: ein Ansprechpartner, Luxuswagen und Programmänderungen in Echtzeit.",
+        "breadcrumb": "Chauffeur für Finanz-Roadshows"
+      },
+      "Hero": {
+        "title": "Chauffeur für Finanz-Roadshows und Investorentermine",
+        "paragraph": "An einem Roadshow-Tag treffen CEO und CFO mehrere Investoren, jeden an einer anderen Adresse, und abends geht es oft per Flug oder Zug in die nächste Stadt. Unser Service stellt vor jedem Termin in Paris, London, Genf, Zürich und Mailand einen Chauffeur bereit, mit <strong>einem Ansprechpartner von Stadt zu Stadt</strong>.",
+        "before_cta": "Senden Sie uns Ihren Roadshow-Plan, wir organisieren",
+        "cta": "Ihren Privatchauffeur"
+      },
+      "What": {
+        "title": "Was ist ein Chauffeur für Finanz-Roadshows?",
+        "paragraph": "Derselbe Chauffeur bleibt den ganzen Roadshow-Tag bei Ihnen und folgt dem Terminplan. Investor Relations, Corporate Access, Koordinatoren von Investmentbanken und Executive Assistants buchen diesen Service, für einen Börsengang ebenso wie für eine Non-Deal-Roadshow.\n\nDie Bank oder Ihre Investor Relations behält die Roadshow-Logistik in der Hand, allen voran den Zeitplan. Sie senden ihn uns, und <strong>der Chauffeur setzt ihn um</strong>."
+      },
+      "Itinerary": {
+        "cards": {
+          "clock": {
+            "title": "Pünktlich von Tür zu Tür zwischen zwei Terminen",
+            "paragraph": "Ihr Chauffeur setzt Sie an der Adresse des Investors ab und wartet davor: <strong>Der Wagen steht bereit, wenn der Termin endet</strong>. Er kommt früher, im Anzug, und kennt jede Adresse, bevor der Tag beginnt.\n\nHält ein Investor Sie auf, wartet Ihr Chauffeur."
+          },
+          "phone": {
+            "title": "Wenn sich der Plan im Laufe des Tages ändert",
+            "paragraph": "Änderungen laufen in Echtzeit über <strong>einen Ansprechpartner, der alle Ihre Fahrzeuge und Städte im Blick hat</strong>, ohne eigene Roadshow-Zentrale. Wird ein Termin verschoben oder abgesagt, genügt <strong>eine Nachricht an Ihren Ansprechpartner</strong>, und der Chauffeur erhält die neue Adresse und Uhrzeit, ohne dass Ihre Führungskräfte anrufen müssen.\n\nTrennen sich CEO und CFO, hat jeder sein eigenes Fahrzeug, nach demselben Zeitplan."
+          },
+          "lock": {
+            "title": "Vertraulichkeit für Telefonate und Vorbereitung",
+            "paragraph": "Im Fond einer Limousine der Oberklasse haben Sie Platz, um zwischen zwei Terminen zu telefonieren und sich vorzubereiten.\n\nIhre Anfrage enthält nur Namen und Adressen, <strong>niemals den Namen der Transaktion</strong>. Verlangt Ihr Unternehmen von Dienstleistern Sicherheits- und Vertraulichkeitsregeln, fügen Sie diese bei: Wir sagen Ihnen, was wir bestätigen können."
+          },
+          "plane": {
+            "title": "Flughäfen und Bahnhöfe, von Stadt zu Stadt",
+            "paragraph": "Nach dem letzten Termin bringt Ihr Chauffeur Sie zum Flughafen oder Bahnhof, und in der nächsten Stadt wartet ein Chauffeur bei der Ankunft: Charles de Gaulle, Genf, Zürich, Linate oder Heathrow. Die Flugverfolgung <strong>verschiebt die Abholung</strong>, wenn das Flugzeug früher oder später landet. Dasselbe gilt für den Zug, mit dem Eurostar zwischen Paris und London oder dem TGV Lyria von Paris nach Genf und Zürich.\n\nIhre Reisestelle oder Agentur bucht Flüge und Hotels, und Ihr Chauffeur folgt der Route. Der Privatjet bleibt Sache Ihres Betreibers, und <strong>Ihr Chauffeur wartet am Terminal für Geschäftsflüge</strong>."
+          }
+        }
+      },
+      "Cities": {
+        "title": "Roadshow-Städte und Finanzviertel",
+        "paragraph": "Ihre Roadshow kann durch <strong>diese fünf Städte</strong> führen. Für einen anderen Finanzplatz fragen Sie uns einfach, und wir sagen Ihnen, ob wir ihn abdecken können.",
+        "cards": {
+          "paris": {
+            "title": "Paris und La Défense",
+            "paragraph": "La Défense im Westen von Paris liegt auf einer Fußgängerplattform mit Straßen darunter und ringsum: Ihr Chauffeur plant vorab <strong>die Zufahrt zu jedem Turm</strong>."
+          },
+          "london": {
+            "title": "London, die City und Canary Wharf",
+            "paragraph": "Unser <london>Chauffeurservice in London</london> arbeitet mit einem <strong>lokalen Partner</strong>, dessen Chauffeuren und Fahrzeugen, und Ihre Buchung behält einen Ansprechpartner. Ihr Tag kann von der City bis Canary Wharf führen, und Ihr Chauffeur plant jeden Ausstieg so nah wie möglich am Gebäude."
+          },
+          "geneva": {
+            "title": "Genf und Zürich",
+            "paragraph": "In Genf fährt Ihr Chauffeur Sie ins Quartier des Banques oder zu den neueren Büros in Bellevue und Praille-Acacias. In Zürich liegt der Paradeplatz an der Bahnhofstrasse, die für Privatfahrzeuge fast vollständig gesperrt ist: Ihr Chauffeur <strong>hält in einer Nebenstraße</strong>, und Sie gehen die letzten Schritte zu Fuß."
+          },
+          "milan": {
+            "title": "Mailand",
+            "paragraph": "In Mailand reichen Ihre Adressen von der Piazza Affari, Sitz der Borsa Italiana, bis zum Geschäftsviertel Porta Nuova. Die Piazza Affari liegt in der Area C, und in beschränkte Zonen fährt Ihr Chauffeur <strong>nur mit Genehmigung</strong>: Er hält am nächsten erlaubten Punkt."
+          }
+        }
+      },
+      "Includes": {
+        "title": "Das beinhaltet Ihr\nPrivatchauffeur",
+        "paragraph": "Ihr persönlicher Chauffeur holt Sie am Hotel, im Büro, am Flughafen oder am Bahnhof ab und bleibt den ganzen Tag bei Ihnen. Zwischen Terminen und Mittagessen erfolgt jede Fahrt mit <strong>Komfort, Diskretion und Präzision</strong>.\n\nSie bestimmen die Route. Ihr Chauffeur passt sich geänderten Plänen an und sorgt jederzeit für Ihren <strong>Komfort und Ihre Gelassenheit</strong>."
+      },
+      "Travel": {
+        "title": "Reisen ohne Grenzen\nmit No Limit Chauffeur",
+        "paragraph": "Bei No Limit Chauffeur <strong>folgt der Tag Ihres Chauffeurs Ihrem Kalender</strong>. Unsere Chauffeure sind mehr als Fahrer: Sie sind <strong>Profis mit Anspruch an Exzellenz</strong>, sprechen fließend Englisch und gehen auf jeden Ihrer Wünsche ein.\n\nPläne, die sich stündlich ändern, kennen wir gut: Wir fahren bereits als Privatchauffeure für Produktionsfirmen."
+      },
+      "Safety": {
+        "title": "Ihre Sicherheit in den Händen\neines geschulten Chauffeurs",
+        "paragraph": "Unsere Chauffeure haben eine spezielle Ausbildung im <strong>Personenschutz-Fahren</strong> absolviert und beherrschen defensive und vorausschauende Fahrtechniken. Geschult im Umgang mit Stress und unvorhergesehenen Situationen, verbinden sie Sicherheitsbewusstsein mit der Ruhe und Präzision eines professionellen Chauffeurs.\n\nDiese Ausbildung garantiert Ihnen eine ruhige, diskrete und sichere Fahrt zwischen Hotel und jedem Investorentermin."
+      },
+      "Why": {
+        "title": "Warum No Limit Chauffeur für Ihre Roadshow?",
+        "paragraph": "Hinter jedem Roadshow-Tag mit <home>No Limit Chauffeur</home> steht ein Team, das zuhört, vorausdenkt und sich anpasst. Wir <strong>kümmern uns um jedes Detail</strong>, bis hin zum Halt vor dem Gebäude jedes Investors.\n\nUnsere Chauffeure stehen für <strong>Höflichkeit, Diskretion und Professionalität</strong>: Sie reisen bequem, während sie sich um die Straße kümmern. Ihr Koordinator muss keinem Fahrzeug mehr hinterhertelefonieren, und Ihre Führungskräfte konzentrieren sich auf die Investoren."
+      },
+      "Book": {
+        "title": "So buchen Sie Ihren Chauffeur für eine Roadshow",
+        "paragraph": "Jede Reise beginnt mit einem Gespräch. Nennen Sie uns Städte, Daten, bereits bekannte Adressen und die Personenzahl. Unser Team antwortet Ihnen schnell mit einem <strong>persönlichen Angebot</strong>, mit Fahrzeugen, Chauffeuren und Preis passend zu Ihrer Roadshow.\n\nFür eine sofortige Antwort schreiben Sie uns auf WhatsApp: klare Preise, Fahrzeugauswahl und ein flexibler Ablauf, ganz nach Ihren Wünschen.",
+        "cta": "Persönliches Angebot anfordern"
+      }
+    },
+    "ParisAirShow": {
+      "metadata": {
+        "title": "Chauffeur zur Paris Air Show: Transfers nach Le Bourget",
+        "description": "Chauffeur zur Paris Air Show in Le Bourget: Aussteller, Delegationen und Besucher, Transfers ab Hotel und Flughafen, ein Ansprechpartner.",
+        "breadcrumb": "Chauffeur zur Paris Air Show"
+      },
+      "Hero": {
+        "title": "Privatchauffeur und Luxuswagen zur Paris Air Show",
+        "paragraph": "Eine der letzten Ausgaben der Messe zog 305.000 Besucher an, rund 15 km nordöstlich des Pariser Zentrums, und der Veranstalter warnt, dass die Zufahrt mit Privatfahrzeugen eingeschränkt sein kann. Unser Service fährt Aussteller, Delegationen, Führungskräfte und Besucher zwischen Hotel und Messe, mit <strong>Route und Treffpunkt, die vor der Abfahrt feststehen</strong>.",
+        "before_cta": "Erzählen Sie uns von Ihren Reiseplänen, wir organisieren",
+        "cta": "Ihren Privatchauffeur"
+      },
+      "Days": {
+        "title": "Ihr Chauffeur an Fach- und Publikumstagen",
+        "paragraph": "Alles beginnt mit dem Kalender: Die Messe findet alle zwei Jahre statt, im Juni ungerader Jahre, von Montag bis Sonntag. Zuerst kommen die Fachbesuchertage, am Wochenende das breite Publikum; die Aufteilung legt der Veranstalter für jede Ausgabe fest.\n\nFür Aussteller zählen vor allem die Fachbesuchertage: Transfers ab dem Hotel vor der Öffnung am Morgen und nach Messeschluss am Abend. Ein persönlicher Chauffeur <strong>steht Ihnen dazwischen zur Verfügung</strong>."
+      },
+      "Gate": {
+        "title": "Private Transfers nach Le Bourget und Ausstiegstor",
+        "cards": {
+          "gate": {
+            "paragraph": "Laut veröffentlichtem Zufahrtsplan halten private Transfers an <strong>dem Tor, das für Wagen mit Chauffeur reserviert ist</strong>. Vor Ort folgen diese Fahrzeuge dem Plan der jeweiligen Ausgabe."
+          },
+          "badge": {
+            "paragraph": "Wir haben keine offizielle Funktion auf der Messe und stellen keine Ausweise aus: Chalets und Hallen liegen hinter dem Tor, und <strong>der Zutritt hängt von Ihrem Ausweis ab</strong>. Ihr Chauffeur wartet in der Nähe, wo es der Verkehr erlaubt, und kommt zum vereinbarten Punkt zurück."
+          }
+        }
+      },
+      "Traffic": {
+        "title": "Anfahrt und Verkehr während der Messe",
+        "paragraph": "Jede Abfahrt wird anhand der zuletzt veröffentlichten Routen vorbereitet: Ausfahrt 4bis der A1 ab Paris; ab Charles de Gaulle Ausfahrt 5 bis 15 Uhr, danach RN17, RN2 und RD50 oder die Anweisungen der Polizei.\n\nLeitfäden der Geschäftsluftfahrt nennen 20 Minuten bis anderthalb Stunden ins Pariser Zentrum und erwarten während der Messe lange Staus: <strong>Deshalb planen wir bei der Abfahrt eine Reserve ein</strong> und verfolgen den Verkehr in Echtzeit. Die Zufahrt zum Flughafen Le Bourget ist enger: Laut Tourismusbüro Seine-Saint-Denis ist die Avenue de l’Europe dann gesperrt."
+      },
+      "Delegation": {
+        "title": "Ein Zeitplan für Ihre Delegation und Ihre Teams",
+        "paragraph": "Für eine Delegation <strong>folgen mehrere Fahrzeuge einem gemeinsamen Zeitplan</strong>, mit einem Ansprechpartner: eine Limousine der Oberklasse für die Delegationsleitung und ein Siebensitzer für die Kollegen. Teilt sich die Gruppe, fährt jedes Fahrzeug zu seiner Zeit ab. Für Ihre VIP-Gäste wählen Sie das Fahrzeug, und der Chauffeur bleibt diskret.\n\nDie Fahrten Ihrer Teams richten sich nach den Zeiten Ihres Standes und den Uhrzeiten, die Sie uns senden. Die Eventlogistik bleibt in Ihrer Hand."
+      },
+      "Meetings": {
+        "title": "Termine in Paris und Empfänge am Abend",
+        "paragraph": "Nach einem Vormittag am Stand fährt Ihr Chauffeur Sie zu Terminen in Paris, etwa in La Défense, und <strong>das Fahrzeug bleibt stundenweise bei Ihnen</strong>. Dauert ein Termin länger, wird die nächste Fahrt neu berechnet, was bei einem engen Zeitplan hilft.\n\nAbends folgen die Empfänge: Ihr Chauffeur bringt Sie hin und zurück ins Hotel. Für das ganze Event führt ein einziges Angebot jeden Tag auf."
+      },
+      "Jets": {
+        "title": "Ankunft im Privatjet und Terminals für Geschäftsflüge",
+        "paragraph": "Reisen Sie im Privatjet an, <strong>empfängt Ihr Chauffeur Sie am Terminal</strong>, das Ihr Handling-Agent nennt. Signature, Universal Aviation, Jetex und Dassault Falcon Service gehören zu den Terminals in Le Bourget. Flug und Crew-Ausweise sind Sache Ihres Betreibers. Laut Leitfaden von Universal Aviation zu einer der letzten Ausgaben brauchen Fahrzeuge, die keine Taxis sind, eine Zufahrtsplakette: Nennen Sie uns früh Ihr Terminal, Ihr Agent bestätigt die Regel.\n\nWährend der Flugvorführungen ruhen Starts und Landungen, und die Stellplätze für Flugzeuge sind während der Messe knapp: Ihr Transfer kann daher auch an einem anderen Flughafen wie Pontoise beginnen."
+      },
+      "Airports": {
+        "title": "Flughafentransfer für Messebesucher",
+        "paragraph": "Ab Charles de Gaulle fahren Sie direkt zur Messe oder ins Hotel, und dank Flugverfolgung <strong>passt sich Ihr Transfer an, wenn das Flugzeug früher oder später landet</strong>. Charles de Gaulle liegt rund 15 km von der Messe entfernt, Orly 30 bis 40 km. Ein persönlicher Empfang am Flughafen ist auf Anfrage möglich."
+      },
+      "Cost": {
+        "title": "Was kostet ein Chauffeur zur Paris Air Show?",
+        "paragraph": "Der Chauffeur eignet sich ideal für <strong>einen Tag mit mehreren Stationen</strong> oder für Gäste. Wir nennen keinen Festpreis für die Messe: Ihr Angebot hängt von Strecke, Stunden, Modell und Ihren Wünschen ab.\n\nDie Messewoche ist stark gefragt, und die Hotels sind ausgebucht: Wir empfehlen, <strong>mehrere Monate im Voraus zu buchen</strong>."
+      },
+      "Includes": {
+        "title": "Das beinhaltet Ihr\nPrivatchauffeur",
+        "paragraph": "Ihr persönlicher Chauffeur holt Sie am Hotel, am Flughafen oder am Terminal für Geschäftsflüge ab und bleibt den ganzen Tag bei Ihnen. Zwischen dem Ausstiegstor und dem Empfang am Abend erfolgt jede Fahrt mit <strong>Komfort, Diskretion und Präzision</strong>.\n\nSie bestimmen die Route: ein Lieferantentermin in La Défense, ein Mittagessen auf den Champs-Élysées oder am Donnerstag ein Abflug ab Charles de Gaulle. Ihr Chauffeur passt sich geänderten Plänen an und sorgt jederzeit für Ihren <strong>Komfort und Ihre Gelassenheit</strong>."
+      },
+      "Travel": {
+        "title": "Reisen ohne Grenzen\nmit No Limit Chauffeur",
+        "paragraph": "Bei No Limit Chauffeur <strong>folgt der Tag Ihres Chauffeurs den Zeiten Ihres Standes</strong>. Unsere Chauffeure sind mehr als Fahrer: Sie sind <strong>Profis mit Anspruch an Exzellenz</strong>, sprechen fließend Englisch und gehen auf jeden Ihrer Wünsche ein.\n\nUnternehmen mit mehreren Events im Jahr nutzen unseren <eventOrganizers>Privatchauffeur für Eventagenturen</eventOrganizers> oder buchen einen Chauffeur für die 24 Stunden von Le Mans und die Monaco Yacht Show, mit der ganzen <strong>Gelassenheit</strong>, die der Anlass verdient."
+      },
+      "Safety": {
+        "title": "Ihre Sicherheit in den Händen\neines geschulten Chauffeurs",
+        "paragraph": "Unsere Chauffeure haben eine spezielle Ausbildung im <strong>Personenschutz-Fahren</strong> absolviert und beherrschen defensive und vorausschauende Fahrtechniken. Geschult im Umgang mit Stress und unvorhergesehenen Situationen, verbinden sie Sicherheitsbewusstsein mit der Ruhe und Präzision eines professionellen Chauffeurs.\n\nDiese Ausbildung garantiert Ihnen eine ruhige, diskrete und sichere Fahrt auf jeder Straße zwischen Paris und Le Bourget."
+      },
+      "Why": {
+        "title": "Warum No Limit Chauffeur zur Paris Air Show?",
+        "paragraph": "Hinter jedem Messetag mit <home>No Limit Chauffeur</home> steht ein Team, das zuhört, vorausdenkt und sich anpasst. Wir <strong>kümmern uns um jedes Detail</strong>, bis hin zur Abfahrtsreihenfolge Ihrer Delegation.\n\nUnsere Chauffeure stehen für <strong>Höflichkeit, Diskretion und Professionalität</strong>: Sie reisen bequem, während sie sich um die Straße kümmern. In der Messewoche bleibt wenig Zeit zwischen zwei Terminen: So haben Sie den Kopf frei für den nächsten."
+      },
+      "Book": {
+        "title": "So buchen Sie Ihren Chauffeur zur Paris Air Show",
+        "paragraph": "Jede Reise beginnt mit einem Gespräch. Nennen Sie uns Ihre Messetage, Ihr Hotel, die Personenzahl und Ihre Flüge. Unser Team antwortet Ihnen schnell mit einem <strong>persönlichen Angebot</strong>, mit Fahrzeug, Chauffeur und Preis passend zu Ihrer Woche.\n\nFür eine sofortige Antwort schreiben Sie uns auf WhatsApp: klare Preise, Fahrzeugauswahl und ein flexibler Ablauf, ganz nach Ihren Wünschen.",
+        "cta": "Persönliches Angebot anfordern"
+      }
+    },
+    "RolandGarros": {
+      "metadata": {
+        "title": "Chauffeur für Roland Garros: private Transfers in Paris",
+        "description": "Privatchauffeur für Roland Garros: Transfers ab Hotel und Flughafen zur Porte d’Auteuil, vereinbarter Treffpunkt und Luxuswagen.",
+        "breadcrumb": "Chauffeur für Roland Garros"
+      },
+      "Hero": {
+        "title": "Chauffeur und Luxuswagen für Ihre Tage bei Roland Garros",
+        "paragraph": "Kein Fahrzeug erreicht die Eingänge von Roland Garros: Alle Besucher gehen zu Fuß durch einen der drei vorgeschriebenen Kontrollpunkte. Ihr Chauffeur bringt Sie zum nächsten erlaubten Ausstieg und <strong>holt Sie danach an einem vorab vereinbarten Treffpunkt ab</strong>.",
+        "before_cta": "Erzählen Sie uns von Ihren Reiseplänen, wir organisieren",
+        "cta": "Ihren Privatchauffeur"
+      },
+      "Sessions": {
+        "title": "Ihr Chauffeur für Tages- und Abendsessions",
+        "paragraph": "Die Abfahrt am Hotel richtet sich nach Ihrer Session, und Ihr Privatchauffeur startet mit <strong>ausreichend Reserve vor Ihrem ersten Match</strong>.\n\nIhr Chauffeur verfolgt den Tagesplan: Die Tore öffnen am Vormittag, auf den großen Plätzen beginnen die Spiele am späten Vormittag, und an den Kontrollen kann es etwas dauern. Der Spielplan erscheint meist am Vorabend, und Ihre Fahrten werden angepasst. Die Abendsession besteht aus einem einzigen Match auf dem Court Philippe-Chatrier: <strong>Wir können Sie nach einem frühen Abendessen abholen</strong>."
+      },
+      "Checkpoints": {
+        "title": "Ausstieg an der Porte d’Auteuil und den anderen Kontrollpunkten",
+        "cards": {
+          "gate": {
+            "paragraph": "Die Fahrt endet am Brunnen der Place de la Porte d’Auteuil, dem Ausstiegsbereich, den das Turnier für PPO Auteuil nennt. PPO Molitor und PPO Boulogne haben eigene Bereiche. In den Straßen ringsum ist das Halten verboten, der Service von Tür zu Tür endet daher <strong>am Kontrollpunkt</strong>, und Sie gehen zu Fuß zu Ihrem Tor."
+          },
+          "ticket": {
+            "paragraph": "Wir kümmern uns um die Straße, <strong>der Einlass hängt von Ihrem Ticket oder Hospitality-Pass ab</strong>: Wir sind ein unabhängiger Service ohne Verbindung zum Turnier und verschaffen keinen Zutritt zur Anlage."
+          }
+        }
+      },
+      "Return": {
+        "title": "Ihre Rückfahrt nach einer Abendsession",
+        "paragraph": "Vor dem Match vereinbaren Sie mit Ihrem Chauffeur einen Treffpunkt an einem Kontrollpunkt, und <strong>die Rückfahrt richtet sich nach der Dauer des Matches</strong>.\n\nWährend der Spiele ist ein Fahrzeug stundenweise für Sie reserviert; Sie müssen keine Fahrt bestellen. Am Stadion parken dürfen nur Anwohner, daher wartet Ihr Chauffeur woanders und kommt zum Kontrollpunkt, wenn Sie anrufen, auch wenn das letzte Match nach Mitternacht endet."
+      },
+      "MatchDays": {
+        "title": "So kommen Sie an Spieltagen nach Roland Garros",
+        "paragraph": "Mit Ihrem Chauffeur <strong>kein Umsteigen, keine Schlange am Fahrkartenautomaten, kein Warten auf den Shuttle</strong>: Er fährt Sie direkt zum Kontrollpunkt Ihres Tors und trifft Sie dort auch wieder.\n\nAn großen Tagen staut es sich rund um die Porte d’Auteuil. Die Lösungen sind einfach: <strong>früher losfahren</strong>, den Verkehr in Echtzeit verfolgen und gesperrte Straßen meiden."
+      },
+      "Airports": {
+        "title": "Ankunft an den Pariser Flughäfen",
+        "paragraph": "Ihr Chauffeur wartet bei der Ankunft in Charles de Gaulle (rund 35 km vom Stadion), in Orly (rund 20 km) oder in Le Bourget für Geschäftsflüge. Auf Anfrage bieten wir einen persönlichen Empfang am Flughafen.\n\nAn einem Spieltag können Sie <strong>direkt zum Kontrollpunkt</strong> fahren. Ins Stadion dürfen nur Taschen bis 15 Liter: Bei einer Ganztagesbuchung bleibt Ihr Gepäck im Fahrzeug. Unsere Chauffeure sprechen fließend Englisch."
+      },
+      "Hospitality": {
+        "title": "Gäste und Kunden empfangen",
+        "cards": {
+          "convoy": {
+            "paragraph": "Für Ihre Firmengäste fahren mehrere Fahrzeuge mit <strong>einem Ansprechpartner und einem Zeitplan</strong>. Ein Siebensitzer fasst bis zu sieben Personen, größere Gruppen verteilen sich auf mehrere Fahrzeuge. Tickets und Hospitality-Pakete bleiben Sache Ihres Unternehmens oder Ihres Anbieters."
+          },
+          "car": {
+            "paragraph": "Ein VIP-Tag beginnt mit der Wahl des Fahrzeugs: ein ruhiger Innenraum und eine Ankunft ohne Eile. Brauchen Sie einen diskreten Transport für eine Persönlichkeit, sagen Sie es uns bei der Buchung."
+          }
+        }
+      },
+      "Cost": {
+        "title": "Was kostet ein Chauffeur für Roland Garros?",
+        "paragraph": "Wir veröffentlichen keine Pakete oder Festpreise für das Turnier: Ihr Angebot, für einen einzelnen Abendtransfer oder mehrere Tage, richtet sich nach <strong>der Entfernung zu Ihrem Hotel in Paris</strong>, den Stunden, dem Modell und Ihren Wünschen.\n\nUnsere Fahrzeuge reichen von der Business-Limousine bis zu unserem exklusivsten Modell."
+      },
+      "Dates": {
+        "title": "Turnierdaten und Buchungszeitpunkt",
+        "paragraph": "Das Turnier dauert rund drei Wochen: Die Qualifikation beginnt Mitte Mai, das Hauptfeld startet an einem Sonntag Ende Mai und dauert 15 Tage, die Finals folgen Anfang Juni.\n\nZu den Halbfinals und Finals steigt die Nachfrage: <strong>Senden Sie Ihre Daten, sobald Sie die Tickets haben</strong>."
+      },
+      "Includes": {
+        "title": "Das beinhaltet Ihr\nPrivatchauffeur",
+        "paragraph": "Ihr persönlicher Chauffeur holt Sie am Hotel, an Ihrer Residenz, am Flughafen oder am Bahnhof ab und bleibt den ganzen Tag bei Ihnen. Zwischen Hotel, Kontrollpunkt und Abendessen erfolgt jede Fahrt mit <strong>Komfort, Diskretion und Präzision</strong>.\n\nSie bestimmen die Route: ein Ausstieg am PPO Molitor, ein Termin in La Défense oder ein Abendessen in Saint-Germain-des-Prés. Ihr Chauffeur passt sich geänderten Plänen an und sorgt jederzeit für Ihren <strong>Komfort und Ihre Gelassenheit</strong>."
+      },
+      "Travel": {
+        "title": "Reisen ohne Grenzen\nmit No Limit Chauffeur",
+        "paragraph": "Bei No Limit Chauffeur <strong>folgt der Tag Ihres Chauffeurs Ihrem Spielplan</strong>. Unsere Chauffeure sind mehr als Fahrer: Sie sind <strong>Profis mit Anspruch an Exzellenz</strong>, sprechen fließend Englisch und gehen auf jeden Ihrer Wünsche ein.\n\nUnternehmen, die mehrere Gäste empfangen, buchen unseren <eventOrganizers>Privatchauffeur für Eventagenturen</eventOrganizers>, und wir begleiten Sie auch zu Ihren anderen Pariser Terminen: mit einem <airShow>Chauffeur zur Paris Air Show</airShow> und einem <arc>Chauffeur zum Prix de l’Arc de Triomphe</arc> in ParisLongchamp im Oktober, mit der ganzen <strong>Gelassenheit</strong>, die der Anlass verdient."
+      },
+      "Safety": {
+        "title": "Ihre Sicherheit in den Händen\neines geschulten Chauffeurs",
+        "paragraph": "Unsere Chauffeure haben eine spezielle Ausbildung im <strong>Personenschutz-Fahren</strong> absolviert und beherrschen defensive und vorausschauende Fahrtechniken. Geschult im Umgang mit Stress und unvorhergesehenen Situationen, verbinden sie Sicherheitsbewusstsein mit der Ruhe und Präzision eines professionellen Chauffeurs.\n\nDiese Ausbildung garantiert Ihnen eine ruhige, diskrete und sichere Fahrt: Sie reisen mit vollem Vertrauen durch ganz Paris."
+      },
+      "Why": {
+        "title": "Warum No Limit Chauffeur für Roland Garros?",
+        "paragraph": "Hinter jedem Spieltag mit <home>No Limit Chauffeur</home> steht ein Team, das zuhört, vorausdenkt und sich anpasst. Wir <strong>kümmern uns um jedes Detail</strong>, bis hin zu dem Kontrollpunkt, den Sie nutzen.\n\nUnsere Chauffeure stehen für <strong>Höflichkeit, Diskretion und Professionalität</strong>: Sie reisen bequem, während sie sich um die Straße kümmern. Vom Hotel zum Kontrollpunkt verläuft die Fahrt entspannt, und dauert ein Match länger, bleibt der Treffpunkt derselbe. Sie verpassen keinen Punkt."
+      },
+      "Book": {
+        "title": "So buchen Sie Ihren Chauffeur für Roland Garros",
+        "paragraph": "Jede Reise beginnt mit einem Gespräch. Nennen Sie uns Ihre Daten, Ihr Hotel und die Zeiten Ihrer Sessions. Unser Team antwortet Ihnen schnell mit einem <strong>persönlichen Angebot</strong>, mit Fahrzeug, Chauffeur und Preis passend zu Ihrem Tag.\n\nFür eine sofortige Antwort schreiben Sie uns auf WhatsApp: klare Preise, Fahrzeugauswahl und ein flexibler Ablauf, ganz nach Ihren Wünschen.",
+        "cta": "Persönliches Angebot anfordern"
+      }
+    },
+    "ArcDeTriomphe": {
+      "metadata": {
+        "title": "Chauffeur zum Prix de l’Arc de Triomphe in ParisLongchamp",
+        "description": "Privatchauffeur zum Prix de l’Arc de Triomphe in ParisLongchamp: Transfers ab Hotel und Flughafen, Rückfahrt nach dem letzten Rennen geplant.",
+        "breadcrumb": "Chauffeur zum Prix de l’Arc de Triomphe"
+      },
+      "Hero": {
+        "title": "Privatchauffeur zum Prix de l’Arc de Triomphe in ParisLongchamp",
+        "paragraph": "Rund 35.000 Zuschauer aus etwa fünfzig Ländern kommen zum Arc-Wochenende in den Bois de Boulogne, zum großen Galopprennen der Rennbahn ParisLongchamp. Ihr Chauffeur fährt Sie von Ihrem Pariser Hotel zur Rennbahn und zurück, mit <strong>entspannter Ankunft und geplanter Rückfahrt</strong>.",
+        "before_cta": "Erzählen Sie uns von Ihren Reiseplänen, wir organisieren",
+        "cta": "Ihren Privatchauffeur"
+      },
+      "RaceDays": {
+        "title": "Ihr Chauffeur in ParisLongchamp an beiden Renntagen",
+        "paragraph": "Die Fahrt vom Hotel zur Rennbahn wird auf jeden Tag abgestimmt, und France Galop empfiehlt, <strong>schon zur Öffnung der Rennbahn anzukommen</strong>. Die Kontrollen können verschärft sein: Ihr Chauffeur plant diese Reserve ein.\n\nIhre Fahrten folgen dem Programm, das Sie wählen. Das Rennen findet in der Regel am ersten Sonntag im Oktober statt, mit Rennen bereits am Samstag. Das Wochenende vereint mehrere Gruppe-1-Rennen, <strong>die Tore öffnen am späten Vormittag</strong>, und der Arc wird am Nachmittag gelaufen. France Galop veröffentlicht die Zeiten jedes Jahr: Ihre Abfahrt steht fest, sobald das Programm erscheint."
+      },
+      "DropOff": {
+        "title": "Ausstieg im Bois de Boulogne und Verkehr an Renntagen",
+        "cards": {
+          "gate": {
+            "paragraph": "Ihr Chauffeur hält am nächsten erlaubten Ausstiegspunkt. In den letzten Jahren veröffentlichte die Pariser Polizeipräfektur die Verkehrsregelung für die Straßen des Bois rund eine Woche vor dem Rennen, und <strong>die Route wird danach geplant</strong>. France Galop nennt die Porte Maillot und die Allée de Longchamp oder die Porte d’Auteuil und den Boulevard Anatole-France. Diese Zufahrten sind voll: Fahren Sie besser früher los."
+          },
+          "ticket": {
+            "paragraph": "<strong>Der Einlass hängt von Ihrem Ticket oder Ausweis ab</strong>, denn wir sind unabhängig von France Galop und der Rennbahn. Parken vor Ort ist nur nach Verfügbarkeit möglich: Ihr Fahrzeug wartet dort, wo es geht. France Galop weist auf einen stark befahrenen Radweg an der Zufahrt hin, und Ihr Chauffeur wählt eine sichere Stelle zum Aussteigen."
+          }
+        }
+      },
+      "DressCode": {
+        "title": "Dresscode an Renntagen und Ankunft",
+        "paragraph": "Die Anfahrt im eigenen Wagen schont Ihre Garderobe, was mit Hut und Absätzen zählt. An Grand-Prix-Tagen bittet France Galop um elegante Kleidung; für den Arc empfiehlt sie <strong>einen eleganten Anzug mit Krawatte</strong> oder sogar Fliege, dazu einen Hut als Accessoire. Die Brasserie ParisLongchamp am Führring und das Panorama haben eigene Kleiderordnungen.\n\nSie vermeiden auch öffentliche Verkehrsmittel und <strong>das Warten auf einen Shuttle in Festkleidung</strong>. Laut Racing Post geht man von der Porte d’Auteuil rund 30 Minuten zu Fuß zur Rennbahn, mit wenigen Gehwegen."
+      },
+      "LastRace": {
+        "title": "Ihr Chauffeur nach dem letzten Rennen",
+        "paragraph": "Vor dem Einlass vereinbaren Sie mit Ihrem Chauffeur <strong>einen Treffpunkt</strong>. Auch die Racing Post warnt, dass es nach dem letzten Rennen lange dauern kann, ein Taxi oder einen Fahrdienst zu finden.\n\nAm Sonntag endet das letzte Rennen am frühen Abend, und die Tore bleiben noch lange offen: Sie wählen die Uhrzeit der Rückfahrt. Danach fährt Ihr Chauffeur Sie zum Abendessen nach Paris. Reservieren Sie früh, denn manche Restaurants schließen am Sonntagabend. Reisen Sie per Flugzeug ab, lassen sich Abendessen und Fahrt zum Flughafen <strong>in derselben Buchung</strong> verbinden, mit guter Reserve für einen Flug oder Zug am Sonntagabend."
+      },
+      "Airports": {
+        "title": "Von Charles de Gaulle, Orly oder Le Bourget zur Rennbahn",
+        "paragraph": "Ihr Chauffeur empfängt Ihre Gäste am Flughafen, <strong>auf Anfrage mit einer Begleitperson</strong>. Auf der Straße liegt Charles de Gaulle rund 36 km von der Rennbahn entfernt und Orly rund 22 km; Privatflüge landen in Le Bourget.\n\nGroße Taschen können Sie an der Gepäckaufbewahrung am Eingang abgeben: Sprechen Sie uns auf Ihre Koffer an, wenn Sie am Sonntag abreisen."
+      },
+      "Hospitality": {
+        "title": "Rennstallbesitzer und Firmengäste",
+        "cards": {
+          "convoy": {
+            "paragraph": "Ein Siebensitzer fährt Ihre Gruppe, und Besitzer oder Unternehmen mit mehr Gästen verteilen sich auf mehrere Fahrzeuge, mit gestaffelten Rückfahrten, wenn einige früher gehen. Sie haben <strong>einen Ansprechpartner und einen gemeinsamen Zeitplan</strong>."
+          },
+          "badge": {
+            "paragraph": "Die Luxuslimousine passt für ein Paar, der Luxus-SUV für eine kleine Gruppe; wünscht ein VIP-Gast mehr Diskretion, sagen Sie es uns bei der Buchung. Nicht No Limit Chauffeur, sondern France Galop verkauft Bereiche wie den Winning Post Gold Stand und Pakete wie das Panorama der letzten Ausgaben: <strong>Ausweise erhalten Sie von Ihrem Gastgeber oder mit Ihrer eigenen Buchung</strong>."
+          }
+        }
+      },
+      "Includes": {
+        "title": "Das beinhaltet Ihr\nPrivatchauffeur",
+        "paragraph": "Ihr persönlicher Chauffeur holt Sie am Hotel, an Ihrer Residenz, am Flughafen oder am Bahnhof ab und bleibt den ganzen Tag bei Ihnen. Vom Hotel zur Rennbahn und weiter zum Abendessen erfolgt jede Fahrt mit <strong>Komfort, Diskretion und Präzision</strong>.\n\nSie bestimmen die Route: ein Samstag bei den Rennen, ein Mittagessen auf der Rennbahn am Sonntag, ein Abendessen nahe der Avenue Montaigne oder am Montag früh ein Abflug ab Orly. Ihr Chauffeur passt sich geänderten Plänen an und sorgt jederzeit für Ihren <strong>Komfort und Ihre Gelassenheit</strong>."
+      },
+      "Travel": {
+        "title": "Reisen ohne Grenzen\nmit No Limit Chauffeur",
+        "paragraph": "Bei No Limit Chauffeur <strong>folgt der Tag Ihres Chauffeurs Ihrem Programm</strong>. Unsere Chauffeure sind mehr als Fahrer: Sie sind <strong>Profis mit Anspruch an Exzellenz</strong>, sprechen fließend Englisch und gehen auf jeden Ihrer Wünsche ein.\n\nRichtet Ihr Unternehmen mehrere Events im Jahr aus, begleitet Sie unser <eventOrganizers>Privatchauffeur für Eventagenturen</eventOrganizers> auch mit einem <airShow>Chauffeur zur Paris Air Show</airShow> oder einem Chauffeur zu den 24 Stunden von Le Mans auf dem Circuit de la Sarthe, mit der ganzen <strong>Gelassenheit</strong>, die der Anlass verdient."
+      },
+      "Safety": {
+        "title": "Ihre Sicherheit in den Händen\neines geschulten Chauffeurs",
+        "paragraph": "Unsere Chauffeure haben eine spezielle Ausbildung im <strong>Personenschutz-Fahren</strong> absolviert und beherrschen defensive und vorausschauende Fahrtechniken. Geschult im Umgang mit Stress und unvorhergesehenen Situationen, verbinden sie Sicherheitsbewusstsein mit der Ruhe und Präzision eines professionellen Chauffeurs.\n\nDiese Ausbildung garantiert Ihnen eine ruhige, diskrete und sichere Fahrt durch die Alleen des Bois de Boulogne."
+      },
+      "Why": {
+        "title": "Warum No Limit Chauffeur für das Arc-Wochenende?",
+        "paragraph": "Hinter jedem Renntag mit <home>No Limit Chauffeur</home> steht ein Team, das zuhört, vorausdenkt und sich anpasst. Wir <strong>kümmern uns um jedes Detail</strong>, bis hin zum Treffpunkt nach den Rennen.\n\nUnsere Chauffeure stehen für <strong>Höflichkeit, Diskretion und Professionalität</strong>: Sie reisen bequem, während sie sich um die Straße kümmern. Ihr Transport folgt Ihrem Zeitplan: Sie sehen die Rennen und kümmern sich um Ihre Gäste."
+      },
+      "Book": {
+        "title": "So buchen Sie Ihren Chauffeur zum Prix de l’Arc de Triomphe",
+        "paragraph": "Jede Reise beginnt mit einem Gespräch. Nennen Sie uns Ihre Daten, Ihr Hotel, die Zahl der Gäste und Ihre Bereiche. Unser Team antwortet Ihnen schnell mit einem <strong>persönlichen Angebot</strong>, mit Fahrzeug, Chauffeur und Preis passend zu Ihrem Wochenende.\n\nFür eine sofortige Antwort schreiben Sie uns auf WhatsApp: klare Preise, Fahrzeugauswahl und ein flexibler Ablauf, ganz nach Ihren Wünschen.",
+        "cta": "Persönliches Angebot anfordern"
+      }
+    }
   }
 }
