@@ -1,9 +1,18 @@
-.badge {
-  display: inline-flex;
-  flex-wrap: wrap;
+/* Same height for the link and the widget: nothing moves when it appears. */
+.box {
+  position: relative;
+  display: flex;
   justify-content: center;
   align-items: center;
-  gap: 4px 12px;
+  width: 100%;
+  min-height: 49px;
+}
+
+.start {
+  justify-content: flex-start;
+}
+
+.badge {
   max-width: 100%;
   box-sizing: border-box;
   padding: 11px 22px;
@@ -12,14 +21,11 @@
   background: #000000b3;
   color: #fff;
   font-size: 18px;
+  font-weight: 600;
   line-height: 1.3;
   text-align: center;
   text-decoration: none;
   transition: background 0.3s ease-in-out;
-
-  strong {
-    font-weight: 600;
-  }
 }
 
 .badge:hover,
@@ -27,27 +33,30 @@
   background: #2b2415;
 }
 
-.stars {
+.widget,
+.loading {
   position: relative;
-  display: inline-block;
-  color: #ffffff4d;
-  font-size: 20px;
-  line-height: 1;
-  letter-spacing: 2px;
-  white-space: nowrap;
-}
-
-.filled {
-  position: absolute;
-  inset-block: 0;
-  inset-inline-start: 0;
+  flex-shrink: 0;
   overflow: hidden;
-  color: #ffc34d;
+
+  iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border: 0;
+    transform-origin: top left;
+  }
 }
 
-.reviews {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+.widget {
+  background: #fff;
+}
+
+.loading {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
 }
 
 @media screen and (max-width: 500px) {

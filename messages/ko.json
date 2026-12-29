@@ -848,7 +848,7 @@
       },
       "CookiesPlaced": {
         "title": "6. 설치되는 쿠키",
-        "paragraph": "Google Analytics (GA4) <br></br> 목적: 방문자의 웹사이트 이용 방식에 관한 익명 통계 수집 <br></br> 종류: 통계 쿠키 <br></br> 보관 기간: 최대 2년 <br></br> <br></br> Metricool <br></br> 목적: 웹사이트 방문과 소셜 미디어 활동 성과 측정 <br></br> 종류: 통계 쿠키"
+        "paragraph": "Google Analytics (GA4) <br></br> 목적: 방문자의 웹사이트 이용 방식에 관한 익명 통계 수집 <br></br> 종류: 통계 쿠키 <br></br> 보관 기간: 최대 2년 <br></br> <br></br> Metricool <br></br> 목적: 웹사이트 방문과 소셜 미디어 활동 성과 측정 <br></br> 종류: 통계 쿠키 <br></br> <br></br> Tripadvisor <br></br> 목적: 최신 평점과 리뷰 수 표시 <br></br> 종류: 격리된 프레임에 표시되는 제3자 콘텐츠, Tripadvisor가 방문자의 IP 주소를 수신함"
       },
       "Consent": {
         "title": "7. 동의",
@@ -3218,7 +3218,6 @@
     }
   },
   "Tripadvisor": {
-    "rating": "Tripadvisor 평점 {rating, number, ::.0}/5",
-    "reviews": "{count, plural, other {리뷰 #개}}"
+    "link": "Tripadvisor 이용 후기"
   }
 }
