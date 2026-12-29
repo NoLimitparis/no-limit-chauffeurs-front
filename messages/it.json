@@ -26,7 +26,10 @@
         "item2": "Autista a disposizione",
         "item3": "Autista privato",
         "item4": "NCC di lusso",
-        "item5": "Auto per matrimonio"
+        "item5": "Auto per matrimonio",
+        "holidays": "Autista per le vacanze",
+        "concierge": "Concierge di lusso",
+        "shopping": "Autista per lo shopping"
       },
       "Dropdown_airports": {
         "overview": "Tutti i transfer aeroportuali",
@@ -42,7 +45,9 @@
         "item1": "Wedding planner",
         "item2": "Organizzatori di eventi",
         "item3": "Agenzie di viaggio",
-        "item4": "Concierge"
+        "item4": "Concierge",
+        "corporate": "Trasporto aziendale",
+        "roadshow": "Roadshow finanziari"
       },
       "wechat": {
         "alt": "WeChat logo",
@@ -53,6 +58,15 @@
         "hint": "Open WeChat, tap “Add contacts” and paste the ID.",
         "close": "Close",
         "alt_qr": "QR code of our WeChat account"
+      },
+      "menu_item5": "Eventi",
+      "Dropdown_events": {
+        "france": "Francia",
+        "roland_garros": "Roland Garros",
+        "air_show": "Salone di Le Bourget",
+        "arc": "Prix de l’Arc de Triomphe",
+        "france_title": "I grandi eventi in Francia",
+        "france_paragraph": "Dal Roland Garros al Salone di Le Bourget e al weekend dell’Arc, l’autista vi accompagna al punto di discesa autorizzato più vicino e attende il vostro ritorno."
       }
     },
     "Hero": {
@@ -3219,5 +3233,629 @@
   "Tripadvisor": {
     "rating": "{rating, number, ::.0}/5 su Tripadvisor",
     "reviews": "{count, plural, one {# recensione} other {# recensioni}}"
+  },
+  "Landing": {
+    "ChauffeurHireHolidays": {
+      "metadata": {
+        "title": "Autista privato per le vacanze in Francia e in Europa",
+        "description": "Autista privato per le vacanze in Francia e in Europa: transfer aeroporto, escursioni e serate in auto di lusso. Richiedete il vostro preventivo.",
+        "breadcrumb": "Autista privato per le vacanze"
+      },
+      "Hero": {
+        "title": "Autista privato per le vacanze: un’auto di lusso per tutto il soggiorno",
+        "paragraph": "Dall’aeroporto al luogo del soggiorno, e per ogni altro spostamento, un autista privato resta a vostra disposizione: <strong>le vacanze cominciano già nella sala arrivi</strong>.",
+        "before_cta": "Condividete il vostro programma e lasciateci organizzare",
+        "cta": "il vostro autista privato"
+      },
+      "Meaning": {
+        "title": "Vacanze con autista: come funziona?",
+        "paragraph": "Una vacanza con autista è un viaggio che organizzate voi, con <strong>le vostre date, le vostre tappe e il vostro ritmo</strong>, e un autista al volante.\n\nVoli, hotel e itinerario restano nelle vostre mani; il nostro servizio si occupa <strong>della strada e dell’attesa</strong>."
+      },
+      "Transfers": {
+        "title": "Transfer da aeroporto e stazione, all’arrivo e alla partenza",
+        "paragraph": "Il transfer aeroporto è un servizio porta a porta: l’autista vi accoglie nella sala arrivi con un cartello a vostro nome e vi aiuta con i bagagli. Grazie al monitoraggio dei voli, <strong>l’orario si adegua al vostro volo</strong>, in anticipo o in ritardo.\n\nChi arriva in treno riceve la stessa accoglienza e, l’ultimo giorno, l’autista vi riaccompagna in aeroporto o in stazione. Per le località sciistiche, dall’aeroporto di Ginevra ci vogliono poco più di due ore per Courchevel e poco più di un’ora per Megève. Saint-Tropez dista da un’ora e mezza a due ore dall’aeroporto di Nizza, di più con il traffico estivo."
+      },
+      "Duration": {
+        "title": "Un autista per qualche ora, una giornata o tutto il soggiorno",
+        "paragraph": "Il servizio a ore si può prolungare in giornata se l’autista resta disponibile, e <strong>il tempo di attesa è incluso</strong>. La giornata intera è ideale per le uscite lunghe con rientro tardi.\n\nPer più giorni o per tutto il soggiorno, <strong>un’unica proposta</strong> copre ogni data. Non serve tenere un autista tutti i giorni: una settimana a Cannes può comprendere i transfer di arrivo e partenza, una giornata intera a Monaco e due cene."
+      },
+      "DayTrips": {
+        "title": "Escursioni dal vostro hotel o dalla vostra villa",
+        "paragraph": "L’autista vi porta da Parigi a Chambord, nella Valle della Loira, in circa due ore, e alle spiagge dello Sbarco in circa tre ore. Nelle regioni del vino come Bordeaux, Borgogna, Champagne e Provenza, <strong>prenotate voi le degustazioni presso le cantine</strong>; biglietti e guide restano a carico del sito o di una guida indipendente.\n\nL’autista vi accompagna anche su laghi e coste: da Milano a Bellagio, sul Lago di Como, in circa un’ora e mezza, o per una giornata sulla costa ligure intorno a Portofino. Chiedete le strade panoramiche, come il lungomare da Nizza a Monaco: <strong>le soste le scegliete voi</strong>, l’autista vi aspetta."
+      },
+      "Destinations": {
+        "title": "Le destinazioni di vacanza, dall’una all’altra",
+        "paragraph": "L’autista vi accompagna a Parigi e Bordeaux, a Cannes, Monaco e Saint-Tropez in Costa Azzurra, a Courchevel e Megève sulle Alpi. Lo stesso servizio è attivo a Roma, Firenze, Milano, sul Lago di Como, a Portofino e in Sardegna; a Barcellona, Madrid, Marbella e Ibiza; a Ginevra, Zurigo e Gstaad. A Londra è affidato a <strong>un partner locale</strong>, con i suoi autisti e i suoi veicoli.\n\nPer un tour tra queste località, <strong>voi scegliete il percorso e prenotate gli hotel</strong>; l’autista carica i bagagli e vi porta da una tappa all’altra, per esempio da Parigi alla Valle della Loira e poi a Bordeaux. I viaggi superano anche i confini, fino a Milano, Barcellona o Ginevra."
+      },
+      "Groups": {
+        "title": "Famiglie, viaggiatori anziani e gruppi",
+        "cards": {
+          "family": {
+            "paragraph": "Per le vacanze in famiglia, contate passeggeri e bagagli prima di scegliere il veicolo: una berlina porta tre passeggeri e due bagagli, un veicolo a sette posti <strong>fino a sei passeggeri con i loro bagagli</strong>. I seggiolini per bambini sono disponibili su richiesta: indicateci l’età dei bambini."
+          },
+          "convoy": {
+            "paragraph": "Per i viaggiatori anziani, l’autista si ferma vicino all’ingresso quanto lo consentono le regole locali. Indicate le esigenze di accessibilità nella richiesta: la proposta precisa cosa possiamo offrire. Per i gruppi, <strong>più veicoli seguono lo stesso orario</strong>, con un solo contatto."
+          }
+        }
+      },
+      "Evenings": {
+        "title": "Ristoranti, boutique e serate senza guidare",
+        "paragraph": "Voi prenotate il tavolo; l’autista vi lascia al ristorante e l’orario del rientro è fissato nella proposta. A cena a Puerto Banús o sulla Croisette, <strong>tutti a tavola possono ordinare del vino</strong>.\n\nPer un pomeriggio tra le boutique di Parigi o Cannes basta un <shopping>autista per lo shopping di lusso</shopping>, che aspetta nelle vicinanze e <strong>vi aiuta a caricare gli acquisti</strong>."
+      },
+      "Cost": {
+        "title": "Quanto costa un autista per le vacanze?",
+        "paragraph": "Distanza, durata, luogo, categoria del veicolo e richieste determinano ogni preventivo, calcolato <strong>per veicolo e non per persona</strong>.\n\nCiò che prenotate voi, lo pagate direttamente. Per l’alta stagione o per più veicoli, scriveteci con anticipo."
+      },
+      "Includes": {
+        "title": "Cosa comprende il vostro\nservizio di autista privato",
+        "paragraph": "Il vostro autista dedicato viene a prendervi in hotel, in villa, in aeroporto o in stazione e resta con voi tutto il giorno. Tra la villa, il centro storico e la cena, ogni tragitto si svolge con <strong>comfort, discrezione e precisione</strong>.\n\nL’itinerario lo decidete voi: una mattina a Omaha Beach, un pranzo a Bellagio, un pomeriggio a Dalt Vila, a Ibiza, o un transfer per Gstaad. L’autista si adatta ai vostri cambi di programma e veglia in ogni momento sul vostro <strong>comfort e sulla vostra tranquillità</strong>."
+      },
+      "Travel": {
+        "title": "Viaggiate senza limiti\ncon No Limit Chauffeur",
+        "paragraph": "Da No Limit Chauffeur, <strong>la giornata dell’autista segue il vostro ritmo</strong>. I nostri autisti sono molto più che conducenti: sono <strong>professionisti che puntano all’eccellenza</strong>, parlano inglese e sono attenti a ogni vostra richiesta.\n\nA Parigi come sulle Alpi, le vacanze sono coperte dal nostro <france>servizio di autista in Francia</france>, con la <strong>serenità</strong> che il viaggio merita."
+      },
+      "Safety": {
+        "title": "La vostra sicurezza, affidata a\nun autista formato alla protezione",
+        "paragraph": "I nostri autisti hanno seguito una formazione specifica nella <strong>guida per la protezione di personalità</strong> e padroneggiano tecniche di guida difensiva e preventiva. Formati a gestire lo stress e ad adattarsi agli imprevisti, uniscono l’attenzione alla sicurezza alla calma precisione di un autista professionista.\n\nQuesta formazione vi assicura una guida fluida, discreta e rassicurante: viaggiate tranquilli su ogni strada delle vostre vacanze."
+      },
+      "Why": {
+        "title": "Perché scegliere No Limit Chauffeur per le vacanze?",
+        "paragraph": "Dietro ogni vacanza con <home>No Limit Chauffeur</home> c’è un team che ascolta, anticipa e si adatta. Il soggiorno è vostro: <strong>curiamo ogni dettaglio</strong>, fino al seggiolino già pronto sul sedile posteriore.\n\nI nostri autisti incarnano <strong>cortesia, discrezione e professionalità</strong>: voi viaggiate comodi, alla strada pensano loro. Nessuno di voi deve guidare: potete dedicarvi a chi viaggia con voi."
+      },
+      "Book": {
+        "title": "Come prenotare l’autista per le vacanze",
+        "paragraph": "Ogni viaggio comincia con una conversazione. Indicateci le date, gli indirizzi di partenza, i numeri di volo o di treno e il numero di bagagli: il nostro team vi risponderà rapidamente con una <strong>proposta personalizzata</strong>, con veicolo, autista e prezzo adatti al vostro soggiorno.\n\nPer una risposta immediata, scriveteci su WhatsApp: prezzi chiari, scelta dei veicoli e un programma flessibile, pensato per voi.",
+        "cta": "Richiedete il vostro preventivo personalizzato"
+      }
+    },
+    "LuxuryConciergeService": {
+      "metadata": {
+        "title": "Concierge di lusso a Parigi e in Europa, senza iscrizione",
+        "description": "Concierge di lusso con autista dedicato: hotel, ristoranti, jet privati, shopping ed eventi a Parigi e in Europa. Senza quota di iscrizione.",
+        "breadcrumb": "Concierge di lusso"
+      },
+      "Hero": {
+        "title": "Il servizio concierge di lusso di No Limit Chauffeur",
+        "paragraph": "Un solo contatto per tutto il soggiorno, a Parigi o altrove in Europa, nessuna iscrizione e un autista che vi apre anche le porte della città: così funziona il nostro concierge. Hotel, tavoli, voli e visite private passano da un’unica conversazione WhatsApp, perché <strong>il vostro autista è il vostro concierge</strong>.",
+        "before_cta": "Condividete il vostro programma e lasciateci organizzare",
+        "cta": "il vostro soggiorno"
+      },
+      "Chauffeur": {
+        "title": "Il vostro autista, il vostro concierge",
+        "paragraph": "L’autista è con voi dalla mattina alla sera, mentre il concierge segue dietro le quinte tutto il resto. Un assistente personale a distanza risponde ai messaggi; qui avete invece persone sul posto, al vostro fianco, per tutto il soggiorno. <strong>Un solo team segue l’intero soggiorno.</strong>\n\nIl servizio è pensato per grandi patrimoni, dirigenti, famiglie e ospiti internazionali in visita a Parigi e in Europa. Discreto e personalizzato, si adatta a una settimana di lavoro, a una vacanza con più generazioni o a una lunga permanenza. <strong>Le vostre richieste restano riservate.</strong>"
+      },
+      "Services": {
+        "title": "I nostri servizi di concierge",
+        "paragraph": "Sette tipi di richieste, dal viaggio al tempo libero, coprono quasi ogni soggiorno, seguite da <strong>concierge e autista insieme</strong>.",
+        "cards": {
+          "driver": {
+            "title": "Autista e logistica di viaggio",
+            "paragraph": "L’autista vi accoglie in aeroporto o in stazione e resta con voi a ore o a giornata, a Parigi o nei lunghi viaggi in Francia e in Europa. Un arrivo a Parigi-Le Bourget, gestito come <airportTransfer>transfer aeroporto</airportTransfer>, può proseguire con <strong>un autista dedicato per tutta la settimana</strong>, con tutta la logistica in un solo posto."
+          },
+          "hotel": {
+            "title": "Hotel di lusso e ville",
+            "paragraph": "Il concierge organizza soggiorni in hotel a cinque stelle e palace, suite, ville e chalet, secondo le vostre date. Le richieste all’arrivo, come un upgrade, dei fiori o il check-in anticipato, vengono trasmesse all’hotel e restano <strong>soggette a disponibilità</strong>. Durante la Fashion Week di Parigi, l’autista vi aspetta alla porta del vostro palace."
+          },
+          "jet": {
+            "title": "Jet privati e voli",
+            "paragraph": "Per i viaggi di alto livello, il concierge <strong>organizza jet privati, elicotteri e voli in prima o business class</strong>, con assistenza VIP in aeroporto. Un esempio tipico è un weekend da Parigi a Nizza in jet privato, con l’autista alla partenza e all’arrivo. La prenotazione segue le vostre date e la lista dei passeggeri."
+          }
+        }
+      },
+      "Requests": {
+        "cards": {
+          "dining": {
+            "title": "Ristoranti e cene private",
+            "paragraph": "Il concierge richiede per voi tavoli stellati Michelin e indirizzi molto ambiti, sempre <strong>secondo disponibilità</strong>. Organizza anche cene private e uno chef a casa o in villa. Per una cena privata o una serata al ristorante, l’autista vi lascia alla porta e torna a prendervi."
+          },
+          "ticket": {
+            "title": "Spettacoli, concerti ed eventi sportivi",
+            "paragraph": "Concerti, opera, sfilate e partite come quelle del PSG al Parc des Princes: <strong>la richiesta la fa il concierge</strong>. L’accesso esclusivo è una richiesta che seguiamo, mai una promessa, e gli eventi esauriti restano soggetti a disponibilità.\n\nIl servizio comprende anche feste private, eventi aziendali ed esperienze VIP. Durante il torneo, il vostro <rolandGarros>autista per il Roland Garros</rolandGarros> vi lascia allo stadio e torna a prendervi a fine giornata."
+          },
+          "bags": {
+            "title": "Shopping privato",
+            "paragraph": "Il concierge prenota appuntamenti privati in avenue Montaigne e rue du Faubourg Saint-Honoré per vedere pezzi esclusivi, con un personal shopper se lo desiderate, e gli acquisti vengono <strong>consegnati in hotel</strong>. L’autista aspetta e porta le borse, come fa un <shopping>autista per lo shopping di lusso</shopping> tra una boutique e l’altra."
+          },
+          "gift": {
+            "title": "Visite private e richieste speciali",
+            "paragraph": "Visite private a Versailles, in Normandia o in Champagne, regali e fiori diventano esperienze su misura, costruite sui vostri interessi. Uscite culturali e itinerari personalizzati si preparano con voi in anticipo. Una proposta di matrimonio con cena e fotografo è <strong>organizzata dal concierge</strong>."
+          }
+        }
+      },
+      "How": {
+        "title": "Come funziona il nostro concierge",
+        "paragraph": "Inviate la richiesta via WhatsApp, e-mail o modulo, a qualsiasi ora, in inglese o in francese. Un solo contatto verifica la disponibilità e risponde rapidamente con <strong>una proposta chiara che indica il prezzo</strong>.\n\nDopo la conferma e il pagamento, <strong>il concierge resta in contatto su WhatsApp</strong> per tutto il soggiorno. Sul posto l’autista vi accompagna, aspetta e si adatta, mentre il concierge gestisce gli imprevisti fino alla partenza. Prenotazioni e tragitti restano così sempre coordinati."
+      },
+      "NoMembership": {
+        "title": "Un concierge senza iscrizione",
+        "paragraph": "I club di concierge chiedono di solito un abbonamento annuale e una domanda di ammissione prima della prima richiesta. Qui <strong>nessuna iscrizione e nessuna quota d’ingresso</strong>: pagate solo ciò che chiedete, per un soggiorno breve come per uno lungo.\n\nLo stesso vale per le aziende che ricevono ospiti. I concierge che cercano un partner per i propri clienti possono contare su un <conciergeries>autista privato per concierge</conciergeries>, pensato per questo."
+      },
+      "Europe": {
+        "title": "Concierge di lusso in tutta Europa",
+        "paragraph": "Il servizio parte da Parigi e vi segue in Costa Azzurra, sulle Alpi, in Italia, Spagna e Svizzera, con <strong>la stessa qualità da una città all’altra</strong> e lo stesso contatto WhatsApp per tutto il viaggio.\n\nIl nostro <paris>autista privato a Parigi</paris> e il nostro <monaco>autista privato a Monaco</monaco> accompagnano i soggiorni in Costa Azzurra e nella capitale, che proseguono con un <milan>autista privato a Milano</milan> e un <geneva>autista privato a Ginevra</geneva> grazie alla nostra rete."
+      },
+      "Cost": {
+        "title": "Quanto costa un concierge di lusso?",
+        "paragraph": "Ogni richiesta ha il suo preventivo: hotel, tavolo, jet e ore di autista. Non c’è quota d’ingresso e la proposta indica <strong>il prezzo prima della conferma</strong>.\n\nIl tempo dell’autista si calcola come un <hourly>servizio di autista a disposizione</hourly>. Ogni preventivo riflette ciò che è davvero disponibile, grazie alla rete di fiducia del concierge a Parigi e in Europa."
+      },
+      "Includes": {
+        "title": "Cosa comprende il vostro\nservizio concierge",
+        "paragraph": "Un solo contatto riceve la richiesta, verifica la disponibilità, prenota e vi segue fino alla partenza. <strong>Ogni richiesta passa dalla stessa persona</strong>, così non dovete mai ripetervi.\n\nI programmi li decidete voi: l’arrivo in un palace, una prova d’abito in avenue Montaigne, una cena stellata o una giornata in Champagne. Il concierge si adatta durante il soggiorno, per il vostro <strong>comfort e la vostra tranquillità</strong>."
+      },
+      "Safety": {
+        "title": "Sicurezza e privacy, con discrezione",
+        "paragraph": "Le richieste sono trattate in modo riservato da un piccolo team, e parlate sempre con le stesse persone. <strong>Agenti di protezione ravvicinata</strong> sono disponibili su richiesta, se il soggiorno lo richiede.\n\nI nostri autisti hanno seguito anche una formazione specifica nella <strong>guida per la protezione di personalità</strong>, un elemento tra gli altri di un soggiorno gestito con discrezione."
+      },
+      "Why": {
+        "title": "Perché scegliere il concierge di No Limit Chauffeur?",
+        "paragraph": "Dietro ogni soggiorno con <home>No Limit Chauffeur</home> c’è un team che ascolta, anticipa e si adatta. No Limit Chauffeur serve una clientela internazionale esigente da <strong>più di dieci anni</strong>, forte di un’esperienza di autista a Parigi iniziata nel 2008.\n\nI nostri autisti incarnano <strong>cortesia, discrezione e professionalità</strong>. Lo stesso piccolo team conosce le vostre abitudini: un servizio affidabile, mentre voi vi godete il soggiorno."
+      },
+      "Book": {
+        "title": "Come prenotare il servizio concierge",
+        "paragraph": "Ogni soggiorno comincia con una conversazione. Indicateci le date, l’hotel e ciò che desiderate organizzare, via WhatsApp o con il modulo: il nostro team vi risponderà rapidamente con una <strong>proposta personalizzata</strong>, prezzo incluso.\n\nPer una risposta immediata, scriveteci su WhatsApp: prezzi chiari, un solo contatto e un programma pensato per voi.",
+        "cta": "Richiedete il vostro preventivo personalizzato"
+      }
+    },
+    "LuxuryShoppingChauffeur": {
+      "metadata": {
+        "title": "Autista per lo shopping di lusso a Parigi, Londra e Milano",
+        "description": "Un autista per lo shopping di lusso vi porta da una boutique all’altra, aspetta e porta le borse: Parigi, Londra, Milano, Ginevra, Monaco.",
+        "breadcrumb": "Autista per lo shopping di lusso"
+      },
+      "Hero": {
+        "title": "Autista per lo shopping di lusso, da una boutique all’altra",
+        "paragraph": "Avenue Montaigne e place Vendôme distano circa due chilometri, mezz’ora a piedi, di più con le borse. Un autista per lo shopping di lusso percorre quel tratto per voi e aspetta mentre fate acquisti, <strong>così il vostro tempo è tutto per le boutique</strong>.",
+        "before_cta": "Condividete il vostro programma e lasciateci organizzare",
+        "cta": "il vostro autista privato"
+      },
+      "DoorToDoor": {
+        "title": "Porta a porta tra le boutique",
+        "paragraph": "La giornata di shopping comincia con la partenza dal vostro hotel e lì finisce. Nel frattempo l’autista vi lascia davanti alle boutique della vostra lista e <strong>tiene l’auto di alta gamma nelle vicinanze</strong>.\n\nVi aiuta a caricare gli acquisti, che possono restare in auto tra una sosta e l’altra. Non dovete mai cercare parcheggio né fare la fila per un taxi con le borse in mano."
+      },
+      "Stops": {
+        "title": "Più soste, nell’ordine che preferite",
+        "paragraph": "L’autista segue il vostro itinerario personalizzato, che siano pochi indirizzi nella stessa via o più zone della città. I tragitti <strong>seguono i cambiamenti della giornata</strong>, entro le ore prenotate. Potete aggiungere grandi magazzini, centri commerciali o outlet: inviate l’indirizzo e la proposta confermerà cosa possiamo fare."
+      },
+      "Premium": {
+        "title": "Cosa rende lo shopping un’esperienza di alto livello?",
+        "paragraph": "Tra un indirizzo e l’altro, l’auto di lusso vi offre <strong>uno spazio privato</strong> per una telefonata o una pausa. Anche le borse viaggiano lontano dagli sguardi, invece che per strada."
+      },
+      "Districts": {
+        "title": "Le vie del lusso servite dal vostro autista",
+        "paragraph": "Le regole cambiano da un quartiere all’altro: tratti pedonali, zone a traffico limitato, divieti di fermata, orari di carico. L’autista vi lascia <strong>nel punto autorizzato più vicino</strong>, e gli ultimi passi possono essere a piedi.",
+        "cards": {
+          "paris": {
+            "title": "Avenue Montaigne, Faubourg Saint-Honoré e place Vendôme a Parigi",
+            "paragraph": "L’autista vi lascia in avenue Montaigne e in rue du Faubourg Saint-Honoré, dove il tratto vicino all’Eliseo può essere chiuso al traffico per sicurezza; <strong>in quel caso la discesa si sposta al punto aperto più vicino</strong>.\n\nPlace Vendôme, indirizzo dei gioiellieri, si trova nella zona a traffico limitato del centro di Parigi, che vieta il transito ma permette di raggiungere un negozio. Il nostro <paris>autista privato a Parigi</paris> collega i tre indirizzi dal vostro hotel."
+          },
+          "london": {
+            "title": "Bond Street e Knightsbridge a Londra",
+            "paragraph": "A Londra <strong>un partner locale</strong> fornisce autista e veicolo, e noi coordiniamo la prenotazione tramite il nostro <london>servizio di autista a Londra</london>.\n\nOld Bond Street e New Bond Street sono in una zona a sosta regolamentata, con orari di carico fissi: scendete dove le regole lo consentono. A Knightsbridge indicate voi gli indirizzi di Brompton Road o Sloane Street."
+          },
+          "milan": {
+            "title": "Il Quadrilatero a Milano",
+            "paragraph": "L’autista <strong>entra nel Quadrilatero solo con autorizzazione</strong>. Questa zona a traffico limitato (ZTL), che comprende via Montenapoleone, via Sant’Andrea e parte di via della Spiga, è attiva giorno e notte ed è controllata da telecamere.\n\nSenza autorizzazione, l’autista vi lascia al limite della zona e vi riprende in un punto concordato."
+          },
+          "geneva": {
+            "title": "Ginevra, Monaco e Cannes",
+            "paragraph": "A Ginevra l’autista vi lascia <strong>vicino a rue du Rhône quanto l’accesso lo consente</strong>, tra orologiai e gioiellieri. A Monaco le soste sono nel Carré d’Or, in avenue des Beaux-Arts o avenue de Monte-Carlo.\n\nA Cannes l’autista decide il punto di discesa il giorno stesso, vicino alla Croisette o a rue d’Antibes, che non è del tutto pedonale."
+          }
+        }
+      },
+      "Appointments": {
+        "title": "Appuntamenti e rimborso IVA",
+        "cards": {
+          "calendar": {
+            "paragraph": "L’autista guida e aspetta. Appuntamenti privati, personal shopper e servizi VIP si concordano direttamente con le maison, da voi o dal concierge del vostro hotel. Inviateci gli orari: <strong>l’autista calcola ogni arrivo</strong>."
+          },
+          "quote": {
+            "paragraph": "Il rimborso dell’IVA (tax free) spetta al negozio e alla dogana, non all’autista. In Francia possono chiederlo i visitatori residenti fuori dall’UE per acquisti superiori a 100 euro nello stesso negozio e nello stesso giorno; in Gran Bretagna il rimborso per i visitatori non esiste più. Prevedete il tempo per la convalida doganale prima della partenza."
+          }
+        }
+      },
+      "Cost": {
+        "title": "Quanto costa un autista per lo shopping di lusso?",
+        "paragraph": "Il nostro servizio a ore <strong>include il tempo di attesa</strong>; le ore in più si aggiungono alla fattura finale, se l’autista resta disponibile. La giornata intera è adatta ai programmi più lunghi.\n\nPrepariamo un preventivo per ogni giornata invece di pacchetti shopping: veicolo, ore, città e richieste fissano il prezzo. Se seguiamo già i trasporti delle vostre vacanze, la giornata di shopping si aggiunge alla proposta esistente."
+      },
+      "Includes": {
+        "title": "Cosa comprende il vostro\nservizio di autista privato",
+        "paragraph": "Il vostro autista dedicato viene a prendervi in hotel o in residenza e resta con voi tutto il giorno. Tra l’hotel, avenue Montaigne e il pranzo, ogni tragitto si svolge con <strong>comfort, discrezione e precisione</strong>.\n\nL’itinerario lo decidete voi: una mattina in rue du Rhône, un pranzo a Knightsbridge o un pomeriggio al Carré d’Or. L’autista si adatta ai vostri cambi di programma e veglia in ogni momento sul vostro <strong>comfort e sulla vostra tranquillità</strong>."
+      },
+      "Travel": {
+        "title": "Viaggiate senza limiti\ncon No Limit Chauffeur",
+        "paragraph": "Da No Limit Chauffeur, <strong>la giornata dell’autista segue il vostro ritmo</strong>. I nostri autisti sono molto più che conducenti: sono <strong>professionisti che puntano all’eccellenza</strong>, parlano inglese e sono attenti a ogni vostra richiesta.\n\nOgni sosta rispetta le regole del quartiere, con la <strong>serenità</strong> che la giornata merita."
+      },
+      "Safety": {
+        "title": "La vostra sicurezza, affidata a\nun autista formato alla protezione",
+        "paragraph": "I nostri autisti hanno seguito una formazione specifica nella <strong>guida per la protezione di personalità</strong> e padroneggiano tecniche di guida difensiva e preventiva. Formati a gestire lo stress e ad adattarsi agli imprevisti, uniscono l’attenzione alla sicurezza alla calma precisione di un autista professionista.\n\nQuesta formazione vi assicura una guida fluida, discreta e rassicurante: vi spostate tranquilli in ogni via della vostra giornata di shopping."
+      },
+      "Why": {
+        "title": "Perché scegliere No Limit Chauffeur per lo shopping?",
+        "paragraph": "Dietro ogni giornata di shopping con <home>No Limit Chauffeur</home> c’è un team che ascolta, anticipa e si adatta. La giornata è vostra: <strong>curiamo ogni dettaglio</strong>, fino all’ora in cui volete tornare in hotel.\n\nI nostri autisti incarnano <strong>cortesia, discrezione e professionalità</strong>: voi viaggiate comodi, alla strada pensano loro. L’autista tiene d’occhio l’orario: voi pensate solo agli acquisti."
+      },
+      "Book": {
+        "title": "Come prenotare l’autista per una giornata di shopping",
+        "paragraph": "Ogni viaggio comincia con una conversazione. Indicateci la data, l’hotel e gli indirizzi della vostra lista: il nostro team vi risponderà rapidamente con una <strong>proposta personalizzata</strong>, con veicolo, autista e prezzo adatti alla vostra giornata.\n\nPer una risposta immediata, scriveteci su WhatsApp: prezzi chiari, scelta dei veicoli e un programma flessibile, pensato per voi.",
+        "cta": "Richiedete il vostro preventivo personalizzato"
+      }
+    },
+    "CorporateTransportation": {
+      "metadata": {
+        "title": "Trasporto aziendale con autista privato a Parigi",
+        "description": "Trasporto aziendale con autista privato: dirigenti, accoglienza in aeroporto, delegazioni ed eventi aziendali a Parigi e in tutta Europa.",
+        "breadcrumb": "Trasporto aziendale"
+      },
+      "Hero": {
+        "title": "Trasporto aziendale con autista privato e auto di lusso",
+        "paragraph": "Atterrate al mattino a Charles de Gaulle e ripartite la sera in treno per Lione, con riunioni in tutta Parigi nel mezzo. Il nostro servizio copre gli spostamenti dei dirigenti, l’accoglienza in aeroporto e in stazione, riunioni, delegazioni ed eventi aziendali in Francia e in Europa, con <strong>un solo contatto per tutti i veicoli</strong>.",
+        "before_cta": "Condividete il vostro programma e lasciateci organizzare",
+        "cta": "il vostro autista privato"
+      },
+      "Who": {
+        "title": "Chi prenota un autista aziendale?",
+        "paragraph": "Assistenti di direzione, office manager, travel manager e team eventi prenotano il nostro servizio partendo da un programma già pronto. Voi inviate nomi, orari, numeri di volo e indirizzi; <strong>il vostro contatto assegna veicoli e autisti</strong>.\n\nOgni viaggio si svolge in auto con autista, dal singolo transfer a un’intera settimana di riunioni."
+      },
+      "Pickups": {
+        "title": "Accoglienza dei dirigenti in aeroporto e in stazione",
+        "paragraph": "L’accoglienza comincia nella sala arrivi di Charles de Gaulle, Orly o Nizza, dove l’autista vi aspetta con un cartello. <strong>Il monitoraggio dei voli è incluso</strong>: l’orario si sposta se il volo è in anticipo o in ritardo. Per chi arriva in treno vale lo stesso principio: l’autista vi aspetta in stazione.\n\nAnche per l’aviazione privata l’autista attende al terminal che indicate, mentre il volo resta al vostro operatore."
+      },
+      "Meetings": {
+        "title": "Riunioni e giornate con più tappe",
+        "cards": {
+          "clock": {
+            "paragraph": "Per gli incontri di lavoro l’autista resta a disposizione a ore, mezza giornata o giornata intera: una mattina a La Défense, poi nel pomeriggio una visita fuori Parigi. Se una riunione si prolunga, <strong>l’auto aspetta</strong>. Se cambia un indirizzo, il vostro contatto risponde 7 giorni su 7."
+          },
+          "driver": {
+            "paragraph": "Un trasporto affidabile significa un autista che <strong>arriva prima dell’orario previsto</strong>, in abito formale, informato sulla giornata. Se gli incontri con gli investitori toccano più città secondo il calendario della banca o dell’ufficio investor relations, un <roadshow>autista per roadshow finanziari</roadshow> segue quel programma."
+          }
+        }
+      },
+      "Delegations": {
+        "title": "Accogliere ospiti e delegazioni",
+        "paragraph": "Per una delegazione o un piccolo gruppo, un veicolo a sette posti porta fino a sei passeggeri con i bagagli, con <strong>sedili uno di fronte all’altro</strong> per parlare tra una riunione e l’altra.\n\nPer un ospite VIP o un consigliere in visita, la discrezione comincia da <strong>una berlina di alta gamma</strong>: l’autista accompagna il vostro ospite tra l’hotel e gli uffici, e poi a cena, agli orari che stabilite."
+      },
+      "Events": {
+        "title": "Viaggi di gruppo ed eventi aziendali con un solo contatto",
+        "paragraph": "Per un gruppo, più veicoli seguono <strong>lo stesso orario</strong>, per esempio una berlina per il presidente e un veicolo a sette posti per il team.\n\nPer un evento aziendale, voi comunicate gli orari e noi disponiamo i veicoli, <strong>con un solo contatto per tutto l’evento</strong>. Per i gruppi più numerosi, più veicoli viaggiano con lo stesso orario."
+      },
+      "Recurring": {
+        "title": "Tragitti regolari e viaggi d’affari",
+        "paragraph": "Per una corsa settimanale in aeroporto o un evento annuale, inviate una sola volta il calendario e la categoria del veicolo: <strong>la proposta copre l’intera serie</strong>.\n\nIl vostro travel manager tiene voli e hotel, <strong>noi pensiamo alla strada</strong>. Le agenzie che prenotano per voi usano il nostro servizio di <travelAgencies>autista privato per agenzie di viaggio</travelAgencies>."
+      },
+      "Providers": {
+        "title": "Cosa chiedere a un fornitore di trasporto aziendale",
+        "paragraph": "Quando confrontate i fornitori, chiedete quale formazione hanno seguito gli autisti e quali documenti possono fornire per la vostra scheda fornitore.\n\nI nostri autisti hanno seguito una <strong>formazione alla guida per la protezione di personalità</strong>. Se vi servono dei documenti, elencateli nella richiesta."
+      },
+      "Europe": {
+        "title": "Viaggi d’affari in Francia e in Europa",
+        "paragraph": "L’autista guida a Parigi e nell’Île-de-France, a Bordeaux, in Costa Azzurra e sulle Alpi. In Europa il servizio copre anche Monaco, Ginevra, Zurigo, Milano, Roma, Barcellona e Madrid. A Londra i viaggi sono affidati a <strong>un partner locale</strong> con i suoi veicoli."
+      },
+      "Includes": {
+        "title": "Cosa comprende il vostro\nservizio di autista privato",
+        "paragraph": "Il vostro autista dedicato viene a prendervi in hotel, in ufficio, in aeroporto o in stazione e resta con voi tutto il giorno. Tra l’ufficio, la sala riunioni e il pranzo, ogni tragitto si svolge con <strong>comfort, discrezione e precisione</strong>.\n\nL’itinerario lo decidete voi. L’autista si adatta ai vostri cambi di programma e veglia in ogni momento sul vostro <strong>comfort e sulla vostra tranquillità</strong>."
+      },
+      "Travel": {
+        "title": "Viaggiate senza limiti\ncon No Limit Chauffeur",
+        "paragraph": "Da No Limit Chauffeur, <strong>la giornata dell’autista segue la vostra agenda</strong>. I nostri autisti sono molto più che conducenti: sono <strong>professionisti che puntano all’eccellenza</strong>, parlano inglese e sono attenti a ogni vostra richiesta."
+      },
+      "Safety": {
+        "title": "La vostra sicurezza, affidata a\nun autista formato alla protezione",
+        "paragraph": "I nostri autisti hanno seguito una formazione specifica nella <strong>guida per la protezione di personalità</strong> e padroneggiano tecniche di guida difensiva e preventiva. Formati a gestire lo stress e ad adattarsi agli imprevisti, uniscono l’attenzione alla sicurezza alla calma precisione di un autista professionista.\n\nQuesta formazione vi assicura una guida fluida, discreta e rassicurante: viaggiate tranquilli dall’aeroporto alla sala del consiglio."
+      },
+      "Why": {
+        "title": "Perché scegliere No Limit Chauffeur per la vostra azienda?",
+        "paragraph": "Dietro ogni giornata di lavoro con <home>No Limit Chauffeur</home> c’è un team che ascolta, anticipa e si adatta. Il programma resta vostro: <strong>curiamo ogni dettaglio</strong>, fino al nome sul cartello di benvenuto.\n\nI nostri autisti incarnano <strong>cortesia, discrezione e professionalità</strong>: voi viaggiate comodi, alla strada pensano loro. I vostri dirigenti arrivano pronti per la riunione."
+      },
+      "Book": {
+        "title": "Come prenotare il vostro autista aziendale",
+        "paragraph": "Ogni viaggio comincia con una conversazione. Indicateci le date, gli indirizzi, il numero di passeggeri e gli eventuali numeri di volo o di treno: il nostro team vi risponderà rapidamente con una <strong>proposta personalizzata</strong>, con veicolo, autista e prezzo adatti alla vostra giornata di lavoro.\n\nPer una risposta immediata, scriveteci su WhatsApp: prezzi chiari, scelta dei veicoli e un programma flessibile, pensato per voi.",
+        "cta": "Richiedete il vostro preventivo personalizzato"
+      }
+    },
+    "FinancialRoadshow": {
+      "metadata": {
+        "title": "Autista per roadshow finanziari: Parigi, Milano, Ginevra",
+        "description": "Autista per roadshow finanziari a Milano, Parigi, Londra, Ginevra e Zurigo: un solo contatto, auto di lusso, cambi di programma in tempo reale.",
+        "breadcrumb": "Autista per roadshow finanziari"
+      },
+      "Hero": {
+        "title": "Autista per roadshow finanziari e incontri con gli investitori",
+        "paragraph": "Una giornata di roadshow porta CEO e CFO davanti a più investitori, ognuno a un indirizzo diverso, spesso con un volo o un treno la sera verso la città successiva. Il nostro servizio mette un autista davanti a ogni incontro a Parigi, Londra, Ginevra, Zurigo e Milano, con <strong>un solo contatto da una città all’altra</strong>.",
+        "before_cta": "Condividete il programma del roadshow e lasciateci organizzare",
+        "cta": "il vostro autista privato"
+      },
+      "What": {
+        "title": "Che cos’è un autista per roadshow finanziari?",
+        "paragraph": "Lo stesso autista resta con voi per tutta la giornata di roadshow e segue il programma degli incontri. Lo prenotano i team investor relations e corporate access, i coordinatori delle banche d’affari e gli assistenti di direzione, per le IPO come per i non-deal roadshow.\n\nLa logistica del roadshow, a partire dal programma, resta alla banca o al vostro team investor relations. Voi ce lo inviate e <strong>l’autista lo esegue</strong>."
+      },
+      "Itinerary": {
+        "cards": {
+          "clock": {
+            "title": "Puntualità porta a porta tra un incontro e l’altro",
+            "paragraph": "L’autista vi lascia all’indirizzo dell’investitore e aspetta fuori: <strong>l’auto è lì quando l’incontro finisce</strong>. Arriva in anticipo, in abito formale, e conosce ogni indirizzo prima dell’inizio della giornata.\n\nSe un investitore vi trattiene, l’autista aspetta."
+          },
+          "phone": {
+            "title": "Quando il programma cambia in giornata",
+            "paragraph": "I cambiamenti in tempo reale passano da <strong>un solo contatto che segue tutti i veicoli e tutte le città</strong>, invece di un ufficio roadshow dedicato. Se un incontro si sposta o viene annullato, <strong>basta un messaggio al vostro contatto</strong> perché l’autista riceva nuovo indirizzo e nuovo orario, senza che i dirigenti debbano telefonare.\n\nSe CEO e CFO hanno incontri separati, ognuno ha la propria auto, con lo stesso orario."
+          },
+          "lock": {
+            "title": "Riservatezza per telefonate e preparazione a bordo",
+            "paragraph": "Il sedile posteriore di una berlina di alta gamma vi dà spazio per telefonare e prepararvi tra un incontro e l’altro.\n\nNella richiesta bastano i nomi dei passeggeri e gli indirizzi, <strong>senza nominare l’operazione</strong>. Se la vostra società fissa regole di sicurezza e riservatezza per i fornitori, allegatele: vi diremo cosa possiamo confermare."
+          },
+          "plane": {
+            "title": "Aeroporti e stazioni tra una città e l’altra",
+            "paragraph": "Dopo l’ultimo incontro l’autista vi porta in aeroporto o in stazione, e un autista vi aspetta all’arrivo nella città successiva: Charles de Gaulle, Ginevra, Zurigo, Linate o Heathrow. Il monitoraggio dei voli <strong>sposta l’orario</strong> se l’aereo è in anticipo o in ritardo. Lo stesso vale per il treno, con l’Eurostar tra Parigi e Londra o il TGV Lyria da Parigi a Ginevra e Zurigo.\n\nIl vostro ufficio viaggi o la vostra agenzia prenota voli e hotel, e l’autista segue l’itinerario. Il jet privato resta al vostro operatore, e <strong>l’autista vi aspetta al terminal dell’aviazione d’affari</strong>."
+          }
+        }
+      },
+      "Cities": {
+        "title": "Le città dei roadshow e i distretti finanziari",
+        "paragraph": "Il vostro roadshow può toccare <strong>queste cinque città</strong>. Per un’altra piazza finanziaria, chiedetelo nella richiesta e vi diremo se possiamo coprirla.",
+        "cards": {
+          "paris": {
+            "title": "Parigi e La Défense",
+            "paragraph": "La Défense, a ovest di Parigi, poggia su una spianata pedonale con strade sotto e tutt’intorno: l’autista studia in anticipo <strong>l’accesso a ogni torre</strong>."
+          },
+          "london": {
+            "title": "Londra, la City e Canary Wharf",
+            "paragraph": "Il nostro <london>servizio di autista a Londra</london> si appoggia a un <strong>partner locale</strong>, con i suoi autisti e veicoli, e la prenotazione mantiene un solo contatto. La giornata può svolgersi tra la City e Canary Wharf, e l’autista prevede ogni discesa il più vicino possibile all’edificio."
+          },
+          "geneva": {
+            "title": "Ginevra e Zurigo",
+            "paragraph": "A Ginevra l’autista vi porta nello storico Quartier des Banques o negli uffici più recenti di Bellevue e Praille-Acacias. A Zurigo, Paradeplatz si affaccia sulla Bahnhofstrasse, quasi del tutto chiusa ai veicoli privati: l’autista <strong>si ferma in una via vicina</strong> e gli ultimi passi si fanno a piedi."
+          },
+          "milan": {
+            "title": "Milano",
+            "paragraph": "A Milano gli indirizzi possono andare da Piazza Affari, sede di Borsa Italiana, al distretto di Porta Nuova. Piazza Affari è nell’Area C, dove l’autista entra nelle zone a traffico limitato <strong>solo con autorizzazione</strong>: la sosta avviene nel punto consentito più vicino."
+          }
+        }
+      },
+      "Includes": {
+        "title": "Cosa comprende il vostro\nservizio di autista privato",
+        "paragraph": "Il vostro autista dedicato viene a prendervi in hotel, in ufficio, in aeroporto o in stazione e resta con voi tutto il giorno. Tra gli incontri e il pranzo, ogni tragitto si svolge con <strong>comfort, discrezione e precisione</strong>.\n\nL’itinerario lo decidete voi. L’autista si adatta ai vostri cambi di programma e veglia in ogni momento sul vostro <strong>comfort e sulla vostra tranquillità</strong>."
+      },
+      "Travel": {
+        "title": "Viaggiate senza limiti\ncon No Limit Chauffeur",
+        "paragraph": "Da No Limit Chauffeur, <strong>la giornata dell’autista segue la vostra agenda</strong>. I nostri autisti sono molto più che conducenti: sono <strong>professionisti che puntano all’eccellenza</strong>, parlano inglese e sono attenti a ogni vostra richiesta.\n\nSiamo abituati a programmi che cambiano di ora in ora: lavoriamo già come autisti privati per case di produzione."
+      },
+      "Safety": {
+        "title": "La vostra sicurezza, affidata a\nun autista formato alla protezione",
+        "paragraph": "I nostri autisti hanno seguito una formazione specifica nella <strong>guida per la protezione di personalità</strong> e padroneggiano tecniche di guida difensiva e preventiva. Formati a gestire lo stress e ad adattarsi agli imprevisti, uniscono l’attenzione alla sicurezza alla calma precisione di un autista professionista.\n\nQuesta formazione vi assicura una guida fluida, discreta e rassicurante: viaggiate tranquilli tra l’hotel e ogni incontro con gli investitori."
+      },
+      "Why": {
+        "title": "Perché scegliere No Limit Chauffeur per il vostro roadshow?",
+        "paragraph": "Dietro ogni giornata di roadshow con <home>No Limit Chauffeur</home> c’è un team che ascolta, anticipa e si adatta. Il programma resta vostro: <strong>curiamo ogni dettaglio</strong>, fino alla sosta davanti all’edificio di ogni investitore.\n\nI nostri autisti incarnano <strong>cortesia, discrezione e professionalità</strong>: voi viaggiate comodi, alla strada pensano loro. Il vostro coordinatore non deve più rincorrere le auto e i dirigenti si concentrano sugli investitori."
+      },
+      "Book": {
+        "title": "Come prenotare l’autista per un roadshow",
+        "paragraph": "Ogni viaggio comincia con una conversazione. Indicateci le città, le date, gli indirizzi già noti e il numero di passeggeri: il nostro team vi risponderà rapidamente con una <strong>proposta personalizzata</strong>, con veicoli, autisti e prezzo adatti al vostro roadshow.\n\nPer una risposta immediata, scriveteci su WhatsApp: prezzi chiari, scelta dei veicoli e un programma flessibile, pensato per voi.",
+        "cta": "Richiedete il vostro preventivo personalizzato"
+      }
+    },
+    "ParisAirShow": {
+      "metadata": {
+        "title": "Autista per il Salone di Le Bourget (Paris Air Show)",
+        "description": "Autista per il Paris Air Show a Le Bourget: espositori, delegazioni e visitatori, transfer da hotel e aeroporto, un solo contatto, auto di lusso.",
+        "breadcrumb": "Autista per il Salone di Le Bourget"
+      },
+      "Hero": {
+        "title": "Autista e auto di lusso per il Salone aeronautico di Le Bourget",
+        "paragraph": "Un’edizione recente del Paris Air Show ha portato 305.000 visitatori a Le Bourget, a circa 15 km a nord-est del centro di Parigi, e l’organizzatore avverte che l’accesso con veicoli privati può essere limitato. Il nostro servizio accompagna espositori, delegazioni, dirigenti e visitatori tra hotel e salone, con <strong>percorso e punto di incontro fissati prima della partenza</strong>.",
+        "before_cta": "Condividete il vostro programma e lasciateci organizzare",
+        "cta": "il vostro autista privato"
+      },
+      "Days": {
+        "title": "L’autista nei giorni professionali e in quelli aperti al pubblico",
+        "paragraph": "Tutto parte dal calendario: il salone si tiene ogni due anni, a giugno degli anni dispari, dal lunedì alla domenica. Prima vengono i giorni riservati ai professionisti, poi il pubblico nel weekend, secondo la ripartizione decisa dall’organizzatore a ogni edizione.\n\nPer gli espositori contano soprattutto i giorni professionali: transfer dall’hotel prima dell’apertura e dopo la chiusura. Un autista dedicato <strong>resta a vostra disposizione nel frattempo</strong>."
+      },
+      "Gate": {
+        "title": "Transfer privati a Le Bourget e varco di discesa",
+        "cards": {
+          "gate": {
+            "paragraph": "Secondo il piano di accesso pubblicato, i transfer privati terminano al <strong>varco riservato alle auto a noleggio con conducente</strong>. A Le Bourget le auto con autista seguono il piano pubblicato per ogni edizione."
+          },
+          "badge": {
+            "paragraph": "Non abbiamo alcun ruolo ufficiale nel salone e non forniamo pass: chalet e padiglioni sono oltre il varco, quindi <strong>l’ingresso dipende dal vostro badge</strong>. L’autista aspetta nelle vicinanze, dove la viabilità lo consente, e torna al punto concordato."
+          }
+        }
+      },
+      "Traffic": {
+        "title": "Accesso stradale e traffico durante il salone",
+        "paragraph": "Ogni partenza è preparata sugli ultimi percorsi pubblicati: uscita 4bis della A1 da Parigi; da Charles de Gaulle, uscita 5 fino alle 15, poi RN17, RN2 e RD50, o le indicazioni della polizia.\n\nLe guide dell’aviazione d’affari stimano da 20 minuti a un’ora e mezza per il centro di Parigi e segnalano forti code durante il salone: <strong>partiamo quindi con un margine</strong> e seguiamo il traffico in tempo reale. L’accesso all’aeroporto di Le Bourget è più difficile: secondo l’ente del turismo della Seine-Saint-Denis, avenue de l’Europe è allora chiusa al traffico."
+      },
+      "Delegation": {
+        "title": "Un solo programma per delegazione e team espositori",
+        "paragraph": "Per una delegazione, <strong>più veicoli seguono un solo programma</strong>, con un unico contatto: una berlina di alta gamma per il capo delegazione e un veicolo a sette posti per i colleghi. Se il gruppo si divide, ogni auto parte al suo orario. Per gli ospiti VIP scegliete il veicolo e l’autista resta discreto.\n\nI trasporti del team seguono gli orari dello stand e quelli che ci inviate. La logistica dell’evento resta a voi."
+      },
+      "Meetings": {
+        "title": "Riunioni a Parigi e ricevimenti serali",
+        "paragraph": "Dopo una mattina allo stand, l’autista vi porta alle riunioni a Parigi, per esempio a La Défense, e <strong>l’auto resta con voi a ore</strong>. Se un appuntamento si prolunga, il tragitto successivo viene ricalcolato, un aiuto prezioso con incontri ravvicinati.\n\nLa sera, l’autista vi accompagna ai ricevimenti e vi riporta in hotel. Per tutto l’evento ricevete una sola proposta, con ogni giornata in dettaglio."
+      },
+      "Jets": {
+        "title": "Arrivi in jet privato e terminal dell’aviazione d’affari",
+        "paragraph": "Se arrivate in jet privato, l’autista <strong>vi accoglie al terminal</strong> indicato dal vostro handler. Signature, Universal Aviation, Jetex e Dassault Falcon Service sono tra i terminal di Le Bourget. Volo e accrediti dell’equipaggio restano al vostro operatore. La guida di Universal Aviation per un’edizione recente precisa che i veicoli diversi dai taxi hanno bisogno di un contrassegno di accesso: comunicateci presto il terminal, l’handler confermerà la regola.\n\nLe esibizioni in volo fermano decolli e atterraggi e i posti per gli aerei sono limitati durante il salone: il transfer può quindi partire da un altro aeroporto, come Pontoise."
+      },
+      "Airports": {
+        "title": "Transfer aeroporto per i visitatori del salone",
+        "paragraph": "Da Charles de Gaulle potete andare direttamente al salone o in hotel e, grazie al monitoraggio dei voli, <strong>il transfer si adegua se l’aereo è in anticipo o in ritardo</strong>. Charles de Gaulle dista circa 15 km dal salone, Orly da 30 a 40 km. Su richiesta è disponibile un’accoglienza personalizzata in aeroporto."
+      },
+      "Cost": {
+        "title": "Quanto costa un autista per il Salone di Le Bourget?",
+        "paragraph": "L’autista è ideale per <strong>una giornata con più tappe</strong> o con ospiti da accogliere. Non pubblichiamo una tariffa fissa per il salone: il preventivo dipende da distanza, ore, modello e richieste.\n\nÈ una settimana molto richiesta, con hotel al completo: consigliamo di <strong>prenotare con diversi mesi di anticipo</strong>."
+      },
+      "Includes": {
+        "title": "Cosa comprende il vostro\nservizio di autista privato",
+        "paragraph": "Il vostro autista dedicato viene a prendervi in hotel, in aeroporto o al terminal dell’aviazione d’affari e resta con voi tutto il giorno. Tra il varco di discesa e il ricevimento serale, ogni tragitto si svolge con <strong>comfort, discrezione e precisione</strong>.\n\nL’itinerario lo decidete voi: un incontro con un fornitore a La Défense, un pranzo sugli Champs-Élysées o una partenza il giovedì da Charles de Gaulle. L’autista si adatta ai vostri cambi di programma e veglia in ogni momento sul vostro <strong>comfort e sulla vostra tranquillità</strong>."
+      },
+      "Travel": {
+        "title": "Viaggiate senza limiti\ncon No Limit Chauffeur",
+        "paragraph": "Da No Limit Chauffeur, <strong>la giornata dell’autista segue gli orari del vostro stand</strong>. I nostri autisti sono molto più che conducenti: sono <strong>professionisti che puntano all’eccellenza</strong>, parlano inglese e sono attenti a ogni vostra richiesta.\n\nLe aziende presenti a più eventi l’anno possono usare il nostro <eventOrganizers>autista privato per organizzatori di eventi</eventOrganizers>, o prenotare un autista per la 24 Ore di Le Mans e il Monaco Yacht Show, con la <strong>serenità</strong> che l’occasione merita."
+      },
+      "Safety": {
+        "title": "La vostra sicurezza, affidata a\nun autista formato alla protezione",
+        "paragraph": "I nostri autisti hanno seguito una formazione specifica nella <strong>guida per la protezione di personalità</strong> e padroneggiano tecniche di guida difensiva e preventiva. Formati a gestire lo stress e ad adattarsi agli imprevisti, uniscono l’attenzione alla sicurezza alla calma precisione di un autista professionista.\n\nQuesta formazione vi assicura una guida fluida, discreta e rassicurante: viaggiate tranquilli su ogni strada tra Parigi e Le Bourget."
+      },
+      "Why": {
+        "title": "Perché scegliere No Limit Chauffeur per il Salone di Le Bourget?",
+        "paragraph": "Dietro ogni giornata di salone con <home>No Limit Chauffeur</home> c’è un team che ascolta, anticipa e si adatta. La settimana è vostra: <strong>curiamo ogni dettaglio</strong>, fino all’ordine di partenza della delegazione.\n\nI nostri autisti incarnano <strong>cortesia, discrezione e professionalità</strong>: voi viaggiate comodi, alla strada pensano loro. Durante il salone resta poco tempo tra un appuntamento e l’altro: voi pensate solo al prossimo."
+      },
+      "Book": {
+        "title": "Come prenotare l’autista per il Salone di Le Bourget",
+        "paragraph": "Ogni viaggio comincia con una conversazione. Indicateci i giorni di salone, l’hotel, il numero di passeggeri e i voli: il nostro team vi risponderà rapidamente con una <strong>proposta personalizzata</strong>, con veicolo, autista e prezzo adatti alla vostra settimana.\n\nPer una risposta immediata, scriveteci su WhatsApp: prezzi chiari, scelta dei veicoli e un programma flessibile, pensato per voi.",
+        "cta": "Richiedete il vostro preventivo personalizzato"
+      }
+    },
+    "RolandGarros": {
+      "metadata": {
+        "title": "Autista per il Roland Garros: transfer privati a Parigi",
+        "description": "Autista privato per il Roland Garros: transfer da hotel e aeroporto a Porte d’Auteuil, punto di incontro concordato e auto di lusso.",
+        "breadcrumb": "Autista per il Roland Garros"
+      },
+      "Hero": {
+        "title": "Autista e auto di lusso per le vostre giornate al Roland Garros",
+        "paragraph": "Nessun veicolo arriva agli ingressi del Roland Garros: ogni visitatore entra a piedi da uno dei tre punti di controllo obbligatori. L’autista vi porta al punto di discesa autorizzato più vicino e poi <strong>vi riprende in un luogo concordato in anticipo</strong>.",
+        "before_cta": "Condividete il vostro programma e lasciateci organizzare",
+        "cta": "il vostro autista privato"
+      },
+      "Sessions": {
+        "title": "L’autista per le sessioni diurne e serali",
+        "paragraph": "La partenza dall’hotel è calcolata sulla vostra sessione, e l’autista privato parte con <strong>un buon margine prima del primo incontro</strong>.\n\nL’autista segue gli orari della giornata: i cancelli aprono al mattino, sui campi principali si gioca dalla tarda mattinata e i controlli possono richiedere un po’ di attesa. L’ordine di gioco esce di solito la sera prima, e i vostri tragitti si adeguano. La sessione serale è un solo incontro sul campo Philippe-Chatrier: <strong>possiamo venire a prendervi dopo una cena anticipata</strong>."
+      },
+      "Checkpoints": {
+        "title": "Discesa a Porte d’Auteuil e agli altri punti di controllo",
+        "cards": {
+          "gate": {
+            "paragraph": "Il tragitto termina davanti alla fontana di Place de la Porte d’Auteuil, l’area di discesa indicata dal torneo per il PPO Auteuil. PPO Molitor e PPO Boulogne hanno le loro aree. Sulle strade vicine è vietato fermarsi: il servizio porta a porta finisce quindi <strong>al punto di controllo</strong>, e raggiungete il vostro ingresso a piedi."
+          },
+          "ticket": {
+            "paragraph": "Noi pensiamo alla strada, mentre <strong>l’ingresso dipende dal vostro biglietto o pass hospitality</strong>: siamo un servizio indipendente, senza legami con il torneo, e non forniamo accessi allo stadio."
+          }
+        }
+      },
+      "Return": {
+        "title": "Il rientro dopo una sessione serale",
+        "paragraph": "Prima dell’incontro fissate con l’autista un luogo di ritrovo a un punto di controllo, e <strong>l’ora del rientro segue la durata della partita</strong>.\n\nDurante gli incontri un’auto resta riservata a voi a ore, non è una corsa da chiamare. Il parcheggio vicino allo stadio è riservato ai residenti: l’autista aspetta altrove e arriva al punto di controllo quando chiamate, anche se l’ultima partita finisce dopo mezzanotte."
+      },
+      "MatchDays": {
+        "title": "Come arrivare al Roland Garros nei giorni di gara",
+        "paragraph": "Con l’autista, <strong>niente cambi, niente coda alla biglietteria, niente attesa della navetta</strong>: vi porta direttamente al punto di controllo del vostro ingresso e lo ritrovate lì all’uscita.\n\nNei giorni più importanti si formano code intorno a Porte d’Auteuil. Le soluzioni sono semplici: <strong>partire prima</strong>, seguire il traffico in tempo reale ed evitare le strade chiuse."
+      },
+      "Airports": {
+        "title": "Arrivi negli aeroporti di Parigi",
+        "paragraph": "L’autista vi aspetta agli arrivi a Charles de Gaulle (circa 35 km dallo stadio), a Orly (circa 20 km) o a Le Bourget per l’aviazione d’affari. Su richiesta è disponibile un’accoglienza personalizzata in aeroporto.\n\nIn un giorno di gara potete andare <strong>direttamente al punto di controllo</strong>. Nello stadio entrano solo borse fino a 15 litri: con la prenotazione a giornata intera, le valigie possono restare in auto. I nostri autisti parlano inglese correntemente."
+      },
+      "Hospitality": {
+        "title": "Accogliere ospiti e clienti",
+        "cards": {
+          "convoy": {
+            "paragraph": "Per i vostri ospiti aziendali viaggiano più veicoli, con <strong>un solo contatto e un solo programma</strong>. Un veicolo a sette posti porta fino a sette passeggeri, e i gruppi più grandi si dividono su più veicoli. Biglietti e pacchetti hospitality restano alla vostra azienda o al vostro fornitore."
+          },
+          "car": {
+            "paragraph": "Una giornata VIP comincia dalla scelta del veicolo: un abitacolo silenzioso e un arrivo senza fretta. Se serve un trasporto discreto per una personalità, ditecelo al momento della prenotazione."
+          }
+        }
+      },
+      "Cost": {
+        "title": "Quanto costa un autista per il Roland Garros?",
+        "paragraph": "Non pubblichiamo pacchetti né tariffe fisse per il torneo: il preventivo, per un solo transfer serale o per più giorni, dipende <strong>dalla distanza dal vostro hotel a Parigi</strong>, dalle ore di utilizzo, dal modello e dalle richieste.\n\nI nostri veicoli vanno dalla berlina business alla nostra auto di rappresentanza più esclusiva."
+      },
+      "Dates": {
+        "title": "Date del torneo e quando prenotare",
+        "paragraph": "Il torneo dura circa tre settimane: le qualificazioni iniziano a metà maggio, il tabellone principale parte una domenica di fine maggio e dura 15 giorni, e le finali si giocano a inizio giugno.\n\nPer semifinali e finali la domanda cresce: <strong>inviateci le date appena avete i biglietti</strong>."
+      },
+      "Includes": {
+        "title": "Cosa comprende il vostro\nservizio di autista privato",
+        "paragraph": "Il vostro autista dedicato viene a prendervi in hotel, in residenza, in aeroporto o in stazione e resta con voi tutto il giorno. Tra l’hotel, il punto di controllo e la cena, ogni tragitto si svolge con <strong>comfort, discrezione e precisione</strong>.\n\nL’itinerario lo decidete voi: la discesa al PPO Molitor, una riunione a La Défense o una cena a Saint-Germain-des-Prés. L’autista si adatta ai vostri cambi di programma e veglia in ogni momento sul vostro <strong>comfort e sulla vostra tranquillità</strong>."
+      },
+      "Travel": {
+        "title": "Viaggiate senza limiti\ncon No Limit Chauffeur",
+        "paragraph": "Da No Limit Chauffeur, <strong>la giornata dell’autista segue il vostro ordine di gioco</strong>. I nostri autisti sono molto più che conducenti: sono <strong>professionisti che puntano all’eccellenza</strong>, parlano inglese e sono attenti a ogni vostra richiesta.\n\nLe aziende che accolgono più ospiti possono affidarsi a un <eventOrganizers>autista privato per organizzatori di eventi</eventOrganizers>, e copriamo anche gli altri appuntamenti parigini: un <airShow>autista per il Salone di Le Bourget</airShow> e un <arc>autista per il Prix de l’Arc de Triomphe</arc> a ParisLongchamp a ottobre, con la <strong>serenità</strong> che l’occasione merita."
+      },
+      "Safety": {
+        "title": "La vostra sicurezza, affidata a\nun autista formato alla protezione",
+        "paragraph": "I nostri autisti hanno seguito una formazione specifica nella <strong>guida per la protezione di personalità</strong> e padroneggiano tecniche di guida difensiva e preventiva. Formati a gestire lo stress e ad adattarsi agli imprevisti, uniscono l’attenzione alla sicurezza alla calma precisione di un autista professionista.\n\nQuesta formazione vi assicura una guida fluida, discreta e rassicurante: viaggiate tranquilli in tutta Parigi."
+      },
+      "Why": {
+        "title": "Perché scegliere No Limit Chauffeur per il Roland Garros?",
+        "paragraph": "Dietro ogni giornata di gara con <home>No Limit Chauffeur</home> c’è un team che ascolta, anticipa e si adatta. La visita è vostra: <strong>curiamo ogni dettaglio</strong>, fino al punto di controllo che usate.\n\nI nostri autisti incarnano <strong>cortesia, discrezione e professionalità</strong>: voi viaggiate comodi, alla strada pensano loro. Dall’hotel al punto di controllo il tragitto è tranquillo e, se una partita si prolunga, il luogo di ritrovo non cambia. Voi non perdete un punto."
+      },
+      "Book": {
+        "title": "Come prenotare l’autista per il Roland Garros",
+        "paragraph": "Ogni viaggio comincia con una conversazione. Indicateci le date, l’hotel e gli orari delle sessioni: il nostro team vi risponderà rapidamente con una <strong>proposta personalizzata</strong>, con veicolo, autista e prezzo adatti alla vostra giornata.\n\nPer una risposta immediata, scriveteci su WhatsApp: prezzi chiari, scelta dei veicoli e un programma flessibile, pensato per voi.",
+        "cta": "Richiedete il vostro preventivo personalizzato"
+      }
+    },
+    "ArcDeTriomphe": {
+      "metadata": {
+        "title": "Autista per il Prix de l’Arc de Triomphe, ParisLongchamp",
+        "description": "Autista per il Prix de l’Arc de Triomphe a ParisLongchamp: transfer da hotel e aeroporto, rientro organizzato dopo l’ultima corsa, auto di lusso.",
+        "breadcrumb": "Autista per il Prix de l’Arc de Triomphe"
+      },
+      "Hero": {
+        "title": "Autista e auto di lusso per il Prix de l’Arc de Triomphe a ParisLongchamp",
+        "paragraph": "Quasi 35.000 appassionati di una cinquantina di nazionalità raggiungono il Bois de Boulogne per il weekend dell’Arc: il Prix de l’Arc de Triomphe è una corsa di galoppo all’ippodromo ParisLongchamp, non una visita al monumento. L’autista vi porta dal vostro hotel di Parigi all’ippodromo e ritorno, con <strong>un arrivo sereno e un rientro organizzato</strong>.",
+        "before_cta": "Condividete il vostro programma e lasciateci organizzare",
+        "cta": "il vostro autista privato"
+      },
+      "RaceDays": {
+        "title": "L’autista a ParisLongchamp in entrambi i giorni di corse",
+        "paragraph": "Il tragitto dall’hotel all’ippodromo è calcolato per ogni giornata, e France Galop consiglia di <strong>arrivare all’apertura dell’ippodromo</strong>. I controlli possono essere rafforzati: l’autista prevede questo margine.\n\nI tragitti seguono il programma che scegliete. La corsa si tiene di solito la prima domenica di ottobre, con altre corse il sabato. I due giorni riuniscono diverse corse di Gruppo 1, <strong>i cancelli aprono in tarda mattinata</strong> e l’Arc si corre nel pomeriggio. France Galop pubblica gli orari ogni anno: la vostra partenza si fissa appena esce il programma."
+      },
+      "DropOff": {
+        "title": "Discesa al Bois de Boulogne e traffico nei giorni di corse",
+        "cards": {
+          "gate": {
+            "paragraph": "L’autista si ferma al punto di discesa autorizzato più vicino. Negli ultimi anni la Prefettura di Polizia ha pubblicato un’ordinanza sul traffico nel Bois circa una settimana prima, e <strong>il percorso si prepara di conseguenza</strong>. France Galop indica Porte Maillot e allée de Longchamp, o Porte d’Auteuil e boulevard Anatole France. Questi accessi sono trafficati: meglio partire prima."
+          },
+          "ticket": {
+            "paragraph": "<strong>L’ingresso dipende dal vostro biglietto o badge</strong>, perché siamo indipendenti da France Galop e dall’ippodromo. Il parcheggio è soggetto a disponibilità, quindi l’auto aspetta dove è possibile. France Galop segnala una pista ciclabile molto frequentata nei pressi: l’autista sceglie un punto sicuro per il vostro arrivo."
+          }
+        }
+      },
+      "DressCode": {
+        "title": "Dress code dei giorni di corse e arrivo",
+        "paragraph": "Arrivare con la propria auto mantiene l’abito impeccabile, cosa che conta con cappelli e tacchi. Nei giorni di Grand Prix, France Galop chiede un abbigliamento elegante e raffinato; per l’Arc suggerisce <strong>un bell’abito con cravatta</strong>, o anche un papillon, con il cappello tra gli accessori. La Brasserie ParisLongchamp, accanto al tondino di presentazione, e il Panorama hanno un proprio dress code.\n\nL’auto vi evita i mezzi pubblici e <strong>l’attesa di una navetta in abito elegante</strong>. Secondo il Racing Post, da Porte d’Auteuil all’ippodromo si cammina per circa 30 minuti, con pochi marciapiedi."
+      },
+      "LastRace": {
+        "title": "Ritrovare l’autista dopo l’ultima corsa",
+        "paragraph": "Prima di entrare concordate con l’autista <strong>un luogo di ritrovo</strong>. Il Racing Post avverte anche che dopo l’ultima corsa trovare un taxi o un NCC può richiedere molto tempo.\n\nLa domenica l’ultima corsa finisce nel tardo pomeriggio e i cancelli restano aperti ben oltre: l’ora del rientro la decidete voi. L’autista vi porta poi a cena a Parigi. Prenotate presto, perché alcuni ristoranti chiudono la domenica sera. Se ripartite in aereo, cena e aeroporto possono stare <strong>nella stessa prenotazione</strong>, con un ampio margine per un volo o un treno della domenica sera."
+      },
+      "Airports": {
+        "title": "Da Charles de Gaulle, Orly o Le Bourget all’ippodromo",
+        "paragraph": "L’autista accoglie i vostri ospiti in aeroporto, con <strong>un addetto all’accoglienza su richiesta</strong>. Su strada, Charles de Gaulle dista circa 36 km dall’ippodromo e Orly circa 22 km; i voli privati atterrano a Le Bourget.\n\nLe borse grandi si possono lasciare al deposito all’ingresso: parlateci delle valigie se ripartite la domenica."
+      },
+      "Hospitality": {
+        "title": "Proprietari e ospiti aziendali",
+        "cards": {
+          "convoy": {
+            "paragraph": "Un veicolo a sette posti porta il vostro gruppo; proprietari e aziende più numerosi si dividono su più veicoli, con rientri scaglionati se qualcuno parte prima. Avete <strong>un solo contatto e un programma condiviso</strong>."
+          },
+          "badge": {
+            "paragraph": "La berlina di lusso è adatta a una coppia, il SUV di lusso a un piccolo gruppo; se un ospite VIP desidera più discrezione, ditecelo alla prenotazione. È France Galop, non No Limit Chauffeur, a vendere le aree come il Winning Post Gold Stand e le formule come il Panorama nelle edizioni recenti: <strong>i badge arrivano dal vostro ospite o dalla vostra prenotazione</strong>."
+          }
+        }
+      },
+      "Includes": {
+        "title": "Cosa comprende il vostro\nservizio di autista privato",
+        "paragraph": "Il vostro autista dedicato viene a prendervi in hotel, in residenza, in aeroporto o in stazione e resta con voi tutto il giorno. Dall’hotel all’ippodromo e poi a cena, ogni tragitto si svolge con <strong>comfort, discrezione e precisione</strong>.\n\nL’itinerario lo decidete voi: un sabato alle corse, un pranzo all’ippodromo la domenica, una cena vicino ad avenue Montaigne o una partenza da Orly il lunedì mattina presto. L’autista si adatta ai vostri cambi di programma e veglia in ogni momento sul vostro <strong>comfort e sulla vostra tranquillità</strong>."
+      },
+      "Travel": {
+        "title": "Viaggiate senza limiti\ncon No Limit Chauffeur",
+        "paragraph": "Da No Limit Chauffeur, <strong>la giornata dell’autista segue il vostro programma</strong>. I nostri autisti sono molto più che conducenti: sono <strong>professionisti che puntano all’eccellenza</strong>, parlano inglese e sono attenti a ogni vostra richiesta.\n\nSe la vostra azienda organizza più eventi l’anno, il nostro <eventOrganizers>autista privato per organizzatori di eventi</eventOrganizers> comprende anche un <airShow>autista per il Salone di Le Bourget</airShow> o un autista per la 24 Ore di Le Mans, al Circuit de la Sarthe, con la <strong>serenità</strong> che l’occasione merita."
+      },
+      "Safety": {
+        "title": "La vostra sicurezza, affidata a\nun autista formato alla protezione",
+        "paragraph": "I nostri autisti hanno seguito una formazione specifica nella <strong>guida per la protezione di personalità</strong> e padroneggiano tecniche di guida difensiva e preventiva. Formati a gestire lo stress e ad adattarsi agli imprevisti, uniscono l’attenzione alla sicurezza alla calma precisione di un autista professionista.\n\nQuesta formazione vi assicura una guida fluida, discreta e rassicurante: viaggiate tranquilli nei viali del Bois de Boulogne."
+      },
+      "Why": {
+        "title": "Perché scegliere No Limit Chauffeur per il weekend dell’Arc?",
+        "paragraph": "Dietro ogni giornata di corse con <home>No Limit Chauffeur</home> c’è un team che ascolta, anticipa e si adatta. Il weekend è vostro: <strong>curiamo ogni dettaglio</strong>, fino al luogo di ritrovo dopo le corse.\n\nI nostri autisti incarnano <strong>cortesia, discrezione e professionalità</strong>: voi viaggiate comodi, alla strada pensano loro. Il trasporto segue i vostri orari: voi guardate le corse e vi occupate dei vostri ospiti."
+      },
+      "Book": {
+        "title": "Come prenotare l’autista per il Prix de l’Arc de Triomphe",
+        "paragraph": "Ogni viaggio comincia con una conversazione. Indicateci le date, l’hotel, il numero di ospiti e le vostre aree: il nostro team vi risponderà rapidamente con una <strong>proposta personalizzata</strong>, con veicolo, autista e prezzo adatti al vostro weekend.\n\nPer una risposta immediata, scriveteci su WhatsApp: prezzi chiari, scelta dei veicoli e un programma flessibile, pensato per voi.",
+        "cta": "Richiedete il vostro preventivo personalizzato"
+      }
+    }
   }
 }
