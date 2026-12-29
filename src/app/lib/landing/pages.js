@@ -85,7 +85,7 @@ export const LANDING_PAGES = {
       { type: "glass", key: "Premium", photo: "sho-interior", side: "start", titleWidth: 618, mobile: { height: 460, sx: 0.492, tx: 0.474, fade: 0.45, top: 300 } },
       { type: "photoCards", key: "Districts", cards: { paris: ["sho-paris", 531], london: ["sho-london", 448], milan: ["sho-milan"], geneva: ["sho-geneva"] }, titleWidth: 604, layers: [diagonalC("#6e604c")] },
       { type: "cards", key: "Appointments", cards: ["calendar", "quote"], gap: 70, layers: [diagonalA("#2f3f68")] },
-      { type: "band", key: "Cost", icon: "quote", titleWidth: 441, layers: [diagonalD("#2f3f68")] },
+      { type: "band", key: "Cost", icon: "dollar", titleWidth: 441, layers: [diagonalD("#2f3f68")] },
       ...ending("saf-day"),
     ],
   },
