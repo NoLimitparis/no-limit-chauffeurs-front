@@ -65,7 +65,9 @@
         "overview": "Todos os eventos",
         "roland_garros": "Roland Garros",
         "air_show": "Salão de Le Bourget",
-        "arc": "Prix de l’Arc de Triomphe"
+        "arc": "Prix de l’Arc de Triomphe",
+        "art_basel": "Art Basel Paris",
+        "choose": "Escolha seu evento"
       }
     },
     "Hero": {
@@ -3238,7 +3240,7 @@
     "FranceHighlights": {
       "events": {
         "title": "Os grandes eventos na França",
-        "paragraph": "De Roland Garros ao Salão de Le Bourget e ao fim de semana do Arco, seu motorista leva você ao ponto de desembarque autorizado mais próximo e espera a sua volta.",
+        "paragraph": "De Roland Garros ao Salão de Le Bourget, do fim de semana do Arco à Art Basel Paris, seu motorista leva você ao ponto de desembarque autorizado mais próximo e espera a sua volta.",
         "all": "Todos os eventos na França"
       },
       "tours": {
@@ -3250,7 +3252,7 @@
     "EventsFrance": {
       "metadata": {
         "title": "Eventos na França com motorista particular | No Limit",
-        "description": "Motorista particular para os grandes eventos na França: Roland Garros, Salão de Le Bourget e Prix de l’Arc de Triomphe. Transfers, espera e volta.",
+        "description": "Motorista particular para os grandes eventos na França: Roland Garros, Le Bourget, Prix de l’Arc de Triomphe e Art Basel. Transfers, espera e volta.",
         "breadcrumb": "Eventos na França"
       },
       "Hero": {
@@ -3271,6 +3273,9 @@
           },
           "arc": {
             "paragraph": "A grande corrida de galope de ParisLongchamp, no primeiro fim de semana de outubro."
+          },
+          "art_basel": {
+            "paragraph": "A feira de arte contemporânea no Grand Palais, em outubro, das pré-estreias aos jantares das galerias."
           }
         }
       },
@@ -3652,7 +3657,7 @@
             "paragraph": "As mudanças em tempo real passam por <strong>um único contato, que acompanha todos os seus veículos e todas as suas cidades</strong>, sem uma central de roadshow à parte. Se uma reunião muda ou é cancelada, <strong>uma mensagem ao seu contato</strong> basta para o motorista receber o novo endereço e o novo horário, sem que seus executivos precisem ligar.\n\nSe o seu CEO e o seu CFO se separam, cada um tem seu veículo, no mesmo horário."
           },
           "lock": {
-            "title": "Confidencialidade para suas ligações e sua preparação",
+            "title": "Sigilo para suas ligações e sua preparação",
             "paragraph": "No banco de trás de um sedã de alto padrão, você tem espaço para telefonar e se preparar entre duas reuniões.\n\nSeu pedido traz apenas os nomes dos passageiros e os endereços, <strong>sem nunca citar a operação</strong>. Se a sua empresa exige regras de segurança e confidencialidade dos fornecedores, anexe-as ao seu pedido: diremos o que podemos confirmar."
           },
           "plane": {
@@ -3927,6 +3932,94 @@
       "Book": {
         "title": "Como reservar seu motorista para o Prix de l’Arc de Triomphe",
         "paragraph": "Toda viagem começa com uma conversa. Informe suas datas, seu hotel, o número de convidados e seus setores: nossa equipe responde rapidamente com uma <strong>proposta personalizada</strong>, com o veículo, o motorista e o preço adaptados ao seu fim de semana.\n\nPara uma resposta imediata, fale conosco pelo WhatsApp: preços claros, opções de veículos e um plano flexível, pensado para você.",
+        "cta": "Peça seu orçamento personalizado"
+      }
+    },
+    "ArtBasel": {
+      "metadata": {
+        "title": "Motorista para a Art Basel Paris: transfers ao Grand Palais",
+        "description": "Motorista particular para a Art Basel Paris no Grand Palais: transfers de hotel e aeroporto, galerias e jantares, em carro de luxo. Peça um orçamento.",
+        "breadcrumb": "Motorista para a Art Basel Paris"
+      },
+      "Hero": {
+        "title": "Motorista particular e carro de luxo para a Art Basel Paris",
+        "paragraph": "Durante uma semana, em outubro, colecionadores, galerias e museus do mundo inteiro se encontram sob a cúpula de vidro do Grand Palais. Nosso motorista leva você do hotel à feira, às galerias e ao jantar, com <strong>um só carro e um só motorista o dia inteiro</strong>.",
+        "before_cta": "Conte-nos seus planos de viagem e deixe-nos organizar",
+        "cta": "seu motorista particular"
+      },
+      "Days": {
+        "title": "Seu motorista, das pré-estreias aos dias abertos ao público",
+        "paragraph": "A feira abre por etapas. Em 2026, a programação previa primeiro os convidados, desde a manhã de quarta-feira, depois o vernissage na tarde de quinta, e os dias abertos ao público a partir das 11h. Seu convite ou seu ingresso define a hora de entrada, e <strong>sua saída é calculada a partir dela</strong>.\n\nUm dia de pré-estreia raramente termina na porta: uma primeira volta pelos estandes, um almoço por perto e depois uma segunda visita. Seu motorista fica à disposição entre as duas: você parte quando quiser, sem procurar carro."
+      },
+      "DropOff": {
+        "title": "O desembarque no Grand Palais",
+        "cards": {
+          "gate": {
+            "paragraph": "O Grand Palais fica entre a Champs-Élysées e o Sena, na avenue Winston-Churchill, que em 2026 também recebeu obras do programa público da feira. Por isso, seu motorista para <strong>no ponto de desembarque autorizado mais próximo</strong>, escolhido conforme a sua entrada e as regras de trânsito do dia, e você termina a pé."
+          },
+          "ticket": {
+            "paragraph": "<strong>A entrada depende do seu ingresso ou convite</strong>. Somos um serviço de motorista independente, sem vínculo com a Art Basel nem com o Grand Palais, e não fornecemos passes nem acesso. Informe a entrada indicada no seu convite, e preparamos a parada de acordo."
+          }
+        }
+      },
+      "City": {
+        "title": "Além do Grand Palais, a feira por toda Paris",
+        "paragraph": "A semana não acontece sob um só teto. Em 2026, o programa público ocupou nove lugares, do Petit Palais, logo em frente, ao palais d’Iéna e à capela das Beaux-Arts de Paris, na margem esquerda, enquanto galerias e museus apresentavam suas próprias exposições.\n\nEnvie os endereços que quer ver, do Marais a Saint-Germain-des-Prés ou à avenue Matignon: seu motorista os coloca <strong>em uma ordem que faz sentido no trajeto</strong>. Se uma visita a um ateliê se estende, o resto do dia se ajusta."
+      },
+      "Evenings": {
+        "title": "Vernissages, jantares e voltas tarde da noite",
+        "paragraph": "As noites da feira vão de um vernissage a um jantar e, muitas vezes, a outro endereço. Seu carro <strong>espera por perto e chega quando você liga</strong>: você não precisa procurar um veículo em traje de gala.\n\nSeu motorista guarda no carro seu casaco, seus catálogos e sua programação, e o que se diz a bordo fica ali."
+      },
+      "Traffic": {
+        "title": "Circular durante a semana da feira",
+        "paragraph": "A região da Champs-Élysées é movimentada o ano todo, e a feira soma suas chegadas na abertura e no fechamento. Seu motorista sai com margem, acompanha o trânsito em tempo real e <strong>combina com você o ponto de encontro da volta antes de você entrar</strong>.\n\nSe os horários ou os acessos mudam durante a semana, reorganizamos seus trajetos com você."
+      },
+      "Airports": {
+        "title": "Do Charles de Gaulle, de Orly ou de Le Bourget à feira",
+        "paragraph": "Seu motorista espera no desembarque e <strong>acompanha o seu voo, adiantado ou atrasado</strong>. Por estrada, o Charles de Gaulle fica a cerca de 30 km do Grand Palais, e Orly, a cerca de 20 km; os voos particulares chegam a Le Bourget. Uma recepção personalizada dentro do aeroporto é possível sob pedido.\n\nVem só passar o dia? Vá direto à feira: com uma reserva de dia inteiro, sua bagagem fica no carro, e seu motorista leva você de volta ao voo à noite."
+      },
+      "Hospitality": {
+        "title": "Colecionadores, galerias e convidados",
+        "cards": {
+          "convoy": {
+            "paragraph": "As galerias, os bancos privados e os consultores de arte que recebem clientes podem reservar vários veículos com <strong>um único contato e uma só programação</strong>. Um veículo de sete lugares é ideal para um pequeno grupo, e os grupos maiores se dividem em vários carros, cada um no seu horário."
+          },
+          "driver": {
+            "paragraph": "Um sedã de luxo é ideal para um casal de colecionadores que quer uma cabine silenciosa entre dois compromissos. Se um convidado deseja mais discrição, avise na reserva."
+          }
+        }
+      },
+      "Artworks": {
+        "title": "O transporte seguro das suas obras de arte",
+        "paragraph": "Comprou uma obra na feira? Podemos levá-la ao seu hotel, à sua casa ou até o seu avião. <strong>Sob pedido, seguranças pessoais e uma equipe de segurança a acompanham</strong>, do estande ao destino.\n\nInforme as dimensões, a embalagem e o destino: preparamos com você o veículo, o trajeto e o nível de proteção, com toda a discrição."
+      },
+      "Cost": {
+        "title": "Quanto custa um motorista para a Art Basel Paris?",
+        "paragraph": "Não publicamos preço fixo para a feira: seu orçamento depende <strong>das horas à disposição</strong>, das distâncias, do modelo e dos seus pedidos, para um único transfer ou para a semana toda.\n\nPara um dia com várias paradas, a reserva por hora costuma ser a mais simples."
+      },
+      "Dates": {
+        "title": "Datas da Art Basel Paris 2027 e quando reservar",
+        "paragraph": "A Art Basel anuncia a próxima edição de Paris para <strong>22 a 24 de outubro de 2027</strong>. Os dias para convidados costumam ser logo antes: se você está em uma lista de convidados, reserve seu carro já para o meio da semana.\n\nConfira as datas e os horários no site da organização antes de viajar, e envie os seus assim que o hotel estiver reservado."
+      },
+      "Includes": {
+        "title": "O que inclui o seu serviço\nde motorista particular",
+        "paragraph": "Seu motorista exclusivo busca você no hotel, na residência, no aeroporto ou na estação e fica com você o dia inteiro. Entre a feira, as galerias e o jantar, cada trajeto é feito com <strong>conforto, discrição e precisão</strong>.\n\nVocê define o roteiro: uma manhã no Grand Palais, um almoço perto da avenue Montaigne, uma galeria no Marais ou um voo à noite em Le Bourget. Seu motorista se adapta às mudanças de planos e cuida, a cada momento, do seu <strong>conforto e da sua tranquilidade</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sem limites\ncom a No Limit Chauffeur",
+        "paragraph": "Na No Limit Chauffeur, <strong>o dia do seu motorista segue os seus compromissos</strong>. Nossos motoristas são muito mais do que condutores: são <strong>profissionais dedicados à excelência</strong>, falam português e inglês e estão atentos a cada pedido seu.\n\nProlongue a semana com um <shopping>motorista para compras de luxo</shopping>, ou conte com o mesmo serviço nos seus outros compromissos em Paris: um <rolandGarros>motorista para Roland Garros</rolandGarros>, na primavera europeia, e um <arc>motorista para o Prix de l’Arc de Triomphe</arc>, no início de outubro. As empresas que recebem convidados podem contar com um <eventOrganizers>motorista particular para organizadores de eventos</eventOrganizers>."
+      },
+      "Safety": {
+        "title": "Sua segurança, nas mãos de\num motorista treinado em proteção",
+        "paragraph": "Nossos motoristas têm formação específica em <strong>direção de proteção executiva</strong> e dominam as técnicas de direção defensiva e preventiva. Treinados para lidar com o estresse e se adaptar aos imprevistos, eles unem a atenção à segurança à precisão tranquila de um motorista profissional.\n\nEssa formação garante uma condução suave, discreta e segura: você viaja com confiança, da primeira visita ao último jantar."
+      },
+      "Why": {
+        "title": "Por que escolher a No Limit Chauffeur para a Art Basel Paris?",
+        "paragraph": "Por trás de cada dia de feira com a <home>No Limit Chauffeur</home>, há uma equipe que escuta, se antecipa e se adapta. A semana é do seu jeito: <strong>cuidamos de cada detalhe</strong>, até a ordem das suas visitas às galerias.\n\nNossos motoristas representam <strong>a cortesia, a discrição e o profissionalismo</strong>: você viaja com conforto enquanto eles cuidam da estrada. Você fica com a cabeça livre para as obras."
+      },
+      "Book": {
+        "title": "Como reservar seu motorista para a Art Basel Paris",
+        "paragraph": "Toda viagem começa com uma conversa. Informe suas datas, seu hotel, a hora do seu convite e os endereços a visitar: nossa equipe responde rapidamente com uma <strong>proposta personalizada</strong>, com o veículo, o motorista e o preço adaptados à sua semana.\n\nPara uma resposta imediata, fale conosco pelo WhatsApp: preços claros, opções de veículos e um plano flexível, pensado para você.",
         "cta": "Peça seu orçamento personalizado"
       }
     }

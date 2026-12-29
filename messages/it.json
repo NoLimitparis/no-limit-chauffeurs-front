@@ -65,7 +65,9 @@
         "roland_garros": "Roland Garros",
         "air_show": "Salone di Le Bourget",
         "arc": "Prix de l’Arc de Triomphe",
-        "overview": "Tutti gli eventi"
+        "overview": "Tutti gli eventi",
+        "art_basel": "Art Basel Paris",
+        "choose": "Scegliete il vostro evento"
       }
     },
     "Hero": {
@@ -3859,7 +3861,7 @@
     "FranceHighlights": {
       "events": {
         "title": "I grandi eventi in Francia",
-        "paragraph": "Dal Roland Garros al Salone di Le Bourget e al weekend dell’Arc, l’autista vi accompagna al punto di discesa autorizzato più vicino e attende il vostro ritorno.",
+        "paragraph": "Dal Roland Garros al Salone di Le Bourget, dal weekend dell’Arc ad Art Basel Paris, l’autista vi accompagna al punto di discesa autorizzato più vicino e attende il vostro ritorno.",
         "all": "Tutti gli eventi in Francia"
       },
       "tours": {
@@ -3871,7 +3873,7 @@
     "EventsFrance": {
       "metadata": {
         "title": "Eventi in Francia con autista privato | No Limit",
-        "description": "Autista privato per i grandi eventi in Francia: Roland Garros, Salone di Le Bourget e Prix de l’Arc de Triomphe. Transfer, attesa e rientro.",
+        "description": "Autista privato per i grandi eventi in Francia: Roland Garros, Le Bourget, Prix de l’Arc de Triomphe e Art Basel. Transfer, attesa e rientro.",
         "breadcrumb": "Eventi in Francia"
       },
       "Hero": {
@@ -3892,6 +3894,9 @@
           },
           "arc": {
             "paragraph": "La grande corsa al galoppo di ParisLongchamp, il primo weekend di ottobre."
+          },
+          "art_basel": {
+            "paragraph": "La fiera d’arte contemporanea al Grand Palais, a ottobre, dalle anteprime alle cene delle gallerie."
           }
         }
       },
@@ -3926,6 +3931,94 @@
       "Book": {
         "title": "Come prenotare l’autista per un evento",
         "paragraph": "Ogni viaggio comincia con una conversazione. Indicateci l’evento, le date, l’hotel e il numero di ospiti: il nostro team vi risponderà rapidamente con una <strong>proposta personalizzata</strong>, con veicolo, autista e prezzo adatti alla vostra giornata.\n\nPer una risposta immediata, scriveteci su WhatsApp: prezzi chiari, scelta dei veicoli e un programma flessibile, pensato per voi.",
+        "cta": "Richiedete il vostro preventivo personalizzato"
+      }
+    },
+    "ArtBasel": {
+      "metadata": {
+        "title": "Autista per Art Basel Paris: transfer al Grand Palais",
+        "description": "Autista privato per Art Basel Paris al Grand Palais: transfer da hotel e aeroporto, gallerie e cene, in auto di lusso. Richiedete un preventivo.",
+        "breadcrumb": "Autista per Art Basel Paris"
+      },
+      "Hero": {
+        "title": "Autista privato e auto di lusso per Art Basel Paris",
+        "paragraph": "Per una settimana, a ottobre, collezionisti, gallerie e musei di tutto il mondo si ritrovano sotto la volta di vetro del Grand Palais. Il nostro autista vi porta dall’hotel alla fiera, alle gallerie e a cena, con <strong>una sola auto e un solo autista per tutta la giornata</strong>.",
+        "before_cta": "Condividete il vostro programma e lasciateci organizzare",
+        "cta": "il vostro autista privato"
+      },
+      "Days": {
+        "title": "L’autista, dalle anteprime alle giornate aperte al pubblico",
+        "paragraph": "La fiera apre a tappe. Nel 2026 il programma prevedeva prima gli invitati, dal mercoledì mattina, poi il vernissage il giovedì pomeriggio, e le giornate aperte al pubblico dalle 11. Il vostro invito o il vostro biglietto fissa l’ora di ingresso, e <strong>la partenza si calcola a partire da quella</strong>.\n\nUna giornata di anteprima raramente finisce all’uscita: un primo giro degli stand, un pranzo nelle vicinanze, poi una seconda visita. L’autista resta a disposizione tra l’una e l’altra: ripartite quando volete, senza cercare un’auto."
+      },
+      "DropOff": {
+        "title": "La discesa al Grand Palais",
+        "cards": {
+          "gate": {
+            "paragraph": "Il Grand Palais si trova tra gli Champs-Élysées e la Senna, in avenue Winston-Churchill, che nel 2026 ospitava anche opere del programma pubblico della fiera. L’autista si ferma quindi <strong>al punto di discesa autorizzato più vicino</strong>, scelto in base al vostro ingresso e alle misure di traffico del giorno, e voi proseguite a piedi."
+          },
+          "ticket": {
+            "paragraph": "<strong>L’ingresso dipende dal vostro biglietto o dal vostro invito</strong>. Siamo un servizio di autista indipendente, senza legami con Art Basel né con il Grand Palais, e non forniamo pass né accessi. Indicateci l’ingresso riportato sull’invito: prepariamo la fermata di conseguenza."
+          }
+        }
+      },
+      "City": {
+        "title": "Oltre il Grand Palais, la fiera in tutta Parigi",
+        "paragraph": "La settimana non si svolge sotto un solo tetto. Nel 2026 il programma pubblico occupava nove luoghi, dal Petit Palais, proprio di fronte, al palais d’Iéna e alla cappella delle Beaux-Arts de Paris, sulla Rive Gauche, mentre gallerie e musei presentavano le loro mostre.\n\nInviateci gli indirizzi da vedere, dal Marais a Saint-Germain-des-Prés o ad avenue Matignon: l’autista li mette <strong>in un ordine logico lungo il percorso</strong>. Se la visita a uno studio si prolunga, il resto della giornata si sposta."
+      },
+      "Evenings": {
+        "title": "Vernissage, cene e rientri a tarda ora",
+        "paragraph": "Le serate della fiera vanno da un vernissage a una cena, e spesso a un altro indirizzo. L’auto <strong>aspetta nelle vicinanze e arriva quando chiamate</strong>: non dovete cercare un veicolo in abito da sera.\n\nL’autista tiene a bordo il cappotto, i cataloghi e il programma, e ciò che si dice in auto resta lì."
+      },
+      "Traffic": {
+        "title": "Spostarsi nella settimana della fiera",
+        "paragraph": "La zona degli Champs-Élysées è trafficata tutto l’anno, e la fiera vi aggiunge gli arrivi all’apertura e alla chiusura. L’autista parte con un margine, segue il traffico in tempo reale e <strong>concorda con voi il luogo di ritrovo per il rientro prima che entriate</strong>.\n\nSe gli orari o gli accessi cambiano durante la settimana, riorganizziamo i tragitti con voi."
+      },
+      "Airports": {
+        "title": "Da Charles de Gaulle, Orly o Le Bourget alla fiera",
+        "paragraph": "L’autista vi aspetta agli arrivi e <strong>segue il vostro volo, in anticipo o in ritardo</strong>. Su strada, Charles de Gaulle dista circa 30 km dal Grand Palais e Orly circa 20 km; i voli privati arrivano a Le Bourget. Su richiesta è disponibile un’accoglienza personalizzata all’interno dell’aeroporto.\n\nVenite solo per la giornata? Andate direttamente alla fiera: con la prenotazione a giornata intera i bagagli restano in auto, e la sera l’autista vi riporta al vostro volo."
+      },
+      "Hospitality": {
+        "title": "Collezionisti, gallerie e ospiti",
+        "cards": {
+          "convoy": {
+            "paragraph": "Le gallerie, le banche private e i consulenti d’arte che accolgono clienti possono prenotare più veicoli con <strong>un solo contatto e un solo programma</strong>. Un veicolo a sette posti è adatto a un piccolo gruppo, e i gruppi più grandi si dividono su più auto, ognuna al suo orario."
+          },
+          "driver": {
+            "paragraph": "Una berlina di lusso è adatta a una coppia di collezionisti che desidera un abitacolo silenzioso tra due appuntamenti. Se un ospite desidera più discrezione, ditecelo al momento della prenotazione."
+          }
+        }
+      },
+      "Artworks": {
+        "title": "Il trasporto sicuro delle vostre opere d’arte",
+        "paragraph": "Avete acquistato un’opera in fiera? Possiamo portarla in hotel, a casa vostra o fino al vostro aereo. <strong>Su richiesta la accompagnano guardie del corpo e un servizio di sicurezza</strong>, dallo stand alla destinazione.\n\nIndicateci dimensioni, imballaggio e destinazione: prepariamo con voi il veicolo, il percorso e il livello di protezione, in tutta discrezione."
+      },
+      "Cost": {
+        "title": "Quanto costa un autista per Art Basel Paris?",
+        "paragraph": "Non pubblichiamo una tariffa fissa per la fiera: il preventivo dipende <strong>dalle ore a disposizione</strong>, dalle distanze, dal modello e dalle vostre richieste, per un solo transfer o per tutta la settimana.\n\nPer una giornata con più tappe, la prenotazione a ore è di solito la scelta più semplice."
+      },
+      "Dates": {
+        "title": "Date di Art Basel Paris 2027 e quando prenotare",
+        "paragraph": "Art Basel annuncia la prossima edizione parigina <strong>dal 22 al 24 ottobre 2027</strong>. Le giornate su invito si tengono di solito subito prima: se siete in una lista di invitati, prevedete l’auto già da metà settimana.\n\nVerificate date e orari sul sito dell’organizzatore prima di partire, e inviateci i vostri appena avete prenotato l’hotel."
+      },
+      "Includes": {
+        "title": "Cosa comprende il vostro\nservizio di autista privato",
+        "paragraph": "Il vostro autista dedicato viene a prendervi in hotel, in residenza, in aeroporto o in stazione e resta con voi tutto il giorno. Tra la fiera, le gallerie e la cena, ogni tragitto si svolge con <strong>comfort, discrezione e precisione</strong>.\n\nL’itinerario lo decidete voi: una mattina al Grand Palais, un pranzo vicino ad avenue Montaigne, una galleria nel Marais o un volo serale da Le Bourget. L’autista si adatta ai vostri cambi di programma e veglia in ogni momento sul vostro <strong>comfort e sulla vostra tranquillità</strong>."
+      },
+      "Travel": {
+        "title": "Viaggiate senza limiti\ncon No Limit Chauffeur",
+        "paragraph": "Da No Limit Chauffeur, <strong>la giornata dell’autista segue i vostri appuntamenti</strong>. I nostri autisti sono molto più che conducenti: sono <strong>professionisti che puntano all’eccellenza</strong>, parlano inglese e sono attenti a ogni vostra richiesta.\n\nProlungate la settimana con un <shopping>autista per lo shopping di lusso</shopping>, o ritrovate lo stesso servizio per gli altri appuntamenti parigini: un <rolandGarros>autista per il Roland Garros</rolandGarros> in primavera e un <arc>autista per il Prix de l’Arc de Triomphe</arc> a inizio ottobre. Le aziende che accolgono ospiti possono affidarsi a un <eventOrganizers>autista privato per organizzatori di eventi</eventOrganizers>."
+      },
+      "Safety": {
+        "title": "La vostra sicurezza, affidata a\nun autista formato alla protezione",
+        "paragraph": "I nostri autisti hanno seguito una formazione specifica nella <strong>guida per la protezione di personalità</strong> e padroneggiano tecniche di guida difensiva e preventiva. Formati a gestire lo stress e ad adattarsi agli imprevisti, uniscono l’attenzione alla sicurezza alla calma precisione di un autista professionista.\n\nQuesta formazione vi assicura una guida fluida, discreta e rassicurante: viaggiate tranquilli, dalla prima visita al rientro in hotel."
+      },
+      "Why": {
+        "title": "Perché scegliere No Limit Chauffeur per Art Basel Paris?",
+        "paragraph": "Dietro ogni giornata in fiera con <home>No Limit Chauffeur</home> c’è un team che ascolta, anticipa e si adatta. La settimana è vostra: <strong>curiamo ogni dettaglio</strong>, fino all’ordine delle visite alle gallerie.\n\nI nostri autisti incarnano <strong>cortesia, discrezione e professionalità</strong>: voi viaggiate comodi, alla strada pensano loro. Voi pensate solo alle opere."
+      },
+      "Book": {
+        "title": "Come prenotare l’autista per Art Basel Paris",
+        "paragraph": "Ogni viaggio comincia con una conversazione. Indicateci le date, l’hotel, l’orario del vostro invito e gli indirizzi da visitare: il nostro team vi risponderà rapidamente con una <strong>proposta personalizzata</strong>, con veicolo, autista e prezzo adatti alla vostra settimana.\n\nPer una risposta immediata, scriveteci su WhatsApp: prezzi chiari, scelta dei veicoli e un programma flessibile, pensato per voi.",
         "cta": "Richiedete il vostro preventivo personalizzato"
       }
     }

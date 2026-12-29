@@ -65,7 +65,9 @@
         "roland_garros": "Roland Garros",
         "air_show": "Salón de Le Bourget",
         "arc": "Prix de l’Arc de Triomphe",
-        "overview": "Todos los eventos"
+        "overview": "Todos los eventos",
+        "art_basel": "Art Basel Paris",
+        "choose": "Elija su evento"
       }
     },
     "Hero": {
@@ -3860,7 +3862,7 @@
     "FranceHighlights": {
       "events": {
         "title": "Grandes eventos en Francia",
-        "paragraph": "De Roland Garros al Salón de Le Bourget y al fin de semana del Arco, su chófer le lleva al punto de bajada autorizado más cercano y espera su regreso.",
+        "paragraph": "De Roland Garros al Salón de Le Bourget, del fin de semana del Arco a Art Basel Paris, su chófer le lleva al punto de bajada autorizado más cercano y espera su regreso.",
         "all": "Todos los eventos en Francia"
       },
       "tours": {
@@ -3872,7 +3874,7 @@
     "EventsFrance": {
       "metadata": {
         "title": "Eventos en Francia con chófer privado | No Limit",
-        "description": "Chófer privado para los grandes eventos en Francia: Roland Garros, Salón de Le Bourget y Prix de l’Arc de Triomphe. Traslados, espera y regreso.",
+        "description": "Chófer privado para los grandes eventos en Francia: Roland Garros, Le Bourget, Prix de l’Arc de Triomphe y Art Basel. Traslados, espera y regreso.",
         "breadcrumb": "Eventos en Francia"
       },
       "Hero": {
@@ -3893,6 +3895,9 @@
           },
           "arc": {
             "paragraph": "La gran carrera de galope en ParisLongchamp, el primer fin de semana de octubre."
+          },
+          "art_basel": {
+            "paragraph": "La feria de arte contemporáneo en el Grand Palais, en octubre, de los días de invitados a las cenas de galerías."
           }
         }
       },
@@ -3927,6 +3932,94 @@
       "Book": {
         "title": "Cómo reservar su chófer para un evento",
         "paragraph": "Cada viaje empieza con una conversación. Indíquenos el evento, sus fechas, su hotel y el número de invitados: nuestro equipo le responderá rápidamente con una <strong>propuesta personalizada</strong>, con el vehículo, el chófer y el precio adaptados a su día.\n\nPara una respuesta inmediata, escríbanos por WhatsApp: precios claros, elección de vehículos y un plan flexible, pensado para usted.",
+        "cta": "Solicite su presupuesto personalizado"
+      }
+    },
+    "ArtBasel": {
+      "metadata": {
+        "title": "Chófer para Art Basel Paris: traslados al Grand Palais",
+        "description": "Chófer privado para Art Basel Paris en el Grand Palais: traslados desde hotel y aeropuerto, galerías y cenas, en coche de lujo. Pida presupuesto.",
+        "breadcrumb": "Chófer para Art Basel Paris"
+      },
+      "Hero": {
+        "title": "Chófer privado y coche de lujo para Art Basel Paris",
+        "paragraph": "Durante una semana de octubre, coleccionistas, galerías y museos de todo el mundo se reúnen bajo la cúpula de cristal del Grand Palais. Nuestro chófer le lleva del hotel a la feria, a las galerías y a la cena, con <strong>un solo coche y un solo chófer durante todo el día</strong>.",
+        "before_cta": "Comparta sus planes de viaje y déjenos organizar",
+        "cta": "su chófer privado"
+      },
+      "Days": {
+        "title": "Su chófer, de los días de invitados a los días de público",
+        "paragraph": "La feria abre por etapas. En 2026, el programa preveía primero a los invitados, desde el miércoles por la mañana, después el vernissage el jueves por la tarde, y las jornadas de público a partir de las 11 h. Su invitación o su entrada fija la hora de acceso, y <strong>su salida se calcula a partir de ella</strong>.\n\nUn día de invitados rara vez termina en la puerta: una primera vuelta por los stands, un almuerzo cerca y después una segunda visita. Su chófer queda a su disposición entre ambas: usted se marcha cuando quiere, sin buscar coche."
+      },
+      "DropOff": {
+        "title": "La bajada en el Grand Palais",
+        "cards": {
+          "gate": {
+            "paragraph": "El Grand Palais está entre los Campos Elíseos y el Sena, en la avenue Winston-Churchill, que en 2026 también acogió obras del programa público de la feria. Por eso, su chófer para <strong>en el punto de bajada autorizado más cercano</strong>, elegido según su entrada y las medidas de tráfico del día, y usted termina a pie."
+          },
+          "ticket": {
+            "paragraph": "<strong>El acceso depende de su entrada o su invitación</strong>. Somos un servicio de chófer independiente, sin vínculo con Art Basel ni con el Grand Palais, y no facilitamos pases ni accesos. Indíquenos la puerta que figura en su invitación y preparamos la parada en consecuencia."
+          }
+        }
+      },
+      "City": {
+        "title": "Más allá del Grand Palais, la feria por todo París",
+        "paragraph": "La semana no transcurre bajo un solo techo. En 2026, el programa público ocupó nueve lugares, del Petit Palais, justo enfrente, al palais d’Iéna y la capilla de Beaux-Arts de Paris, en la orilla izquierda, mientras galerías y museos presentaban sus propias exposiciones.\n\nEnvíenos las direcciones que quiere ver, del Marais a Saint-Germain-des-Prés o la avenue Matignon: su chófer las pone <strong>en un orden lógico para el recorrido</strong>. Si una visita a un taller se alarga, el resto del día se ajusta."
+      },
+      "Evenings": {
+        "title": "Inauguraciones, cenas y regresos tardíos",
+        "paragraph": "Las noches de la feria van de una inauguración a una cena y, a menudo, a otra dirección. Su coche <strong>espera cerca y acude cuando usted llama</strong>: no tiene que buscar un vehículo vestido de gala.\n\nSu chófer guarda en el coche su abrigo, sus catálogos y su programa, y lo que se habla a bordo se queda allí."
+      },
+      "Traffic": {
+        "title": "Moverse durante la semana de la feria",
+        "paragraph": "El barrio de los Campos Elíseos tiene mucho tráfico todo el año, y la feria añade sus llegadas a la apertura y al cierre. Su chófer sale con margen, sigue el tráfico en tiempo real y <strong>acuerda con usted el punto de encuentro del regreso antes de que entre</strong>.\n\nSi los horarios o los accesos cambian durante la semana, reorganizamos sus trayectos con usted."
+      },
+      "Airports": {
+        "title": "De Charles de Gaulle, Orly o Le Bourget a la feria",
+        "paragraph": "Su chófer le espera en llegadas y <strong>sigue su vuelo, llegue antes o después</strong>. Por carretera, Charles de Gaulle está a unos 30 km del Grand Palais y Orly a unos 20 km; los vuelos privados llegan a Le Bourget. Bajo petición, ofrecemos recibimiento personalizado dentro del aeropuerto.\n\n¿Viene solo a pasar el día? Vaya directamente a la feria: con una reserva de día completo, su equipaje se queda en el coche y su chófer le lleva de vuelta a su vuelo por la noche."
+      },
+      "Hospitality": {
+        "title": "Coleccionistas, galerías e invitados",
+        "cards": {
+          "convoy": {
+            "paragraph": "Las galerías, los bancos privados y los asesores de arte que reciben a clientes pueden reservar varios vehículos con <strong>un solo contacto y un solo programa</strong>. Un vehículo de siete plazas conviene a un grupo pequeño, y los grupos mayores se reparten en varios coches, cada uno a su hora."
+          },
+          "driver": {
+            "paragraph": "Una berlina de lujo conviene a una pareja de coleccionistas que busca un habitáculo silencioso entre dos citas. Si un invitado desea más discreción, díganoslo al reservar."
+          }
+        }
+      },
+      "Artworks": {
+        "title": "El transporte seguro de sus obras de arte",
+        "paragraph": "¿Ha comprado una obra en la feria? Podemos llevarla a su hotel, a su domicilio o hasta su avión. <strong>Bajo petición, escoltas y un equipo de seguridad la acompañan</strong>, del stand a su destino.\n\nIndíquenos sus dimensiones, su embalaje y su destino: preparamos con usted el vehículo, la ruta y el nivel de protección, con total discreción."
+      },
+      "Cost": {
+        "title": "¿Cuánto cuesta un chófer para Art Basel Paris?",
+        "paragraph": "No publicamos una tarifa fija para la feria: su presupuesto depende <strong>de las horas a disposición</strong>, las distancias, el modelo y sus peticiones, para un solo traslado o para toda la semana.\n\nPara un día con varias paradas, la reserva por horas suele ser lo más sencillo."
+      },
+      "Dates": {
+        "title": "Fechas de Art Basel Paris 2027 y cuándo reservar",
+        "paragraph": "Art Basel anuncia la próxima edición de París <strong>del 22 al 24 de octubre de 2027</strong>. Los días por invitación suelen ser justo antes: si figura en una lista de invitados, prevea su coche ya desde mediados de semana.\n\nCompruebe las fechas y los horarios en la web del organizador antes de viajar, y envíenos los suyos en cuanto tenga reservado el hotel."
+      },
+      "Includes": {
+        "title": "Qué incluye su\nservicio de chófer privado",
+        "paragraph": "Su chófer le recoge en el hotel, la residencia, el aeropuerto o la estación y se queda con usted todo el día. Entre la feria, las galerías y la cena, cada trayecto se realiza con <strong>comodidad, discreción y precisión</strong>.\n\nUsted marca el itinerario: una mañana en el Grand Palais, un almuerzo cerca de la avenue Montaigne, una galería en el Marais o un vuelo nocturno en Le Bourget. Su chófer se adapta a los cambios de planes y cuida en todo momento de su <strong>comodidad y su tranquilidad</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sin límites\ncon No Limit Chauffeur",
+        "paragraph": "En No Limit Chauffeur, <strong>la jornada de su chófer sigue sus citas</strong>. Nuestros chóferes son mucho más que conductores: son <strong>profesionales entregados a la excelencia</strong>, hablan inglés y atienden cada una de sus peticiones.\n\nProlongue la semana con un <shopping>chófer para compras de lujo</shopping>, o cuente con el mismo servicio en sus otras citas en París: un <rolandGarros>chófer para Roland Garros</rolandGarros> en primavera y un <arc>chófer para el Prix de l’Arc de Triomphe</arc> a principios de octubre. Las empresas que reciben a invitados pueden contar con un <eventOrganizers>chófer privado para organizadores de eventos</eventOrganizers>."
+      },
+      "Safety": {
+        "title": "Su seguridad, en manos de\nun chófer formado en protección",
+        "paragraph": "Nuestros chóferes han completado una formación específica en <strong>conducción de protección de personalidades</strong> y dominan las técnicas de conducción defensiva y preventiva. Formados para gestionar el estrés y adaptarse a los imprevistos, unen el sentido de la seguridad a la precisión serena de un chófer profesional.\n\nEsta formación le garantiza una conducción suave, discreta y segura: viaja con confianza, de la primera visita al regreso al hotel."
+      },
+      "Why": {
+        "title": "¿Por qué elegir No Limit Chauffeur para Art Basel Paris?",
+        "paragraph": "Detrás de cada día de feria con <home>No Limit Chauffeur</home> hay un equipo que escucha, se anticipa y se adapta. La semana es suya: <strong>cuidamos cada detalle</strong>, hasta el orden de sus visitas a las galerías.\n\nNuestros chóferes encarnan <strong>la cortesía, la discreción y la profesionalidad</strong>: usted viaja cómodo mientras ellos se ocupan de la carretera. Usted solo piensa en las obras."
+      },
+      "Book": {
+        "title": "Cómo reservar su chófer para Art Basel Paris",
+        "paragraph": "Cada viaje empieza con una conversación. Indíquenos sus fechas, su hotel, la hora de su invitación y las direcciones que quiere visitar: nuestro equipo le responderá rápidamente con una <strong>propuesta personalizada</strong>, con el vehículo, el chófer y el precio adaptados a su semana.\n\nPara una respuesta inmediata, escríbanos por WhatsApp: precios claros, elección de vehículos y un plan flexible, pensado para usted.",
         "cta": "Solicite su presupuesto personalizado"
       }
     }
