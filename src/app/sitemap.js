@@ -2,6 +2,8 @@ import { alternatesFor } from "./lib/i18n/alternates";
 import { getVehiclePages } from "@/app/lib/fleet/vehicle-pages";
 import { SITE_URL as canonicalSiteUrl } from "./lib/structured-data/site";
 import { FRANCE_TOURS_PATH } from "./lib/tours/navigation";
+import { LANDING_LOCALES, LANDING_PAGES } from "./lib/landing/pages";
+import { landingAlternates } from "./lib/landing/metadata";
 
 const SITE_URL = (process.env.SITE_URL ?? canonicalSiteUrl).replace(/\/$/, "");
 const STRAPI_URL =
@@ -295,11 +297,21 @@ export default async function sitemap() {
     return { ...entry, url: canonical, alternates: { languages } };
   };
 
+  // Pages designed in December 2026: only the languages in which they exist.
+  const landingPages = LANDING_LOCALES.flatMap((locale) =>
+    Object.values(LANDING_PAGES).map(({ path }) => {
+      const { canonical, languages } = landingAlternates(`${SITE_URL}/${locale}${path}`, locale);
+      return { url: canonical, lastModified: new Date(), alternates: { languages } };
+    }),
+  );
+
   return [
     ...staticUrls,
     ...countriesPages,
     ...citiesPage,
     ...vehiclePages,
     ...cityServicesPages,
-  ].map(withLanguages);
+  ]
+    .map(withLanguages)
+    .concat(landingPages);
 }

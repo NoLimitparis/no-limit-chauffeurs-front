@@ -1,0 +1,203 @@
+/* Look designed by Gavin (Figma, December 2026): cream page, night sections lit by
+   soft gradients, thin-bordered cards, glass cards over photos. */
+.page { width: 100%; background: #f2eee2; color: #232323; overflow: clip; font-size: 16px; line-height: 24px; }
+.page a { color: inherit; }
+.page p a { text-decoration: underline; text-underline-offset: 2px; }
+
+.block { position: relative; background: #000; color: #fff; isolation: isolate; }
+.backdrop, .backdrop > * { position: absolute; inset: 0; width: 100%; height: 100%; }
+.backdrop { z-index: -1; overflow: hidden; pointer-events: none; }
+.backdrop > div { background-size: 100% 100%; background-repeat: no-repeat; }
+
+.line { display: block; width: 118px; height: 1px; background: #fff; flex: none; }
+.title { margin: 0; font-size: 45px; line-height: 50px; font-weight: 600; white-space: pre-line; }
+.plain { font-size: 40px; line-height: 44px; font-weight: 400; }
+.text { margin: 0; max-width: 740px; white-space: pre-line; }
+.icon { width: 96px; height: 96px; object-fit: contain; flex: none; }
+.wideIcon { width: 150px; height: 150px; margin: -27px; }
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative; isolation: isolate; min-height: 1080px; padding: 144px 20px 50px; background: #000; color: #fff;
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 26px; text-align: center;
+}
+.hero h1 {
+  margin: 0; padding: 20px 50px; border-radius: 30px; background: rgba(0,0,0,.43);
+  -webkit-backdrop-filter: blur(15.35px); backdrop-filter: blur(15.35px);
+  font-size: 50px; line-height: 60px; text-wrap: balance; box-sizing: content-box;
+}
+.lead { margin: 0; max-width: 860px; font-size: 18px; line-height: 26px; }
+.invite { display: flex; flex-direction: column; align-items: center; gap: 20px; font-size: 18px; line-height: 26px; font-style: italic; }
+.invite p { margin: 0; }
+.pill {
+  position: relative; width: 314px; max-width: 100%; height: 46px; border-radius: 40px; background: #fff;
+  display: flex; align-items: center; justify-content: center; font-size: 16px; font-style: normal; font-weight: 600;
+}
+.page .pill { color: #000; text-decoration: none; }
+.pill::after { content: ""; position: absolute; inset: 0; border: 1px solid #fff; border-radius: inherit; translate: 5px 5px; pointer-events: none; transition: translate .2s; }
+.pill:hover::after { translate: 0 0; }
+
+.scene { position: absolute; inset: 0; z-index: -1; overflow: hidden; }
+.scene img { object-fit: cover; }
+.hero .scene { background: #000; }
+.hero .scene img { top: var(--shift) !important; -webkit-mask: linear-gradient(180deg,#000 70%,transparent); mask: linear-gradient(180deg,#000 70%,transparent); }
+.hero .scene::after {
+  content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(180deg, transparent 64.66%, var(--page-color) 100%),
+    linear-gradient(180deg, rgba(0,0,0,.25) 0, transparent 35%, rgba(0,0,0,.8) 72%, #000 100%);
+}
+
+/* ---------- Glass card ---------- */
+.glass { position: relative; isolation: isolate; padding: 140px 177px; display: flex; justify-content: center; align-items: center; }
+.onPhoto { min-height: 740px; }
+.start { justify-content: flex-start; }
+.end { justify-content: flex-end; }
+.glassCard {
+  width: 100%; max-width: 905px; box-sizing: border-box; padding: 54px 82.5px; border-radius: 30px; background: rgba(0,0,0,.5);
+  -webkit-backdrop-filter: blur(15.35px); backdrop-filter: blur(15.35px);
+  display: flex; flex-direction: column; align-items: center; gap: 30px; text-align: center;
+}
+.onPhoto .glassCard { background: rgba(45,45,45,.5); }
+.start .glassCard, .end .glassCard { align-items: flex-start; text-align: start; }
+
+/* ---------- Photo and text ---------- */
+.split, .safety { display: flex; justify-content: center; align-items: center; gap: 100px; padding: 140px 177px; }
+.photoEnd { flex-direction: row-reverse; }
+.photo { position: relative; width: 640px; height: 520px; margin-inline-end: 16px; margin-bottom: 16px; flex: 0 1 auto; }
+.photo > div { position: absolute; inset: 0; border-radius: 30px; overflow: hidden; }
+.photo img { object-fit: cover; }
+.photo::before { content: ""; position: absolute; inset: 16px -16px -16px 16px; border: 1px solid rgba(255,255,255,.8); border-radius: 30px; }
+.copy { flex: 0 1 740px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 30px; }
+
+.safety { position: relative; isolation: isolate; min-height: 856px; box-sizing: border-box; padding: 90px 177px 270px; background: #f2eee2; }
+.safety .photo { width: 560px; height: 480px; }
+.wave { position: absolute; inset: 0 0 -1px; z-index: -1; background: linear-gradient(180deg,#000 45%,#5b5b5b 100%); -webkit-mask: url("/dday/865be.svg") 0 0 / 100% 100% no-repeat; mask: url("/dday/865be.svg") 0 0 / 100% 100% no-repeat; }
+
+/* ---------- Bordered cards ---------- */
+.band { display: flex; justify-content: center; padding: 140px 177px; }
+.bandCard {
+  box-sizing: border-box; max-width: 100%; padding: 60px; border: 2px solid rgba(255,255,255,.35); border-radius: 30px;
+  display: flex; flex-direction: column; align-items: center; gap: 30px;
+}
+.bandCard .text { max-width: 670px; }
+.bandHead { width: 100%; max-width: 670px; display: flex; align-items: center; gap: 30px; }
+.bandHead > div { display: flex; flex-direction: column; align-items: flex-start; gap: 26px; }
+.bandHead .icon { width: 130px; height: 130px; }
+.bandHead .wideIcon { width: 190px; height: 190px; margin: -30px; }
+
+.cards { display: flex; flex-direction: column; align-items: center; padding: 140px 177px; }
+.heading { display: flex; flex-direction: column; align-items: center; gap: 30px; text-align: center; }
+.heading .text { max-width: 860px; }
+.grid { width: 100%; max-width: 1566px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; }
+.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.card, .photoCard { border: 2px solid rgba(255,255,255,.35); border-radius: 30px; box-sizing: border-box; }
+.card { padding: 44px 50px; display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center; }
+.card .text { max-width: 665px; }
+.three .card { padding-inline: 40px; }
+.three .title { font-size: 32px; line-height: 36px; }
+.photoCard { overflow: hidden; }
+.photoCard .card { border: 0; }
+.cardPhoto { position: relative; height: 360px; }
+.cardPhoto img { object-fit: cover; }
+
+.strip { position: relative; height: 360px; background: #000; }
+.strip img { object-fit: cover; }
+
+/* ---------- Itinerary ---------- */
+.itinerary { padding: 140px 177px; }
+.rail { position: relative; max-width: 1566px; margin: 0 auto; display: flex; flex-direction: column; gap: 110px; }
+.rail::before {
+  content: ""; position: absolute; inset-block: 0; inset-inline-start: calc(50% - 1px); width: 2px;
+  background: repeating-linear-gradient(180deg, rgba(255,255,255,.45) 0 9px, transparent 9px 18px);
+}
+.step { position: relative; display: flex; }
+.stepCopy { width: calc(50% - 94px); display: flex; flex-direction: column; align-items: flex-end; gap: 30px; text-align: end; }
+.stepCopy .text { max-width: 690px; }
+.step:nth-child(even) { justify-content: flex-end; }
+.step:nth-child(even) .stepCopy { align-items: flex-start; text-align: start; }
+.stop {
+  position: absolute; top: 10px; left: calc(50% - 64px); width: 128px; height: 128px; box-sizing: border-box;
+  border: 2px solid rgba(255,255,255,.35); border-radius: 50%; background: #10161f; display: grid; place-items: center;
+  box-shadow: 0 0 0 8px #0c1119;
+}
+.stop .icon { width: 78px; height: 78px; }
+
+/* ---------- What the service includes ---------- */
+.includes { display: flex; flex-direction: column; align-items: center; gap: 100px; padding: 140px 177px; }
+.includesCard {
+  box-sizing: border-box; width: 100%; max-width: 905px; padding: 54px 80px; border: 2px solid rgba(255,255,255,.35); border-radius: 30px;
+  display: flex; flex-direction: column; align-items: center; gap: 30px; text-align: center;
+}
+.travelCard { background: rgba(45,45,45,.5); }
+.steps { width: 570px; max-width: 100%; height: auto; }
+
+.closing > section { padding-block: 140px; gap: 136px; }
+
+/* ---------- Narrower computers and tablets ---------- */
+@media (max-width: 1500px) {
+  .glass, .split, .band, .cards, .itinerary, .includes { padding: 120px 60px; }
+  .safety { padding-inline: 60px; }
+  .split, .safety { gap: 70px; }
+  .photo { flex: 1 1 50%; }
+  .copy { flex: 1 1 50%; }
+}
+@media (max-width: 1100px) {
+  .split, .photoEnd, .safety { flex-direction: column; }
+  .photo, .copy { flex: none; max-width: 100%; }
+  .copy { width: 640px; }
+  .three { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 768px) {
+  .page { line-height: 22px; }
+  .title { font-size: 30px; line-height: 32px; white-space: normal; text-wrap: balance; }
+  .plain, .three .title { font-size: 25px; line-height: 27px; }
+  .split .title { font-size: 30px; line-height: 32px; }
+  .line { width: 50px; }
+
+  .hero { min-height: 0; justify-content: flex-start; padding: var(--m-title-top) 20px 90px; gap: 28px; background: var(--page-color); }
+  .hero h1 { padding: 20px 10px; width: 100%; box-sizing: border-box; font-size: 30px; line-height: 32px; }
+  .lead, .invite { font-size: 16px; line-height: 22px; }
+  .scene, .hero .scene { inset: 0 0 auto; height: var(--m-height); background: none; -webkit-mask: linear-gradient(180deg,#000 var(--m-fade),transparent); mask: linear-gradient(180deg,#000 var(--m-fade),transparent); }
+  .scene img, .hero .scene img { height: var(--m-image) !important; top: var(--m-top) !important; bottom: auto !important; object-position: var(--m-x) 50%; -webkit-mask: none; mask: none; }
+  .hero .scene::after { background: linear-gradient(180deg, rgba(0,0,0,.25), transparent 35%); }
+
+  .glass, .band, .cards, .includes { padding: 100px 10px; }
+  .cards { gap: 40px !important; }
+  .onPhoto { min-height: 0; padding-top: var(--m-card-top); }
+  .glassCard { padding: 40px 20px; gap: 26px; }
+
+  .split { padding: 100px 30px; gap: 50px; }
+  .photo, .safety .photo { width: calc(100% - 12px); height: auto; aspect-ratio: 640 / 520; margin: 0 12px 0 0; align-self: flex-start; }
+  .photo::before { inset: 12px -12px -12px 12px; }
+  .photo, .photo > div, .photo::before { border-radius: 20px; }
+  .copy { width: 100%; gap: 26px; }
+  .safety { min-height: 0; padding: 100px 30px 150px; gap: 50px; }
+  .wave { -webkit-mask-image: url("/dday/0d553.svg"); mask-image: url("/dday/0d553.svg"); }
+
+  .bandCard { padding: 40px 20px; }
+  .bandHead { flex-direction: column; align-items: center; gap: 20px; }
+  .bandHead > div { align-items: center; text-align: center; gap: 20px; }
+  .bandHead .icon { width: 96px; height: 96px; }
+  .bandHead .wideIcon { width: 150px; height: 150px; margin: -27px; }
+  .bandCard .text { text-align: center; }
+
+  .grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .card, .three .card { padding: 40px 20px; gap: 20px; }
+  .cardPhoto { height: 220px; }
+  .strip { height: 260px; }
+
+  .itinerary { padding: 100px 10px; }
+  .rail { gap: 70px; }
+  .rail::before { inset-inline-start: 27px; }
+  .step, .step:nth-child(even) { justify-content: flex-start; gap: 20px; }
+  .stop { position: relative; top: 0; left: auto; flex: none; width: 56px; height: 56px; box-shadow: 0 0 0 5px #0c1119; }
+  .stop .icon { width: 34px; height: 34px; }
+  .stepCopy, .step:nth-child(even) .stepCopy { width: auto; flex: 1; min-width: 0; align-items: flex-start; text-align: start; gap: 20px; }
+
+  .includes { gap: 50px; }
+  .includesCard { padding: 40px 20px; }
+  .closing > section { padding: 0 30px 130px; gap: 100px; }
+}
