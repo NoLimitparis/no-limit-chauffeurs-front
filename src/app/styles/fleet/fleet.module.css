@@ -56,3 +56,7 @@
   .dday .separator { width: 50px; }
 }
 .dday h3 { line-height: 1.15; }
+
+/* Same titles as the pages designed by Gavin. */
+.title h2 { font-size: 45px; line-height: 50px; }
+@media (max-width: 768px) { .title h2 { font-size: 30px; line-height: 32px; } }

@@ -50,3 +50,7 @@
   .airport .heroTitle { margin-bottom: 0; max-width: 100%; padding: 20px; }
   .airport .heroTitle h1 { font-size: 30px; line-height: 36px; }
 }
+
+.heroTitle { background: rgba(0, 0, 0, 0.43); backdrop-filter: blur(15.35px); max-width: 1100px; }
+.heroTitle h1 { font-size: 50px; line-height: 60px; }
+@media (max-width: 768px) { .heroTitle { padding: 20px 10px; } .heroTitle h1 { font-size: 30px; line-height: 32px; } }

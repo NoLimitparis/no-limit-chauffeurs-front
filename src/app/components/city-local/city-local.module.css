@@ -113,3 +113,10 @@
     font-size: 24px;
   }
 }
+
+.columns { gap: 36px; }
+.columns > div { padding: 44px 40px; border: var(--edge-dark); border-radius: 30px; }
+.routes ul li { border-bottom-color: rgba(35, 35, 35, 0.2); }
+@media screen and (max-width: 768px) { .columns { gap: 20px; } .columns > div { padding: 40px 20px; } }
+.local { margin-bottom: 140px; }
+@media screen and (max-width: 768px) { .local { margin-bottom: 100px; } }

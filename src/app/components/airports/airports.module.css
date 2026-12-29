@@ -1,7 +1,7 @@
 .airport {
   width: 100%;
   color: #232323;
-  background: #fff;
+  background: var(--cream);
   overflow: clip;
 }
 .airport a { color: inherit; }
@@ -85,7 +85,7 @@
 .infinity { width: 172px; height: 69px; object-fit: contain; filter: blur(5px); }
 .safety {
   min-height: 851px;
-  background: url("/airports/safety-wave.svg") center top / 100% 100% no-repeat, #fff;
+  background: url("/airports/safety-wave.svg") center top / 100% 100% no-repeat, var(--cream);
   align-items: flex-start;
   padding: 125px 30px 260px;
 }
@@ -119,11 +119,11 @@
   display: grid;
   grid-template-columns: repeat(2,minmax(0,538px));
   justify-content: center;
-  gap: 75px 107px;
+  gap: 36px;
   width: min(1183px,100%);
 }
 .arguments > div { width: 100%; }
-.arguments h2 { font-size: 40px; line-height: 40px; }
+.arguments h2 { font-size: 32px; line-height: 36px; }
 .pricing {
   margin-top: 250px;
   gap: 100px;
@@ -154,7 +154,7 @@
   .safetyRow > :last-child, .otherAirports > :last-child { flex: auto; }
   .safetyRow h2 { font-size: 25px !important; }
   .complementary, .pricing, .booking { margin-top: 100px; padding-inline: 10px; }
-  .arguments { grid-template-columns: minmax(0,1fr); gap: 50px; }
+  .arguments { grid-template-columns: minmax(0,1fr); gap: 20px; }
   .arguments h2 { font-size: 25px; line-height: 1.08; }
   .pricing { flex-direction: column; gap: 80px; align-items: center; }
   .pricing > div { flex: auto; }

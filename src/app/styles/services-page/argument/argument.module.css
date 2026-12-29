@@ -35,3 +35,11 @@
     }
   }
 }
+
+/* New look: each short text sits in a thin-bordered card. */
+.argumentContainer { flex: 1 1 380px; padding: 40px 36px; gap: 24px; border: var(--edge-dark); border-radius: 30px; }
+.argumentContainer.argumentContainer h2 { font-size: 32px; line-height: 36px; }
+@media screen and (max-width: 768px) {
+  .argumentContainer { flex-basis: 100%; padding: 40px 20px; gap: 20px; }
+  .argumentContainer.argumentContainer h2 { font-size: 25px; line-height: 27px; }
+}

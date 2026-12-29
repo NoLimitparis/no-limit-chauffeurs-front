@@ -1,4 +1,4 @@
-.overview { width: 100%; background: #fff; color: #232323; overflow: clip; }
+.overview { width: 100%; background: var(--cream); color: #232323; overflow: clip; }
 .overview > section:first-child { padding-bottom: 65px; }
 .heroArt { position: absolute; inset: 0; background: linear-gradient(0deg,#000 25.15%,transparent 65.88%), url("/tours/hero.webp") center / cover no-repeat; }
 .overview p { white-space: pre-line; }
@@ -41,7 +41,7 @@
 .safety {
   min-height: 803px; padding: 134px 30px 250px;
   display: flex; flex-direction: column; align-items: center; color: #fff;
-  background: #fff url("/tours/safety-wave.svg") center top / 100% 100% no-repeat;
+  background: var(--cream) url("/tours/safety-wave.svg") center top / 100% 100% no-repeat;
 }
 .safetyCopy { width: min(1084px,100%); padding: 35px 74px; border-radius: 25px; background: rgba(45,45,45,.5); }
 .overview .safetyCopy h2 { line-height: 40px; }

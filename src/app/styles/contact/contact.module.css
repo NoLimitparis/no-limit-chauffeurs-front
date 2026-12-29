@@ -43,3 +43,7 @@
     padding: 0 30px;
   }
 }
+
+.contactContainer { margin-top: 200px; }
+.contact h2 { font-size: 45px; line-height: 50px; }
+@media screen and (max-width: 768px) { .contact h2 { font-size: 30px; line-height: 32px; } }
