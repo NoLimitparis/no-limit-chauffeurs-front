@@ -1,6 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import styles from "@/app/styles/safety/safety.module.css";
 import { montserrat400_700 as montserrat, notoSerifDisplay600 as noto } from "@/app/fonts";
+import PhotoText from "@/app/components/decor/PhotoText";
 import { Link } from "@/i18n/nvavigation";
 
 export default async function Safety({ variant, finalData }) {
@@ -56,27 +57,22 @@ export default async function Safety({ variant, finalData }) {
       // Home and country pages: the destination cards below overlap this section by 300px.
       className={`${styles.safetyContainer} ${variant !== "city" ? styles.cardsBelow : ""}`}
     >
-      <div className={styles.titleParagraph}>
-        <h2 className={noto.className}>
-          <i
-            dangerouslySetInnerHTML={
-              variant === "country"
-                ? {
-                    __html: t("title_country", { country: finalData.nom_pays }),
-                  }
-                : variant === "city"
-                  ? {
-                      __html: t("title_city", {
-                        cityName: finalData.nom_ville,
-                      }),
-                    }
-                  : { __html: t("title") }
-            }
+      <PhotoText
+        title={
+          <span
+            dangerouslySetInnerHTML={{
+              __html:
+                variant === "country"
+                  ? t("title_country", { country: finalData.nom_pays })
+                  : variant === "city"
+                    ? t("title_city", { cityName: finalData.nom_ville })
+                    : t("title"),
+            }}
           />
-        </h2>
-        <div className={styles.separator}></div>
-        <p className={montserrat.className}>{paragraph}</p>
-      </div>
+        }
+      >
+        {paragraph}
+      </PhotoText>
       <div className={styles.destinations}>
         <h3 className={noto.className}>
           <i>

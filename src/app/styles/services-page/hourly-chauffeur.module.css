@@ -76,3 +76,6 @@
     }
   }
 }
+/* Rows of bordered cards. */
+.faq, .WhoIs { width: 100%; max-width: 1460px; gap: 36px; padding: 0 60px; align-items: stretch; margin-top: 30px; }
+@media screen and (max-width: 768px) { .faq, .WhoIs { gap: 20px; padding: 0 10px; } }

@@ -42,7 +42,7 @@
   vertical-align: top;
   overflow-wrap: anywhere;
 }
-.tableWrapper th { background: #efefef; }
+.tableWrapper th { background: #e6e0d0; }
 @media (max-width: 768px) {
   .article { width: calc(100% - 40px); margin: 45px auto 80px; font-size: 15px; }
   .section h2 { font-size: 25px; }

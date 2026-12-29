@@ -1,5 +1,6 @@
 import { montserrat400_700 as montserrat, notoSerifDisplay600Italic as noto } from "@/app/fonts";
 import styles from "@/app/styles/services-page/safety-service/safety-service.module.css";
+import PhotoText from "@/app/components/decor/PhotoText";
 
 export default function SafetyService({
   title,
@@ -9,11 +10,7 @@ export default function SafetyService({
 }) {
   return (
     <section className={styles.safetyServiceContainer}>
-      <div className={styles.safetyParagraphContainer}>
-        <h2 className={noto.className}>{title && title}</h2>
-        <span className={styles.separator} />
-        <p className={montserrat.className}>{paragraph && paragraph}</p>
-      </div>
+      <PhotoText title={title}>{paragraph}</PhotoText>
       {optionalParagraph && (
         <div className={styles.optionalParagraph}>
           <h2 className={noto.className}>{optionalTitle && optionalTitle}</h2>

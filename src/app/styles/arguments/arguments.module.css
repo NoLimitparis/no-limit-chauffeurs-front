@@ -21,3 +21,13 @@
     padding: 0 30px;
   }
 }
+
+/* New look: the two texts side by side. */
+.argumentsContainer { margin-top: 200px; padding: 0 60px; }
+.arguments { width: 100%; max-width: 1300px; gap: 100px; flex-wrap: nowrap; align-items: flex-start; }
+.arguments > div { flex: 1 1 0; }
+@media screen and (max-width: 900px) {
+  .argumentsContainer { margin-top: 150px; padding: 0 30px; }
+  .arguments { flex-direction: column; align-items: center; }
+  .arguments > div { flex: none; }
+}

@@ -86,3 +86,23 @@
     margin-bottom: 340px;
   }
 }
+
+/* Night section of the new look: soft gold light, curve down to the cream page. */
+.safetyContainer { position: relative; isolation: isolate; background: none; }
+.safetyContainer::before {
+  content: ""; position: absolute; inset: 0 0 -1px; z-index: -1;
+  background: radial-gradient(ellipse 40% 420px at 28% 340px, rgba(168, 148, 116, 0.55), transparent), linear-gradient(0deg, #666, transparent 420px), #000;
+  --curve: linear-gradient(#000, #000) top / 100% calc(100% - 189px) no-repeat, url("/decor/curve.svg") bottom / 100% 190px no-repeat;
+  -webkit-mask: var(--curve); mask: var(--curve);
+}
+.safetyContainer { padding-top: 140px; gap: 140px; }
+.destinations h3 { font-size: 45px; line-height: 50px; }
+@media screen and (max-width: 768px) {
+  .safetyContainer { padding-top: 100px; gap: 100px; }
+  .destinations h3 { font-size: 30px; line-height: 32px; }
+}
+@media screen and (max-width: 768px) { .safetyContainer::before { --curve: linear-gradient(#000, #000) top / 100% calc(100% - 79px) no-repeat, url("/decor/curve.svg") bottom / 100% 80px no-repeat; } }
+.destinations { margin-bottom: 270px; }
+@media screen and (max-width: 849px) { .destinations { margin-bottom: 190px; } }
+@media screen and (min-width: 850px) { .cardsBelow .destinations { margin-bottom: 380px; } }
+.safetyContainer { min-height: 0; }

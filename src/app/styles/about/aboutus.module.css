@@ -71,3 +71,6 @@
     width: 100%;
   }
 }
+
+/* Same glass card as the pages designed by Gavin. */
+@media screen and (max-width: 768px) { .separator { width: 50px; } }

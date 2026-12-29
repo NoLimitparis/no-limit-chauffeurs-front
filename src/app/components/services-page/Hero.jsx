@@ -6,9 +6,7 @@ export default function Hero({ title, background, variant }) {
     <section
       style={
         background && {
-          background: variant === "airport"
-            ? `linear-gradient(0deg,#000 7.7%,transparent 42.3%), url(${background})`
-            : `url(${background})`,
+          background: `linear-gradient(0deg,#000 ${variant === "airport" ? "7.7%" : "0"},transparent 42.3%), url(${background})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }

@@ -123,3 +123,7 @@
     justify-content: center;
   }
 }
+
+.paragraphContainer { background: var(--glass); backdrop-filter: blur(15.35px); }
+.whyContainer h2 { font-size: 45px; line-height: 50px; }
+@media screen and (max-width: 768px) { .whyContainer h2 { font-size: 30px; line-height: 32px; } }
