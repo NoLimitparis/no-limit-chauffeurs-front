@@ -72,7 +72,7 @@
 
 .safety { position: relative; isolation: isolate; min-height: 856px; box-sizing: border-box; padding: 90px 177px 270px; background: #f2eee2; }
 .safety .photo { width: 560px; height: 480px; }
-.wave { position: absolute; inset: 0 0 -1px; z-index: -1; background: linear-gradient(180deg,#000 45%,#5b5b5b 100%); -webkit-mask: url("/dday/865be.svg") 0 0 / 100% 100% no-repeat; mask: url("/dday/865be.svg") 0 0 / 100% 100% no-repeat; }
+.wave { position: absolute; inset: 0 0 -1px; z-index: -1; background: url("/landing/safety-wave.svg") 0 0 / 100% 100% no-repeat; }
 
 /* ---------- Bordered cards ---------- */
 .band { display: flex; justify-content: center; padding: 140px 177px; }
@@ -175,7 +175,7 @@
   .photo, .photo > div, .photo::before { border-radius: 20px; }
   .copy { width: 100%; gap: 26px; }
   .safety { min-height: 0; padding: 100px 30px 150px; gap: 50px; }
-  .wave { -webkit-mask-image: url("/dday/0d553.svg"); mask-image: url("/dday/0d553.svg"); }
+  .wave { background: linear-gradient(180deg,#000 64%,#666); -webkit-mask: url("/dday/0d553.svg") 0 0 / 100% 100% no-repeat; mask: url("/dday/0d553.svg") 0 0 / 100% 100% no-repeat; }
 
   .bandCard { padding: 40px 20px; }
   .bandHead { flex-direction: column; align-items: center; gap: 20px; }
