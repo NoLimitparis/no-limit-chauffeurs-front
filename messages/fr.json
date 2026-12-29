@@ -3282,9 +3282,13 @@
             "paragraph": "Les galeries, les banques privées et les conseillers en art qui reçoivent des clients peuvent réserver plusieurs véhicules avec <strong>un seul contact et un seul programme</strong>. Un véhicule sept places convient à un petit groupe, et les groupes plus grands se répartissent dans plusieurs voitures, chacune à son heure."
           },
           "driver": {
-            "paragraph": "Une berline ou une limousine convient à un couple de collectionneurs qui veut une cabine silencieuse entre deux rendez-vous. Si un invité souhaite plus de discrétion, dites-le-nous à la réservation. <strong>Nous pouvons aussi transporter les œuvres que vous achetez</strong> : indiquez-nous leurs dimensions et leur emballage, et nous prévoyons le véhicule adapté."
+            "paragraph": "Une berline ou une limousine convient à un couple de collectionneurs qui veut une cabine silencieuse entre deux rendez-vous. Si un invité souhaite plus de discrétion, dites-le-nous à la réservation."
           }
         }
+      },
+      "Artworks": {
+        "title": "Le transport sécurisé de vos œuvres d’art",
+        "paragraph": "Vous avez acheté une œuvre à la foire ? Nous pouvons la conduire à votre hôtel, à votre domicile ou jusqu’à votre avion. <strong>Sur demande, des gardes du corps et un service de sécurité l’accompagnent</strong>, du stand à sa destination.\n\nIndiquez-nous ses dimensions, son emballage et sa destination : nous préparons avec vous le véhicule, l’itinéraire et le niveau de protection, en toute discrétion."
       },
       "Cost": {
         "title": "Combien coûte un chauffeur pour Art Basel Paris ?",
