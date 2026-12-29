@@ -9,8 +9,7 @@ import {
   conciergeCards, conciergeRequests, roadshowNight, roadshowRail, roadshowCities,
 } from "./gradient";
 
-// Languages in which the pages exist. Add a language here once its texts are translated.
-export const LANDING_LOCALES = ["en", "en-in"];
+export { LANDING_LOCALES } from "./locales";
 
 const LINKS = {
   home: "/",

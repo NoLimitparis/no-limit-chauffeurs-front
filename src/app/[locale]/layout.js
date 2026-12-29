@@ -2,7 +2,7 @@ import { ogLocale } from "@/app/lib/i18n/alternates";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
-import { getMessages } from "next-intl/server";
+import { getClientMessages } from "@/app/lib/i18n/client-messages";
 import Navbar from "../components/layout/Navbar";
 import MobileButton from "../components/layout/MobileButton";
 import MobileMenu from "../components/layout/MobileMenu";
@@ -52,7 +52,7 @@ export default async function LocaleLayout({ children, params }) {
     notFound();
   }
 
-  const messages = await getMessages();
+  const messages = await getClientMessages();
   const countries = await getMenuCountries(locale);
 
   return (

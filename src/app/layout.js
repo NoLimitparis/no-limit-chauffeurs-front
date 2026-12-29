@@ -3,6 +3,7 @@ import "@/app/styles/arabic.css";
 import { NextIntlClientProvider } from "next-intl";
 import { MobileMenuContextProvider } from "./contexts/MobileMenuContext";
 import { getLocale } from "next-intl/server";
+import { getClientMessages } from "./lib/i18n/client-messages";
 import { isRtl } from "@/i18n/routing";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import { cookies } from "next/headers";
@@ -25,7 +26,7 @@ export default async function RootLayout({ children }) {
   const consent = cookieStore.get("cookie-consent")?.value;
 
   return (
-    <NextIntlClientProvider>
+    <NextIntlClientProvider messages={await getClientMessages()}>
       <html lang={HTML_LANG[locale] ?? locale} dir={isRtl(locale) ? "rtl" : "ltr"}>
         <body>
           <MobileMenuContextProvider>
