@@ -32,7 +32,19 @@
   padding: 0 20px;
 }
 
-@media screen and (max-height: 560px) {
+/* Computers: under the WhatsApp button of the menu bar (78px high), aligned with
+   its outer edge. With the burger menu, the badge stays centered above the
+   floating contact button. */
+@media screen and (min-width: 1201px) {
+  .badge {
+    --tripadvisor-align: flex-end;
+    top: 96px;
+    bottom: auto;
+    padding: 0 33px;
+  }
+}
+
+@media screen and (max-height: 560px) and (max-width: 1200px) {
   .badge {
     position: static;
     margin-top: 28px;
