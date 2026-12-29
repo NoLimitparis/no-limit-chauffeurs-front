@@ -863,7 +863,7 @@
       },
       "CookiesPlaced": {
         "title": "6. 已放置的 Cookie",
-        "paragraph": "Google Analytics（GA4）<br></br> 目的：收集访客使用本网站情况的匿名统计数据 <br></br> 类型：统计类 Cookie <br></br> 保存期限：最长 2 年 <br></br> <br></br> Metricool <br></br> 目的：统计本网站的访问情况和我们社交媒体的效果 <br></br> 类型：统计类 Cookie"
+        "paragraph": "Google Analytics（GA4）<br></br> 目的：收集访客使用本网站情况的匿名统计数据 <br></br> 类型：统计类 Cookie <br></br> 保存期限：最长 2 年 <br></br> <br></br> Metricool <br></br> 目的：统计本网站的访问情况和我们社交媒体的效果 <br></br> 类型：统计类 Cookie <br></br> <br></br> Tripadvisor <br></br> 目的：显示我们最新的评分和点评数量 <br></br> 类型：在隔离框架中显示的第三方内容；Tripadvisor 会接收访客的 IP 地址"
       },
       "Consent": {
         "title": "7. 同意",
@@ -3233,8 +3233,7 @@
     }
   },
   "Tripadvisor": {
-    "rating": "Tripadvisor 评分 {rating, number, ::.0}/5",
-    "reviews": "{count, plural, other {# 条点评}}"
+    "link": "我们在 Tripadvisor 上的点评"
   },
   "Landing": {
     "ArtBasel": {

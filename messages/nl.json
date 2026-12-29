@@ -863,7 +863,7 @@
       },
       "CookiesPlaced": {
         "title": "6. Geplaatste cookies",
-        "paragraph": "Google Analytics (GA4) <br></br> Doel: anonieme statistieken verzamelen over hoe bezoekers onze website gebruiken <br></br> Soort: statistische cookies <br></br> Bewaartermijn: tot 2 jaar <br></br> <br></br> Metricool <br></br> Doel: de bezoeken aan onze website en de resultaten van onze sociale media meten <br></br> Soort: statistische cookies"
+        "paragraph": "Google Analytics (GA4) <br></br> Doel: anonieme statistieken verzamelen over hoe bezoekers onze website gebruiken <br></br> Soort: statistische cookies <br></br> Bewaartermijn: tot 2 jaar <br></br> <br></br> Metricool <br></br> Doel: de bezoeken aan onze website en de resultaten van onze sociale media meten <br></br> Soort: statistische cookies <br></br> <br></br> Tripadvisor <br></br> Doel: onze actuele score en het aantal beoordelingen tonen <br></br> Soort: inhoud van een derde partij in een geïsoleerd kader; Tripadvisor ontvangt het IP-adres van de bezoeker"
       },
       "Consent": {
         "title": "7. Toestemming",
@@ -3233,8 +3233,7 @@
     }
   },
   "Tripadvisor": {
-    "rating": "{rating, number, ::.0}/5 op Tripadvisor",
-    "reviews": "{count, plural, one {# beoordeling} other {# beoordelingen}}"
+    "link": "Onze beoordelingen op Tripadvisor"
   },
   "Landing": {
     "ArtBasel": {

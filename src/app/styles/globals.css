@@ -5,6 +5,28 @@
   scroll-behavior: smooth;
 }
 
+:root {
+  /* Look designed by Gavin (December 2026): cream page, night sections lit by soft gradients,
+     thin-bordered cards. Shared by every page; the landing pages have their own stylesheet. */
+  --cream: #f2eee2;
+  --edge: 2px solid rgba(255, 255, 255, 0.35);
+  --edge-dark: 2px solid rgba(35, 35, 35, 0.3);
+  --glass: rgba(45, 45, 45, 0.5);
+  --light-grey: url("/decor/light-grey.svg") center / 100% 100% no-repeat, #000;
+  --light-blue: url("/decor/light-blue.svg") center / 100% 100% no-repeat, #000;
+  --light-gold: url("/decor/light-gold.svg") center / 100% 100% no-repeat, #000;
+}
+body {
+  background: var(--cream);
+  color: #232323;
+}
+h1,
+h2,
+h3,
+h4 {
+  text-wrap: balance; hyphenate-limit-chars: 12 4 4;
+}
+
 /* Chinese pages: Chinese lines may break between any two characters, but never before a
    closing punctuation mark (，。）) nor after an opening one; italics are not used in Chinese. */
 html[lang="zh-Hans"] {

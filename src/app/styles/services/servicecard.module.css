@@ -80,3 +80,11 @@
     }
   }
 }
+
+/* Thin-bordered cards of the new look. */
+.serviceCard { flex: 1 1 400px; justify-content: space-between; padding: 44px 40px; border: var(--edge); border-radius: 30px; }
+.titleIconDescription h3 { line-height: 1.1; margin-bottom: 14px; }
+.titleIconDescription img { margin-bottom: 14px; }
+@media screen and (max-width: 768px) {
+  .serviceCard { flex-basis: 100%; padding: 40px 20px; }
+}

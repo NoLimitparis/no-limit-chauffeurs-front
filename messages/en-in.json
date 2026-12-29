@@ -861,7 +861,7 @@
       },
       "CookiesPlaced": {
         "title": "6. Cookies placed",
-        "paragraph": "Google Analytics (GA4) <br></br> Purpose: To collect anonymous statistics about how visitors use our website <br></br> Type: Statistical cookies <br></br> Retention period: Up to 2 years <br></br> <br></br> Metricool <br></br> Purpose: To measure visits to our website and the results of our social media activity <br></br> Type: Statistical cookies"
+        "paragraph": "Google Analytics (GA4) <br></br> Purpose: To collect anonymous statistics about how visitors use our website <br></br> Type: Statistical cookies <br></br> Retention period: Up to 2 years <br></br> <br></br> Metricool <br></br> Purpose: To measure visits to our website and the results of our social media activity <br></br> Type: Statistical cookies <br></br> <br></br> Tripadvisor <br></br> Purpose: To display our up-to-date rating and number of reviews <br></br> Type: Third-party content shown in an isolated frame; Tripadvisor receives the visitor’s IP address"
       },
       "Consent": {
         "title": "7. Consent",
@@ -3228,8 +3228,7 @@
     }
   },
   "Tripadvisor": {
-    "rating": "{rating, number, ::.0}/5 on Tripadvisor",
-    "reviews": "{count, plural, one {# review} other {# reviews}}"
+    "link": "Our reviews on Tripadvisor"
   },
   "Landing": {
     "ArtBasel": {

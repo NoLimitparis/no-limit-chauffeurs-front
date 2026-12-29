@@ -1,0 +1,25 @@
+.row { width: 100%; max-width: 1566px; padding: 0 60px; display: flex; align-items: center; justify-content: center; gap: 80px; color: #fff; text-align: start; }
+.photo { position: relative; flex: 0 1 560px; height: 480px; margin-inline-end: 16px; margin-bottom: 16px; }
+.photo > div { position: absolute; inset: 0; border-radius: 30px; overflow: hidden; }
+.photo img { object-fit: cover; }
+.photo::before { content: ""; position: absolute; inset: 16px -16px -16px 16px; border: 1px solid rgba(255, 255, 255, 0.8); border-radius: 30px; }
+.copy { flex: 0 1 740px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 30px; }
+.copy h2 { max-width: 640px; font-size: 40px; line-height: 44px; font-weight: 400; }
+.copy p { font-size: 16px; line-height: 24px; }
+.copy a { color: #fff; }
+.line { display: block; width: 118px; height: 1px; background: #fff; }
+@media (max-width: 1100px) {
+  .row { flex-direction: column; gap: 50px; }
+  .photo { flex: none; width: min(640px, 100%); }
+  .copy { flex: none; width: 100%; max-width: 640px; }
+}
+@media (max-width: 768px) {
+  .row { padding: 0; }
+  .photo { width: calc(100% - 12px); height: auto; aspect-ratio: 640 / 520; margin: 0 12px 0 0; align-self: flex-start; }
+  .photo::before { inset: 12px -12px -12px 12px; }
+  .photo, .photo > div, .photo::before { border-radius: 20px; }
+  .copy { gap: 26px; }
+  .copy h2 { font-size: 30px; line-height: 32px; }
+  .copy p { line-height: 22px; }
+  .line { width: 50px; }
+}

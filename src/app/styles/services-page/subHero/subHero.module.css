@@ -54,3 +54,14 @@
     }
   }
 }
+
+/* New look: soft light and a thin-bordered card. */
+.subHeroContainer { background: var(--light-gold); gap: 36px; align-items: stretch; padding: 140px 60px; }
+.paragraphContainer { flex: 1 1 420px; gap: 30px; padding: 54px 60px; border: var(--edge); border-radius: 30px; }
+.paragraphContainer h2 { line-height: 50px; }
+.paragraphContainer p { max-width: 740px; line-height: 24px; }
+@media screen and (max-width: 768px) {
+  .subHeroContainer { padding: 100px 10px; gap: 20px; }
+  .paragraphContainer { flex-basis: 100%; gap: 26px; padding: 40px 20px; }
+  .paragraphContainer h2 { line-height: 32px; }
+}

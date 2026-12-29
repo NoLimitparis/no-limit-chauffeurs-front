@@ -864,7 +864,7 @@
       },
       "CookiesPlaced": {
         "title": "6. Yerleştirilen çerezler",
-        "paragraph": "Google Analytics (GA4) <br></br> Amaç: Ziyaretçilerin web sitemizi nasıl kullandığına dair anonim istatistikler toplamak <br></br> Tür: İstatistik çerezleri <br></br> Saklama süresi: En fazla 2 yıl <br></br> <br></br> Metricool <br></br> Amaç: Web sitemize yapılan ziyaretleri ve sosyal medya çalışmalarımızın sonuçlarını ölçmek <br></br> Tür: İstatistik çerezleri"
+        "paragraph": "Google Analytics (GA4) <br></br> Amaç: Ziyaretçilerin web sitemizi nasıl kullandığına dair anonim istatistikler toplamak <br></br> Tür: İstatistik çerezleri <br></br> Saklama süresi: En fazla 2 yıl <br></br> <br></br> Metricool <br></br> Amaç: Web sitemize yapılan ziyaretleri ve sosyal medya çalışmalarımızın sonuçlarını ölçmek <br></br> Tür: İstatistik çerezleri <br></br> <br></br> Tripadvisor <br></br> Amaç: Güncel puanımızı ve yorum sayımızı göstermek <br></br> Tür: Yalıtılmış bir çerçevede gösterilen üçüncü taraf içeriği; Tripadvisor ziyaretçinin IP adresini alır"
       },
       "Consent": {
         "title": "7. Onay",
@@ -3234,8 +3234,7 @@
     }
   },
   "Tripadvisor": {
-    "rating": "Tripadvisor puanı {rating, number, ::.0}/5",
-    "reviews": "{count, plural, other {# yorum}}"
+    "link": "Tripadvisor yorumlarımız"
   },
   "Landing": {
     "ArtBasel": {

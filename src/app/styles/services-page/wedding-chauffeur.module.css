@@ -63,3 +63,9 @@
     }
   }
 }
+/* Rows of bordered cards. */
+.argumentsContainer { width: 100%; max-width: 1460px; gap: 36px; padding: 0 60px; align-items: stretch; margin-top: 30px; }
+@media screen and (max-width: 768px) { .argumentsContainer { gap: 20px; padding: 0 10px; } }
+/* Rows of bordered cards. */
+.faq { width: 100%; max-width: 1460px; gap: 36px; padding: 0 60px; align-items: stretch; margin-top: 30px; }
+@media screen and (max-width: 768px) { .faq { gap: 20px; padding: 0 10px; } }

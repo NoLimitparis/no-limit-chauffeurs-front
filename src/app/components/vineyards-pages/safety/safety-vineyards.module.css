@@ -61,3 +61,19 @@
     }
   }
 }
+
+/* Night section of the new look: silver wave at the top, curve down to the cream page. */
+.safetyServiceContainer { position: relative; isolation: isolate; background: none; }
+.safetyServiceContainer::before {
+  content: ""; position: absolute; inset: 0 0 -1px; z-index: -1;
+  background: linear-gradient(0deg, #666, transparent 420px), url("/landing/waves.webp") center top / max(100%, 900px) auto no-repeat, #000;
+  --curve: linear-gradient(#000, #000) top / 100% calc(100% - 189px) no-repeat, url("/decor/curve.svg") bottom / 100% 190px no-repeat;
+  -webkit-mask: var(--curve); mask: var(--curve);
+}
+.safetyParagraphContainer { border: var(--edge); }
+@media screen and (max-width: 768px) { .safetyServiceContainer::before { --curve: linear-gradient(#000, #000) top / 100% calc(100% - 79px) no-repeat, url("/decor/curve.svg") bottom / 100% 80px no-repeat; } }
+.safetyServiceContainer { gap: 120px; padding-bottom: 290px; }
+@media screen and (max-width: 768px) { .safetyServiceContainer { gap: 80px; padding-bottom: 170px; } }
+/* The black price section follows: no curve, the night simply goes on. */
+.safetyServiceContainer:has(+ [aria-labelledby="tour-pricing-title"]) { padding-bottom: 60px; }
+.safetyServiceContainer:has(+ [aria-labelledby="tour-pricing-title"])::before { -webkit-mask: none; mask: none; background: url("/landing/waves.webp") center top / max(100%, 900px) auto no-repeat, #000; }

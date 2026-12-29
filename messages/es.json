@@ -863,7 +863,7 @@
       },
       "CookiesPlaced": {
         "title": "6. Cookies utilizadas",
-        "paragraph": "Google Analytics (GA4) <br></br> Finalidad: recoger estadísticas anónimas sobre el uso de nuestro sitio por los visitantes <br></br> Tipo: cookies estadísticas <br></br> Plazo de conservación: hasta 2 años <br></br> <br></br> Metricool <br></br> Finalidad: medir las visitas a nuestro sitio y los resultados de nuestras redes sociales <br></br> Tipo: cookies estadísticas"
+        "paragraph": "Google Analytics (GA4) <br></br> Finalidad: recoger estadísticas anónimas sobre el uso de nuestro sitio por los visitantes <br></br> Tipo: cookies estadísticas <br></br> Plazo de conservación: hasta 2 años <br></br> <br></br> Metricool <br></br> Finalidad: medir las visitas a nuestro sitio y los resultados de nuestras redes sociales <br></br> Tipo: cookies estadísticas <br></br> <br></br> Tripadvisor <br></br> Finalidad: mostrar nuestra puntuación y el número de opiniones actualizados <br></br> Tipo: contenido de terceros, mostrado en un marco aislado; Tripadvisor recibe la dirección IP del visitante"
       },
       "Consent": {
         "title": "7. Consentimiento",
@@ -3233,8 +3233,7 @@
     }
   },
   "Tripadvisor": {
-    "rating": "{rating, number, ::.0}/5 en Tripadvisor",
-    "reviews": "{count, plural, one {# opinión} other {# opiniones}}"
+    "link": "Nuestras opiniones en Tripadvisor"
   },
   "Landing": {
     "ChauffeurHireHolidays": {

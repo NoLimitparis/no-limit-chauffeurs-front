@@ -75,3 +75,9 @@
     }
   }
 }
+
+.professionnalServiceCard { border: var(--edge-dark); overflow: hidden; }
+.textContainer { padding: 0 24px 24px; height: 250px; }
+.textContainer p { height: auto; }
+@media screen and (max-width: 768px) { .textContainer { height: 270px; } }
+.professionnalServiceCard { background-origin: border-box; background-repeat: no-repeat; }
