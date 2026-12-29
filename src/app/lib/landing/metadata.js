@@ -44,6 +44,7 @@ const AREAS = {
   ParisAirShow: PARIS,
   RolandGarros: PARIS,
   ArcDeTriomphe: PARIS,
+  ArtBasel: PARIS,
 };
 
 export async function landingJsonLd(name) {

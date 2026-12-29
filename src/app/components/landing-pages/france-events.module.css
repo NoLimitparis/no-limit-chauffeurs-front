@@ -3,6 +3,7 @@
 .events > p { margin: 0; max-width: 740px; font-size: 16px; line-height: 24px; }
 .line { width: 118px; height: 1px; background: #232323; }
 .cards { width: 100%; max-width: 1300px; margin-top: 20px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px; }
+@media (min-width: 769px) { .cards:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); } } /* four events: two rows of two */
 .card { display: block; overflow: hidden; border-radius: 30px; background: #000; color: #fff; text-decoration: none; }
 .photo { display: block; position: relative; height: 260px; overflow: hidden; }
 .photo img { object-fit: cover; transition: scale .4s; }
