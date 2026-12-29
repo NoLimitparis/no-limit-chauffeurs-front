@@ -32,7 +32,10 @@
         "item2": "Chauffeur per uur",
         "item3": "Privéchauffeur",
         "item4": "Luxe chauffeursdienst",
-        "item5": "Trouwauto met chauffeur"
+        "item5": "Trouwauto met chauffeur",
+        "holidays": "Chauffeur voor uw vakantie",
+        "concierge": "Luxe conciërge",
+        "shopping": "Chauffeur voor shopping"
       },
       "Dropdown_airports": {
         "overview": "Alle luchthaventransfers",
@@ -48,7 +51,9 @@
         "item1": "Weddingplanners",
         "item2": "Eventbureaus",
         "item3": "Reisbureaus",
-        "item4": "Concierges"
+        "item4": "Concierges",
+        "corporate": "Zakelijk vervoer",
+        "roadshow": "Financiële roadshows"
       },
       "wechat": {
         "alt": "WeChat logo",
@@ -59,6 +64,16 @@
         "hint": "Open WeChat, tap “Add contacts” and paste the ID.",
         "close": "Close",
         "alt_qr": "QR code of our WeChat account"
+      },
+      "menu_item5": "Evenementen",
+      "Dropdown_events": {
+        "france": "Frankrijk",
+        "overview": "Alle evenementen",
+        "roland_garros": "Roland Garros",
+        "air_show": "Paris Air Show",
+        "arc": "Prix de l’Arc de Triomphe",
+        "art_basel": "Art Basel Paris",
+        "choose": "Kies uw evenement"
       }
     },
     "Hero": {
@@ -3220,5 +3235,793 @@
   "Tripadvisor": {
     "rating": "{rating, number, ::.0}/5 op Tripadvisor",
     "reviews": "{count, plural, one {# beoordeling} other {# beoordelingen}}"
+  },
+  "Landing": {
+    "ArtBasel": {
+      "metadata": {
+        "title": "Chauffeur voor Art Basel Paris: transfers naar Grand Palais",
+        "description": "Privéchauffeur voor Art Basel Paris in het Grand Palais: transfers vanaf hotel en luchthaven, galeries en diners in een luxe auto. Vraag een offerte.",
+        "breadcrumb": "Chauffeur voor Art Basel Paris"
+      },
+      "Hero": {
+        "title": "Privéchauffeur en luxe auto voor Art Basel Paris",
+        "paragraph": "Een week lang, in oktober, komen verzamelaars, galeries en musea uit de hele wereld samen onder het glazen dak van het Grand Palais. Onze chauffeur rijdt u van uw hotel naar de beurs, de galeries en het diner, met <strong>één auto en één chauffeur voor de hele dag</strong>.",
+        "before_cta": "Vertel ons over uw reisplannen, wij regelen",
+        "cta": "uw privéchauffeur"
+      },
+      "Days": {
+        "title": "Uw chauffeur, van de previews tot de publieksdagen",
+        "paragraph": "De beurs opent in stappen. In 2026 stonden eerst de genodigden op het programma, vanaf woensdagochtend, daarna de vernissage op donderdagmiddag en publieksdagen vanaf 11.00 uur. Uw uitnodiging of ticket bepaalt uw toegangstijd, en <strong>uw vertrek wordt daarop berekend</strong>.\n\nEen previewdag eindigt zelden bij de uitgang: een eerste ronde langs de stands, een lunch in de buurt en dan een tweede bezoek. Uw chauffeur blijft daartussen tot uw beschikking: u vertrekt wanneer u wilt, zonder een auto te zoeken."
+      },
+      "DropOff": {
+        "title": "Uitstappen bij het Grand Palais",
+        "cards": {
+          "gate": {
+            "paragraph": "Het Grand Palais ligt tussen de Champs-Élysées en de Seine, aan de avenue Winston-Churchill, waar in 2026 ook werken uit het publieke programma van de beurs stonden. Uw chauffeur stopt daarom <strong>bij het dichtstbijzijnde toegestane uitstappunt</strong>, gekozen volgens uw ingang en de verkeersmaatregelen van de dag, en de laatste passen loopt u."
+          },
+          "ticket": {
+            "paragraph": "<strong>De toegang hangt af van uw ticket of uitnodiging</strong>. Wij zijn een onafhankelijke chauffeursdienst zonder band met Art Basel of het Grand Palais, en we verstrekken geen passen of toegang. Geef ons de ingang door die op uw uitnodiging staat: we bereiden de stop daarop voor."
+          }
+        }
+      },
+      "City": {
+        "title": "Voorbij het Grand Palais: de beurs in heel Parijs",
+        "paragraph": "De week speelt zich niet onder één dak af. In 2026 besloeg het publieke programma negen plekken, van het Petit Palais aan de overkant tot het palais d’Iéna en de kapel van de Beaux-Arts de Paris op de linkeroever, terwijl galeries en musea eigen tentoonstellingen toonden.\n\nStuur ons de adressen die u wilt zien, van de Marais tot Saint-Germain-des-Prés of de avenue Matignon: uw chauffeur zet ze <strong>in een logische volgorde onderweg</strong>. Loopt een atelierbezoek uit, dan schuift de rest van de dag mee."
+      },
+      "Evenings": {
+        "title": "Vernissages, diners en late terugritten",
+        "paragraph": "De avonden van de beurs gaan van een vernissage naar een diner, en vaak nog naar een ander adres. Uw auto <strong>wacht in de buurt en komt als u belt</strong>: u hoeft in avondkleding geen vervoer te zoeken.\n\nUw chauffeur bewaart uw jas, catalogi en programma in de auto, en wat aan boord wordt gezegd, blijft daar."
+      },
+      "Traffic": {
+        "title": "Onderweg in de beursweek",
+        "paragraph": "Rond de Champs-Élysées is het het hele jaar druk, en bij opening en sluiting komen de beursbezoekers erbij. Uw chauffeur vertrekt met marge, volgt het verkeer in realtime en <strong>spreekt met u de ontmoetingsplek voor de terugrit af voordat u naar binnen gaat</strong>.\n\nVeranderen de tijden of toegangen in de loop van de week, dan plannen we uw ritten samen met u opnieuw."
+      },
+      "Airports": {
+        "title": "Van Charles de Gaulle, Orly of Le Bourget naar de beurs",
+        "paragraph": "Uw chauffeur wacht bij de aankomst en <strong>volgt uw vlucht, vroeger of later</strong>. Over de weg ligt Charles de Gaulle op zo’n 30 km van het Grand Palais en Orly op zo’n 20 km; privévluchten landen op Le Bourget. Een persoonlijke ontvangst op de luchthaven is op aanvraag mogelijk.\n\nKomt u alleen voor de dag? Ga dan rechtstreeks naar de beurs: bij een reservering voor een hele dag blijft uw bagage in de auto, en ’s avonds brengt uw chauffeur u terug naar uw vlucht."
+      },
+      "Hospitality": {
+        "title": "Verzamelaars, galeries en gasten",
+        "cards": {
+          "convoy": {
+            "paragraph": "Galeries, privébanken en kunstadviseurs die klanten ontvangen, kunnen meerdere auto’s reserveren met <strong>één contactpersoon en één programma</strong>. Een zevenzitter past bij een kleine groep, en grotere groepen verdelen zich over meerdere auto’s, elk op zijn eigen tijd."
+          },
+          "driver": {
+            "paragraph": "Een luxe sedan past bij een verzamelaarspaar dat rust zoekt tussen twee afspraken. Wil een gast meer discretie, zeg het ons bij de reservering."
+          }
+        }
+      },
+      "Artworks": {
+        "title": "Beveiligd vervoer van uw kunstwerken",
+        "paragraph": "Een werk gekocht op de beurs? Wij kunnen het naar uw hotel, uw huis of tot bij uw vliegtuig brengen. <strong>Op verzoek reizen persoonsbeveiligers en een beveiligingsteam mee</strong>, van de stand tot de bestemming.\n\nGeef ons de afmetingen, de verpakking en de bestemming door: samen met u bereiden we de auto, de route en het beveiligingsniveau voor, in alle discretie."
+      },
+      "Cost": {
+        "title": "Wat kost een chauffeur voor Art Basel Paris?",
+        "paragraph": "We publiceren geen vaste prijs voor de beurs: uw offerte hangt af <strong>van de gereserveerde uren</strong>, de afstanden, het model en uw wensen, voor één transfer of de hele week.\n\nVoor een dag met meerdere stops is reserveren per uur meestal het eenvoudigst."
+      },
+      "Dates": {
+        "title": "Data van Art Basel Paris 2027 en wanneer u reserveert",
+        "paragraph": "Art Basel kondigt de volgende Parijse editie aan <strong>van 22 tot en met 24 oktober 2027</strong>. De dagen voor genodigden vallen meestal vlak daarvoor: staat u op een gastenlijst, plan uw auto dan al vanaf het midden van de week.\n\nControleer de data en tijden op de site van de organisator voordat u reist, en stuur ons de uwe zodra uw hotel vaststaat."
+      },
+      "Includes": {
+        "title": "Wat uw privéchauffeur\nomvat",
+        "paragraph": "Uw persoonlijke chauffeur haalt u op bij uw hotel, uw residentie, de luchthaven of het station en blijft de hele dag bij u. Tussen de beurs, de galeries en het diner verloopt elke rit met <strong>comfort, discretie en precisie</strong>.\n\nU bepaalt de route: een ochtend in het Grand Palais, een lunch bij de avenue Montaigne, een galerie in de Marais of een avondvlucht vanaf Le Bourget. Uw chauffeur past zich aan gewijzigde plannen aan en zorgt op elk moment voor uw <strong>comfort en uw rust</strong>."
+      },
+      "Travel": {
+        "title": "Reizen zonder grenzen\nmet No Limit Chauffeur",
+        "paragraph": "Bij No Limit Chauffeur <strong>volgt de dag van uw chauffeur uw afspraken</strong>. Onze chauffeurs zijn meer dan bestuurders: het zijn <strong>professionals die streven naar excellentie</strong>, ze spreken vloeiend Engels en gaan in op al uw wensen.\n\nVerleng de week met een <shopping>chauffeur voor luxe shopping</shopping>, of kies dezelfde service voor uw andere Parijse afspraken: een <rolandGarros>chauffeur voor Roland Garros</rolandGarros> in het voorjaar en een <arc>chauffeur voor de Prix de l’Arc de Triomphe</arc> begin oktober. Bedrijven die gasten ontvangen, kunnen rekenen op onze <eventOrganizers>privéchauffeur voor eventbureaus</eventOrganizers>."
+      },
+      "Safety": {
+        "title": "Uw veiligheid in handen van\neen getrainde chauffeur",
+        "paragraph": "Onze chauffeurs hebben een speciale opleiding in <strong>beveiligd rijden</strong> gevolgd en beheersen defensieve en anticiperende rijtechnieken. Getraind in het omgaan met stress en onvoorziene situaties, combineren ze veiligheidsbewustzijn met de kalmte en precisie van een professionele chauffeur.\n\nDeze opleiding garandeert u een rustige, discrete en veilige rit, van het eerste bezoek tot het laatste diner."
+      },
+      "Why": {
+        "title": "Waarom No Limit Chauffeur voor Art Basel Paris?",
+        "paragraph": "Achter elke beursdag met <home>No Limit Chauffeur</home> staat een team dat luistert, vooruitdenkt en zich aanpast. We <strong>verzorgen elk detail</strong>, tot en met de volgorde van uw galeriebezoeken.\n\nOnze chauffeurs staan voor <strong>hoffelijkheid, discretie en professionaliteit</strong>: u reist comfortabel terwijl zij zich om de weg bekommeren. Zo houdt u het hoofd vrij voor de kunst."
+      },
+      "Book": {
+        "title": "Zo reserveert u uw chauffeur voor Art Basel Paris",
+        "paragraph": "Elke reis begint met een gesprek. Geef ons uw data, uw hotel, het tijdstip van uw uitnodiging en de adressen die u wilt bezoeken door. Ons team antwoordt snel met een <strong>persoonlijk voorstel</strong>, met auto, chauffeur en prijs op maat van uw week.\n\nVoor een direct antwoord stuurt u ons een WhatsApp-bericht: duidelijke prijzen, keuze uit auto’s en een flexibel programma, helemaal naar uw wens.",
+        "cta": "Vraag uw persoonlijke offerte aan"
+      }
+    },
+    "FranceHighlights": {
+      "events": {
+        "title": "Grote evenementen in Frankrijk",
+        "paragraph": "Van Roland Garros tot de Paris Air Show, van het Arc-weekend tot Art Basel Paris: uw chauffeur rijdt u naar het dichtstbijzijnde toegestane uitstappunt en wacht tot u terugkomt.",
+        "all": "Alle evenementen in Frankrijk"
+      },
+      "tours": {
+        "title": "Privétours in Frankrijk",
+        "paragraph": "De D-Day-stranden, champagnekelders, kastelen van de Loire: uw chauffeur brengt u er voor een dag naartoe, in uw eigen tempo.",
+        "all": "Alle privétours"
+      }
+    },
+    "EventsFrance": {
+      "metadata": {
+        "title": "Evenementen in Frankrijk met privéchauffeur | No Limit",
+        "description": "Privéchauffeur voor de grote evenementen in Frankrijk: Roland Garros, Paris Air Show, Prix de l’Arc de Triomphe en Art Basel. Transfers met terugrit.",
+        "breadcrumb": "Evenementen in Frankrijk"
+      },
+      "Hero": {
+        "title": "Evenementen in Frankrijk met privéchauffeur",
+        "paragraph": "Afgesloten straten, controles, een late afloop: een groot evenement is met de auto zelden eenvoudig. Uw chauffeur brengt u van het hotel of de luchthaven naar het dichtstbijzijnde toegestane uitstappunt, wacht en <strong>rijdt u terug wanneer u dat wilt</strong>.",
+        "before_cta": "Vertel ons over uw reisplannen, wij regelen",
+        "cta": "uw privéchauffeur"
+      },
+      "Events": {
+        "title": "De grote evenementen waar wij u naartoe rijden",
+        "paragraph": "Elk evenement heeft zijn eigen toegangsregels. Kies het uwe en lees <strong>waar uw chauffeur u kan afzetten</strong> en hoe de terugrit verloopt.",
+        "cards": {
+          "roland_garros": {
+            "paragraph": "Het toernooi bij de Porte d’Auteuil, van half mei tot begin juni, met dag- en avondsessies."
+          },
+          "air_show": {
+            "paragraph": "De luchtvaartbeurs in Le Bourget, in juni van oneven jaren, voor exposanten, delegaties en bezoekers."
+          },
+          "arc": {
+            "paragraph": "De grote galoprace in ParisLongchamp, in het eerste weekend van oktober."
+          },
+          "art_basel": {
+            "paragraph": "De beurs voor hedendaagse kunst in het Grand Palais, in oktober, van de previews tot de diners van galeries."
+          }
+        }
+      },
+      "Planning": {
+        "title": "Wanneer reserveert u het best?",
+        "paragraph": "Tijdens grote evenementen zijn auto’s en hotels zeer gevraagd. Stuur ons uw data <strong>zodra u uw tickets of badges hebt</strong>, ook als uw tijden nog niet vaststaan.\n\nStaat uw evenement niet in de lijst? Noem ons de plaats en de datum, en wij antwoorden met een voorstel."
+      },
+      "Cities": {
+        "title": "Uw verblijf in Frankrijk rond het evenement",
+        "paragraph": "Uw chauffeur kan voor en na het evenement bij u blijven, in <paris>Parijs</paris>, <bordeaux>Bordeaux</bordeaux>, <cannes>Cannes</cannes>, <monaco>Monaco</monaco> en <saintTropez>Saint-Tropez</saintTropez>, of in de Alpen in <courchevel>Courchevel</courchevel> en <megeve>Megève</megeve>.\n\n<strong>Eén voorstel dekt uw hele verblijf</strong>: luchthaventransfers, evenementdagen, diners en uitstapjes."
+      },
+      "Tours": {
+        "title": "Voeg een privétour toe",
+        "paragraph": "Een vrije dag tussen twee sessies? Uw chauffeur brengt u naar de D-Day-stranden, de champagnekelders of de kastelen van de Loire. Ontdek al onze <tours>privétours in Frankrijk</tours>."
+      },
+      "Includes": {
+        "title": "Wat uw privéchauffeur\nomvat",
+        "paragraph": "Uw persoonlijke chauffeur haalt u op bij uw hotel, uw residentie, de luchthaven of het station en blijft de hele dag bij u. Tussen hotel, evenement en diner verloopt elke rit met <strong>comfort, discretie en precisie</strong>.\n\nU bepaalt de route. Uw chauffeur past zich aan gewijzigde plannen aan en zorgt op elk moment voor uw <strong>comfort en uw rust</strong>."
+      },
+      "Travel": {
+        "title": "Reizen zonder grenzen\nmet No Limit Chauffeur",
+        "paragraph": "Bij No Limit Chauffeur <strong>draait de dag van uw chauffeur om uw evenement</strong>. Onze chauffeurs zijn meer dan bestuurders: het zijn <strong>professionals die streven naar excellentie</strong>, ze spreken vloeiend Engels en gaan in op al uw wensen.\n\nBedrijven die meerdere gasten ontvangen, kunnen rekenen op onze <eventOrganizers>privéchauffeur voor eventbureaus</eventOrganizers>."
+      },
+      "Safety": {
+        "title": "Uw veiligheid in handen van\neen getrainde chauffeur",
+        "paragraph": "Onze chauffeurs hebben een speciale opleiding in <strong>beveiligd rijden</strong> gevolgd en beheersen defensieve en anticiperende rijtechnieken. Getraind in het omgaan met stress en onvoorziene situaties, combineren ze veiligheidsbewustzijn met de kalmte en precisie van een professionele chauffeur.\n\nDeze opleiding garandeert u een rustige, discrete en veilige rit: u reist met een gerust hart door heel Frankrijk."
+      },
+      "Why": {
+        "title": "Waarom No Limit Chauffeur voor een evenement in Frankrijk?",
+        "paragraph": "Achter elke evenementdag met <home>No Limit Chauffeur</home> staat een team dat luistert, vooruitdenkt en zich aanpast. We <strong>verzorgen elk detail</strong>, tot en met de ontmoetingsplek voor uw terugrit.\n\nOnze chauffeurs staan voor <strong>hoffelijkheid, discretie en professionaliteit</strong>: u reist comfortabel terwijl zij zich om de weg bekommeren."
+      },
+      "Book": {
+        "title": "Zo reserveert u uw chauffeur voor een evenement",
+        "paragraph": "Elke reis begint met een gesprek. Geef ons het evenement, uw data, uw hotel en het aantal gasten door. Ons team antwoordt snel met een <strong>persoonlijk voorstel</strong>, met auto, chauffeur en prijs op maat van uw dag.\n\nVoor een direct antwoord stuurt u ons een WhatsApp-bericht: duidelijke prijzen, keuze uit auto’s en een flexibel programma, helemaal naar uw wens.",
+        "cta": "Vraag uw persoonlijke offerte aan"
+      }
+    },
+    "ChauffeurHireHolidays": {
+      "metadata": {
+        "title": "Privéchauffeur voor uw vakantie in Frankrijk en Europa",
+        "description": "Privéchauffeur voor uw vakantie in Frankrijk, Italië, Spanje en Zwitserland: luchthaventransfer, uitstapjes en avonden in een luxe auto.",
+        "breadcrumb": "Privéchauffeur voor uw vakantie"
+      },
+      "Hero": {
+        "title": "Privéchauffeur voor uw vakantie: een luxe auto tijdens uw hele verblijf",
+        "paragraph": "Van de luchthaven naar uw verblijf, en voor elke andere rit van uw reis, staat een privéchauffeur voor u klaar: <strong>uw vakantie begint al in de aankomsthal</strong>.",
+        "before_cta": "Vertel ons over uw reisplannen, wij regelen",
+        "cta": "uw privéchauffeur"
+      },
+      "Meaning": {
+        "title": "Vakantie met chauffeur: hoe werkt dat?",
+        "paragraph": "Een vakantie met chauffeur is een reis die u zelf plant, met <strong>uw data, uw stops en uw tempo</strong>, en met een chauffeur achter het stuur.\n\nVluchten, hotels en route blijven in uw handen; wij zorgen <strong>voor de weg en het wachten</strong>."
+      },
+      "Transfers": {
+        "title": "Transfers van luchthaven en station, heen en terug",
+        "paragraph": "De luchthaventransfer is een service van deur tot deur: uw chauffeur ontvangt u in de aankomsthal met een naambord en helpt met de bagage. Dankzij vluchtopvolging <strong>past de ophaaltijd zich aan uw vlucht aan</strong>, vroeger of later.\n\nKomt u met de trein, dan is de ontvangst dezelfde, en op de laatste dag brengt uw chauffeur u terug naar de luchthaven of het station. Naar de skioorden rijdt u vanaf de luchthaven van Genève in ruim twee uur naar Courchevel en in ruim een uur naar Megève. Saint-Tropez ligt op anderhalf tot twee uur van de luchthaven van Nice, met zomerdrukte langer."
+      },
+      "Duration": {
+        "title": "Een chauffeur voor enkele uren, een dag of uw hele verblijf",
+        "paragraph": "De service per uur kunt u dezelfde dag verlengen als uw chauffeur nog beschikbaar is, en <strong>de wachttijd is inbegrepen</strong>. Een hele dag past bij lange uitstapjes met een late terugkeer.\n\nVoor meerdere dagen of uw hele verblijf dekt <strong>één voorstel</strong> alle data. U hebt niet elke dag een chauffeur nodig: een week in Cannes kan aankomst en vertrek combineren met een hele dag in Monaco en twee diners."
+      },
+      "DayTrips": {
+        "title": "Uitstapjes vanaf uw hotel of villa",
+        "paragraph": "Uw chauffeur brengt u van Parijs in ongeveer twee uur naar Chambord in de Loirevallei en in ongeveer drie uur naar de D-Day-stranden. In wijnstreken als Bordeaux, Bourgogne, Champagne en de Provence <strong>reserveert u de proeverijen bij de wijnhuizen</strong>; toegangskaarten en gidsen lopen via de locatie of een onafhankelijke gids.\n\nOok langs meren en kusten begeleidt uw chauffeur u: van Milaan in ongeveer anderhalf uur naar Bellagio aan het Comomeer, of een dag langs de Ligurische kust rond Portofino. Vraag naar de panoramische wegen, zoals de kustweg van Nice naar Monaco: <strong>u kiest de stops</strong>, uw chauffeur wacht."
+      },
+      "Destinations": {
+        "title": "Uw vakantiebestemmingen, van de ene naar de andere",
+        "paragraph": "Uw chauffeur begeleidt u in Parijs en Bordeaux, in Cannes, Monaco en Saint-Tropez aan de Côte d’Azur en in Courchevel en Megève in de Alpen. Dezelfde service vindt u in Rome, Florence en Milaan, aan het Comomeer, in Portofino en op Sardinië, in Barcelona, Madrid, Marbella en op Ibiza, en in Genève, Zürich en Gstaad. In Londen verzorgt <strong>een lokale partner</strong> de ritten, met eigen chauffeurs en auto’s.\n\nVoor een rondreis tussen deze bestemmingen <strong>kiest u de route en boekt u de hotels</strong>; uw chauffeur laadt de bagage in en rijdt u van etappe naar etappe, bijvoorbeeld van Parijs naar de Loirevallei en verder naar Bordeaux. Ook over de grens, tot in Milaan, Barcelona of Genève."
+      },
+      "Groups": {
+        "title": "Gezinnen, oudere reizigers en groepen",
+        "cards": {
+          "family": {
+            "paragraph": "Tel passagiers en koffers voordat u de auto kiest: een sedan biedt plaats aan drie passagiers en twee koffers, een zevenzitter <strong>aan maximaal zes passagiers met bagage</strong>. Kinderzitjes zijn op aanvraag beschikbaar: geef de leeftijd van de kinderen door."
+          },
+          "convoy": {
+            "paragraph": "Voor oudere reizigers stopt uw chauffeur zo dicht bij de ingang als de lokale regels toelaten. Vermeld toegankelijkheidswensen in uw aanvraag: het voorstel zegt wat wij kunnen bieden. Voor groepen <strong>volgen meerdere auto’s hetzelfde schema</strong>, met één contactpersoon."
+          }
+        }
+      },
+      "Evenings": {
+        "title": "Restaurants, winkels en avonden zonder stuur",
+        "paragraph": "U reserveert de tafel; uw chauffeur zet u af bij het restaurant, en het tijdstip van de terugrit staat in het voorstel. Bij een diner in Puerto Banús of aan de Croisette <strong>kan iedereen aan tafel wijn bestellen</strong>.\n\nVoor een middag in de boetieks van Parijs of Cannes volstaat een <shopping>chauffeur voor luxe shopping</shopping>, die in de buurt wacht en <strong>helpt met het inladen van uw aankopen</strong>."
+      },
+      "Cost": {
+        "title": "Wat kost een chauffeur voor de vakantie?",
+        "paragraph": "Afstand, duur, plaats, autoklasse en uw wensen bepalen elke offerte, berekend <strong>per auto en niet per persoon</strong>.\n\nWat u zelf reserveert, betaalt u rechtstreeks. Voor het hoogseizoen of meerdere auto’s schrijft u ons het best op tijd."
+      },
+      "Includes": {
+        "title": "Wat uw privéchauffeur\nomvat",
+        "paragraph": "Uw persoonlijke chauffeur haalt u op bij uw hotel, uw villa, de luchthaven of het station en blijft de hele dag bij u. Tussen villa, oude stad en diner verloopt elke rit met <strong>comfort, discretie en precisie</strong>.\n\nU bepaalt de route: een ochtend op Omaha Beach, een lunch in Bellagio, een middag in Dalt Vila op Ibiza of een transfer naar Gstaad. Uw chauffeur past zich aan gewijzigde plannen aan en zorgt op elk moment voor uw <strong>comfort en uw rust</strong>."
+      },
+      "Travel": {
+        "title": "Reizen zonder grenzen\nmet No Limit Chauffeur",
+        "paragraph": "Bij No Limit Chauffeur <strong>volgt de dag van uw chauffeur uw ritme</strong>. Onze chauffeurs zijn meer dan bestuurders: het zijn <strong>professionals die streven naar excellentie</strong>, ze spreken vloeiend Engels en gaan in op al uw wensen.\n\nIn Parijs of in de Alpen: uw vakantie profiteert van onze <france>chauffeursdienst in Frankrijk</france>, met alle <strong>rust</strong> die de reis verdient."
+      },
+      "Safety": {
+        "title": "Uw veiligheid in handen van\neen getrainde chauffeur",
+        "paragraph": "Onze chauffeurs hebben een speciale opleiding in <strong>beveiligd rijden</strong> gevolgd en beheersen defensieve en anticiperende rijtechnieken. Getraind in het omgaan met stress en onvoorziene situaties, combineren ze veiligheidsbewustzijn met de kalmte en precisie van een professionele chauffeur.\n\nDeze opleiding garandeert u een rustige, discrete en veilige rit: u reist met een gerust hart over alle wegen van uw vakantie."
+      },
+      "Why": {
+        "title": "Waarom No Limit Chauffeur voor uw vakantie?",
+        "paragraph": "Achter elk verblijf met <home>No Limit Chauffeur</home> staat een team dat luistert, vooruitdenkt en zich aanpast. We <strong>verzorgen elk detail</strong>, tot en met het kinderzitje dat al op de achterbank klaarstaat.\n\nOnze chauffeurs staan voor <strong>hoffelijkheid, discretie en professionaliteit</strong>: u reist comfortabel terwijl zij zich om de weg bekommeren. Niemand hoeft te rijden: u geniet van uw gezelschap."
+      },
+      "Book": {
+        "title": "Zo reserveert u uw chauffeur voor de vakantie",
+        "paragraph": "Elke reis begint met een gesprek. Geef ons uw data, ophaaladressen, vlucht- of treinnummers en het aantal koffers door. Ons team antwoordt snel met een <strong>persoonlijk voorstel</strong>, met auto, chauffeur en prijs op maat van uw verblijf.\n\nVoor een direct antwoord stuurt u ons een WhatsApp-bericht: duidelijke prijzen, keuze uit auto’s en een flexibel programma, helemaal naar uw wens.",
+        "cta": "Vraag uw persoonlijke offerte aan"
+      }
+    },
+    "LuxuryConciergeService": {
+      "metadata": {
+        "title": "Luxe conciërge in Parijs en Europa, zonder lidmaatschap",
+        "description": "Luxe conciërge met eigen chauffeur: hotels, restaurants, privéjets, shopping en evenementen in Parijs en Europa. Zonder lidmaatschap.",
+        "breadcrumb": "Luxe conciërge"
+      },
+      "Hero": {
+        "title": "De luxe conciërge van No Limit Chauffeur",
+        "paragraph": "Eén contactpersoon voor uw hele verblijf, in Parijs of elders in Europa, geen lidmaatschap, en een chauffeur die ook de deuren van de stad voor u opent: dat is onze conciërgeservice. Hotels, tafels, vluchten en privébezoeken lopen via één WhatsApp-gesprek, want <strong>uw chauffeur is uw conciërge</strong>.",
+        "before_cta": "Vertel ons over uw reisplannen, wij regelen",
+        "cta": "uw verblijf"
+      },
+      "Chauffeur": {
+        "title": "Uw chauffeur, uw conciërge",
+        "paragraph": "Uw chauffeur begeleidt u van ’s ochtends tot ’s avonds, terwijl uw conciërge achter de schermen de rest van uw programma regelt. Waar een persoonlijk assistent op afstand antwoordt, hebt u hier tijdens uw verblijf mensen ter plaatse aan uw zijde. <strong>Eén team volgt uw hele verblijf.</strong>\n\nDe service is er voor zeer vermogende particulieren, directieleden, gezinnen en internationale bezoekers die Parijs en Europa aandoen. Discreet en persoonlijk past hij bij een zakelijke week, een vakantie met meerdere generaties of een lang verblijf. <strong>Uw aanvragen blijven vertrouwelijk.</strong>"
+      },
+      "Services": {
+        "title": "Onze conciërgediensten",
+        "paragraph": "Zeven soorten wensen, van reizen tot levenskunst, dekken de meeste verblijven, elk verzorgd <strong>door uw conciërge en uw chauffeur samen</strong>.",
+        "cards": {
+          "driver": {
+            "title": "Chauffeur en reislogistiek",
+            "paragraph": "Uw chauffeur ontvangt u op de luchthaven of het station en blijft per uur of per dag bij u, in Parijs of op lange ritten door Frankrijk en Europa. Een aankomst op Paris-Le Bourget, geregeld als <airportTransfer>luchthaventransfer</airportTransfer>, kan overgaan in <strong>een vaste chauffeur voor de hele week</strong>, met al uw logistiek op één plek."
+          },
+          "hotel": {
+            "title": "Luxe hotels en villa’s",
+            "paragraph": "Uw conciërge regelt verblijven in vijfsterrenhotels en palaces, suites, villa’s en chalets op uw data. Wensen voor de aankomst, zoals een upgrade, bloemen of een kamer die eerder klaar is, geven we door aan het hotel, <strong>afhankelijk van de beschikbaarheid</strong>. Tijdens de Fashion Week van Parijs wacht uw chauffeur voor de deur van uw hotel."
+          },
+          "jet": {
+            "title": "Privéjets en vluchten",
+            "paragraph": "Voor uw exclusieve reizen <strong>regelt uw conciërge privéjets, helikopters en vluchten in first of business class</strong>, met vip-assistentie op de luchthaven. Een weekend van Parijs naar Nice per privéjet, met uw chauffeur bij vertrek en aankomst, is een goed voorbeeld. Jetreserveringen volgen uw data en uw passagierslijst."
+          }
+        }
+      },
+      "Requests": {
+        "cards": {
+          "dining": {
+            "title": "Restaurantreserveringen en privédiners",
+            "paragraph": "Uw conciërge vraagt tafels aan bij restaurants met Michelinsterren en de meest gewilde adressen, altijd <strong>naargelang de beschikbaarheid</strong>. Ook privédiners en een chef-kok bij u thuis of in uw villa behoren tot de mogelijkheden. Bij een privédiner of een avond in een restaurant zet uw chauffeur u voor de deur af en haalt hij u weer op."
+          },
+          "ticket": {
+            "title": "Voorstellingen, concerten en sportevenementen",
+            "paragraph": "Concerten, opera, modeshows of wedstrijden, zoals die van PSG in het Parc des Princes: <strong>uw conciërge doet de aanvraag</strong>. Exclusieve toegang is een wens waar hij werk van maakt, nooit een belofte, en uitverkochte evenementen blijven afhankelijk van de beschikbaarheid.\n\nHij regelt ook uw privéfeesten, bedrijfsevenementen en vip-belevenissen. Tijdens het toernooi zet uw <rolandGarros>chauffeur voor Roland Garros</rolandGarros> u af bij het stadion en haalt u aan het eind van de dag weer op."
+          },
+          "bags": {
+            "title": "Privéshopping",
+            "paragraph": "Uw conciërge maakt privéafspraken aan de avenue Montaigne en de rue du Faubourg Saint-Honoré, waar u exclusieve stukken ontdekt, desgewenst met een personal shopper, en uw aankopen worden <strong>in uw hotel bezorgd</strong>. Uw chauffeur wacht en draagt de tassen, zoals een <shopping>chauffeur voor luxe shopping</shopping> dat tussen de boetieks doet."
+          },
+          "gift": {
+            "title": "Privébezoeken en bijzondere wensen",
+            "paragraph": "Privébezoeken aan Versailles, Normandië of de Champagne, cadeaus en bloemen: alles wordt een belevenis op maat. Culturele uitstapjes en persoonlijke routes bereiden we vooraf met u voor. Een huwelijksaanzoek, met diner en fotograaf, wordt <strong>door uw conciërge geregeld</strong>."
+          }
+        }
+      },
+      "How": {
+        "title": "Zo werkt onze conciërgeservice",
+        "paragraph": "U stuurt uw aanvraag via WhatsApp, e-mail of het formulier, op elk moment, en krijgt antwoord in het Engels of Frans. Eén contactpersoon controleert de beschikbaarheid en antwoordt snel met <strong>een duidelijk voorstel, inclusief prijs</strong>.\n\nIs het voorstel bevestigd en betaald, dan <strong>blijft uw conciërge tijdens uw hele verblijf bereikbaar via WhatsApp</strong>. Ter plaatse zet uw chauffeur u af, wacht en past zich aan, terwijl uw conciërge tot het vertrek alles opvangt wat onverwacht is. Zo blijven reserveringen en ritten perfect op elkaar afgestemd."
+      },
+      "NoMembership": {
+        "title": "Een conciërge zonder lidmaatschap",
+        "paragraph": "Conciërgeclubs vragen meestal een jaarabonnement en een inschrijving vóór uw eerste aanvraag. Hier geldt <strong>geen lidmaatschap en geen toegangsgeld</strong>: u betaalt alleen wat u vraagt, bij een kort of een lang verblijf.\n\nBedrijven die gasten ontvangen, werken op dezelfde manier met ons. Conciërges die een partner voor hun eigen klanten zoeken, kunnen rekenen op een <conciergeries>privéchauffeur voor conciërges</conciergeries>, die daar speciaal voor is."
+      },
+      "Europe": {
+        "title": "Een luxe conciërge in heel Europa",
+        "paragraph": "De service begint in Parijs en volgt u naar de Côte d’Azur, de Alpen, Italië, Spanje en Zwitserland, met <strong>dezelfde kwaliteit van stad tot stad</strong> en hetzelfde WhatsApp-contact tijdens de hele reis.\n\nOnze <paris>privéchauffeur in Parijs</paris> en onze <monaco>privéchauffeur in Monaco</monaco> begeleiden uw verblijf, aangevuld met een <milan>privéchauffeur in Milaan</milan> en een <geneva>privéchauffeur in Genève</geneva> dankzij ons netwerk van chauffeurs."
+      },
+      "Cost": {
+        "title": "Wat kost een luxe conciërge?",
+        "paragraph": "Elke aanvraag krijgt een eigen offerte: hotel, tafel, jet, chauffeursuren. Er is geen toegangsgeld, en het voorstel vermeldt <strong>de prijs voordat u bevestigt</strong>.\n\nDe tijd van de chauffeur wordt berekend zoals bij een <hourly>chauffeur per uur</hourly>. Elke offerte toont wat echt beschikbaar is, dankzij het vertrouwde netwerk van uw conciërge in Parijs en Europa."
+      },
+      "Includes": {
+        "title": "Wat uw conciërgeservice\nomvat",
+        "paragraph": "Eén contactpersoon ontvangt uw aanvraag, controleert de beschikbaarheid, reserveert en volgt u tot uw vertrek. <strong>Elke aanvraag loopt via dezelfde persoon</strong>: u hoeft nooit iets te herhalen.\n\nU bepaalt het programma: een aankomst in een palace, een pasbeurt aan de avenue Montaigne, een diner in een sterrenrestaurant of een dag in de Champagne. Uw conciërge past zich tijdens het verblijf aan, voor uw <strong>comfort en uw rust</strong>."
+      },
+      "Safety": {
+        "title": "Uw veiligheid en privacy, in alle discretie",
+        "paragraph": "Uw aanvragen worden strikt vertrouwelijk behandeld door een klein team, en u spreekt altijd dezelfde mensen. <strong>Persoonsbeveiligers</strong> zijn op aanvraag beschikbaar als uw verblijf daarom vraagt.\n\nOnze chauffeurs hebben ook een speciale opleiding in <strong>beveiligd rijden</strong> gevolgd, een van de onderdelen van een discreet verzorgd verblijf."
+      },
+      "Why": {
+        "title": "Waarom de conciërge van No Limit Chauffeur?",
+        "paragraph": "Achter elk verblijf met <home>No Limit Chauffeur</home> staat een team dat luistert, vooruitdenkt en zich aanpast. No Limit Chauffeur bedient al <strong>meer dan tien jaar</strong> een veeleisende internationale clientèle, met chauffeurservaring in Parijs sinds 2008.\n\nOnze chauffeurs staan voor <strong>hoffelijkheid, discretie en professionaliteit</strong>. Hetzelfde kleine team kent uw gewoonten: u geniet van uw verblijf met een service waarop u kunt rekenen."
+      },
+      "Book": {
+        "title": "Zo reserveert u uw conciërge",
+        "paragraph": "Elk verblijf begint met een gesprek. Geef ons via WhatsApp of het formulier uw data, uw hotel en uw wensen door. Ons team antwoordt snel met een <strong>persoonlijk voorstel</strong>, inclusief prijs.\n\nVoor een direct antwoord stuurt u ons een WhatsApp-bericht: duidelijke prijzen, één contactpersoon en een programma naar uw wens.",
+        "cta": "Vraag uw persoonlijke offerte aan"
+      }
+    },
+    "LuxuryShoppingChauffeur": {
+      "metadata": {
+        "title": "Chauffeur voor luxe shopping in Parijs, Londen en Milaan",
+        "description": "Uw shoppingchauffeur rijdt u van boetiek naar boetiek, wacht en draagt uw tassen: Parijs, Londen, Milaan, Genève, Monaco. Vraag een offerte aan.",
+        "breadcrumb": "Chauffeur voor luxe shopping"
+      },
+      "Hero": {
+        "title": "Chauffeur voor luxe shopping, van boetiek naar boetiek",
+        "paragraph": "De avenue Montaigne en de place Vendôme liggen ongeveer twee kilometer uit elkaar, een halfuur lopen, met tassen nog langer. Een chauffeur voor luxe shopping rijdt die afstand voor u en wacht terwijl u winkelt, <strong>zodat uw tijd naar de boetieks gaat</strong>.",
+        "before_cta": "Vertel ons over uw reisplannen, wij regelen",
+        "cta": "uw privéchauffeur"
+      },
+      "DoorToDoor": {
+        "title": "Van deur tot deur tussen de boetieks",
+        "paragraph": "Uw shoppingdag begint en eindigt bij uw hotel. Tussendoor zet uw chauffeur u af voor de luxe boetieks op uw lijst en <strong>houdt hij uw auto uit de topklasse in de buurt</strong>.\n\nHij helpt met het inladen van uw aankopen, die tussen twee stops in de auto kunnen blijven. U zoekt nooit een parkeerplaats en staat nooit met tassen in de rij voor een taxi."
+      },
+      "Stops": {
+        "title": "Meerdere stops, in de volgorde die u kiest",
+        "paragraph": "Uw chauffeur volgt uw persoonlijke shoppingroute, enkele adressen in dezelfde straat of meerdere wijken van de stad. Uw ritten <strong>volgen de wijzigingen van de dag</strong>, binnen de gereserveerde uren. Warenhuizen, winkelcentra of outletdorpen kunnen ook: stuur het adres, en het voorstel bevestigt wat we kunnen doen."
+      },
+      "Premium": {
+        "title": "Wat maakt een shoppingervaring uit de topklasse?",
+        "paragraph": "Tussen twee adressen biedt uw luxe auto u <strong>een privéruimte</strong> om te bellen of uit te rusten. Ook uw tassen reizen uit het zicht in plaats van over straat."
+      },
+      "Districts": {
+        "title": "De luxe wijken waar uw chauffeur u brengt",
+        "paragraph": "Verkeersregels verschillen per wijk: voetgangersstukken, zones met beperkt verkeer, stopverboden, levertijden. Uw chauffeur zet u af <strong>op het dichtstbijzijnde toegestane punt</strong>, en de laatste passen loopt u soms.",
+        "cards": {
+          "paris": {
+            "title": "Avenue Montaigne, Faubourg Saint-Honoré en place Vendôme in Parijs",
+            "paragraph": "Uw chauffeur zet u af aan de avenue Montaigne en de rue du Faubourg Saint-Honoré, waar het deel bij het Élysée om veiligheidsredenen afgesloten kan zijn; <strong>dan stapt u uit op het dichtstbijzijnde open punt</strong>.\n\nDe place Vendôme, het adres van de juweliers, ligt in de zone met beperkt verkeer in het centrum van Parijs, waar doorgaand verkeer verboden is maar een rit naar een winkel mag. Onze <paris>privéchauffeur in Parijs</paris> verbindt deze drie adressen vanaf uw hotel."
+          },
+          "london": {
+            "title": "Bond Street en Knightsbridge in Londen",
+            "paragraph": "In Londen levert <strong>een lokale partner</strong> de chauffeur en de auto, en wij coördineren uw reservering met onze <london>chauffeursdienst in Londen</london>.\n\nOld Bond Street en New Bond Street liggen in een zone met gereguleerd parkeren en vaste levertijden: u stapt uit waar de regels het toelaten. In Knightsbridge geeft u de adressen aan Brompton Road of Sloane Street door."
+          },
+          "milan": {
+            "title": "Het Quadrilatero in Milaan",
+            "paragraph": "Uw chauffeur <strong>rijdt alleen met een vergunning het Quadrilatero in</strong>. Deze zone met beperkt verkeer (ZTL), met de via Montenapoleone, de via Sant’Andrea en een deel van de via della Spiga, geldt dag en nacht en wordt met camera’s gecontroleerd.\n\nZonder vergunning zet uw chauffeur u af aan de rand van de zone en haalt hij u op een afgesproken punt weer op."
+          },
+          "geneva": {
+            "title": "Genève, Monaco en Cannes",
+            "paragraph": "In Genève zet uw chauffeur u af <strong>zo dicht bij de rue du Rhône als de toegang toelaat</strong>, tussen horlogemakers en juweliers. In Monaco stopt u in de Carré d’Or, aan de avenue des Beaux-Arts of de avenue de Monte-Carlo.\n\nIn Cannes kiest uw chauffeur het uitstappunt op de dag zelf, bij de Croisette of de rue d’Antibes, die niet volledig voetgangersgebied is."
+          }
+        }
+      },
+      "Appointments": {
+        "title": "Afspraken en taxfree",
+        "cards": {
+          "calendar": {
+            "paragraph": "Uw chauffeur rijdt en wacht. Privéafspraken, personal shoppers en vip-diensten reserveert u rechtstreeks bij de modehuizen, zelf of via de conciërge van uw hotel. Stuur ons uw tijden: <strong>uw chauffeur stemt elke aankomst erop af</strong>."
+          },
+          "quote": {
+            "paragraph": "De btw-teruggave is een zaak van de winkel en de douane, niet van uw chauffeur. In Frankrijk kunnen bezoekers die buiten de EU wonen haar aanvragen vanaf meer dan 100 euro aan aankopen in dezelfde winkel op dezelfde dag; Groot-Brittannië biedt haar bezoekers niet meer aan. Reken voor uw vertrek op tijd voor de bevestiging bij de douane."
+          }
+        }
+      },
+      "Cost": {
+        "title": "Wat kost een chauffeur voor luxe shopping?",
+        "paragraph": "Onze service per uur <strong>omvat de wachttijd</strong>, en extra uren komen op de eindfactuur als uw chauffeur beschikbaar blijft. Voor langere programma’s past een hele dag.\n\nWe maken per dag een offerte in plaats van vaste shoppingpakketten: auto, uren, stad en uw wensen bepalen de prijs. Verzorgen we al uw vakantieritten, dan komt de shoppingdag gewoon bij uw voorstel."
+      },
+      "Includes": {
+        "title": "Wat uw privéchauffeur\nomvat",
+        "paragraph": "Uw persoonlijke chauffeur haalt u op bij uw hotel of residentie en blijft de hele dag bij u. Tussen hotel, avenue Montaigne en lunch verloopt elke rit met <strong>comfort, discretie en precisie</strong>.\n\nU bepaalt de route: een ochtend in de rue du Rhône, een lunch in Knightsbridge of een middag in de Carré d’Or. Uw chauffeur past zich aan gewijzigde plannen aan en zorgt op elk moment voor uw <strong>comfort en uw rust</strong>."
+      },
+      "Travel": {
+        "title": "Reizen zonder grenzen\nmet No Limit Chauffeur",
+        "paragraph": "Bij No Limit Chauffeur <strong>volgt de dag van uw chauffeur uw ritme</strong>. Onze chauffeurs zijn meer dan bestuurders: het zijn <strong>professionals die streven naar excellentie</strong>, ze spreken vloeiend Engels en gaan in op al uw wensen.\n\nElke stop respecteert de regels van de wijk, met alle <strong>rust</strong> die deze dag verdient."
+      },
+      "Safety": {
+        "title": "Uw veiligheid in handen van\neen getrainde chauffeur",
+        "paragraph": "Onze chauffeurs hebben een speciale opleiding in <strong>beveiligd rijden</strong> gevolgd en beheersen defensieve en anticiperende rijtechnieken. Getraind in het omgaan met stress en onvoorziene situaties, combineren ze veiligheidsbewustzijn met de kalmte en precisie van een professionele chauffeur.\n\nDeze opleiding garandeert u een rustige, discrete en veilige rit door alle straten van uw shoppingdag."
+      },
+      "Why": {
+        "title": "Waarom No Limit Chauffeur voor uw shoppingdag?",
+        "paragraph": "Achter elke shoppingdag met <home>No Limit Chauffeur</home> staat een team dat luistert, vooruitdenkt en zich aanpast. We <strong>verzorgen elk detail</strong>, tot en met het tijdstip waarop u weer in het hotel wilt zijn.\n\nOnze chauffeurs staan voor <strong>hoffelijkheid, discretie en professionaliteit</strong>: u reist comfortabel terwijl zij zich om de weg bekommeren. Uw chauffeur houdt ook de tijd in de gaten: u denkt alleen aan uw aankopen."
+      },
+      "Book": {
+        "title": "Zo reserveert u uw chauffeur voor een shoppingdag",
+        "paragraph": "Elke reis begint met een gesprek. Geef ons uw datum, uw hotel en de adressen op uw lijst door. Ons team antwoordt snel met een <strong>persoonlijk voorstel</strong>, met auto, chauffeur en prijs op maat van uw dag.\n\nVoor een direct antwoord stuurt u ons een WhatsApp-bericht: duidelijke prijzen, keuze uit auto’s en een flexibel programma, helemaal naar uw wens.",
+        "cta": "Vraag uw persoonlijke offerte aan"
+      }
+    },
+    "CorporateTransportation": {
+      "metadata": {
+        "title": "Zakelijk vervoer met privéchauffeur in Parijs en Europa",
+        "description": "Zakelijk vervoer met privéchauffeur: directieleden, ontvangst op de luchthaven, delegaties en bedrijfsevenementen in Parijs en Europa.",
+        "breadcrumb": "Zakelijk vervoer"
+      },
+      "Hero": {
+        "title": "Zakelijk vervoer met privéchauffeur en luxe auto",
+        "paragraph": "U landt ’s ochtends op Charles de Gaulle en vertrekt ’s avonds met de trein naar Lyon, met afspraken door heel Parijs ertussen. Onze service verzorgt de ritten van uw directie, de ontvangst op luchthaven en station, vergaderingen, delegaties en bedrijfsevenementen in Frankrijk en Europa, met <strong>één contactpersoon voor al uw auto’s</strong>.",
+        "before_cta": "Vertel ons over uw reisplannen, wij regelen",
+        "cta": "uw privéchauffeur"
+      },
+      "Who": {
+        "title": "Wie reserveert een zakelijke chauffeur?",
+        "paragraph": "Directieassistenten, officemanagers, travelmanagers en eventteams reserveren onze service op basis van een vast programma. U stuurt de namen, tijden, vluchtnummers en adressen; <strong>uw contactpersoon wijst de auto’s en chauffeurs toe</strong>.\n\nAlle ritten gaan per auto met chauffeur, van één transfer tot een hele week vergaderingen."
+      },
+      "Pickups": {
+        "title": "Ontvangst van uw directie op luchthaven en station",
+        "paragraph": "De ontvangst begint in de aankomsthal van Charles de Gaulle, Orly of Nice, waar uw chauffeur met een naambord wacht. <strong>Vluchtopvolging is inbegrepen</strong>: de ophaaltijd past zich aan als de vlucht vroeger of later landt. Voor een aankomst met de trein geldt hetzelfde: uw chauffeur wacht op het station.\n\nOok bij privévluchten wacht de chauffeur bij de terminal die u opgeeft, terwijl uw operator de vlucht regelt."
+      },
+      "Meetings": {
+        "title": "Vergaderingen en dagen met meerdere stops",
+        "cards": {
+          "clock": {
+            "paragraph": "Voor uw zakelijke afspraken staat de chauffeur per uur, per halve dag of per dag klaar: een ochtend in La Défense en ’s middags een bezoek buiten Parijs. Loopt een vergadering uit, dan <strong>wacht de auto</strong>. Verandert een adres, dan is uw contactpersoon 7 dagen per week bereikbaar."
+          },
+          "driver": {
+            "paragraph": "Betrouwbaar vervoer is een chauffeur die <strong>vóór de afgesproken tijd aankomt</strong>, in pak en op de hoogte van het dagprogramma. Lopen uw investeerdersgesprekken volgens de agenda van uw bank of investor relations door meerdere steden, dan volgt een <roadshow>chauffeur voor financiële roadshows</roadshow> dat programma."
+          }
+        }
+      },
+      "Delegations": {
+        "title": "Uw gasten en delegaties ontvangen",
+        "paragraph": "Voor een delegatie of kleine groep biedt een zevenzitter plaats aan maximaal zes passagiers met bagage, met <strong>stoelen tegenover elkaar</strong> om tussen twee vergaderingen te overleggen.\n\nVoor een vip-gast of een bestuurder op bezoek zorgt <strong>een sedan uit de topklasse</strong> voor discretie: uw chauffeur rijdt uw gast van het hotel naar uw kantoor en daarna naar het diner, op de tijden die u bepaalt."
+      },
+      "Events": {
+        "title": "Groepsritten en bedrijfsevenementen, één contactpersoon",
+        "paragraph": "Voor een groep volgen meerdere auto’s <strong>hetzelfde schema</strong>, bijvoorbeeld een sedan voor uw voorzitter en een zevenzitter voor het team.\n\nVoor een bedrijfsevenement geeft u de tijden door en verdelen wij de auto’s, <strong>met één contactpersoon voor het hele evenement</strong>. Voor grotere groepen rijden meerdere auto’s volgens hetzelfde schema."
+      },
+      "Recurring": {
+        "title": "Vaste ritten en zakenreizen",
+        "paragraph": "Voor een wekelijkse rit naar de luchthaven of een jaarlijks evenement stuurt u één keer uw agenda en de autoklasse: <strong>uw voorstel dekt de hele reeks</strong>.\n\nUw travelmanager houdt de vluchten en hotels, <strong>wij nemen de weg voor onze rekening</strong>. Reisbureaus die voor u boeken, gebruiken onze <travelAgencies>privéchauffeur voor reisbureaus</travelAgencies>."
+      },
+      "Providers": {
+        "title": "Wat vraagt u aan een vervoersbedrijf?",
+        "paragraph": "Vraag bij het vergelijken welke opleiding de chauffeurs hebben gevolgd en welke documenten u voor uw leveranciersdossier krijgt.\n\nOnze chauffeurs hebben een <strong>opleiding in beveiligd rijden</strong> gevolgd. Hebt u documenten nodig, noem ze dan in uw aanvraag."
+      },
+      "Europe": {
+        "title": "Zakenreizen in Frankrijk en Europa",
+        "paragraph": "Uw chauffeur rijdt in Parijs en omgeving, in Bordeaux, aan de Côte d’Azur en in de Alpen. In Europa omvat de service ook Monaco, Genève, Zürich, Milaan, Rome, Barcelona en Madrid. In Londen verzorgt <strong>een lokale partner</strong> de ritten met eigen auto’s."
+      },
+      "Includes": {
+        "title": "Wat uw privéchauffeur\nomvat",
+        "paragraph": "Uw persoonlijke chauffeur haalt u op bij uw hotel, uw kantoor, de luchthaven of het station en blijft de hele dag bij u. Tussen kantoor, vergaderzaal en lunch verloopt elke rit met <strong>comfort, discretie en precisie</strong>.\n\nU bepaalt de route. Uw chauffeur past zich aan gewijzigde plannen aan en zorgt op elk moment voor uw <strong>comfort en uw rust</strong>."
+      },
+      "Travel": {
+        "title": "Reizen zonder grenzen\nmet No Limit Chauffeur",
+        "paragraph": "Bij No Limit Chauffeur <strong>volgt de dag van uw chauffeur uw agenda</strong>. Onze chauffeurs zijn meer dan bestuurders: het zijn <strong>professionals die streven naar excellentie</strong>, ze spreken vloeiend Engels en gaan in op al uw wensen."
+      },
+      "Safety": {
+        "title": "Uw veiligheid in handen van\neen getrainde chauffeur",
+        "paragraph": "Onze chauffeurs hebben een speciale opleiding in <strong>beveiligd rijden</strong> gevolgd en beheersen defensieve en anticiperende rijtechnieken. Getraind in het omgaan met stress en onvoorziene situaties, combineren ze veiligheidsbewustzijn met de kalmte en precisie van een professionele chauffeur.\n\nDeze opleiding garandeert u een rustige, discrete en veilige rit, van de luchthaven tot de bestuurskamer."
+      },
+      "Why": {
+        "title": "Waarom No Limit Chauffeur voor uw bedrijf?",
+        "paragraph": "Achter elke zakelijke dag met <home>No Limit Chauffeur</home> staat een team dat luistert, vooruitdenkt en zich aanpast. We <strong>verzorgen elk detail</strong>, tot en met de naam op het ontvangstbord.\n\nOnze chauffeurs staan voor <strong>hoffelijkheid, discretie en professionaliteit</strong>: u reist comfortabel terwijl zij zich om de weg bekommeren. Uw directie komt goed voorbereid aan bij de vergadering."
+      },
+      "Book": {
+        "title": "Zo reserveert u uw zakelijke chauffeur",
+        "paragraph": "Elke reis begint met een gesprek. Geef ons uw data, adressen, het aantal passagiers en vlucht- of treinnummers door. Ons team antwoordt snel met een <strong>persoonlijk voorstel</strong>, met auto, chauffeur en prijs op maat van uw werkdag.\n\nVoor een direct antwoord stuurt u ons een WhatsApp-bericht: duidelijke prijzen, keuze uit auto’s en een flexibel programma, helemaal naar uw wens.",
+        "cta": "Vraag uw persoonlijke offerte aan"
+      }
+    },
+    "FinancialRoadshow": {
+      "metadata": {
+        "title": "Chauffeur voor financiële roadshows: Parijs, Londen, Genève",
+        "description": "Chauffeur voor financiële roadshows in Parijs, Londen, Genève, Zürich en Milaan: één contactpersoon, luxe auto’s en directe programmawijzigingen.",
+        "breadcrumb": "Chauffeur voor financiële roadshows"
+      },
+      "Hero": {
+        "title": "Chauffeur voor financiële roadshows en investeerdersgesprekken",
+        "paragraph": "Op een roadshowdag ontmoeten uw CEO en CFO meerdere investeerders, elk op een ander adres, vaak met ’s avonds een vlucht of trein naar de volgende stad. Onze service zet voor elke afspraak in Parijs, Londen, Genève, Zürich en Milaan een chauffeur klaar, met <strong>één contactpersoon van stad tot stad</strong>.",
+        "before_cta": "Stuur ons uw roadshowprogramma, wij regelen",
+        "cta": "uw privéchauffeur"
+      },
+      "What": {
+        "title": "Wat is een chauffeur voor een financiële roadshow?",
+        "paragraph": "Dezelfde chauffeur blijft de hele roadshowdag bij u en volgt het afsprakenschema. Investor relations, corporate access, coördinatoren van zakenbanken en directieassistenten reserveren deze service, voor een beursgang net zo goed als voor een non-deal roadshow.\n\nDe bank of uw investor relations houdt de regie over de roadshowlogistiek, te beginnen met het programma. U stuurt het ons, en <strong>de chauffeur voert het uit</strong>."
+      },
+      "Itinerary": {
+        "cards": {
+          "clock": {
+            "title": "Op tijd van deur tot deur tussen twee afspraken",
+            "paragraph": "Uw chauffeur zet u af bij het adres van de investeerder en wacht voor de deur: <strong>de auto staat klaar als de afspraak eindigt</strong>. Hij komt vroeger, in pak, en kent elk adres voordat de dag begint.\n\nHoudt een investeerder u langer bezig, dan wacht uw chauffeur."
+          },
+          "phone": {
+            "title": "Als het programma in de loop van de dag verandert",
+            "paragraph": "Wijzigingen lopen direct via <strong>één contactpersoon, die al uw auto’s en steden volgt</strong>, zonder aparte roadshowcentrale. Wordt een afspraak verplaatst of afgezegd, dan volstaat <strong>één bericht aan uw contactpersoon</strong>: de chauffeur krijgt het nieuwe adres en tijdstip, zonder dat uw directie hoeft te bellen.\n\nGaan uw CEO en CFO elk hun weg, dan heeft ieder een eigen auto, volgens hetzelfde schema."
+          },
+          "lock": {
+            "title": "Vertrouwelijkheid voor telefoontjes en voorbereiding",
+            "paragraph": "Achterin een sedan uit de topklasse hebt u de ruimte om tussen twee afspraken te bellen en u voor te bereiden.\n\nUw aanvraag bevat alleen namen en adressen, <strong>nooit de naam van de transactie</strong>. Stelt uw bedrijf veiligheids- en vertrouwelijkheidsregels aan leveranciers, voeg ze dan toe: wij zeggen wat we kunnen bevestigen."
+          },
+          "plane": {
+            "title": "Luchthavens en stations, van stad tot stad",
+            "paragraph": "Na de laatste afspraak brengt uw chauffeur u naar de luchthaven of het station, en in de volgende stad wacht een chauffeur bij aankomst: Charles de Gaulle, Genève, Zürich, Linate of Heathrow. Vluchtopvolging <strong>verschuift de ophaaltijd</strong> als het vliegtuig vroeger of later landt. Voor de trein geldt hetzelfde, met de Eurostar tussen Parijs en Londen of de TGV Lyria van Parijs naar Genève en Zürich.\n\nUw reisafdeling of reisbureau boekt de vluchten en hotels, en uw chauffeur volgt het programma. De privéjet blijft een zaak van uw operator, en <strong>uw chauffeur wacht bij de terminal voor zakelijke luchtvaart</strong>."
+          }
+        }
+      },
+      "Cities": {
+        "title": "Roadshowsteden en financiële wijken",
+        "paragraph": "Uw roadshow kan langs <strong>deze vijf steden</strong> gaan. Voor een ander financieel centrum stelt u de vraag in uw aanvraag, en wij zeggen of we het kunnen verzorgen.",
+        "cards": {
+          "paris": {
+            "title": "Parijs en La Défense",
+            "paragraph": "La Défense, ten westen van Parijs, ligt op een voetgangersplein met wegen eronder en eromheen: uw chauffeur bereidt vooraf <strong>de toegang tot elke toren</strong> voor."
+          },
+          "london": {
+            "title": "Londen, de City en Canary Wharf",
+            "paragraph": "Onze <london>chauffeursdienst in Londen</london> werkt met een <strong>lokale partner</strong>, met eigen chauffeurs en auto’s, en uw reservering houdt één contactpersoon. Uw dag kan van de City naar Canary Wharf gaan, en uw chauffeur plant elke stop zo dicht mogelijk bij het gebouw."
+          },
+          "geneva": {
+            "title": "Genève en Zürich",
+            "paragraph": "In Genève brengt uw chauffeur u naar het Quartier des Banques of de nieuwere kantoren in Bellevue en Praille-Acacias. In Zürich ligt de Paradeplatz aan de Bahnhofstrasse, die bijna volledig is afgesloten voor privéauto’s: uw chauffeur <strong>stopt in een zijstraat</strong>, en de laatste passen loopt u."
+          },
+          "milan": {
+            "title": "Milaan",
+            "paragraph": "In Milaan kunnen uw adressen lopen van de Piazza Affari, zetel van de Borsa Italiana, tot de zakenwijk Porta Nuova. De Piazza Affari ligt in de Area C, en beperkte zones rijdt uw chauffeur <strong>alleen met een vergunning</strong> in: hij stopt op het dichtstbijzijnde toegestane punt."
+          }
+        }
+      },
+      "Includes": {
+        "title": "Wat uw privéchauffeur\nomvat",
+        "paragraph": "Uw persoonlijke chauffeur haalt u op bij uw hotel, uw kantoor, de luchthaven of het station en blijft de hele dag bij u. Tussen de afspraken en de lunch verloopt elke rit met <strong>comfort, discretie en precisie</strong>.\n\nU bepaalt de route. Uw chauffeur past zich aan gewijzigde plannen aan en zorgt op elk moment voor uw <strong>comfort en uw rust</strong>."
+      },
+      "Travel": {
+        "title": "Reizen zonder grenzen\nmet No Limit Chauffeur",
+        "paragraph": "Bij No Limit Chauffeur <strong>volgt de dag van uw chauffeur uw agenda</strong>. Onze chauffeurs zijn meer dan bestuurders: het zijn <strong>professionals die streven naar excellentie</strong>, ze spreken vloeiend Engels en gaan in op al uw wensen.\n\nProgramma’s die van uur tot uur veranderen, kennen we goed: we rijden al als privéchauffeur voor productiebedrijven."
+      },
+      "Safety": {
+        "title": "Uw veiligheid in handen van\neen getrainde chauffeur",
+        "paragraph": "Onze chauffeurs hebben een speciale opleiding in <strong>beveiligd rijden</strong> gevolgd en beheersen defensieve en anticiperende rijtechnieken. Getraind in het omgaan met stress en onvoorziene situaties, combineren ze veiligheidsbewustzijn met de kalmte en precisie van een professionele chauffeur.\n\nDeze opleiding garandeert u een rustige, discrete en veilige rit tussen uw hotel en elk investeerdersgesprek."
+      },
+      "Why": {
+        "title": "Waarom No Limit Chauffeur voor uw roadshow?",
+        "paragraph": "Achter elke roadshowdag met <home>No Limit Chauffeur</home> staat een team dat luistert, vooruitdenkt en zich aanpast. We <strong>verzorgen elk detail</strong>, tot en met de stop voor het gebouw van elke investeerder.\n\nOnze chauffeurs staan voor <strong>hoffelijkheid, discretie en professionaliteit</strong>: u reist comfortabel terwijl zij zich om de weg bekommeren. Uw coördinator hoeft niet meer achter auto’s aan te bellen, en uw directie richt zich op de investeerders."
+      },
+      "Book": {
+        "title": "Zo reserveert u uw chauffeur voor een roadshow",
+        "paragraph": "Elke reis begint met een gesprek. Geef ons uw steden, data, de adressen die al bekend zijn en het aantal passagiers door. Ons team antwoordt snel met een <strong>persoonlijk voorstel</strong>, met auto’s, chauffeurs en prijs op maat van uw roadshow.\n\nVoor een direct antwoord stuurt u ons een WhatsApp-bericht: duidelijke prijzen, keuze uit auto’s en een flexibel programma, helemaal naar uw wens.",
+        "cta": "Vraag uw persoonlijke offerte aan"
+      }
+    },
+    "ParisAirShow": {
+      "metadata": {
+        "title": "Chauffeur voor de Paris Air Show: transfers naar Le Bourget",
+        "description": "Chauffeur voor de Paris Air Show in Le Bourget: exposanten, delegaties en bezoekers, transfers vanaf hotel en luchthaven, één contactpersoon.",
+        "breadcrumb": "Chauffeur voor de Paris Air Show"
+      },
+      "Hero": {
+        "title": "Privéchauffeur en luxe auto voor de Paris Air Show",
+        "paragraph": "Een recente editie van de beurs trok 305.000 bezoekers, zo’n 15 km ten noordoosten van het centrum van Parijs, en de organisator waarschuwt dat de toegang met eigen auto beperkt kan zijn. Onze service rijdt exposanten, delegaties, directieleden en bezoekers tussen hotel en beurs, met <strong>een route en ontmoetingsplek die vóór vertrek vaststaan</strong>.",
+        "before_cta": "Vertel ons over uw reisplannen, wij regelen",
+        "cta": "uw privéchauffeur"
+      },
+      "Days": {
+        "title": "Uw chauffeur op vakdagen en publieksdagen",
+        "paragraph": "Alles begint met de kalender: de beurs vindt om de twee jaar plaats, in juni van oneven jaren, van maandag tot en met zondag. Eerst komen de vakdagen, in het weekend volgt het grote publiek, volgens een indeling die de organisator per editie bepaalt.\n\nVoor exposanten draait het om de vakdagen: transfers vanaf het hotel vóór de opening ’s ochtends en na sluitingstijd aan het eind van de dag. Een persoonlijke chauffeur <strong>blijft daartussen tot uw beschikking</strong>."
+      },
+      "Gate": {
+        "title": "Privétransfers naar Le Bourget en de uitstappoort",
+        "cards": {
+          "gate": {
+            "paragraph": "Volgens het gepubliceerde toegangsplan stoppen privétransfers bij <strong>de poort die is voorbehouden aan auto’s met chauffeur</strong>. Ter plaatse volgen die auto’s het plan van elke editie."
+          },
+          "badge": {
+            "paragraph": "Wij hebben geen officiële rol op de beurs en verstrekken geen badges: de chalets en hallen liggen achter de poort, en <strong>de toegang hangt af van uw badge</strong>. Uw chauffeur wacht in de buurt, waar het verkeer het toelaat, en komt terug naar de afgesproken plek."
+          }
+        }
+      },
+      "Traffic": {
+        "title": "Bereikbaarheid en verkeer tijdens de beurs",
+        "paragraph": "Elk vertrek bereiden we voor met de laatst gepubliceerde routes: afrit 4bis van de A1 vanuit Parijs; vanaf Charles de Gaulle afrit 5 tot 15.00 uur, daarna de RN17, RN2 en RD50, of de aanwijzingen van de politie.\n\nGidsen voor zakelijke luchtvaart rekenen 20 minuten tot anderhalf uur naar het centrum van Parijs en verwachten lange files tijdens de beurs: <strong>daarom vertrekken we met een marge</strong> en volgen we het verkeer in realtime. De toegang tot de luchthaven Le Bourget is krapper: volgens het toeristenbureau van Seine-Saint-Denis is de avenue de l’Europe dan afgesloten."
+      },
+      "Delegation": {
+        "title": "Eén programma voor uw delegatie en uw teams",
+        "paragraph": "Voor een delegatie <strong>volgen meerdere auto’s één gezamenlijk programma</strong>, met één contactpersoon: een sedan uit de topklasse voor het hoofd van de delegatie en een zevenzitter voor de collega’s. Splitst de groep zich, dan vertrekt elke auto op zijn eigen tijd. Voor uw vip-gasten kiest u de auto, en de chauffeur blijft discreet.\n\nDe ritten van uw teams volgen de tijden van uw stand en de uren die u ons stuurt. De logistiek van het evenement blijft in uw handen."
+      },
+      "Meetings": {
+        "title": "Afspraken in Parijs en recepties ’s avonds",
+        "paragraph": "Na een ochtend op de stand rijdt uw chauffeur u naar afspraken in Parijs, bijvoorbeeld in La Défense, en <strong>de auto blijft per uur bij u</strong>. Loopt een afspraak uit, dan berekenen we de volgende rit opnieuw, wat helpt om een strak programma te halen.\n\n’s Avonds volgen de recepties: uw chauffeur brengt u erheen en rijdt u terug naar het hotel. Voor het hele evenement beschrijft één voorstel elke dag."
+      },
+      "Jets": {
+        "title": "Aankomst per privéjet en terminals voor zakelijke luchtvaart",
+        "paragraph": "Komt u per privéjet, dan <strong>ontvangt uw chauffeur u bij de terminal</strong> die uw afhandelingsagent opgeeft. Signature, Universal Aviation, Jetex en Dassault Falcon Service horen bij de zakelijke terminals van Le Bourget. De vlucht en de badges van de bemanning zijn een zaak van uw operator. Volgens de gids van Universal Aviation voor een recente editie hebben auto’s die geen taxi zijn een toegangssticker nodig: geef uw terminal vroeg door, uw agent bevestigt de regel.\n\nTijdens de vliegdemonstraties liggen starts en landingen stil, en de plaatsen voor vliegtuigen zijn tijdens de beurs beperkt: uw transfer kan dus ook vanaf een andere luchthaven vertrekken, zoals Pontoise."
+      },
+      "Airports": {
+        "title": "Luchthaventransfer voor beursbezoekers",
+        "paragraph": "Vanaf Charles de Gaulle rijdt u rechtstreeks naar de beurs of uw hotel, en dankzij vluchtopvolging <strong>past uw transfer zich aan als het vliegtuig vroeger of later landt</strong>. Charles de Gaulle ligt op zo’n 15 km van de beurs, Orly op 30 tot 40 km. Een persoonlijke ontvangst op de luchthaven is op aanvraag mogelijk."
+      },
+      "Cost": {
+        "title": "Wat kost een chauffeur voor de Paris Air Show?",
+        "paragraph": "Een chauffeur is ideaal voor <strong>een dag met meerdere stops</strong> of om gasten te ontvangen. We publiceren geen vaste prijs voor de beurs: uw offerte hangt af van afstand, uren, model en uw wensen.\n\nDe beursweek is zeer gevraagd en de hotels raken vol: we raden aan <strong>enkele maanden vooraf te reserveren</strong>."
+      },
+      "Includes": {
+        "title": "Wat uw privéchauffeur\nomvat",
+        "paragraph": "Uw persoonlijke chauffeur haalt u op bij uw hotel, de luchthaven of de terminal voor zakelijke luchtvaart en blijft de hele dag bij u. Tussen de uitstappoort en de receptie ’s avonds verloopt elke rit met <strong>comfort, discretie en precisie</strong>.\n\nU bepaalt de route: een afspraak met een leverancier in La Défense, een lunch op de Champs-Élysées of een vertrek op donderdag vanaf Charles de Gaulle. Uw chauffeur past zich aan gewijzigde plannen aan en zorgt op elk moment voor uw <strong>comfort en uw rust</strong>."
+      },
+      "Travel": {
+        "title": "Reizen zonder grenzen\nmet No Limit Chauffeur",
+        "paragraph": "Bij No Limit Chauffeur <strong>volgt de dag van uw chauffeur de tijden van uw stand</strong>. Onze chauffeurs zijn meer dan bestuurders: het zijn <strong>professionals die streven naar excellentie</strong>, ze spreken vloeiend Engels en gaan in op al uw wensen.\n\nBedrijven met meerdere evenementen per jaar gebruiken onze <eventOrganizers>privéchauffeur voor eventbureaus</eventOrganizers> of reserveren een chauffeur voor de 24 uur van Le Mans en de Monaco Yacht Show, met alle <strong>rust</strong> die de gelegenheid verdient."
+      },
+      "Safety": {
+        "title": "Uw veiligheid in handen van\neen getrainde chauffeur",
+        "paragraph": "Onze chauffeurs hebben een speciale opleiding in <strong>beveiligd rijden</strong> gevolgd en beheersen defensieve en anticiperende rijtechnieken. Getraind in het omgaan met stress en onvoorziene situaties, combineren ze veiligheidsbewustzijn met de kalmte en precisie van een professionele chauffeur.\n\nDeze opleiding garandeert u een rustige, discrete en veilige rit op elke weg tussen Parijs en Le Bourget."
+      },
+      "Why": {
+        "title": "Waarom No Limit Chauffeur voor de Paris Air Show?",
+        "paragraph": "Achter elke beursdag met <home>No Limit Chauffeur</home> staat een team dat luistert, vooruitdenkt en zich aanpast. We <strong>verzorgen elk detail</strong>, tot en met de vertrekvolgorde van uw delegatie.\n\nOnze chauffeurs staan voor <strong>hoffelijkheid, discretie en professionaliteit</strong>: u reist comfortabel terwijl zij zich om de weg bekommeren. De beursweek laat weinig tijd tussen twee afspraken: zo houdt u het hoofd vrij voor de volgende."
+      },
+      "Book": {
+        "title": "Zo reserveert u uw chauffeur voor de Paris Air Show",
+        "paragraph": "Elke reis begint met een gesprek. Geef ons uw beursdagen, uw hotel, het aantal passagiers en uw vluchten door. Ons team antwoordt snel met een <strong>persoonlijk voorstel</strong>, met auto, chauffeur en prijs op maat van uw week.\n\nVoor een direct antwoord stuurt u ons een WhatsApp-bericht: duidelijke prijzen, keuze uit auto’s en een flexibel programma, helemaal naar uw wens.",
+        "cta": "Vraag uw persoonlijke offerte aan"
+      }
+    },
+    "RolandGarros": {
+      "metadata": {
+        "title": "Chauffeur voor Roland Garros: privétransfers in Parijs",
+        "description": "Privéchauffeur voor Roland Garros: transfers van hotel en luchthaven naar Porte d’Auteuil, afgesproken ontmoetingsplek en luxe auto.",
+        "breadcrumb": "Chauffeur voor Roland Garros"
+      },
+      "Hero": {
+        "title": "Chauffeur en luxe auto voor uw dagen op Roland Garros",
+        "paragraph": "Geen enkele auto komt bij de ingangen van Roland Garros: alle bezoekers gaan te voet door een van de drie verplichte controleposten. Uw chauffeur brengt u naar het dichtstbijzijnde toegestane uitstappunt en <strong>haalt u daarna op een vooraf afgesproken plek op</strong>.",
+        "before_cta": "Vertel ons over uw reisplannen, wij regelen",
+        "cta": "uw privéchauffeur"
+      },
+      "Sessions": {
+        "title": "Uw chauffeur voor dag- en avondsessies",
+        "paragraph": "Het vertrek bij het hotel stemmen we af op uw sessie, en uw privéchauffeur vertrekt met <strong>ruime marge vóór uw eerste wedstrijd</strong>.\n\nUw chauffeur volgt het dagprogramma: de poorten gaan ’s ochtends open, op de grote banen begint het spel laat in de ochtend, en bij de controles kan het even duren. Het speelschema verschijnt meestal de avond ervoor, en uw ritten passen zich aan. De avondsessie is één wedstrijd op court Philippe-Chatrier: <strong>we kunnen u na een vroeg diner ophalen</strong>."
+      },
+      "Checkpoints": {
+        "title": "Uitstappen bij Porte d’Auteuil en de andere controleposten",
+        "cards": {
+          "gate": {
+            "paragraph": "De rit eindigt bij de fontein van de Place de la Porte d’Auteuil, de uitstapzone die het toernooi voor PPO Auteuil aangeeft. PPO Molitor en PPO Boulogne hebben hun eigen zones. In de straten eromheen mag u niet stoppen, dus de service van deur tot deur eindigt <strong>bij de controlepost</strong>, en u loopt verder naar uw poort."
+          },
+          "ticket": {
+            "paragraph": "Wij zorgen voor de weg, terwijl <strong>de toegang afhangt van uw ticket of hospitalitypas</strong>: we zijn een onafhankelijke dienst zonder band met het toernooi en verstrekken geen toegang tot het terrein."
+          }
+        }
+      },
+      "Return": {
+        "title": "Uw terugrit na een avondsessie",
+        "paragraph": "Vóór de wedstrijd spreekt u met uw chauffeur een ontmoetingsplek bij een controlepost af, en <strong>de terugrit volgt de duur van de wedstrijd</strong>.\n\nTijdens de wedstrijden staat er per uur een auto voor u gereserveerd, u hoeft geen rit te bestellen. Parkeren bij het stadion mag alleen voor bewoners: uw chauffeur wacht elders en komt naar de controlepost als u belt, ook als de laatste wedstrijd na middernacht eindigt."
+      },
+      "MatchDays": {
+        "title": "Naar Roland Garros op wedstrijddagen",
+        "paragraph": "Met uw chauffeur <strong>niet overstappen, geen rij voor de kaartautomaat, niet wachten op de shuttle</strong>: hij brengt u rechtstreeks naar de controlepost van uw poort en staat daar ook weer klaar.\n\nOp grote dagen ontstaan files rond Porte d’Auteuil. De oplossingen zijn eenvoudig: <strong>eerder vertrekken</strong>, het verkeer in realtime volgen en afgesloten straten vermijden."
+      },
+      "Airports": {
+        "title": "Aankomst op de luchthavens van Parijs",
+        "paragraph": "Uw chauffeur wacht bij de aankomst op Charles de Gaulle (zo’n 35 km van het stadion), op Orly (zo’n 20 km) of op Le Bourget voor zakelijke vluchten. Op aanvraag bieden we een persoonlijke ontvangst op de luchthaven.\n\nOp een wedstrijddag kunt u <strong>rechtstreeks naar de controlepost</strong> rijden. In het stadion mogen alleen tassen tot 15 liter: bij een reservering voor een hele dag kan uw bagage in de auto blijven. Onze chauffeurs spreken vloeiend Engels."
+      },
+      "Hospitality": {
+        "title": "Uw gasten en klanten ontvangen",
+        "cards": {
+          "convoy": {
+            "paragraph": "Voor uw zakelijke gasten rijden meerdere auto’s met <strong>één contactpersoon en één programma</strong>. Een zevenzitter biedt plaats aan maximaal zeven passagiers, en grotere groepen verdelen zich over meerdere auto’s. Tickets en hospitalitypakketten blijven een zaak van uw bedrijf of leverancier."
+          },
+          "car": {
+            "paragraph": "Een vip-dag begint met de keuze van de auto: een stil interieur en een aankomst zonder haast. Hebt u discreet vervoer voor een bekend persoon nodig, zeg het ons bij de reservering."
+          }
+        }
+      },
+      "Cost": {
+        "title": "Wat kost een chauffeur voor Roland Garros?",
+        "paragraph": "We publiceren geen pakketten of vaste prijzen voor het toernooi: uw offerte, voor één avondtransfer of meerdere dagen, hangt af van <strong>de afstand tot uw hotel in Parijs</strong>, de uren, het model en uw wensen.\n\nOnze auto’s lopen van de zakelijke sedan tot ons meest exclusieve model."
+      },
+      "Dates": {
+        "title": "Toernooidata en wanneer u reserveert",
+        "paragraph": "Het toernooi duurt ongeveer drie weken: de kwalificaties beginnen half mei, het hoofdtoernooi start op een zondag eind mei en duurt 15 dagen, en de finales volgen begin juni.\n\nBij de halve finales en finales stijgt de vraag: <strong>stuur uw data zodra u de tickets hebt</strong>."
+      },
+      "Includes": {
+        "title": "Wat uw privéchauffeur\nomvat",
+        "paragraph": "Uw persoonlijke chauffeur haalt u op bij uw hotel, uw residentie, de luchthaven of het station en blijft de hele dag bij u. Tussen hotel, controlepost en diner verloopt elke rit met <strong>comfort, discretie en precisie</strong>.\n\nU bepaalt de route: uitstappen bij PPO Molitor, een afspraak in La Défense of een diner in Saint-Germain-des-Prés. Uw chauffeur past zich aan gewijzigde plannen aan en zorgt op elk moment voor uw <strong>comfort en uw rust</strong>."
+      },
+      "Travel": {
+        "title": "Reizen zonder grenzen\nmet No Limit Chauffeur",
+        "paragraph": "Bij No Limit Chauffeur <strong>volgt de dag van uw chauffeur uw speelschema</strong>. Onze chauffeurs zijn meer dan bestuurders: het zijn <strong>professionals die streven naar excellentie</strong>, ze spreken vloeiend Engels en gaan in op al uw wensen.\n\nBedrijven die meerdere gasten ontvangen, kunnen rekenen op onze <eventOrganizers>privéchauffeur voor eventbureaus</eventOrganizers>, en we rijden ook naar uw andere Parijse afspraken: met een <airShow>chauffeur voor de Paris Air Show</airShow> en een <arc>chauffeur voor de Prix de l’Arc de Triomphe</arc> in ParisLongchamp in oktober, met alle <strong>rust</strong> die de gelegenheid verdient."
+      },
+      "Safety": {
+        "title": "Uw veiligheid in handen van\neen getrainde chauffeur",
+        "paragraph": "Onze chauffeurs hebben een speciale opleiding in <strong>beveiligd rijden</strong> gevolgd en beheersen defensieve en anticiperende rijtechnieken. Getraind in het omgaan met stress en onvoorziene situaties, combineren ze veiligheidsbewustzijn met de kalmte en precisie van een professionele chauffeur.\n\nDeze opleiding garandeert u een rustige, discrete en veilige rit: u reist met een gerust hart door heel Parijs."
+      },
+      "Why": {
+        "title": "Waarom No Limit Chauffeur voor Roland Garros?",
+        "paragraph": "Achter elke wedstrijddag met <home>No Limit Chauffeur</home> staat een team dat luistert, vooruitdenkt en zich aanpast. We <strong>verzorgen elk detail</strong>, tot en met de controlepost die u gebruikt.\n\nOnze chauffeurs staan voor <strong>hoffelijkheid, discretie en professionaliteit</strong>: u reist comfortabel terwijl zij zich om de weg bekommeren. Van het hotel naar de controlepost verloopt de rit ontspannen, en duurt een wedstrijd langer, dan blijft de ontmoetingsplek dezelfde. U mist geen punt."
+      },
+      "Book": {
+        "title": "Zo reserveert u uw chauffeur voor Roland Garros",
+        "paragraph": "Elke reis begint met een gesprek. Geef ons uw data, uw hotel en de tijden van uw sessies door. Ons team antwoordt snel met een <strong>persoonlijk voorstel</strong>, met auto, chauffeur en prijs op maat van uw dag.\n\nVoor een direct antwoord stuurt u ons een WhatsApp-bericht: duidelijke prijzen, keuze uit auto’s en een flexibel programma, helemaal naar uw wens.",
+        "cta": "Vraag uw persoonlijke offerte aan"
+      }
+    },
+    "ArcDeTriomphe": {
+      "metadata": {
+        "title": "Chauffeur voor de Prix de l’Arc de Triomphe in Parijs",
+        "description": "Privéchauffeur voor de Prix de l’Arc de Triomphe in ParisLongchamp: transfers vanaf hotel en luchthaven, terugrit gepland na de laatste race.",
+        "breadcrumb": "Chauffeur voor de Prix de l’Arc de Triomphe"
+      },
+      "Hero": {
+        "title": "Privéchauffeur voor de Prix de l’Arc de Triomphe in ParisLongchamp",
+        "paragraph": "Zo’n 35.000 toeschouwers uit een vijftigtal landen komen voor het Arc-weekend naar het Bois de Boulogne, voor de grote galoprace van renbaan ParisLongchamp. Uw chauffeur rijdt u van uw Parijse hotel naar de renbaan en terug, met <strong>een ontspannen aankomst en een geregelde terugrit</strong>.",
+        "before_cta": "Vertel ons over uw reisplannen, wij regelen",
+        "cta": "uw privéchauffeur"
+      },
+      "RaceDays": {
+        "title": "Uw chauffeur in ParisLongchamp op beide racedagen",
+        "paragraph": "De rit van het hotel naar de renbaan stemmen we af op elke dag, en France Galop raadt aan <strong>al bij de opening van de renbaan aan te komen</strong>. De controles kunnen strenger zijn: uw chauffeur houdt rekening met die marge.\n\nUw ritten volgen het programma dat u kiest. De race vindt meestal plaats op de eerste zondag van oktober, met races vanaf zaterdag. Het weekend telt meerdere Groep 1-races, <strong>de poorten gaan laat in de ochtend open</strong>, en de Arc wordt ’s middags gelopen. France Galop publiceert de tijden elk jaar: uw vertrektijd staat vast zodra het programma verschijnt."
+      },
+      "DropOff": {
+        "title": "Uitstappen in het Bois de Boulogne en verkeer op racedagen",
+        "cards": {
+          "gate": {
+            "paragraph": "Uw chauffeur stopt bij het dichtstbijzijnde toegestane uitstappunt. De afgelopen jaren publiceerde de Parijse politieprefectuur de verkeersregels voor de wegen van het Bois ongeveer een week vóór de races, en <strong>de route wordt daarop voorbereid</strong>. France Galop noemt Porte Maillot en de allée de Longchamp, of Porte d’Auteuil en de boulevard Anatole-France. Die toegangswegen zijn druk: vertrek liever wat eerder."
+          },
+          "ticket": {
+            "paragraph": "<strong>De toegang hangt af van uw ticket of badge</strong>, want wij staan los van France Galop en de renbaan. Parkeren ter plaatse hangt af van de beschikbaarheid: uw auto wacht waar dat kan. France Galop wijst op een zeer druk fietspad bij de toegang, en uw chauffeur kiest een veilige plek om uit te stappen."
+          }
+        }
+      },
+      "DressCode": {
+        "title": "Dresscode op racedagen en aankomst",
+        "paragraph": "Aankomen in uw eigen auto spaart uw outfit, en dat telt met een hoed en hakken. Op Grand Prix-dagen vraagt France Galop om elegante kleding; voor de Arc raadt het <strong>een mooi pak met stropdas</strong> aan, of zelfs een vlinderdas, met een hoed als accessoire. Brasserie ParisLongchamp, bij de paradering, en het Panorama hebben een eigen dresscode.\n\nU vermijdt ook het openbaar vervoer en <strong>het wachten op een shuttle in feestkleding</strong>. Volgens de Racing Post is het ongeveer 30 minuten lopen van Porte d’Auteuil naar de renbaan, met weinig trottoirs."
+      },
+      "LastRace": {
+        "title": "Uw chauffeur na de laatste race",
+        "paragraph": "Voordat u naar binnen gaat, spreekt u met uw chauffeur <strong>een ontmoetingsplek</strong> af. Ook de Racing Post waarschuwt dat het na de laatste race lang kan duren om een taxi of besteld vervoer te vinden.\n\nOp zondag eindigt de laatste race vroeg in de avond, en de poorten blijven nog lang daarna open: u kiest het tijdstip van de terugrit. Daarna rijdt uw chauffeur u naar een diner in Parijs. Reserveer vroeg, want sommige restaurants sluiten op zondagavond. Vertrekt u per vliegtuig, dan kunnen het diner en de rit naar de luchthaven <strong>in dezelfde reservering</strong>, met ruime marge voor een vlucht of trein op zondagavond."
+      },
+      "Airports": {
+        "title": "Van Charles de Gaulle, Orly of Le Bourget naar de renbaan",
+        "paragraph": "Uw chauffeur ontvangt uw gasten op de luchthaven, <strong>op aanvraag met een gastheer of gastvrouw</strong>. Over de weg ligt Charles de Gaulle op zo’n 36 km van de renbaan en Orly op zo’n 22 km; privévluchten landen op Le Bourget.\n\nGrote tassen kunt u afgeven bij de bagagebewaring aan de ingang: vertel ons over uw koffers als u op zondag vertrekt."
+      },
+      "Hospitality": {
+        "title": "Eigenaren en zakelijke gasten",
+        "cards": {
+          "convoy": {
+            "paragraph": "Een zevenzitter vervoert uw groep, en eigenaren of bedrijven die met meer mensen komen, verdelen zich over meerdere auto’s, met gespreide terugritten als sommigen eerder gaan. U hebt <strong>één contactpersoon en een gezamenlijk programma</strong>."
+          },
+          "badge": {
+            "paragraph": "De luxe sedan past bij een stel, de luxe SUV bij een kleine groep; wil een vip-gast meer discretie, zeg het ons bij de reservering. Niet No Limit Chauffeur maar France Galop verkoopt de tribunes, zoals de Winning Post Gold Stand, en pakketten zoals het Panorama bij recente edities: <strong>badges krijgt u van uw gastheer of via uw eigen reservering</strong>."
+          }
+        }
+      },
+      "Includes": {
+        "title": "Wat uw privéchauffeur\nomvat",
+        "paragraph": "Uw persoonlijke chauffeur haalt u op bij uw hotel, uw residentie, de luchthaven of het station en blijft de hele dag bij u. Van het hotel naar de renbaan en daarna naar het diner verloopt elke rit met <strong>comfort, discretie en precisie</strong>.\n\nU bepaalt de route: een zaterdag bij de races, een lunch op de renbaan op zondag, een diner bij de avenue Montaigne of op maandag vroeg een vertrek vanaf Orly. Uw chauffeur past zich aan gewijzigde plannen aan en zorgt op elk moment voor uw <strong>comfort en uw rust</strong>."
+      },
+      "Travel": {
+        "title": "Reizen zonder grenzen\nmet No Limit Chauffeur",
+        "paragraph": "Bij No Limit Chauffeur <strong>volgt de dag van uw chauffeur uw programma</strong>. Onze chauffeurs zijn meer dan bestuurders: het zijn <strong>professionals die streven naar excellentie</strong>, ze spreken vloeiend Engels en gaan in op al uw wensen.\n\nOrganiseert uw bedrijf meerdere evenementen per jaar, dan begeleidt onze <eventOrganizers>privéchauffeur voor eventbureaus</eventOrganizers> u ook met een <airShow>chauffeur voor de Paris Air Show</airShow> of een chauffeur voor de 24 uur van Le Mans op het Circuit de la Sarthe, met alle <strong>rust</strong> die de gelegenheid verdient."
+      },
+      "Safety": {
+        "title": "Uw veiligheid in handen van\neen getrainde chauffeur",
+        "paragraph": "Onze chauffeurs hebben een speciale opleiding in <strong>beveiligd rijden</strong> gevolgd en beheersen defensieve en anticiperende rijtechnieken. Getraind in het omgaan met stress en onvoorziene situaties, combineren ze veiligheidsbewustzijn met de kalmte en precisie van een professionele chauffeur.\n\nDeze opleiding garandeert u een rustige, discrete en veilige rit door de lanen van het Bois de Boulogne."
+      },
+      "Why": {
+        "title": "Waarom No Limit Chauffeur voor het Arc-weekend?",
+        "paragraph": "Achter elke racedag met <home>No Limit Chauffeur</home> staat een team dat luistert, vooruitdenkt en zich aanpast. We <strong>verzorgen elk detail</strong>, tot en met de ontmoetingsplek na de races.\n\nOnze chauffeurs staan voor <strong>hoffelijkheid, discretie en professionaliteit</strong>: u reist comfortabel terwijl zij zich om de weg bekommeren. Uw vervoer volgt uw schema: u kijkt naar de races en zorgt voor uw gasten."
+      },
+      "Book": {
+        "title": "Zo reserveert u uw chauffeur voor de Prix de l’Arc de Triomphe",
+        "paragraph": "Elke reis begint met een gesprek. Geef ons uw data, uw hotel, het aantal gasten en uw tribunes door. Ons team antwoordt snel met een <strong>persoonlijk voorstel</strong>, met auto, chauffeur en prijs op maat van uw weekend.\n\nVoor een direct antwoord stuurt u ons een WhatsApp-bericht: duidelijke prijzen, keuze uit auto’s en een flexibel programma, helemaal naar uw wens.",
+        "cta": "Vraag uw persoonlijke offerte aan"
+      }
+    }
   }
 }
