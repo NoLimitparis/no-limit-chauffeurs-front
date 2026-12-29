@@ -35,6 +35,7 @@ const LINKS = {
   rolandGarros: "/events/roland-garros-chauffeur",
   airShow: "/events/paris-air-show-chauffeur",
   arc: "/events/prix-de-l-arc-de-triomphe-chauffeur",
+  artBasel: "/events/art-basel-paris-chauffeur",
 };
 export { LINKS as LANDING_LINKS };
 
@@ -178,6 +179,25 @@ export const LANDING_PAGES = {
       { type: "band", key: "Airports", icon: "plane", titleWidth: 531, layers: [diagonalE("#2e3a40")] },
       { type: "cards", key: "Hospitality", cards: ["convoy", "badge"], gap: 30, titleWidth: 642, layers: [diagonalB("#2e3a40")] },
       ...ending("saf-day"),
+    ],
+  },
+  // Not in Gavin's file: built with Yann on the same model (29/12/2026).
+  ArtBasel: {
+    path: "/events/art-basel-paris-chauffeur",
+    color: "#1c1a1f",
+    hero: { photo: "art-hero", titleWidth: 985, shift: 26, mobile: { height: 448, sx: 0.42, tx: 0.36, sy: 0.84, ty: 0.12, fade: 0.6 } },
+    sections: [
+      { type: "split", key: "Days", photo: "art-fair", titleWidth: 480, layers: [glowLeft("#9a8f86"), fadeTop("#1c1a1f")] },
+      { type: "cards", key: "DropOff", cards: ["gate", "ticket"], gap: 30, titleWidth: 684, layers: [diagonalA("#4a4658")] },
+      { type: "glass", key: "City", photo: "con-paris", side: "end", titleWidth: 600, mobile: { height: 460, sx: 0.492, tx: 0.054, fade: 0.45, top: 300 } },
+      { type: "split", key: "Evenings", photo: "art-evening", titleWidth: 480, layers: [glowLeft("#b08a64")] },
+      { type: "band", key: "Traffic", icon: "clock", titleWidth: 474, layers: [diagonalB("#4a4658")] },
+      { type: "split", key: "Airports", photo: "hol-arrivals", side: "end", titleWidth: 480, layers: [glowRight("#8e9da9")] },
+      { type: "cards", key: "Hospitality", cards: ["convoy", "driver"], gap: 30, titleWidth: 642, layers: [diagonalC("#5e5244")] },
+      { type: "band", key: "Artworks", icon: "lock", titleWidth: 500 },
+      { type: "band", key: "Cost", icon: "quote", titleWidth: 460, layers: [diagonalE("#4a4658")] },
+      { type: "glass", key: "Dates", icon: "calendar", titleWidth: 560, wave: "B" },
+      ...ending("saf-night"),
     ],
   },
 };

@@ -65,7 +65,8 @@
         "overview": "Tous les événements",
         "roland_garros": "Roland-Garros",
         "air_show": "Salon du Bourget",
-        "arc": "Prix de l’Arc de Triomphe"
+        "arc": "Prix de l’Arc de Triomphe",
+        "art_basel": "Art Basel Paris"
       }
     },
     "Hero": {
@@ -3230,10 +3231,98 @@
     "reviews": "{count, plural, other {# avis}}"
   },
   "Landing": {
+    "ArtBasel": {
+      "metadata": {
+        "title": "Chauffeur Art Basel Paris : transferts au Grand Palais",
+        "description": "Chauffeur privé pour Art Basel Paris au Grand Palais : transferts hôtel et aéroport, visites de galeries et dîners, en voiture de luxe. Devis sur demande.",
+        "breadcrumb": "Chauffeur Art Basel Paris"
+      },
+      "Hero": {
+        "title": "Chauffeur privé et voiture de luxe pour Art Basel Paris",
+        "paragraph": "Une semaine en octobre, collectionneurs, galeries et musées du monde entier se retrouvent sous la verrière du Grand Palais. Notre chauffeur vous conduit de votre hôtel à la foire, aux galeries et au dîner, avec <strong>une seule voiture et un seul chauffeur pour toute la journée</strong>.",
+        "before_cta": "Partagez votre programme et laissez-nous organiser",
+        "cta": "votre chauffeur privé"
+      },
+      "Days": {
+        "title": "Votre chauffeur, des avant-premières aux jours publics",
+        "paragraph": "La foire ouvre par étapes. En 2026, le programme prévoyait d’abord les invités, dès le mercredi matin, puis le vernissage le jeudi après-midi, et des journées publiques à partir de 11 h. Votre invitation ou votre billet fixe votre heure d’entrée, et <strong>votre départ se calcule à partir d’elle</strong>.\n\nUn jour d’avant-première s’arrête rarement à la sortie : un premier tour des stands, un déjeuner tout près, puis une seconde visite. Votre chauffeur reste à votre disposition entre les deux : vous repartez quand vous le souhaitez, sans chercher de voiture."
+      },
+      "DropOff": {
+        "title": "La dépose au Grand Palais",
+        "cards": {
+          "gate": {
+            "paragraph": "Le Grand Palais se trouve entre les Champs-Élysées et la Seine, avenue Winston-Churchill, une avenue qui accueillait aussi des œuvres du programme public de la foire en 2026. Votre chauffeur s’arrête donc <strong>au point de dépose autorisé le plus proche</strong>, choisi selon votre entrée et les mesures de circulation du jour, et vous terminez à pied."
+          },
+          "ticket": {
+            "paragraph": "<strong>L’entrée dépend de votre billet ou de votre invitation</strong>. Nous sommes un service de chauffeur indépendant, sans lien avec Art Basel ni avec le Grand Palais, et nous ne fournissons ni pass ni accès. Indiquez-nous l’entrée inscrite sur votre invitation : nous préparons l’arrêt en conséquence."
+          }
+        }
+      },
+      "City": {
+        "title": "Au-delà du Grand Palais, la foire dans tout Paris",
+        "paragraph": "La semaine ne se passe pas sous un seul toit. En 2026, le programme public occupait neuf lieux, du Petit Palais, juste en face, au palais d’Iéna et à la chapelle des Beaux-Arts de Paris, rive gauche, tandis que galeries et musées présentaient leurs propres expositions.\n\nEnvoyez-nous les adresses à voir, du Marais à Saint-Germain-des-Prés ou à l’avenue Matignon : votre chauffeur les met <strong>dans un ordre logique sur la route</strong>. Si une visite d’atelier se prolonge, la suite de la journée se décale."
+      },
+      "Evenings": {
+        "title": "Vernissages, dîners et retours tardifs",
+        "paragraph": "Les soirées de la foire vont d’un vernissage à un dîner, puis souvent à une autre adresse. Votre voiture <strong>attend à proximité et arrive à votre appel</strong> : vous n’avez pas à chercher un véhicule en tenue de soirée.\n\nVotre chauffeur garde à bord votre manteau, vos catalogues et votre programme, et ce qui se dit dans la voiture y reste."
+      },
+      "Traffic": {
+        "title": "Circuler pendant la semaine de la foire",
+        "paragraph": "Le quartier des Champs-Élysées est chargé toute l’année, et la foire y ajoute ses arrivées à l’ouverture et à la fermeture. Votre chauffeur part avec de la marge, suit la circulation en temps réel et <strong>fixe avec vous le point de rendez-vous du retour avant votre entrée</strong>.\n\nSi les horaires ou les accès changent pendant la semaine, nous réorganisons vos trajets avec vous."
+      },
+      "Airports": {
+        "title": "De Charles-de-Gaulle, d’Orly ou du Bourget à la foire",
+        "paragraph": "Votre chauffeur vous attend aux arrivées et <strong>suit votre vol, en avance ou en retard</strong>. Par la route, Charles-de-Gaulle est à 30 km environ du Grand Palais et Orly à 20 km environ ; les vols privés arrivent au Bourget. Un accueil personnalisé dans l’aéroport est possible sur demande.\n\nVous ne venez que pour la journée ? Allez directement à la foire : si vous réservez la journée, vos bagages restent dans la voiture et votre chauffeur vous ramène à votre vol le soir."
+      },
+      "Hospitality": {
+        "title": "Collectionneurs, galeries et invités",
+        "cards": {
+          "convoy": {
+            "paragraph": "Les galeries, les banques privées et les conseillers en art qui reçoivent des clients peuvent réserver plusieurs véhicules avec <strong>un seul contact et un seul programme</strong>. Un véhicule sept places convient à un petit groupe, et les groupes plus grands se répartissent dans plusieurs voitures, chacune à son heure."
+          },
+          "driver": {
+            "paragraph": "Une berline ou une limousine convient à un couple de collectionneurs qui veut une cabine silencieuse entre deux rendez-vous. Si un invité souhaite plus de discrétion, dites-le-nous à la réservation."
+          }
+        }
+      },
+      "Artworks": {
+        "title": "Le transport sécurisé de vos œuvres d’art",
+        "paragraph": "Vous avez acheté une œuvre à la foire ? Nous pouvons la conduire à votre hôtel, à votre domicile ou jusqu’à votre avion. <strong>Sur demande, des gardes du corps et un service de sécurité l’accompagnent</strong>, du stand à sa destination.\n\nIndiquez-nous ses dimensions, son emballage et sa destination : nous préparons avec vous le véhicule, l’itinéraire et le niveau de protection, en toute discrétion."
+      },
+      "Cost": {
+        "title": "Combien coûte un chauffeur pour Art Basel Paris ?",
+        "paragraph": "Nous n’affichons pas de tarif fixe pour la foire : votre devis dépend <strong>des heures de mise à disposition</strong>, des distances, du modèle et de vos demandes, pour un seul transfert ou pour toute la semaine.\n\nPour une journée à plusieurs arrêts, la réservation à l’heure est en général la plus simple."
+      },
+      "Dates": {
+        "title": "Dates d’Art Basel Paris 2027 et moment de réserver",
+        "paragraph": "Art Basel annonce la prochaine édition parisienne <strong>du 22 au 24 octobre 2027</strong>. Les journées sur invitation ont en général lieu juste avant : si vous êtes sur une liste d’invités, prévoyez votre voiture dès le milieu de la semaine.\n\nVérifiez les dates et les horaires sur le site de l’organisateur avant de voyager, et envoyez-nous les vôtres dès que votre hôtel est réservé."
+      },
+      "Includes": {
+        "title": "Ce que comprend votre\nservice de chauffeur privé",
+        "paragraph": "Votre chauffeur dédié vient vous chercher à votre hôtel, à votre résidence, à l’aéroport ou à la gare et reste avec vous toute la journée. Entre la foire, les galeries et le dîner, chaque trajet se fait avec <strong>confort, discrétion et précision</strong>.\n\nC’est vous qui fixez l’itinéraire : une matinée au Grand Palais, un déjeuner près de l’avenue Montaigne, une galerie dans le Marais ou un vol du soir au Bourget. Votre chauffeur s’adapte à vos changements de programme et veille à chaque instant à votre <strong>confort et votre tranquillité d’esprit</strong>."
+      },
+      "Travel": {
+        "title": "Voyagez sans limites\navec No Limit Chauffeur",
+        "paragraph": "Chez No Limit Chauffeur, <strong>la journée de votre chauffeur se cale sur vos rendez-vous</strong>. Nos chauffeurs sont bien plus que des conducteurs : ce sont des <strong>professionnels passionnés par l’excellence</strong>, anglophones et attentifs à chacune de vos demandes.\n\nProlongez la semaine avec un <shopping>chauffeur pour votre shopping de luxe</shopping>, ou retrouvez le même service pour vos autres rendez-vous parisiens : un <rolandGarros>chauffeur pour Roland-Garros</rolandGarros> au printemps et un <arc>chauffeur pour le Prix de l’Arc de Triomphe</arc> début octobre. Les entreprises qui reçoivent des invités peuvent faire appel à un <eventOrganizers>chauffeur privé pour organisateurs d’événements</eventOrganizers>."
+      },
+      "Safety": {
+        "title": "Votre sécurité, confiée à\nun chauffeur formé à la protection",
+        "paragraph": "Nos chauffeurs ont suivi une formation spécialisée en <strong>conduite de protection rapprochée</strong> et maîtrisent les techniques de conduite défensive et d’anticipation. Formés à gérer le stress et à s’adapter aux imprévus, ils allient le sens de la sécurité à la précision sereine d’un chauffeur professionnel.\n\nCette formation vous garantit une conduite souple, discrète et rassurante : vous voyagez en confiance, de la première visite au dernier dîner."
+      },
+      "Why": {
+        "title": "Pourquoi choisir No Limit Chauffeur pour Art Basel Paris ?",
+        "paragraph": "Derrière chaque journée à la foire avec <home>No Limit Chauffeur</home>, il y a une équipe qui écoute, anticipe et s’adapte. Votre semaine vous ressemble : nous <strong>soignons chaque détail</strong>, jusqu’à l’ordre de vos visites de galeries.\n\nNos chauffeurs incarnent <strong>la courtoisie, la discrétion et le professionnalisme</strong> : vous voyagez confortablement pendant qu’ils s’occupent de la route. Vous gardez l’esprit libre pour les œuvres."
+      },
+      "Book": {
+        "title": "Comment réserver votre chauffeur pour Art Basel Paris",
+        "paragraph": "Chaque trajet commence par une conversation. Indiquez vos dates, votre hôtel, l’heure de votre invitation et les adresses à visiter : notre équipe vous répond rapidement avec une <strong>proposition personnalisée</strong>, avec le véhicule, le chauffeur et le tarif adaptés à votre semaine.\n\nPour une réponse immédiate, écrivez-nous sur WhatsApp : tarifs clairs, choix de véhicules et programme souple, pensé pour vous.",
+        "cta": "Demandez votre devis personnalisé"
+      }
+    },
     "FranceHighlights": {
       "events": {
         "title": "Les grands événements en France",
-        "paragraph": "De Roland-Garros au Salon du Bourget et au week-end de l’Arc, votre chauffeur vous conduit au point de dépose autorisé le plus proche et attend votre retour.",
+        "paragraph": "De Roland-Garros au Salon du Bourget, du week-end de l’Arc à Art Basel Paris, votre chauffeur vous conduit au point de dépose autorisé le plus proche et attend votre retour.",
         "all": "Tous les événements en France"
       },
       "tours": {
@@ -3245,7 +3334,7 @@
     "EventsFrance": {
       "metadata": {
         "title": "Événements en France avec chauffeur privé | No Limit",
-        "description": "Chauffeur privé pour les grands événements en France : Roland-Garros, Salon du Bourget, Prix de l’Arc de Triomphe. Transferts, attente et retour.",
+        "description": "Chauffeur privé pour les grands événements en France : Roland-Garros, Salon du Bourget, Prix de l’Arc de Triomphe, Art Basel. Transferts et retour.",
         "breadcrumb": "Événements en France"
       },
       "Hero": {
@@ -3266,6 +3355,9 @@
           },
           "arc": {
             "paragraph": "La grande course de plat à ParisLongchamp, le premier week-end d’octobre."
+          },
+          "art_basel": {
+            "paragraph": "La foire d’art contemporain au Grand Palais, en octobre, des avant-premières aux dîners de galeries."
           }
         }
       },

@@ -49,7 +49,8 @@
         "overview": "All events",
         "roland_garros": "Roland-Garros",
         "air_show": "Paris Air Show",
-        "arc": "Prix de l’Arc de Triomphe"
+        "arc": "Prix de l’Arc de Triomphe",
+        "art_basel": "Art Basel Paris"
       },
       "Dropdown_tours": {
         "france": "Private tours in France"
@@ -3413,10 +3414,98 @@
     "reviews": "{count, plural, one {# review} other {# reviews}}"
   },
   "Landing": {
+    "ArtBasel": {
+      "metadata": {
+        "title": "Art Basel Paris Chauffeur | Private Transfers, Grand Palais",
+        "description": "Art Basel Paris chauffeur to the Grand Palais: hotel and airport transfers, gallery visits and dinners in one booking, with a luxury car. Get a quote.",
+        "breadcrumb": "Art Basel Paris chauffeur"
+      },
+      "Hero": {
+        "title": "Art Basel Paris Chauffeur and Luxury Car to the Grand Palais",
+        "paragraph": "For one week in October, collectors, galleries, and museums from around the world meet under the glass roof of the Grand Palais. Our Art Basel Paris chauffeur service drives you between your hotel, the fair, the galleries, and dinner, with <strong>one car and one chauffeur for the whole day</strong>.",
+        "before_cta": "Share your travel plans and let us arrange",
+        "cta": "your private chauffeur"
+      },
+      "Days": {
+        "title": "Your chauffeur on preview days and public days",
+        "paragraph": "The fair opens in stages. In the 2026 programme, invited guests came first, from Wednesday morning, the vernissage followed on Thursday afternoon, and public days opened at 11 am. Your invitation or ticket sets your entry time, and <strong>your pick-up is planned backwards from it</strong>.\n\nA preview day rarely ends at the door: a first look at the stands, lunch nearby, then a second visit. Your chauffeur stays at your disposal in between, so you leave when you have seen enough and not when a ride becomes available."
+      },
+      "DropOff": {
+        "title": "Drop-off at the Grand Palais",
+        "cards": {
+          "gate": {
+            "paragraph": "The Grand Palais stands between the Champs-Élysées and the Seine, on avenue Winston-Churchill, an avenue that also hosted works from the fair’s public programme in 2026. Your chauffeur therefore stops at <strong>the closest authorised drop-off point</strong>, chosen for your entrance and the traffic measures of the day, and you finish on foot."
+          },
+          "ticket": {
+            "paragraph": "<strong>Entry depends on your ticket or invitation</strong>. We are an independent chauffeur service with no tie to Art Basel or the Grand Palais, and we provide neither passes nor access. Tell us which entrance your invitation names, and we plan the stop around it."
+          }
+        }
+      },
+      "City": {
+        "title": "Beyond the Grand Palais: the fair across Paris",
+        "paragraph": "The week does not stay under one roof. In 2026 the public programme covered nine places, from the Petit Palais across the avenue to the Palais d’Iéna and the chapel of the Beaux-Arts de Paris on the Left Bank, while galleries and museums held their own exhibitions.\n\nSend us the addresses you want to see, from Le Marais to Saint-Germain-des-Prés or avenue Matignon, and your chauffeur puts them <strong>in an order that makes sense on the road</strong>. If a studio visit runs over, the rest of the day moves with it."
+      },
+      "Evenings": {
+        "title": "Openings, dinners, and late returns",
+        "paragraph": "Fair evenings run from a gallery opening to a dinner, then often to a second address. Your car <strong>waits nearby and comes when you call</strong>, so you do not look for a ride in evening dress.\n\nYour chauffeur keeps your coat, your catalogues, and your schedule in the car, and what is said on board stays there."
+      },
+      "Traffic": {
+        "title": "Getting around during fair week",
+        "paragraph": "The streets around the Champs-Élysées are busy at any time of year, and the fair adds its own arrivals at opening and closing time. Your chauffeur leaves with a margin, follows traffic in real time, and <strong>agrees the return meeting point with you before you go in</strong>.\n\nIf opening hours or access change during the week, your bookings are rearranged with you."
+      },
+      "Airports": {
+        "title": "From Charles de Gaulle, Orly, or Le Bourget to the fair",
+        "paragraph": "Your chauffeur meets you at arrivals and <strong>follows your flight, early or late</strong>. By road, Charles de Gaulle is about 30 km from the Grand Palais and Orly about 20 km; private flights land at Le Bourget. A greeter inside the airport is available on request.\n\nIf you are only in Paris for the day, you can go straight to the fair: your luggage stays in the car on a full-day booking, and your chauffeur drives you back to your flight in the evening."
+      },
+      "Hospitality": {
+        "title": "Collectors, galleries, and invited guests",
+        "cards": {
+          "convoy": {
+            "paragraph": "Galleries, private banks, and art advisers hosting clients can book several vehicles with <strong>one contact and one schedule</strong>. A seven-seat vehicle suits a small group, and larger parties split across several cars, each leaving at its own time."
+          },
+          "driver": {
+            "paragraph": "A sedan or a limousine suits a couple of collectors who want a quiet cabin between two appointments. If a guest needs particular discretion, tell us when you book."
+          }
+        }
+      },
+      "Artworks": {
+        "title": "Secure transport for your artworks",
+        "paragraph": "Bought a work at the fair? We can take it to your hotel, your home, or your aircraft. <strong>On request, bodyguards and a security team travel with it</strong>, from the stand to its destination.\n\nTell us its size, its packaging, and where it is going, and we plan the vehicle, the route, and the level of protection with you, in full discretion."
+      },
+      "Cost": {
+        "title": "How much does an Art Basel Paris chauffeur cost?",
+        "paragraph": "We publish no fixed rate for the fair: your quote reflects <strong>the hours you keep the car</strong>, the distances, the model, and your requests, for a single transfer or the whole week.\n\nFor a day with several stops, booking by the hour is usually the simplest choice."
+      },
+      "Dates": {
+        "title": "Art Basel Paris 2027 dates and when to book",
+        "paragraph": "Art Basel announces the next Paris edition for <strong>22 to 24 October 2027</strong>. Preview days by invitation usually come just before, so plan your car from the middle of that week if you are on a guest list.\n\nCheck the dates and hours on the organiser’s site before you travel, and send us yours as soon as your hotel is booked."
+      },
+      "Includes": {
+        "title": "What your private chauffeur\nservice includes",
+        "paragraph": "Your dedicated chauffeur collects you from your hotel, residence, airport, or station and stays with you throughout the day. Between the fair, the galleries, and dinner, every transfer is handled with <strong>comfort, discretion, and precision</strong>.\n\nYou set the itinerary: a morning at the Grand Palais, lunch near avenue Montaigne, a gallery in Le Marais, or an evening flight from Le Bourget. Your chauffeur adapts as plans change, with your <strong>comfort and peace of mind</strong> ensured at every turn."
+      },
+      "Travel": {
+        "title": "Travel without limits\nwith No Limit Chauffeur",
+        "paragraph": "At No Limit Chauffeur, <strong>your chauffeur’s day is built around your appointments</strong>. Our chauffeurs are more than drivers: they are <strong>professionals devoted to excellence</strong>, English-speaking and attentive to every request.\n\nExtend the week with a <shopping>luxury shopping chauffeur</shopping>, or keep the same service for your other Paris dates: a <rolandGarros>Roland Garros chauffeur</rolandGarros> in spring and a <arc>Prix de l’Arc de Triomphe chauffeur</arc> in early October. Companies hosting guests can work with a <eventOrganizers>private chauffeur for event organizers</eventOrganizers>."
+      },
+      "Safety": {
+        "title": "Your safety, handled by\na security-trained chauffeur",
+        "paragraph": "Our chauffeurs have completed specialised training in <strong>executive protection driving</strong>, mastering defensive and anticipatory techniques. Trained to manage stress and adapt to unexpected conditions, they combine security awareness with the calm precision of a professional chauffeur.\n\nThis training makes for a smooth, discreet, and reassuring experience, so you travel with confidence from the first preview to the last dinner."
+      },
+      "Why": {
+        "title": "Why choose No Limit Chauffeur for Art Basel Paris?",
+        "paragraph": "Behind every day at the fair with <home>No Limit Chauffeur</home> lies a team that listens, anticipates, and adapts. Your week is yours to shape: we <strong>tailor every detail</strong>, down to the order of your gallery visits.\n\nOur chauffeurs embody <strong>courtesy, discretion, and professionalism</strong>, ensuring you travel in comfort while they handle the road. You can keep your mind on the art."
+      },
+      "Book": {
+        "title": "How to book your chauffeur for Art Basel Paris",
+        "paragraph": "Every journey begins with a conversation. Share your dates, your hotel, the time on your invitation, and the addresses you want to visit, and our team will respond promptly with a <strong>personalised proposal</strong>: vehicle, chauffeur, and pricing tailored to your week.\n\nFor immediate assistance, reach out via WhatsApp: clear pricing, vehicle options, and a flexible plan shaped around you.",
+        "cta": "Request your personalised quote"
+      }
+    },
     "FranceHighlights": {
       "events": {
         "title": "Major events in France",
-        "paragraph": "From the French Open to the Paris Air Show and the Arc weekend, your chauffeur drives you to the closest authorised drop-off and waits for your return.",
+        "paragraph": "From the French Open to the Paris Air Show, the Arc weekend, and Art Basel Paris, your chauffeur drives you to the closest authorised drop-off and waits for your return.",
         "all": "All events in France"
       },
       "tours": {
@@ -3428,7 +3517,7 @@
     "EventsFrance": {
       "metadata": {
         "title": "Events in France with a Private Chauffeur | No Limit",
-        "description": "Private chauffeur for the major events in France: Roland-Garros, Paris Air Show and Prix de l’Arc de Triomphe. Transfers, waiting and return included.",
+        "description": "Private chauffeur for the major events in France: Roland-Garros, Paris Air Show, Prix de l’Arc de Triomphe, Art Basel. Transfers, waiting and return included.",
         "breadcrumb": "Events in France"
       },
       "Hero": {
@@ -3449,6 +3538,9 @@
           },
           "arc": {
             "paragraph": "The great flat race at ParisLongchamp, on the first weekend of October."
+          },
+          "art_basel": {
+            "paragraph": "The contemporary art fair at the Grand Palais, in October, from preview days to gallery dinners."
           }
         }
       },
