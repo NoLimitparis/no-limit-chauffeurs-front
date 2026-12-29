@@ -25,6 +25,13 @@ const nextConfig = {
         destination: "https://nolimitchauffeur.com/:path*",
         permanent: true,
       },
+      // /en/services never existed as a page, but Google still crawls it
+      // (404 in Search Console, 29/12/2026): send it to the English home page.
+      {
+        source: "/en/services",
+        destination: "/en",
+        permanent: true,
+      },
       // Old broken addresses that Google still lists as 404 in Search Console
       // (21/12/2026). Each one sends Google to the real page, once and for all.
       // 1. Relative links of an earlier version doubled the path around
