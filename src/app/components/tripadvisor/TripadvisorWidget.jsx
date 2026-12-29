@@ -3,6 +3,9 @@
 import { useEffect, useRef, useState } from "react";
 import styles from "@/app/styles/tripadvisor/tripadvisor-badge.module.css";
 
+// Tripadvisor's size is fixed (about 390 to 460 x 49 px): shown smaller.
+const MAX_SCALE = 0.7;
+
 // Tripadvisor's script runs in a sandboxed, credentialless iframe: it cannot
 // touch the page, nor read or leave cookies on our domain.
 export default function TripadvisorWidget({ html, title, align, children }) {
@@ -31,8 +34,7 @@ export default function TripadvisorWidget({ html, title, align, children }) {
   }, []);
 
   const ready = size !== null && room > 0;
-  // The widget has a fixed width: shrink it on phones.
-  const scale = ready ? Math.min(1, room / size.width) : 1;
+  const scale = ready ? Math.min(MAX_SCALE, room / size.width) : 1;
 
   return (
     <div ref={box} className={`${styles.box} ${align === "start" ? styles.start : ""}`}>
