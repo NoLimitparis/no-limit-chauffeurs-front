@@ -26,7 +26,10 @@
         "item2": "Motorista à disposição",
         "item3": "Motorista particular",
         "item4": "Carro de luxo com motorista",
-        "item5": "Carro para casamento"
+        "item5": "Carro para casamento",
+        "holidays": "Motorista para férias",
+        "concierge": "Concierge de luxo",
+        "shopping": "Motorista para compras"
       },
       "Dropdown_airports": {
         "overview": "Todos os transfers de aeroporto",
@@ -42,7 +45,9 @@
         "item1": "Cerimonialistas",
         "item2": "Organizadores de eventos",
         "item3": "Agências de viagem",
-        "item4": "Concierges"
+        "item4": "Concierges",
+        "corporate": "Transporte corporativo",
+        "roadshow": "Roadshows financeiros"
       },
       "wechat": {
         "alt": "WeChat logo",
@@ -53,6 +58,14 @@
         "hint": "Open WeChat, tap “Add contacts” and paste the ID.",
         "close": "Close",
         "alt_qr": "QR code of our WeChat account"
+      },
+      "menu_item5": "Eventos",
+      "Dropdown_events": {
+        "france": "França",
+        "overview": "Todos os eventos",
+        "roland_garros": "Roland Garros",
+        "air_show": "Salão de Le Bourget",
+        "arc": "Prix de l’Arc de Triomphe"
       }
     },
     "Hero": {
@@ -3220,5 +3233,702 @@
   "Tripadvisor": {
     "rating": "{rating, number, ::.0}/5 no Tripadvisor",
     "reviews": "{count, plural, one {# avaliação} other {# avaliações}}"
+  },
+  "Landing": {
+    "FranceHighlights": {
+      "events": {
+        "title": "Os grandes eventos na França",
+        "paragraph": "De Roland Garros ao Salão de Le Bourget e ao fim de semana do Arco, seu motorista leva você ao ponto de desembarque autorizado mais próximo e espera a sua volta.",
+        "all": "Todos os eventos na França"
+      },
+      "tours": {
+        "title": "Passeios privativos na França",
+        "paragraph": "Praias do Dia D, caves da Champagne, castelos do Loire: seu motorista leva você para passar o dia, no seu ritmo.",
+        "all": "Todos os passeios privativos"
+      }
+    },
+    "EventsFrance": {
+      "metadata": {
+        "title": "Eventos na França com motorista particular | No Limit",
+        "description": "Motorista particular para os grandes eventos na França: Roland Garros, Salão de Le Bourget e Prix de l’Arc de Triomphe. Transfers, espera e volta.",
+        "breadcrumb": "Eventos na França"
+      },
+      "Hero": {
+        "title": "Seus eventos na França com motorista particular",
+        "paragraph": "Ruas fechadas, pontos de controle, saídas tarde da noite: um grande evento raramente é simples de carro. Seu motorista leva você do hotel ou do aeroporto ao ponto de desembarque autorizado mais próximo, espera e <strong>traz você de volta quando quiser</strong>.",
+        "before_cta": "Conte-nos seus planos de viagem e deixe-nos organizar",
+        "cta": "seu motorista particular"
+      },
+      "Events": {
+        "title": "Os grandes eventos aos quais levamos você",
+        "paragraph": "Cada evento tem suas próprias regras de acesso. Escolha o seu para saber <strong>onde seu motorista pode deixar você</strong> e como funciona a volta.",
+        "cards": {
+          "roland_garros": {
+            "paragraph": "O torneio da Porte d’Auteuil, de meados de maio ao início de junho, em sessões diurnas e noturnas."
+          },
+          "air_show": {
+            "paragraph": "O salão aeroespacial, em junho dos anos ímpares, para expositores, delegações e visitantes."
+          },
+          "arc": {
+            "paragraph": "A grande corrida de galope de ParisLongchamp, no primeiro fim de semana de outubro."
+          }
+        }
+      },
+      "Planning": {
+        "title": "Quando reservar?",
+        "paragraph": "Durante os grandes eventos, carros e hotéis são muito disputados. Envie suas datas <strong>assim que tiver seus ingressos ou credenciais</strong>, mesmo que seus horários ainda não estejam definidos.\n\nSeu evento não está na lista? Diga o lugar e a data, e respondemos com uma proposta."
+      },
+      "Cities": {
+        "title": "Sua estadia na França em torno do evento",
+        "paragraph": "Seu motorista pode ficar com você antes e depois do evento, em <paris>Paris</paris>, <bordeaux>Bordeaux</bordeaux>, <cannes>Cannes</cannes>, <monaco>Mônaco</monaco> e <saintTropez>Saint-Tropez</saintTropez>, ou nos Alpes, em <courchevel>Courchevel</courchevel> e <megeve>Megève</megeve>.\n\n<strong>Uma única proposta cobre toda a sua estadia</strong>: transfers de aeroporto, dias de evento, jantares e passeios."
+      },
+      "Tours": {
+        "title": "Inclua um passeio privativo",
+        "paragraph": "Um dia livre entre duas sessões? Seu motorista leva você às praias do Dia D, às caves da Champagne ou aos castelos do Loire. Conheça todos os nossos <tours>passeios privativos na França</tours>."
+      },
+      "Includes": {
+        "title": "O que inclui o seu serviço\nde motorista particular",
+        "paragraph": "Seu motorista exclusivo busca você no hotel, na residência, no aeroporto ou na estação e fica com você o dia inteiro. Entre o hotel, o evento e o jantar, cada trajeto é feito com <strong>conforto, discrição e precisão</strong>.\n\nVocê define o roteiro. Seu motorista se adapta às mudanças de planos e cuida, a cada momento, do seu <strong>conforto e da sua tranquilidade</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sem limites\ncom a No Limit Chauffeur",
+        "paragraph": "Na No Limit Chauffeur, <strong>o dia do seu motorista é montado em torno do seu evento</strong>. Nossos motoristas são muito mais do que condutores: são <strong>profissionais dedicados à excelência</strong>, falam português e inglês e estão atentos a cada pedido seu.\n\nAs empresas que recebem vários convidados podem contar com um <eventOrganizers>motorista particular para organizadores de eventos</eventOrganizers>."
+      },
+      "Safety": {
+        "title": "Sua segurança, nas mãos de\num motorista treinado em proteção",
+        "paragraph": "Nossos motoristas têm formação específica em <strong>direção de proteção executiva</strong> e dominam as técnicas de direção defensiva e preventiva. Treinados para lidar com o estresse e se adaptar aos imprevistos, eles unem a atenção à segurança à precisão tranquila de um motorista profissional.\n\nEssa formação garante uma condução suave, discreta e segura: você viaja com confiança por toda a França."
+      },
+      "Why": {
+        "title": "Por que escolher a No Limit Chauffeur para um evento na França?",
+        "paragraph": "Por trás de cada dia de evento com a <home>No Limit Chauffeur</home>, há uma equipe que escuta, se antecipa e se adapta. Nós <strong>cuidamos de cada detalhe</strong>, até o ponto de encontro da volta.\n\nNossos motoristas representam <strong>a cortesia, a discrição e o profissionalismo</strong>: você viaja com conforto enquanto eles cuidam da estrada."
+      },
+      "Book": {
+        "title": "Como reservar seu motorista para um evento",
+        "paragraph": "Toda viagem começa com uma conversa. Informe o evento, suas datas, seu hotel e o número de convidados: nossa equipe responde rapidamente com uma <strong>proposta personalizada</strong>, com o veículo, o motorista e o preço adaptados ao seu dia.\n\nPara uma resposta imediata, fale conosco pelo WhatsApp: preços claros, opções de veículos e um plano flexível, pensado para você.",
+        "cta": "Peça seu orçamento personalizado"
+      }
+    },
+    "ChauffeurHireHolidays": {
+      "metadata": {
+        "title": "Motorista particular para suas férias em Paris e na Europa",
+        "description": "Motorista particular para suas férias em Paris, na França e na Europa: transfer aeroporto, passeios e noites em carro de luxo. Peça seu orçamento.",
+        "breadcrumb": "Motorista particular para férias"
+      },
+      "Hero": {
+        "title": "Motorista particular para suas férias: um carro de luxo durante toda a estadia",
+        "paragraph": "Do aeroporto à sua hospedagem, e em todos os outros trajetos da viagem, um motorista particular fica à sua disposição: <strong>suas férias começam no saguão de desembarque</strong>.",
+        "before_cta": "Conte-nos seus planos de viagem e deixe-nos organizar",
+        "cta": "seu motorista particular"
+      },
+      "Meaning": {
+        "title": "Férias com motorista: como funciona?",
+        "paragraph": "Férias com motorista são uma viagem que você organiza, com <strong>suas datas, suas paradas e seu ritmo</strong>, e um motorista ao volante.\n\nOs voos, os hotéis e o roteiro ficam em suas mãos; nosso serviço cuida <strong>da estrada e da espera</strong>."
+      },
+      "Transfers": {
+        "title": "Transfers de aeroporto e estação, na ida e na volta",
+        "paragraph": "O transfer de aeroporto é um serviço porta a porta: seu motorista recebe você no saguão de desembarque com uma placa com o seu nome e ajuda com as malas. Graças ao acompanhamento dos voos, <strong>o horário se ajusta ao seu voo</strong>, adiantado ou atrasado.\n\nQuem chega de trem tem a mesma recepção e, no último dia, seu motorista leva você de volta ao aeroporto ou à estação. Para as estações de esqui, conte pouco mais de duas horas do aeroporto de Genebra a Courchevel e pouco mais de uma hora até Megève. Saint-Tropez fica entre uma hora e meia e duas horas do aeroporto de Nice, mais com o trânsito do verão."
+      },
+      "Duration": {
+        "title": "Um motorista por algumas horas, um dia ou toda a estadia",
+        "paragraph": "O serviço por hora pode ser estendido no mesmo dia se o seu motorista continuar disponível, e <strong>o tempo de espera está incluído</strong>. O dia inteiro é ideal para os passeios longos com volta mais tarde.\n\nPara vários dias ou toda a estadia, <strong>uma única proposta</strong> cobre todas as datas. Você não precisa de motorista todos os dias: uma semana em Cannes pode combinar os transfers de chegada e partida, um dia inteiro em Mônaco e dois jantares."
+      },
+      "DayTrips": {
+        "title": "Passeios saindo do seu hotel ou da sua villa",
+        "paragraph": "Seu motorista leva você de Paris a Chambord, no Vale do Loire, em cerca de duas horas, e às praias do Dia D em cerca de três horas. Em regiões de vinho como Bordeaux, Borgonha, Champagne e Provença, <strong>você reserva as degustações com as vinícolas</strong>; os ingressos e os guias dependem do local ou de um guia independente.\n\nSeu motorista também acompanha você por lagos e litorais: de Milão a Bellagio, no Lago de Como, em cerca de uma hora e meia, ou um dia na costa da Ligúria, em torno de Portofino. Peça as estradas panorâmicas, como a orla de Nice a Mônaco: <strong>você escolhe as paradas</strong>, seu motorista espera."
+      },
+      "Destinations": {
+        "title": "Seus destinos de férias, de um para outro",
+        "paragraph": "Seu motorista acompanha você em Paris e Bordeaux; em Cannes, Mônaco e Saint-Tropez, na Costa Azul; e em Courchevel e Megève, nos Alpes. O mesmo serviço funciona em Roma, Florença, Milão, no Lago de Como, em Portofino e na Sardenha; em Barcelona, Madri, Marbella e Ibiza; e em Genebra, Zurique e Gstaad. Em Londres, ele é prestado por <strong>um parceiro local</strong>, com seus próprios motoristas e veículos.\n\nPara um roteiro entre esses destinos, <strong>você escolhe o caminho e reserva os hotéis</strong>; seu motorista carrega as malas e leva você de uma etapa a outra, por exemplo de Paris ao Vale do Loire e depois a Bordeaux. Os trajetos também cruzam fronteiras, até Milão, Barcelona ou Genebra."
+      },
+      "Groups": {
+        "title": "Famílias, viajantes idosos e grupos",
+        "cards": {
+          "family": {
+            "paragraph": "Para férias em família, conte os passageiros e as malas antes de escolher o veículo: um sedã leva três passageiros e duas malas, e um veículo de sete lugares, <strong>até seis passageiros com a bagagem</strong>. Cadeirinhas estão disponíveis sob pedido: informe a idade das crianças."
+          },
+          "convoy": {
+            "paragraph": "Para os viajantes idosos, seu motorista para tão perto da entrada quanto as regras locais permitem. Informe as necessidades de acessibilidade no seu pedido: a proposta indica o que podemos oferecer. Para os grupos, <strong>vários veículos seguem o mesmo horário</strong>, com um único contato."
+          }
+        }
+      },
+      "Evenings": {
+        "title": "Restaurantes, lojas e noites sem dirigir",
+        "paragraph": "Você reserva a mesa; seu motorista deixa você no restaurante, e o horário da volta fica definido na proposta. Em um jantar em Puerto Banús ou na Croisette, <strong>todos à mesa podem pedir vinho</strong>.\n\nPara uma tarde entre as lojas de Paris ou de Cannes, basta um <shopping>motorista para compras de luxo</shopping>, que espera por perto e <strong>ajuda a carregar suas compras</strong>."
+      },
+      "Cost": {
+        "title": "Quanto custa um motorista para as férias?",
+        "paragraph": "A distância, a duração, o lugar, a categoria do veículo e seus pedidos definem cada orçamento, calculado <strong>por veículo, e não por passageiro</strong>.\n\nO que você reserva, você paga diretamente. Para datas de alta temporada ou vários veículos, escreva com antecedência."
+      },
+      "Includes": {
+        "title": "O que inclui o seu serviço\nde motorista particular",
+        "paragraph": "Seu motorista exclusivo busca você no hotel, na villa, no aeroporto ou na estação e fica com você o dia inteiro. Entre a sua villa, o centro histórico e o jantar, cada trajeto é feito com <strong>conforto, discrição e precisão</strong>.\n\nVocê define o roteiro: uma manhã em Omaha Beach, um almoço em Bellagio, uma tarde em Dalt Vila, em Ibiza, ou um transfer para Gstaad. Seu motorista se adapta às mudanças de planos e cuida, a cada momento, do seu <strong>conforto e da sua tranquilidade</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sem limites\ncom a No Limit Chauffeur",
+        "paragraph": "Na No Limit Chauffeur, <strong>o dia do seu motorista segue o seu ritmo</strong>. Nossos motoristas são muito mais do que condutores: são <strong>profissionais dedicados à excelência</strong>, falam português e inglês e estão atentos a cada pedido seu.\n\nEm Paris ou nos Alpes, suas férias contam com o nosso <france>serviço de motorista na França</france>, com toda a <strong>tranquilidade</strong> que a viagem merece."
+      },
+      "Safety": {
+        "title": "Sua segurança, nas mãos de\num motorista treinado em proteção",
+        "paragraph": "Nossos motoristas têm formação específica em <strong>direção de proteção executiva</strong> e dominam as técnicas de direção defensiva e preventiva. Treinados para lidar com o estresse e se adaptar aos imprevistos, eles unem a atenção à segurança à precisão tranquila de um motorista profissional.\n\nEssa formação garante uma condução suave, discreta e segura: você viaja com confiança em todas as estradas das suas férias."
+      },
+      "Why": {
+        "title": "Por que escolher a No Limit Chauffeur para suas férias?",
+        "paragraph": "Por trás de cada estadia com a <home>No Limit Chauffeur</home>, há uma equipe que escuta, se antecipa e se adapta. A viagem é do seu jeito: <strong>cuidamos de cada detalhe</strong>, até a cadeirinha já instalada no banco de trás.\n\nNossos motoristas representam <strong>a cortesia, a discrição e o profissionalismo</strong>: você viaja com conforto enquanto eles cuidam da estrada. Ninguém precisa dirigir: você aproveita a companhia de quem viaja com você."
+      },
+      "Book": {
+        "title": "Como reservar seu motorista para as férias",
+        "paragraph": "Toda viagem começa com uma conversa. Informe suas datas, seus endereços de partida, os números de voo ou de trem e a quantidade de malas: nossa equipe responde rapidamente com uma <strong>proposta personalizada</strong>, com o veículo, o motorista e o preço adaptados à sua estadia.\n\nPara uma resposta imediata, fale conosco pelo WhatsApp: preços claros, opções de veículos e um plano flexível, pensado para você.",
+        "cta": "Peça seu orçamento personalizado"
+      }
+    },
+    "LuxuryConciergeService": {
+      "metadata": {
+        "title": "Concierge de luxo em Paris e na Europa, sem adesão",
+        "description": "Concierge de luxo com seu próprio motorista: hotéis, restaurantes, jatos particulares, compras e eventos em Paris e na Europa. Sem taxa de adesão.",
+        "breadcrumb": "Concierge de luxo"
+      },
+      "Hero": {
+        "title": "O concierge de luxo da No Limit Chauffeur",
+        "paragraph": "Um único contato para toda a sua estadia, em Paris ou em outro lugar da Europa, nenhuma adesão e um motorista que também abre para você as portas da cidade: assim é o nosso concierge. Hotéis, mesas, voos e visitas privativas passam por uma só conversa no WhatsApp, porque <strong>seu motorista é o seu concierge</strong>.",
+        "before_cta": "Conte-nos seus planos de viagem e deixe-nos organizar",
+        "cta": "sua estadia"
+      },
+      "Chauffeur": {
+        "title": "Seu motorista, seu concierge",
+        "paragraph": "Seu motorista acompanha você da manhã à noite, enquanto seu concierge cuida nos bastidores do resto da sua programação. Onde um assistente pessoal responde à distância, aqui você tem pessoas no local, ao seu lado, durante a estadia. <strong>Uma só equipe acompanha toda a sua estadia.</strong>\n\nO serviço atende grandes fortunas, executivos, famílias e visitantes internacionais de passagem por Paris e pela Europa. Discreto e personalizado, ele se adapta a uma semana de negócios, a férias que reúnem várias gerações ou a uma longa temporada. <strong>Seus pedidos permanecem confidenciais.</strong>"
+      },
+      "Services": {
+        "title": "Nossos serviços de concierge",
+        "paragraph": "Sete tipos de pedidos, da viagem à arte de viver, cobrem a maioria das estadias, cada um atendido <strong>por seu concierge e seu motorista juntos</strong>.",
+        "cards": {
+          "driver": {
+            "title": "Motorista e logística de viagem",
+            "paragraph": "Seu motorista recebe você no aeroporto ou na estação e fica com você por hora ou por dia, em Paris ou em longos trajetos na França e na Europa. Uma chegada a Paris-Le Bourget, organizada como um <airportTransfer>transfer aeroporto</airportTransfer>, pode continuar com <strong>um motorista exclusivo a semana toda</strong>, e toda a sua logística em um só lugar."
+          },
+          "hotel": {
+            "title": "Hotéis de luxo e villas",
+            "paragraph": "Seu concierge organiza sua estadia em hotéis cinco estrelas e palácios, suítes, villas e chalés, conforme suas datas. Os pedidos para a chegada, como um upgrade, flores ou um quarto pronto mais cedo, são transmitidos ao hotel e ficam <strong>sujeitos à disponibilidade</strong>. Durante a Semana de Moda de Paris, seu motorista espera você na porta do seu hotel."
+          },
+          "jet": {
+            "title": "Jatos particulares e voos",
+            "paragraph": "Para suas viagens de alto padrão, seu concierge <strong>organiza jatos particulares, helicópteros e voos em primeira classe ou classe executiva</strong>, com assistência VIP no aeroporto. Um fim de semana de Paris a Nice em jato particular, com seu motorista na partida e na chegada, é um bom exemplo. As reservas de jato seguem suas datas e sua lista de passageiros."
+          }
+        }
+      },
+      "Requests": {
+        "cards": {
+          "dining": {
+            "title": "Reservas de restaurantes e jantares privativos",
+            "paragraph": "Seu concierge faz o pedido para as mesas estreladas do Guia Michelin e os endereços mais disputados, sempre <strong>conforme a disponibilidade</strong>. Ele também organiza jantares privativos e a vinda de um chef à sua casa ou à sua villa. Em um jantar privativo ou em uma noite no restaurante, seu motorista deixa você na porta e volta para buscar."
+          },
+          "ticket": {
+            "title": "Espetáculos, shows e eventos esportivos",
+            "paragraph": "Shows, ópera, desfiles de moda ou jogos, como os do PSG no Parc des Princes: <strong>seu concierge faz o pedido</strong>. Um acesso exclusivo é um pedido do qual ele cuida, nunca uma promessa, e os eventos esgotados ficam sujeitos à disponibilidade.\n\nEle também organiza suas festas particulares, seus eventos corporativos e suas experiências VIP. Durante o torneio, seu <rolandGarros>motorista para Roland Garros</rolandGarros> deixa você no estádio e volta para buscar no fim do dia."
+          },
+          "bags": {
+            "title": "Compras privativas",
+            "paragraph": "Seu concierge marca horários privativos na avenue Montaigne e na rue du Faubourg Saint-Honoré para você conhecer peças exclusivas, com um personal shopper se quiser, e suas compras são <strong>entregues no seu hotel</strong>. Seu motorista espera e leva as sacolas, como faz um <shopping>motorista para compras de luxo</shopping> entre as lojas."
+          },
+          "gift": {
+            "title": "Visitas privativas e pedidos especiais",
+            "paragraph": "Visitas privativas a Versalhes, à Normandia ou à Champagne, presentes e flores: tudo vira uma experiência sob medida, conforme seus desejos. Os programas culturais e os roteiros personalizados são preparados com você antes do dia. Um pedido de casamento, com jantar e fotógrafo, é <strong>organizado por seu concierge</strong>."
+          }
+        }
+      },
+      "How": {
+        "title": "Como funciona o nosso concierge",
+        "paragraph": "Você envia seu pedido pelo WhatsApp, por e-mail ou pelo formulário, a qualquer hora, e recebe a resposta em inglês ou francês. Um único contato verifica a disponibilidade e responde rapidamente com <strong>uma proposta clara, com os preços incluídos</strong>.\n\nDepois que a proposta é confirmada e paga, <strong>seu concierge continua disponível no WhatsApp</strong> durante toda a estadia. No local, seu motorista deixa você, espera e se adapta, enquanto seu concierge resolve os imprevistos até a partida. Assim, reservas e trajetos ficam perfeitamente coordenados."
+      },
+      "NoMembership": {
+        "title": "Um concierge sem adesão",
+        "paragraph": "Os clubes de concierge costumam pedir uma assinatura anual e um cadastro antes do seu primeiro pedido. Aqui, <strong>nem adesão nem taxa de entrada</strong>: você paga apenas o que pede, em uma estadia curta ou longa.\n\nAs empresas que recebem convidados contam com o mesmo funcionamento. Os concierges que procuram um parceiro para seus próprios clientes podem contar com um <conciergeries>motorista particular para concierges</conciergeries>, criado para isso."
+      },
+      "Europe": {
+        "title": "Um concierge de luxo em toda a Europa",
+        "paragraph": "O serviço começa em Paris e segue com você pela Costa Azul, pelos Alpes, pela Itália, pela Espanha e pela Suíça, com <strong>a mesma qualidade de uma cidade a outra</strong> e o mesmo contato de WhatsApp durante toda a viagem.\n\nNosso <paris>motorista particular em Paris</paris> e nosso <monaco>motorista particular em Mônaco</monaco> acompanham suas estadias, com um <milan>motorista particular em Milão</milan> e um <geneva>motorista particular em Genebra</geneva> graças à nossa rede de motoristas."
+      },
+      "Cost": {
+        "title": "Quanto custa um concierge de luxo?",
+        "paragraph": "Cada pedido tem seu próprio orçamento: hotel, mesa, jato, horas de motorista. Não há taxa de entrada, e a proposta indica <strong>o preço antes da sua confirmação</strong>.\n\nO tempo do motorista é calculado como um serviço de <hourly>motorista à disposição</hourly>. Cada orçamento reflete o que está realmente disponível, graças à rede de confiança do seu concierge em Paris e na Europa."
+      },
+      "Includes": {
+        "title": "O que inclui o seu\nserviço de concierge",
+        "paragraph": "Um único contato recebe seu pedido, verifica a disponibilidade, reserva e acompanha você até a partida. <strong>Cada pedido passa pela mesma pessoa</strong>: você nunca precisa se repetir.\n\nVocê define a programação: uma chegada a um hotel palácio, uma prova de roupa na avenue Montaigne, um jantar em uma mesa estrelada ou um dia na Champagne. Seu concierge se adapta ao longo da estadia, para o seu <strong>conforto e a sua tranquilidade</strong>."
+      },
+      "Safety": {
+        "title": "Sua segurança e sua privacidade, com toda a discrição",
+        "paragraph": "Seus pedidos são tratados com total confidencialidade por uma pequena equipe, e você fala sempre com as mesmas pessoas. <strong>Agentes de proteção pessoal</strong> estão disponíveis sob pedido se a sua estadia exigir.\n\nNossos motoristas também têm formação específica em <strong>direção de proteção executiva</strong>, um dos elementos de uma estadia conduzida com discrição."
+      },
+      "Why": {
+        "title": "Por que escolher o concierge da No Limit Chauffeur?",
+        "paragraph": "Por trás de cada estadia com a <home>No Limit Chauffeur</home>, há uma equipe que escuta, se antecipa e se adapta. A No Limit Chauffeur atende uma clientela internacional exigente há <strong>mais de dez anos</strong>, com experiência de motorista em Paris desde 2008.\n\nNossos motoristas representam <strong>a cortesia, a discrição e o profissionalismo</strong>. A mesma pequena equipe conhece seus hábitos: você aproveita a estadia com um serviço em que pode confiar."
+      },
+      "Book": {
+        "title": "Como reservar o seu concierge",
+        "paragraph": "Toda estadia começa com uma conversa. Informe suas datas, seu hotel e o que deseja organizar, pelo WhatsApp ou pelo formulário: nossa equipe responde rapidamente com uma <strong>proposta personalizada</strong>, com os preços incluídos.\n\nPara uma resposta imediata, fale conosco pelo WhatsApp: preços claros, um único contato e uma programação pensada para você.",
+        "cta": "Peça seu orçamento personalizado"
+      }
+    },
+    "LuxuryShoppingChauffeur": {
+      "metadata": {
+        "title": "Motorista para compras de luxo em Paris, Londres e Milão",
+        "description": "Um motorista leva você de loja em loja, espera e carrega suas sacolas: compras de luxo em Paris, Londres, Milão, Genebra e Mônaco. Peça seu orçamento.",
+        "breadcrumb": "Motorista para compras de luxo"
+      },
+      "Hero": {
+        "title": "Motorista para compras de luxo, de loja em loja",
+        "paragraph": "A avenue Montaigne e a place Vendôme ficam a cerca de dois quilômetros uma da outra, meia hora a pé, e mais ainda com sacolas. Um motorista para compras de luxo faz esse trajeto por você e espera enquanto você compra, <strong>para que o seu tempo seja dedicado às lojas</strong>.",
+        "before_cta": "Conte-nos seus planos de viagem e deixe-nos organizar",
+        "cta": "seu motorista particular"
+      },
+      "DoorToDoor": {
+        "title": "De porta a porta entre as lojas",
+        "paragraph": "Seu dia de compras começa e termina no seu hotel. Entre um e outro, seu motorista deixa você em frente às lojas de luxo da sua lista e <strong>mantém seu veículo de alto padrão por perto</strong>.\n\nEle ajuda a carregar suas compras, que podem ficar no carro entre duas paradas. Você nunca precisa procurar vaga nem esperar na fila do táxi com as sacolas."
+      },
+      "Stops": {
+        "title": "Várias paradas, na ordem que você escolher",
+        "paragraph": "Seu motorista segue seu roteiro de compras personalizado, alguns endereços na mesma rua ou vários bairros da cidade. Seus trajetos <strong>acompanham as mudanças do dia</strong>, dentro das horas reservadas. Lojas de departamento, shoppings ou outlets também são possíveis: envie o endereço, e a proposta confirma o que podemos fazer."
+      },
+      "Premium": {
+        "title": "O que faz uma experiência de compras de alto padrão?",
+        "paragraph": "Entre dois endereços, seu carro de luxo oferece <strong>um espaço privado</strong> para telefonar ou descansar. Suas sacolas também viajam longe dos olhares, e não na rua."
+      },
+      "Districts": {
+        "title": "Os bairros do luxo atendidos por seu motorista",
+        "paragraph": "As regras de trânsito mudam de um bairro para outro: trechos de pedestres, zonas de tráfego limitado, paradas proibidas, horários de entrega. Seu motorista deixa você <strong>no ponto autorizado mais próximo</strong>, e os últimos passos às vezes são a pé.",
+        "cards": {
+          "paris": {
+            "title": "Avenue Montaigne, Faubourg Saint-Honoré e place Vendôme, em Paris",
+            "paragraph": "Seu motorista deixa você na avenue Montaigne e na rue du Faubourg Saint-Honoré, onde o trecho perto do Palácio do Eliseu pode ser fechado ao trânsito por segurança; <strong>nesse caso, o desembarque é feito no ponto aberto mais próximo</strong>.\n\nA place Vendôme, endereço dos joalheiros, fica na zona de tráfego limitado do centro de Paris, que proíbe a passagem, mas permite ir até uma loja. Nosso <paris>motorista particular em Paris</paris> liga esses três endereços a partir do seu hotel."
+          },
+          "london": {
+            "title": "Bond Street e Knightsbridge, em Londres",
+            "paragraph": "Em Londres, <strong>um parceiro local</strong> fornece o motorista e o veículo, e nós coordenamos sua reserva com o nosso <london>serviço de motorista em Londres</london>.\n\nOld Bond Street e New Bond Street ficam em zona de estacionamento controlado, com horários de entrega fixos: você desembarca onde as regras permitem. Em Knightsbridge, você informa os endereços da Brompton Road ou da Sloane Street."
+          },
+          "milan": {
+            "title": "O Quadrilatero, em Milão",
+            "paragraph": "Seu motorista <strong>só entra no Quadrilatero com autorização</strong>. Essa zona de tráfego limitado (ZTL), que inclui a via Montenapoleone, a via Sant’Andrea e parte da via della Spiga, funciona dia e noite e é controlada por câmeras.\n\nSem autorização, seu motorista deixa você no limite da zona e busca em um ponto combinado."
+          },
+          "geneva": {
+            "title": "Genebra, Mônaco e Cannes",
+            "paragraph": "Em Genebra, seu motorista deixa você <strong>tão perto da rue du Rhône quanto o acesso permite</strong>, entre relojoeiros e joalheiros. Em Mônaco, suas paradas são no Carré d’Or, na avenue des Beaux-Arts ou na avenue de Monte-Carlo.\n\nEm Cannes, seu motorista escolhe o ponto de desembarque no próprio dia, perto da Croisette ou da rue d’Antibes, que não é totalmente de pedestres."
+          }
+        }
+      },
+      "Appointments": {
+        "title": "Horários marcados e tax free",
+        "cards": {
+          "calendar": {
+            "paragraph": "Seu motorista dirige e espera. Os atendimentos privativos, os personal shoppers e os serviços VIP são reservados diretamente com as marcas, por você ou pelo concierge do seu hotel. Envie seus horários: <strong>seu motorista ajusta cada chegada</strong>."
+          },
+          "quote": {
+            "paragraph": "O tax free depende da loja e da alfândega, não do seu motorista. Na França, os visitantes que moram fora da União Europeia podem pedi-lo a partir de mais de 100 euros de compras na mesma loja no mesmo dia; a Grã-Bretanha não oferece mais tax free aos visitantes. Reserve tempo para a validação na alfândega antes do embarque."
+          }
+        }
+      },
+      "Cost": {
+        "title": "Quanto custa um motorista para compras de luxo?",
+        "paragraph": "Nosso serviço por hora <strong>inclui o tempo de espera</strong>, e as horas extras são somadas à fatura final se o seu motorista continuar disponível. O dia inteiro é ideal para programas mais longos.\n\nFazemos um orçamento para cada dia, em vez de pacotes de compras: o veículo, as horas, a cidade e seus pedidos definem o preço. Se já cuidamos dos trajetos das suas férias, o dia de compras entra na sua proposta."
+      },
+      "Includes": {
+        "title": "O que inclui o seu serviço\nde motorista particular",
+        "paragraph": "Seu motorista exclusivo busca você no hotel ou na residência e fica com você o dia inteiro. Entre o hotel, a avenue Montaigne e o almoço, cada trajeto é feito com <strong>conforto, discrição e precisão</strong>.\n\nVocê define o roteiro: uma manhã na rue du Rhône, um almoço em Knightsbridge ou uma tarde no Carré d’Or. Seu motorista se adapta às mudanças de planos e cuida, a cada momento, do seu <strong>conforto e da sua tranquilidade</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sem limites\ncom a No Limit Chauffeur",
+        "paragraph": "Na No Limit Chauffeur, <strong>o dia do seu motorista segue o seu ritmo</strong>. Nossos motoristas são muito mais do que condutores: são <strong>profissionais dedicados à excelência</strong>, falam português e inglês e estão atentos a cada pedido seu.\n\nCada desembarque respeita as regras do bairro, com toda a <strong>tranquilidade</strong> que esse dia merece."
+      },
+      "Safety": {
+        "title": "Sua segurança, nas mãos de\num motorista treinado em proteção",
+        "paragraph": "Nossos motoristas têm formação específica em <strong>direção de proteção executiva</strong> e dominam as técnicas de direção defensiva e preventiva. Treinados para lidar com o estresse e se adaptar aos imprevistos, eles unem a atenção à segurança à precisão tranquila de um motorista profissional.\n\nEssa formação garante uma condução suave, discreta e segura: você circula com confiança por todas as ruas do seu dia de compras."
+      },
+      "Why": {
+        "title": "Por que escolher a No Limit Chauffeur para o seu dia de compras?",
+        "paragraph": "Por trás de cada dia de compras com a <home>No Limit Chauffeur</home>, há uma equipe que escuta, se antecipa e se adapta. O dia é do seu jeito: <strong>cuidamos de cada detalhe</strong>, até a hora em que você quer voltar ao hotel.\n\nNossos motoristas representam <strong>a cortesia, a discrição e o profissionalismo</strong>: você viaja com conforto enquanto eles cuidam da estrada. O motorista também cuida do horário: você só pensa nas compras."
+      },
+      "Book": {
+        "title": "Como reservar seu motorista para um dia de compras",
+        "paragraph": "Toda viagem começa com uma conversa. Informe a data, seu hotel e os endereços da sua lista: nossa equipe responde rapidamente com uma <strong>proposta personalizada</strong>, com o veículo, o motorista e o preço adaptados ao seu dia.\n\nPara uma resposta imediata, fale conosco pelo WhatsApp: preços claros, opções de veículos e um plano flexível, pensado para você.",
+        "cta": "Peça seu orçamento personalizado"
+      }
+    },
+    "CorporateTransportation": {
+      "metadata": {
+        "title": "Transporte corporativo com motorista particular em Paris",
+        "description": "Transporte corporativo com motorista particular: executivos, recepção no aeroporto, delegações e eventos de empresa em Paris e na Europa.",
+        "breadcrumb": "Transporte corporativo"
+      },
+      "Hero": {
+        "title": "Transporte corporativo com motorista particular e carro de luxo",
+        "paragraph": "Você pousa de manhã no Charles de Gaulle e parte à noite de trem para Lyon, com reuniões por toda Paris no meio do dia. Nosso serviço cobre os trajetos dos seus executivos, a recepção no aeroporto e na estação, as reuniões, as delegações e os eventos corporativos na França e na Europa, com <strong>um único contato para todos os seus veículos</strong>.",
+        "before_cta": "Conte-nos seus planos de viagem e deixe-nos organizar",
+        "cta": "seu motorista particular"
+      },
+      "Who": {
+        "title": "Quem reserva um motorista corporativo?",
+        "paragraph": "Assistentes executivos, gerentes administrativos, gestores de viagens e equipes de eventos reservam nosso serviço a partir de uma agenda já definida. Você envia os nomes, os horários, os números de voo e os endereços; <strong>seu contato designa os veículos e os motoristas</strong>.\n\nTodos os trajetos são feitos em carro com motorista, de um simples transfer a uma semana inteira de reuniões."
+      },
+      "Pickups": {
+        "title": "Recepção dos seus executivos no aeroporto e na estação",
+        "paragraph": "A recepção começa no saguão de desembarque do Charles de Gaulle, de Orly ou de Nice, onde seu motorista espera com uma placa. <strong>O acompanhamento dos voos está incluído</strong>: o horário se ajusta se o voo adiantar ou atrasar. Para uma chegada de trem, o princípio é o mesmo: seu motorista espera na estação.\n\nNa aviação privada também, o motorista espera no terminal que você indicar, enquanto seu operador cuida do voo."
+      },
+      "Meetings": {
+        "title": "Reuniões e dias com várias paradas",
+        "cards": {
+          "clock": {
+            "paragraph": "Para suas reuniões de negócios, o motorista fica à disposição por hora, por meio período ou por dia: uma manhã em La Défense e, à tarde, uma visita fora de Paris. Se uma reunião se estende, <strong>o veículo espera</strong>. Se um endereço muda, seu contato responde 7 dias por semana."
+          },
+          "driver": {
+            "paragraph": "Transporte confiável é um motorista que <strong>chega antes do horário combinado</strong>, de terno, a par da programação do dia. Se suas reuniões com investidores passam por várias cidades, conforme a agenda do seu banco ou da sua área de relações com investidores, um <roadshow>motorista para roadshow financeiro</roadshow> segue essa programação."
+          }
+        }
+      },
+      "Delegations": {
+        "title": "Receber seus convidados e suas delegações",
+        "paragraph": "Para uma delegação ou um pequeno grupo, um veículo de sete lugares leva até seis passageiros com a bagagem, com <strong>bancos frente a frente</strong> para a equipe conversar entre duas reuniões.\n\nPara um convidado VIP ou um conselheiro em visita, <strong>um sedã de alto padrão</strong> garante a discrição: seu motorista leva seu convidado entre o hotel e o escritório, e depois ao jantar, nos horários que você definir."
+      },
+      "Events": {
+        "title": "Deslocamentos de grupo e eventos corporativos, um único contato",
+        "paragraph": "Para um grupo, vários veículos seguem <strong>o mesmo horário</strong>, por exemplo um sedã para o seu presidente e um veículo de sete lugares para a equipe.\n\nPara um evento corporativo, você passa os horários e nós distribuímos os veículos, <strong>com um único contato para todo o evento</strong>. Para grupos maiores, vários veículos circulam no mesmo horário."
+      },
+      "Recurring": {
+        "title": "Trajetos regulares e viagens de negócios",
+        "paragraph": "Para um trajeto semanal ao aeroporto ou um evento anual, envie uma só vez o seu calendário e a categoria do veículo: <strong>sua proposta cobre toda a série</strong>.\n\nSeu gestor de viagens fica com os voos e os hotéis, <strong>nós cuidamos da estrada</strong>. As agências que reservam para você usam o nosso serviço de <travelAgencies>motorista particular para agências de viagem</travelAgencies>."
+      },
+      "Providers": {
+        "title": "O que perguntar a uma empresa de transporte?",
+        "paragraph": "Ao comparar as empresas, pergunte que formação os motoristas têm e que documentos elas podem fornecer para o seu cadastro de fornecedores.\n\nNossos motoristas têm <strong>formação em direção de proteção executiva</strong>. Se você precisar de documentos, liste-os no seu pedido."
+      },
+      "Europe": {
+        "title": "Viagens de negócios na França e na Europa",
+        "paragraph": "Seu motorista roda em Paris e na região, em Bordeaux, na Costa Azul e nos Alpes. Na Europa, o serviço também cobre Mônaco, Genebra, Zurique, Milão, Roma, Barcelona e Madri. Em Londres, os trajetos são feitos por <strong>um parceiro local</strong> e seus veículos."
+      },
+      "Includes": {
+        "title": "O que inclui o seu serviço\nde motorista particular",
+        "paragraph": "Seu motorista exclusivo busca você no hotel, no escritório, no aeroporto ou na estação e fica com você o dia inteiro. Entre o escritório, a sala de reunião e o almoço, cada trajeto é feito com <strong>conforto, discrição e precisão</strong>.\n\nVocê define o roteiro. Seu motorista se adapta às mudanças de planos e cuida, a cada momento, do seu <strong>conforto e da sua tranquilidade</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sem limites\ncom a No Limit Chauffeur",
+        "paragraph": "Na No Limit Chauffeur, <strong>o dia do seu motorista segue a sua agenda</strong>. Nossos motoristas são muito mais do que condutores: são <strong>profissionais dedicados à excelência</strong>, falam português e inglês e estão atentos a cada pedido seu."
+      },
+      "Safety": {
+        "title": "Sua segurança, nas mãos de\num motorista treinado em proteção",
+        "paragraph": "Nossos motoristas têm formação específica em <strong>direção de proteção executiva</strong> e dominam as técnicas de direção defensiva e preventiva. Treinados para lidar com o estresse e se adaptar aos imprevistos, eles unem a atenção à segurança à precisão tranquila de um motorista profissional.\n\nEssa formação garante uma condução suave, discreta e segura: você viaja com confiança do aeroporto à sala do conselho."
+      },
+      "Why": {
+        "title": "Por que escolher a No Limit Chauffeur para a sua empresa?",
+        "paragraph": "Por trás de cada dia de negócios com a <home>No Limit Chauffeur</home>, há uma equipe que escuta, se antecipa e se adapta. A agenda continua sendo sua: <strong>cuidamos de cada detalhe</strong>, até o nome na placa de recepção.\n\nNossos motoristas representam <strong>a cortesia, a discrição e o profissionalismo</strong>: você viaja com conforto enquanto eles cuidam da estrada. Seus executivos chegam prontos para a reunião."
+      },
+      "Book": {
+        "title": "Como reservar seu motorista corporativo",
+        "paragraph": "Toda viagem começa com uma conversa. Informe suas datas, seus endereços, o número de passageiros e os números de voo ou de trem: nossa equipe responde rapidamente com uma <strong>proposta personalizada</strong>, com o veículo, o motorista e o preço adaptados ao seu dia de trabalho.\n\nPara uma resposta imediata, fale conosco pelo WhatsApp: preços claros, opções de veículos e um plano flexível, pensado para você.",
+        "cta": "Peça seu orçamento personalizado"
+      }
+    },
+    "FinancialRoadshow": {
+      "metadata": {
+        "title": "Motorista para roadshow financeiro: Paris, Londres, Genebra",
+        "description": "Motorista para roadshow financeiro em Paris, Londres, Genebra, Zurique e Milão: um único contato, carros de luxo e mudanças de agenda em tempo real.",
+        "breadcrumb": "Motorista para roadshow financeiro"
+      },
+      "Hero": {
+        "title": "Motorista para roadshow financeiro e reuniões com investidores",
+        "paragraph": "Um dia de roadshow coloca seu CEO e seu CFO diante de vários investidores, cada um em um endereço diferente, muitas vezes com um voo ou um trem à noite para a próxima cidade. Nosso serviço coloca um motorista na porta de cada reunião em Paris, Londres, Genebra, Zurique e Milão, com <strong>um único contato de uma cidade a outra</strong>.",
+        "before_cta": "Conte-nos a agenda do seu roadshow e deixe-nos organizar",
+        "cta": "seu motorista particular"
+      },
+      "What": {
+        "title": "O que é um motorista para roadshow financeiro?",
+        "paragraph": "O mesmo motorista fica com você durante todo o dia de roadshow e segue a agenda das reuniões. Relações com investidores, corporate access, coordenadores de bancos de investimento e assistentes executivos reservam esse serviço, tanto para um IPO quanto para um roadshow sem oferta.\n\nO banco ou a sua área de relações com investidores mantém o controle da logística do roadshow, a começar pela agenda. Você a envia, e <strong>o motorista a executa</strong>."
+      },
+      "Itinerary": {
+        "cards": {
+          "clock": {
+            "title": "Pontual, de porta a porta, entre duas reuniões",
+            "paragraph": "Seu motorista deixa você no endereço do investidor e espera na frente: <strong>o veículo está lá quando a reunião termina</strong>. Ele chega antes, de terno, e conhece cada endereço antes de o dia começar.\n\nSe um investidor segura você por mais tempo, seu motorista espera."
+          },
+          "phone": {
+            "title": "Quando a agenda muda no meio do dia",
+            "paragraph": "As mudanças em tempo real passam por <strong>um único contato, que acompanha todos os seus veículos e todas as suas cidades</strong>, sem uma central de roadshow à parte. Se uma reunião muda ou é cancelada, <strong>uma mensagem ao seu contato</strong> basta para o motorista receber o novo endereço e o novo horário, sem que seus executivos precisem ligar.\n\nSe o seu CEO e o seu CFO se separam, cada um tem seu veículo, no mesmo horário."
+          },
+          "lock": {
+            "title": "Confidencialidade para suas ligações e sua preparação",
+            "paragraph": "No banco de trás de um sedã de alto padrão, você tem espaço para telefonar e se preparar entre duas reuniões.\n\nSeu pedido traz apenas os nomes dos passageiros e os endereços, <strong>sem nunca citar a operação</strong>. Se a sua empresa exige regras de segurança e confidencialidade dos fornecedores, anexe-as ao seu pedido: diremos o que podemos confirmar."
+          },
+          "plane": {
+            "title": "Aeroportos e estações, de uma cidade a outra",
+            "paragraph": "Depois da última reunião, seu motorista leva você ao aeroporto ou à estação, e um motorista espera na chegada à próxima cidade: Charles de Gaulle, Genebra, Zurique, Linate ou Heathrow. O acompanhamento dos voos <strong>ajusta o horário</strong> se o avião adiantar ou atrasar. O princípio é o mesmo no trem, com o Eurostar entre Paris e Londres ou o TGV Lyria de Paris a Genebra e Zurique.\n\nSeu setor de viagens ou sua agência reserva os voos e os hotéis, e seu motorista segue o roteiro. O jato particular fica com o seu operador, e <strong>seu motorista espera no terminal de aviação executiva</strong>."
+          }
+        }
+      },
+      "Cities": {
+        "title": "Cidades de roadshow e centros financeiros atendidos",
+        "paragraph": "Seu roadshow pode passar por <strong>estas cinco cidades</strong>. Para outra praça financeira, pergunte no seu pedido, e diremos se podemos atender.",
+        "cards": {
+          "paris": {
+            "title": "Paris e La Défense",
+            "paragraph": "A oeste de Paris, La Défense fica sobre uma esplanada de pedestres, com ruas por baixo e ao redor: seu motorista prepara com antecedência <strong>o acesso a cada torre</strong>."
+          },
+          "london": {
+            "title": "Londres, a City e Canary Wharf",
+            "paragraph": "Nosso <london>serviço de motorista em Londres</london> conta com um <strong>parceiro local</strong>, com seus motoristas e veículos, e sua reserva mantém um único contato. Seu dia pode ir da City a Canary Wharf, e seu motorista planeja cada desembarque o mais perto possível do edifício."
+          },
+          "geneva": {
+            "title": "Genebra e Zurique",
+            "paragraph": "Em Genebra, seu motorista leva você ao Quartier des Banques ou aos escritórios mais recentes de Bellevue e de Praille-Acacias. Em Zurique, a Paradeplatz dá para a Bahnhofstrasse, quase toda fechada a veículos particulares: seu motorista <strong>para em uma rua vizinha</strong>, e você termina a pé."
+          },
+          "milan": {
+            "title": "Milão",
+            "paragraph": "Em Milão, seus endereços podem ir da Piazza Affari, sede da Borsa Italiana, ao centro de negócios de Porta Nuova. A Piazza Affari fica na Area C, onde seu motorista só entra nas zonas restritas <strong>com autorização</strong>: a parada é no ponto autorizado mais próximo."
+          }
+        }
+      },
+      "Includes": {
+        "title": "O que inclui o seu serviço\nde motorista particular",
+        "paragraph": "Seu motorista exclusivo busca você no hotel, no escritório, no aeroporto ou na estação e fica com você o dia inteiro. Entre as reuniões e o almoço, cada trajeto é feito com <strong>conforto, discrição e precisão</strong>.\n\nVocê define o roteiro. Seu motorista se adapta às mudanças de planos e cuida, a cada momento, do seu <strong>conforto e da sua tranquilidade</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sem limites\ncom a No Limit Chauffeur",
+        "paragraph": "Na No Limit Chauffeur, <strong>o dia do seu motorista segue a sua agenda</strong>. Nossos motoristas são muito mais do que condutores: são <strong>profissionais dedicados à excelência</strong>, falam português e inglês e estão atentos a cada pedido seu.\n\nConhecemos bem as agendas que mudam de hora em hora: já somos motoristas particulares de produtoras."
+      },
+      "Safety": {
+        "title": "Sua segurança, nas mãos de\num motorista treinado em proteção",
+        "paragraph": "Nossos motoristas têm formação específica em <strong>direção de proteção executiva</strong> e dominam as técnicas de direção defensiva e preventiva. Treinados para lidar com o estresse e se adaptar aos imprevistos, eles unem a atenção à segurança à precisão tranquila de um motorista profissional.\n\nEssa formação garante uma condução suave, discreta e segura: você viaja com confiança entre o hotel e cada reunião com investidores."
+      },
+      "Why": {
+        "title": "Por que escolher a No Limit Chauffeur para o seu roadshow?",
+        "paragraph": "Por trás de cada dia de roadshow com a <home>No Limit Chauffeur</home>, há uma equipe que escuta, se antecipa e se adapta. A agenda continua sendo sua: <strong>cuidamos de cada detalhe</strong>, até a parada em frente ao edifício de cada investidor.\n\nNossos motoristas representam <strong>a cortesia, a discrição e o profissionalismo</strong>: você viaja com conforto enquanto eles cuidam da estrada. Seu coordenador não precisa mais correr atrás dos veículos, e seus executivos se concentram nos investidores."
+      },
+      "Book": {
+        "title": "Como reservar seu motorista para um roadshow",
+        "paragraph": "Toda viagem começa com uma conversa. Informe suas cidades, suas datas, os endereços já conhecidos e o número de passageiros: nossa equipe responde rapidamente com uma <strong>proposta personalizada</strong>, com os veículos, os motoristas e o preço adaptados ao seu roadshow.\n\nPara uma resposta imediata, fale conosco pelo WhatsApp: preços claros, opções de veículos e um plano flexível, pensado para você.",
+        "cta": "Peça seu orçamento personalizado"
+      }
+    },
+    "ParisAirShow": {
+      "metadata": {
+        "title": "Motorista para o Salão de Le Bourget: transfers privativos",
+        "description": "Motorista para o Salão de Le Bourget (Paris Air Show): expositores, delegações e visitantes, do hotel e do aeroporto, com um único contato.",
+        "breadcrumb": "Motorista para o Salão de Le Bourget"
+      },
+      "Hero": {
+        "title": "Motorista particular e carro de luxo para o Salão de Le Bourget",
+        "paragraph": "Uma edição recente do Salão de Le Bourget atraiu 305 mil visitantes, a cerca de 15 km a nordeste do centro de Paris, e a organização avisa que o acesso em veículo particular pode ser restrito. Nosso serviço leva expositores, delegações, executivos e visitantes entre o hotel e o salão, com <strong>o trajeto e o ponto de encontro definidos antes da saída</strong>.",
+        "before_cta": "Conte-nos seus planos de viagem e deixe-nos organizar",
+        "cta": "seu motorista particular"
+      },
+      "Days": {
+        "title": "Seu motorista nos dias profissionais e abertos ao público",
+        "paragraph": "Tudo parte do calendário: o salão acontece a cada dois anos, em junho dos anos ímpares, de segunda a domingo. Os dias profissionais vêm primeiro, e o público em geral chega no fim de semana, conforme a divisão definida pela organização em cada edição.\n\nPara os expositores, o essencial acontece nos dias profissionais: transfers do hotel antes da abertura, de manhã, e depois do fechamento, no fim do dia. Um motorista exclusivo <strong>fica à sua disposição entre os dois</strong>."
+      },
+      "Gate": {
+        "title": "Transfers privativos a Le Bourget e portão de desembarque",
+        "cards": {
+          "gate": {
+            "paragraph": "Segundo o mapa de acesso publicado, os transfers privativos param no <strong>portão de desembarque reservado aos carros com motorista</strong>. No local, esses carros seguem o plano publicado para cada edição."
+          },
+          "badge": {
+            "paragraph": "Não temos nenhum papel oficial no salão e não fornecemos credenciais: os chalés e os pavilhões ficam depois do portão, e <strong>a entrada depende da sua credencial</strong>. Seu motorista espera por perto, onde o trânsito permite, e volta ao ponto combinado."
+          }
+        }
+      },
+      "Traffic": {
+        "title": "Acesso e trânsito durante o salão",
+        "paragraph": "Cada saída é preparada com os últimos trajetos publicados: saída 4bis da A1, vindo de Paris; do Charles de Gaulle, saída 5 até as 15h e depois a RN17, a RN2 e a RD50, ou as orientações da polícia.\n\nOs guias da aviação executiva indicam de 20 minutos a uma hora e meia até o centro de Paris e preveem grandes congestionamentos durante o salão: <strong>por isso, saímos com uma margem</strong> e acompanhamos o trânsito em tempo real. O acesso ao aeroporto de Le Bourget é mais restrito: segundo o escritório de turismo de Seine-Saint-Denis, a avenue de l’Europe fica então fechada ao trânsito."
+      },
+      "Delegation": {
+        "title": "Uma só programação para sua delegação e suas equipes",
+        "paragraph": "Para uma delegação, <strong>vários veículos seguem uma mesma programação</strong>, com um único contato: um sedã de alto padrão para o chefe da delegação e um veículo de sete lugares para os colegas. Se o grupo se separa, cada veículo sai no seu horário. Para seus convidados VIP, você escolhe o veículo, e o motorista permanece discreto.\n\nOs trajetos das suas equipes seguem os horários do seu estande e os que você nos enviar. A logística do evento continua em suas mãos."
+      },
+      "Meetings": {
+        "title": "Reuniões em Paris e recepções à noite",
+        "paragraph": "Depois de uma manhã no estande, seu motorista leva você às reuniões em Paris, em La Défense, por exemplo, e <strong>o veículo fica com você por hora</strong>. Se uma reunião se estende, o trajeto seguinte é recalculado, o que ajuda a manter uma agenda apertada.\n\nAs recepções da noite vêm depois do dia de salão: seu motorista leva você e traz de volta ao hotel. Para o evento inteiro, uma única proposta detalha cada dia."
+      },
+      "Jets": {
+        "title": "Chegadas em jato particular e terminais de aviação executiva",
+        "paragraph": "Se você chega em jato particular, seu motorista <strong>recebe você no terminal</strong> indicado por seu agente de handling. Signature, Universal Aviation, Jetex e Dassault Falcon Service estão entre os terminais executivos de Le Bourget. O voo e as credenciais da tripulação ficam com o seu operador. Segundo o guia da Universal Aviation para uma edição recente, os veículos que não são táxis precisam de um adesivo de acesso: informe cedo o seu terminal, e seu agente confirmará a regra.\n\nAs demonstrações aéreas suspendem as decolagens e os pousos, e as vagas para aviões são limitadas durante o salão: por isso, seu transfer pode sair de outro aeroporto, como Pontoise."
+      },
+      "Airports": {
+        "title": "Transfer aeroporto para os visitantes do salão",
+        "paragraph": "Do Charles de Gaulle, você pode ir direto ao salão ou ao hotel e, graças ao acompanhamento dos voos, <strong>seu transfer se ajusta se o avião adiantar ou atrasar</strong>. O Charles de Gaulle fica a cerca de 15 km do salão, e Orly, a 30 ou 40 km. Uma recepção personalizada no aeroporto é possível sob pedido."
+      },
+      "Cost": {
+        "title": "Quanto custa um motorista para o Salão de Le Bourget?",
+        "paragraph": "O motorista é ideal para <strong>um dia com várias paradas</strong> ou para receber convidados. Não publicamos preço fixo para o salão: seu orçamento depende da distância, das horas, do modelo e dos seus pedidos.\n\nA semana do salão é muito disputada e os hotéis lotam: recomendamos <strong>reservar com vários meses de antecedência</strong>."
+      },
+      "Includes": {
+        "title": "O que inclui o seu serviço\nde motorista particular",
+        "paragraph": "Seu motorista exclusivo busca você no hotel, no aeroporto ou no terminal de aviação executiva e fica com você o dia inteiro. Entre o portão de desembarque e a recepção da noite, cada trajeto é feito com <strong>conforto, discrição e precisão</strong>.\n\nVocê define o roteiro: uma reunião com um fornecedor em La Défense, um almoço na Champs-Élysées ou uma partida na quinta-feira do Charles de Gaulle. Seu motorista se adapta às mudanças de planos e cuida, a cada momento, do seu <strong>conforto e da sua tranquilidade</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sem limites\ncom a No Limit Chauffeur",
+        "paragraph": "Na No Limit Chauffeur, <strong>o dia do seu motorista segue os horários do seu estande</strong>. Nossos motoristas são muito mais do que condutores: são <strong>profissionais dedicados à excelência</strong>, falam português e inglês e estão atentos a cada pedido seu.\n\nAs empresas presentes em vários eventos por ano podem contar com o nosso <eventOrganizers>motorista particular para organizadores de eventos</eventOrganizers>, ou reservar um motorista para as 24 Horas de Le Mans e o Monaco Yacht Show, com toda a <strong>tranquilidade</strong> que a ocasião merece."
+      },
+      "Safety": {
+        "title": "Sua segurança, nas mãos de\num motorista treinado em proteção",
+        "paragraph": "Nossos motoristas têm formação específica em <strong>direção de proteção executiva</strong> e dominam as técnicas de direção defensiva e preventiva. Treinados para lidar com o estresse e se adaptar aos imprevistos, eles unem a atenção à segurança à precisão tranquila de um motorista profissional.\n\nEssa formação garante uma condução suave, discreta e segura: você viaja com confiança em todas as estradas entre Paris e Le Bourget."
+      },
+      "Why": {
+        "title": "Por que escolher a No Limit Chauffeur para o Salão de Le Bourget?",
+        "paragraph": "Por trás de cada dia de salão com a <home>No Limit Chauffeur</home>, há uma equipe que escuta, se antecipa e se adapta. A semana é do seu jeito: <strong>cuidamos de cada detalhe</strong>, até a ordem de saída da sua delegação.\n\nNossos motoristas representam <strong>a cortesia, a discrição e o profissionalismo</strong>: você viaja com conforto enquanto eles cuidam da estrada. A semana do salão deixa pouco tempo entre duas reuniões: você fica com a cabeça livre para a próxima."
+      },
+      "Book": {
+        "title": "Como reservar seu motorista para o Salão de Le Bourget",
+        "paragraph": "Toda viagem começa com uma conversa. Informe seus dias de salão, seu hotel, o número de passageiros e seus voos: nossa equipe responde rapidamente com uma <strong>proposta personalizada</strong>, com o veículo, o motorista e o preço adaptados à sua semana.\n\nPara uma resposta imediata, fale conosco pelo WhatsApp: preços claros, opções de veículos e um plano flexível, pensado para você.",
+        "cta": "Peça seu orçamento personalizado"
+      }
+    },
+    "RolandGarros": {
+      "metadata": {
+        "title": "Motorista para Roland Garros: transfers privativos em Paris",
+        "description": "Motorista particular para Roland Garros: transfers do hotel e do aeroporto à Porte d’Auteuil, ponto de encontro combinado e carro de luxo.",
+        "breadcrumb": "Motorista para Roland Garros"
+      },
+      "Hero": {
+        "title": "Motorista e carro de luxo para seus dias em Roland Garros",
+        "paragraph": "Nenhum veículo chega às entradas de Roland Garros: todos os visitantes entram a pé por um dos três pontos de controle obrigatórios. Seu motorista leva você ao desembarque autorizado mais próximo e depois <strong>busca em um ponto de encontro combinado com antecedência</strong>.",
+        "before_cta": "Conte-nos seus planos de viagem e deixe-nos organizar",
+        "cta": "seu motorista particular"
+      },
+      "Sessions": {
+        "title": "Seu motorista para as sessões diurnas e noturnas",
+        "paragraph": "A saída do hotel é calculada conforme a sua sessão, e seu motorista particular parte com <strong>uma boa margem antes do seu primeiro jogo</strong>.\n\nSeu motorista acompanha os horários do dia: os portões abrem de manhã, os jogos nas quadras principais começam no fim da manhã e os controles podem exigir alguma espera. A ordem dos jogos costuma sair na noite anterior, e seus trajetos se ajustam. A sessão noturna é um único jogo na quadra Philippe-Chatrier: <strong>podemos buscar você depois de um jantar mais cedo</strong>."
+      },
+      "Checkpoints": {
+        "title": "Desembarque na Porte d’Auteuil e nos outros pontos de controle",
+        "cards": {
+          "gate": {
+            "paragraph": "O trajeto termina em frente à fonte da Place de la Porte d’Auteuil, a área de desembarque indicada pelo torneio para o PPO Auteuil. O PPO Molitor e o PPO Boulogne têm suas próprias áreas. É proibido parar nas ruas próximas: por isso, o serviço porta a porta termina <strong>no ponto de controle</strong>, e você segue a pé até o seu portão."
+          },
+          "ticket": {
+            "paragraph": "Nós cuidamos da estrada, enquanto <strong>a entrada depende do seu ingresso ou passe de hospitalidade</strong>: somos um serviço independente, sem vínculo com o torneio, e não fornecemos acesso ao local."
+          }
+        }
+      },
+      "Return": {
+        "title": "Sua volta depois de uma sessão noturna",
+        "paragraph": "Antes do jogo, você e seu motorista definem um ponto de encontro em um dos controles, e <strong>a hora da volta segue a duração da partida</strong>.\n\nDurante os jogos, você tem um veículo reservado por hora, não uma corrida a chamar. O estacionamento perto do estádio é só para moradores: seu motorista espera em outro lugar e vai ao ponto de controle quando você liga, mesmo que o último jogo termine depois da meia-noite."
+      },
+      "MatchDays": {
+        "title": "Como chegar a Roland Garros nos dias de jogo",
+        "paragraph": "Com seu motorista, <strong>sem baldeação, sem fila na bilheteria e sem esperar o ônibus do torneio</strong>: ele leva você direto ao ponto de controle do seu portão e encontra você ali na saída.\n\nNos grandes dias, formam-se congestionamentos em torno da Porte d’Auteuil. As soluções são simples: <strong>sair mais cedo</strong>, acompanhar o trânsito em tempo real e evitar as ruas fechadas."
+      },
+      "Airports": {
+        "title": "Chegadas aos aeroportos de Paris",
+        "paragraph": "Seu motorista espera no desembarque do Charles de Gaulle (a cerca de 35 km do estádio), de Orly (a cerca de 20 km) ou de Le Bourget, para a aviação executiva. Sob pedido, oferecemos uma recepção personalizada no aeroporto.\n\nEm um dia de jogo, você pode ir <strong>direto ao ponto de controle</strong>. Só entram no estádio bolsas de até 15 litros: com uma reserva de dia inteiro, suas malas podem ficar no veículo. Nossos motoristas falam português e inglês."
+      },
+      "Hospitality": {
+        "title": "Receber seus convidados e clientes",
+        "cards": {
+          "convoy": {
+            "paragraph": "Para seus convidados corporativos, vários veículos circulam com <strong>um único contato e uma só programação</strong>. Um veículo de sete lugares leva até sete passageiros, e os grupos maiores se dividem em vários veículos. Os ingressos e os pacotes de hospitalidade ficam com a sua empresa ou o seu fornecedor."
+          },
+          "car": {
+            "paragraph": "Um dia VIP começa pela escolha do veículo: uma cabine silenciosa e uma chegada sem pressa. Se você precisa de um transporte discreto para uma personalidade, avise na reserva."
+          }
+        }
+      },
+      "Cost": {
+        "title": "Quanto custa um motorista para Roland Garros?",
+        "paragraph": "Não publicamos pacotes nem preços fixos para o torneio: seu orçamento, para um único transfer à noite ou para vários dias, reflete <strong>a distância até o seu hotel em Paris</strong>, as horas de uso, o modelo e seus pedidos.\n\nNossos veículos vão do sedã executivo ao nosso modelo mais exclusivo."
+      },
+      "Dates": {
+        "title": "Datas do torneio e quando reservar",
+        "paragraph": "O torneio dura cerca de três semanas: o qualifying começa em meados de maio, a chave principal tem início em um domingo do fim de maio e dura 15 dias, e as finais acontecem no início de junho.\n\nA procura cresce nas semifinais e nas finais: <strong>envie suas datas assim que tiver os ingressos</strong>."
+      },
+      "Includes": {
+        "title": "O que inclui o seu serviço\nde motorista particular",
+        "paragraph": "Seu motorista exclusivo busca você no hotel, na residência, no aeroporto ou na estação e fica com você o dia inteiro. Entre o hotel, o ponto de controle e o jantar, cada trajeto é feito com <strong>conforto, discrição e precisão</strong>.\n\nVocê define o roteiro: um desembarque no PPO Molitor, uma reunião em La Défense ou um jantar em Saint-Germain-des-Prés. Seu motorista se adapta às mudanças de planos e cuida, a cada momento, do seu <strong>conforto e da sua tranquilidade</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sem limites\ncom a No Limit Chauffeur",
+        "paragraph": "Na No Limit Chauffeur, <strong>o dia do seu motorista segue a sua ordem de jogos</strong>. Nossos motoristas são muito mais do que condutores: são <strong>profissionais dedicados à excelência</strong>, falam português e inglês e estão atentos a cada pedido seu.\n\nAs empresas que recebem vários convidados podem contar com um <eventOrganizers>motorista particular para organizadores de eventos</eventOrganizers>, e também cuidamos dos seus outros compromissos em Paris: um <airShow>motorista para o Salão de Le Bourget</airShow> e um <arc>motorista para o Prix de l’Arc de Triomphe</arc>, em ParisLongchamp, em outubro, com toda a <strong>tranquilidade</strong> que a ocasião merece."
+      },
+      "Safety": {
+        "title": "Sua segurança, nas mãos de\num motorista treinado em proteção",
+        "paragraph": "Nossos motoristas têm formação específica em <strong>direção de proteção executiva</strong> e dominam as técnicas de direção defensiva e preventiva. Treinados para lidar com o estresse e se adaptar aos imprevistos, eles unem a atenção à segurança à precisão tranquila de um motorista profissional.\n\nEssa formação garante uma condução suave, discreta e segura: você viaja com confiança por toda Paris."
+      },
+      "Why": {
+        "title": "Por que escolher a No Limit Chauffeur para Roland Garros?",
+        "paragraph": "Por trás de cada dia de jogo com a <home>No Limit Chauffeur</home>, há uma equipe que escuta, se antecipa e se adapta. A visita é sua: <strong>cuidamos de cada detalhe</strong>, até o ponto de controle que você usa.\n\nNossos motoristas representam <strong>a cortesia, a discrição e o profissionalismo</strong>: você viaja com conforto enquanto eles cuidam da estrada. Do hotel ao ponto de controle, o trajeto é tranquilo e, se um jogo se estende, o ponto de encontro não muda. Você não perde nenhum ponto."
+      },
+      "Book": {
+        "title": "Como reservar seu motorista para Roland Garros",
+        "paragraph": "Toda viagem começa com uma conversa. Informe suas datas, seu hotel e o horário das suas sessões: nossa equipe responde rapidamente com uma <strong>proposta personalizada</strong>, com o veículo, o motorista e o preço adaptados ao seu dia.\n\nPara uma resposta imediata, fale conosco pelo WhatsApp: preços claros, opções de veículos e um plano flexível, pensado para você.",
+        "cta": "Peça seu orçamento personalizado"
+      }
+    },
+    "ArcDeTriomphe": {
+      "metadata": {
+        "title": "Motorista para o Prix de l’Arc de Triomphe em Paris",
+        "description": "Motorista particular para o Prix de l’Arc de Triomphe em ParisLongchamp: transfers do hotel e do aeroporto, com volta marcada após a última corrida.",
+        "breadcrumb": "Motorista para o Prix de l’Arc de Triomphe"
+      },
+      "Hero": {
+        "title": "Motorista particular para o Prix de l’Arc de Triomphe em ParisLongchamp",
+        "paragraph": "Cerca de 35 mil espectadores de umas cinquenta nacionalidades vão ao Bois de Boulogne para o fim de semana do Arco, a grande corrida de galope do hipódromo ParisLongchamp. Seu motorista leva você do hotel em Paris ao hipódromo e traz de volta, com <strong>uma chegada tranquila e uma volta organizada</strong>.",
+        "before_cta": "Conte-nos seus planos de viagem e deixe-nos organizar",
+        "cta": "seu motorista particular"
+      },
+      "RaceDays": {
+        "title": "Seu motorista em ParisLongchamp, nos dois dias de corridas",
+        "paragraph": "O trajeto do hotel ao hipódromo é ajustado a cada dia, e a France Galop recomenda <strong>chegar na abertura do hipódromo</strong>. Os controles podem ser reforçados: seu motorista prevê essa margem.\n\nSeus trajetos seguem a programação que você escolhe. A corrida costuma acontecer no primeiro domingo de outubro, com provas já no sábado. O fim de semana reúne várias corridas de Grupo 1, <strong>os portões abrem no fim da manhã</strong> e o Arco é disputado à tarde. A France Galop publica os horários todos os anos: sua hora de saída é definida assim que a programação sai."
+      },
+      "DropOff": {
+        "title": "Desembarque no Bois de Boulogne e trânsito nos dias de corrida",
+        "cards": {
+          "gate": {
+            "paragraph": "Seu motorista para no ponto de desembarque autorizado mais próximo. Nos últimos anos, a polícia de Paris publicou as regras de trânsito para as ruas do Bois cerca de uma semana antes das corridas, e <strong>o trajeto é preparado de acordo com elas</strong>. A France Galop indica a Porte Maillot e a allée de Longchamp, ou a Porte d’Auteuil e o boulevard Anatole-France. Esses acessos ficam cheios: é melhor sair mais cedo."
+          },
+          "ticket": {
+            "paragraph": "<strong>A entrada depende do seu ingresso ou da sua credencial</strong>, pois somos independentes da France Galop e do hipódromo. O estacionamento no local depende da disponibilidade: seu veículo espera onde for possível. A France Galop avisa que há uma ciclovia muito movimentada na chegada, e seu motorista escolhe um lugar seguro para você descer."
+          }
+        }
+      },
+      "DressCode": {
+        "title": "Traje dos dias de corrida e chegada",
+        "paragraph": "Chegar no seu próprio carro preserva o seu traje, o que conta quando se usa chapéu e salto. Nos dias de Grand Prix, a France Galop pede um traje elegante e refinado; para o Arco, ela sugere <strong>um belo terno com gravata</strong>, ou até gravata-borboleta, com um chapéu entre os acessórios. A Brasserie ParisLongchamp, perto do paddock, e o Panorama têm seu próprio código de vestimenta.\n\nVocê também evita o transporte público e <strong>a espera por um ônibus em traje de gala</strong>. Segundo o Racing Post, são cerca de 30 minutos a pé da Porte d’Auteuil ao hipódromo, com poucas calçadas."
+      },
+      "LastRace": {
+        "title": "Encontrar seu motorista depois da última corrida",
+        "paragraph": "Você combina com seu motorista <strong>um ponto de encontro</strong> antes de entrar. O Racing Post também avisa que encontrar um táxi ou um carro de aplicativo pode demorar depois da última corrida.\n\nNo domingo, a última corrida termina no início da noite, e os portões ficam abertos bem depois disso: você escolhe a hora da volta. Em seguida, seu motorista leva você para jantar em Paris. Reserve cedo, pois alguns restaurantes fecham no domingo à noite. Se você parte de avião, o jantar e o trajeto ao aeroporto podem ficar <strong>na mesma reserva</strong>, com uma boa margem para um voo ou um trem no domingo à noite."
+      },
+      "Airports": {
+        "title": "Do Charles de Gaulle, de Orly ou de Le Bourget ao hipódromo",
+        "paragraph": "Seu motorista recebe seus convidados no aeroporto, com <strong>um recepcionista sob pedido</strong>. Por estrada, o Charles de Gaulle fica a cerca de 36 km do hipódromo, e Orly, a cerca de 22 km; os voos particulares chegam a Le Bourget.\n\nAs bolsas grandes podem ficar no guarda-volumes da entrada: fale conosco sobre suas malas se você parte no domingo."
+      },
+      "Hospitality": {
+        "title": "Proprietários e convidados corporativos",
+        "cards": {
+          "convoy": {
+            "paragraph": "Um veículo de sete lugares leva o seu grupo, e os proprietários ou as empresas que vêm em maior número se dividem em vários veículos, com voltas escalonadas se alguns partirem mais cedo. Você tem <strong>um único contato e uma programação em comum</strong>."
+          },
+          "badge": {
+            "paragraph": "O sedã de luxo é ideal para um casal, e o SUV de luxo, para um pequeno grupo; se um convidado VIP deseja mais discrição, avise na reserva. É a France Galop, e não a No Limit Chauffeur, que vende os setores, como o Winning Post Gold Stand, e os pacotes, como o Panorama nas edições recentes: <strong>as credenciais são fornecidas por seu anfitrião ou por sua própria reserva</strong>."
+          }
+        }
+      },
+      "Includes": {
+        "title": "O que inclui o seu serviço\nde motorista particular",
+        "paragraph": "Seu motorista exclusivo busca você no hotel, na residência, no aeroporto ou na estação e fica com você o dia inteiro. Do hotel ao hipódromo e depois ao jantar, cada trajeto é feito com <strong>conforto, discrição e precisão</strong>.\n\nVocê define o roteiro: um sábado nas corridas, um almoço no hipódromo no domingo, um jantar perto da avenue Montaigne ou uma partida de Orly na segunda-feira cedo. Seu motorista se adapta às mudanças de planos e cuida, a cada momento, do seu <strong>conforto e da sua tranquilidade</strong>."
+      },
+      "Travel": {
+        "title": "Viaje sem limites\ncom a No Limit Chauffeur",
+        "paragraph": "Na No Limit Chauffeur, <strong>o dia do seu motorista segue a sua programação</strong>. Nossos motoristas são muito mais do que condutores: são <strong>profissionais dedicados à excelência</strong>, falam português e inglês e estão atentos a cada pedido seu.\n\nSe a sua empresa organiza vários eventos por ano, nosso <eventOrganizers>motorista particular para organizadores de eventos</eventOrganizers> também acompanha você com um <airShow>motorista para o Salão de Le Bourget</airShow> ou um motorista para as 24 Horas de Le Mans, no circuito de la Sarthe, com toda a <strong>tranquilidade</strong> que a ocasião merece."
+      },
+      "Safety": {
+        "title": "Sua segurança, nas mãos de\num motorista treinado em proteção",
+        "paragraph": "Nossos motoristas têm formação específica em <strong>direção de proteção executiva</strong> e dominam as técnicas de direção defensiva e preventiva. Treinados para lidar com o estresse e se adaptar aos imprevistos, eles unem a atenção à segurança à precisão tranquila de um motorista profissional.\n\nEssa formação garante uma condução suave, discreta e segura: você viaja com confiança pelas alamedas do Bois de Boulogne."
+      },
+      "Why": {
+        "title": "Por que escolher a No Limit Chauffeur para o fim de semana do Arco?",
+        "paragraph": "Por trás de cada dia de corridas com a <home>No Limit Chauffeur</home>, há uma equipe que escuta, se antecipa e se adapta. O fim de semana é do seu jeito: <strong>cuidamos de cada detalhe</strong>, até o ponto de encontro depois das corridas.\n\nNossos motoristas representam <strong>a cortesia, a discrição e o profissionalismo</strong>: você viaja com conforto enquanto eles cuidam da estrada. Seu transporte segue o seu horário: você assiste às corridas e cuida dos seus convidados."
+      },
+      "Book": {
+        "title": "Como reservar seu motorista para o Prix de l’Arc de Triomphe",
+        "paragraph": "Toda viagem começa com uma conversa. Informe suas datas, seu hotel, o número de convidados e seus setores: nossa equipe responde rapidamente com uma <strong>proposta personalizada</strong>, com o veículo, o motorista e o preço adaptados ao seu fim de semana.\n\nPara uma resposta imediata, fale conosco pelo WhatsApp: preços claros, opções de veículos e um plano flexível, pensado para você.",
+        "cta": "Peça seu orçamento personalizado"
+      }
+    }
   }
 }
