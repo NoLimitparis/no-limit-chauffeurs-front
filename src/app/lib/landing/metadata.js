@@ -41,6 +41,7 @@ const FRANCE = { "@type": "Country", name: "France" };
 const PARIS = { "@type": "City", name: "Paris", containedInPlace: FRANCE };
 const EUROPE = { "@type": "Continent", name: "Europe" };
 const AREAS = {
+  EventsFrance: FRANCE,
   ParisAirShow: PARIS,
   RolandGarros: PARIS,
   ArcDeTriomphe: PARIS,
