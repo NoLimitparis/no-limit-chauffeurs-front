@@ -62,11 +62,10 @@
       "menu_item5": "Événements",
       "Dropdown_events": {
         "france": "France",
+        "overview": "Tous les événements",
         "roland_garros": "Roland-Garros",
         "air_show": "Salon du Bourget",
-        "arc": "Prix de l’Arc de Triomphe",
-        "france_title": "Les grands événements en France",
-        "france_paragraph": "De Roland-Garros au Salon du Bourget et au week-end de l’Arc, votre chauffeur vous conduit au point de dépose autorisé le plus proche et attend votre retour."
+        "arc": "Prix de l’Arc de Triomphe"
       }
     },
     "Hero": {
@@ -3231,6 +3230,79 @@
     "reviews": "{count, plural, other {# avis}}"
   },
   "Landing": {
+    "FranceHighlights": {
+      "events": {
+        "title": "Les grands événements en France",
+        "paragraph": "De Roland-Garros au Salon du Bourget et au week-end de l’Arc, votre chauffeur vous conduit au point de dépose autorisé le plus proche et attend votre retour.",
+        "all": "Tous les événements en France"
+      },
+      "tours": {
+        "title": "Les circuits privés en France",
+        "paragraph": "Plages du Débarquement, caves de Champagne, châteaux de la Loire : votre chauffeur vous y emmène pour la journée, à votre rythme.",
+        "all": "Tous les circuits privés"
+      }
+    },
+    "EventsFrance": {
+      "metadata": {
+        "title": "Événements en France avec chauffeur privé | No Limit",
+        "description": "Chauffeur privé pour les grands événements en France : Roland-Garros, Salon du Bourget, Prix de l’Arc de Triomphe. Transferts, attente et retour.",
+        "breadcrumb": "Événements en France"
+      },
+      "Hero": {
+        "title": "Vos événements en France avec chauffeur privé",
+        "paragraph": "Rues fermées, points de contrôle, fins tardives : un grand événement est rarement simple en voiture. Votre chauffeur vous conduit de l’hôtel ou de l’aéroport au point de dépose autorisé le plus proche, attend, et <strong>vous ramène quand vous le souhaitez</strong>.",
+        "before_cta": "Partagez votre programme et laissez-nous organiser",
+        "cta": "votre chauffeur privé"
+      },
+      "Events": {
+        "title": "Les grands événements où nous vous conduisons",
+        "paragraph": "Chaque événement a ses propres règles d’accès. Choisissez le vôtre pour savoir <strong>où votre chauffeur peut vous déposer</strong> et comment se passe le retour.",
+        "cards": {
+          "roland_garros": {
+            "paragraph": "Le tournoi à la Porte d’Auteuil, de la mi-mai à début juin, en journée comme en soirée."
+          },
+          "air_show": {
+            "paragraph": "Le salon de l’aéronautique, en juin des années impaires, pour les exposants, les délégations et les visiteurs."
+          },
+          "arc": {
+            "paragraph": "La grande course de plat à ParisLongchamp, le premier week-end d’octobre."
+          }
+        }
+      },
+      "Planning": {
+        "title": "Quand faut-il réserver ?",
+        "paragraph": "Pendant les grands événements, les voitures et les hôtels sont très demandés. Envoyez-nous vos dates <strong>dès que vous avez vos billets ou vos badges</strong>, même si vos horaires ne sont pas définitifs.\n\nVotre événement n’est pas dans la liste ? Indiquez-nous le lieu et la date : nous vous répondons avec une proposition."
+      },
+      "Cities": {
+        "title": "Votre séjour en France autour de l’événement",
+        "paragraph": "Votre chauffeur peut rester avec vous avant et après l’événement, à <paris>Paris</paris>, <bordeaux>Bordeaux</bordeaux>, <cannes>Cannes</cannes>, <monaco>Monaco</monaco> et <saintTropez>Saint-Tropez</saintTropez>, ou dans les Alpes à <courchevel>Courchevel</courchevel> et <megeve>Megève</megeve>.\n\n<strong>Une seule proposition couvre tout votre séjour</strong> : transferts aéroport, journées d’événement, dîners et excursions."
+      },
+      "Tours": {
+        "title": "Ajoutez un circuit privé",
+        "paragraph": "Une journée libre entre deux sessions ? Votre chauffeur vous emmène sur les plages du Débarquement, dans les caves de Champagne ou aux châteaux de la Loire. Découvrez tous nos <tours>circuits privés en France</tours>."
+      },
+      "Includes": {
+        "title": "Ce que comprend votre\nservice de chauffeur privé",
+        "paragraph": "Votre chauffeur dédié vient vous chercher à votre hôtel, à votre résidence, à l’aéroport ou à la gare et reste avec vous toute la journée. Entre votre hôtel, l’événement et le dîner, chaque trajet se fait avec <strong>confort, discrétion et précision</strong>.\n\nC’est vous qui fixez l’itinéraire. Votre chauffeur s’adapte à vos changements de programme et veille à chaque instant à votre <strong>confort et votre tranquillité d’esprit</strong>."
+      },
+      "Travel": {
+        "title": "Voyagez sans limites\navec No Limit Chauffeur",
+        "paragraph": "Chez No Limit Chauffeur, <strong>la journée de votre chauffeur se cale sur votre événement</strong>. Nos chauffeurs sont bien plus que des conducteurs : ce sont des <strong>professionnels passionnés par l’excellence</strong>, anglophones et attentifs à chacune de vos demandes.\n\nLes entreprises qui reçoivent plusieurs invités peuvent faire appel à un <eventOrganizers>chauffeur privé pour organisateurs d’événements</eventOrganizers>."
+      },
+      "Safety": {
+        "title": "Votre sécurité, confiée à\nun chauffeur formé à la protection",
+        "paragraph": "Nos chauffeurs ont suivi une formation spécialisée en <strong>conduite de protection rapprochée</strong> et maîtrisent les techniques de conduite défensive et d’anticipation. Formés à gérer le stress et à s’adapter aux imprévus, ils allient le sens de la sécurité à la précision sereine d’un chauffeur professionnel.\n\nCette formation vous garantit une conduite souple, discrète et rassurante : vous voyagez en confiance partout en France."
+      },
+      "Why": {
+        "title": "Pourquoi choisir No Limit Chauffeur pour un événement en France ?",
+        "paragraph": "Derrière chaque journée d’événement avec <home>No Limit Chauffeur</home>, il y a une équipe qui écoute, anticipe et s’adapte. Nous <strong>soignons chaque détail</strong>, jusqu’au point de rendez-vous du retour.\n\nNos chauffeurs incarnent <strong>la courtoisie, la discrétion et le professionnalisme</strong> : vous voyagez confortablement pendant qu’ils s’occupent de la route."
+      },
+      "Book": {
+        "title": "Comment réserver votre chauffeur pour un événement",
+        "paragraph": "Chaque trajet commence par une conversation. Indiquez l’événement, vos dates, votre hôtel et le nombre d’invités : notre équipe vous répond rapidement avec une <strong>proposition personnalisée</strong>, avec le véhicule, le chauffeur et le tarif adaptés à votre journée.\n\nPour une réponse immédiate, écrivez-nous sur WhatsApp : tarifs clairs, choix de véhicules et programme souple, pensé pour vous.",
+        "cta": "Demandez votre devis personnalisé"
+      }
+    },
     "ChauffeurHireHolidays": {
       "metadata": {
         "title": "Chauffeur privé pour vos vacances en France et en Europe",
