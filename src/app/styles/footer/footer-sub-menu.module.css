@@ -25,12 +25,27 @@
   p {
     font-size: 20px;
   }
+
+  p a {
+    color: #fff;
+    text-decoration: none;
+  }
 }
 
 .iconsSocial {
   display: flex;
   align-items: center;
-  gap: 17px;
+  gap: 5px;
+  margin-inline-start: -6px;
+
+  /* 44px minimum tap area on phones */
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 48px;
+    min-height: 48px;
+  }
 }
 
 .terms {

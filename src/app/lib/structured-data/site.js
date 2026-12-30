@@ -1,6 +1,7 @@
 // Business facts used by every page's structured data (JSON-LD).
 // Keep them identical to what the site shows (footer, contact page).
 
+import { SOCIAL_LINKS } from "../social";
 import { tripadvisorUrl } from "../tripadvisor";
 
 export const SITE_URL = (
@@ -30,7 +31,7 @@ export const BUSINESS = {
   currenciesAccepted: "EUR",
   languages: ["English", "French", "Spanish", "Italian", "Arabic"],
   sameAs: [
-    "https://www.instagram.com/nolimitchauffeur/",
+    ...Object.values(SOCIAL_LINKS),
     tripadvisorUrl("en"),
   ],
   offices: [
