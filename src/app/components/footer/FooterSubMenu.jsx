@@ -4,6 +4,13 @@ import TripadvisorBadge from "@/app/components/tripadvisor/TripadvisorBadge";
 import { getTranslations } from "next-intl/server";
 import { notoSerifDisplay700 as noto, montserrat300_400_600 as montserrat } from "@/app/fonts";
 import Image from "next/image";
+import { SOCIAL_LINKS } from "@/app/lib/social";
+
+const SOCIAL_ICONS = [
+  { name: "Instagram", href: SOCIAL_LINKS.instagram, icon: "/footer/social/insta.svg", width: 36, height: 36 },
+  { name: "Facebook", href: SOCIAL_LINKS.facebook, icon: "/footer/social/fb.svg", width: 19, height: 41 },
+  { name: "TikTok", href: SOCIAL_LINKS.tiktok, icon: "/footer/social/tiktok.svg", width: 34, height: 38 },
+];
 
 export default async function FooterSubMenu() {
   const t = await getTranslations("Home.Footer.subMenu");
@@ -14,32 +21,17 @@ export default async function FooterSubMenu() {
         <div className={styles.social}>
           <h2 className={noto.className}>{t("social.title")}</h2>
           <div className={styles.iconsSocial}>
-            <Image
-              src={"/footer/social/insta.svg"}
-              width={36}
-              height={36}
-              alt={t("social.alt_insta")}
-            />
-            <Image
-              src={"/footer/social/fb.svg"}
-              width={19}
-              height={41}
-              alt={t("social.alt_fb")}
-            />
-            <Image
-              src={"/footer/social/snap.svg"}
-              width={41}
-              height={41}
-              alt={t("social.alt_snap")}
-            />
-            <Image
-              src={"/footer/social/ytb.svg"}
-              width={43}
-              height={32}
-              alt={t("social.alt_ytb")}
-            />
+            {SOCIAL_ICONS.map(({ name, href, icon, width, height }) => (
+              <a key={name} href={href} target="_blank" rel="noopener noreferrer">
+                <Image src={icon} width={width} height={height} alt={name} />
+              </a>
+            ))}
           </div>
-          <p className={montserrat.className}><bdi dir="ltr">@nolimitlocation</bdi></p>
+          <p className={montserrat.className}>
+            <a href={SOCIAL_LINKS.instagram} target="_blank" rel="noopener noreferrer">
+              <bdi dir="ltr">@nolimitchauffeur</bdi>
+            </a>
+          </p>
           <TripadvisorBadge align="start" />
         </div>
         <div className={styles.terms}>
