@@ -3,7 +3,7 @@ import { montserrat400_700 as montserrat, notoSerifDisplay400 as serif } from "@
 import styles from "./photo-text.module.css";
 
 // A framed photo beside a title and its text, on a dark section (look designed by Gavin).
-export default function PhotoText({ photo = "/landing/saf-day.webp", title, children }) {
+export default function PhotoText({ photo = "/landing/saf-chauffeur.webp", title, children }) {
   return (
     <div className={styles.row}>
       <div className={styles.photo} aria-hidden="true">
