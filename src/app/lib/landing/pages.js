@@ -93,7 +93,7 @@ export const LANDING_PAGES = {
       { type: "photoCards", key: "Districts", cards: { paris: ["sho-paris", 531], london: ["sho-london", 448], milan: ["sho-milan"], geneva: ["sho-geneva"] }, titleWidth: 604, layers: [diagonalC("#6e604c")] },
       { type: "cards", key: "Appointments", cards: ["calendar", "quote"], gap: 70, layers: [diagonalA("#2f3f68")] },
       { type: "band", key: "Cost", icon: "dollar", titleWidth: 441, layers: [diagonalD("#2f3f68")] },
-      ...ending("saf-day"),
+      ...ending("saf-chauffeur"),
     ],
   },
   CorporateTransportation: {
@@ -148,7 +148,7 @@ export const LANDING_PAGES = {
       { type: "band", key: "Planning", icon: "calendar", titleWidth: 528, layers: [diagonalA("#6a5e4e")] },
       { type: "split", key: "Cities", photo: "hol-hero", titleWidth: 481, layers: [glowLeft("#8e9da9")] },
       { type: "links", key: "Tours", group: "tours", titleWidth: 700, layers: [diagonalB("#4a4020")] },
-      ...ending("saf-day"),
+      ...ending("saf-chauffeur"),
     ],
   },
   RolandGarros: {
@@ -164,7 +164,7 @@ export const LANDING_PAGES = {
       { type: "cards", key: "Hospitality", cards: ["convoy", "car"], gap: 30 },
       { type: "band", key: "Cost", icon: "quote", titleWidth: 365 },
       { type: "glass", key: "Dates", icon: "calendar", titleWidth: 508, wave: "B" },
-      ...ending("saf-day"),
+      ...ending("saf-chauffeur"),
     ],
   },
   ArcDeTriomphe: {
@@ -178,7 +178,7 @@ export const LANDING_PAGES = {
       { type: "split", key: "LastRace", photo: "arc-evening", side: "end", titleWidth: 424, layers: [diagonalB("#6a5e4e")] },
       { type: "band", key: "Airports", icon: "plane", titleWidth: 531, layers: [diagonalE("#2e3a40")] },
       { type: "cards", key: "Hospitality", cards: ["convoy", "badge"], gap: 30, titleWidth: 642, layers: [diagonalB("#2e3a40")] },
-      ...ending("saf-day"),
+      ...ending("saf-chauffeur"),
     ],
   },
   // Not in Gavin's file: built with Yann on the same model (29/12/2026).
